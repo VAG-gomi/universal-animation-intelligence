@@ -1,0 +1,291 @@
+{
+ "protocol_sha256": "c93869f340a5301ed88039aac7c85dacded4e1307b66572c5459cf9d947791b1",
+ "law": "forever 2D: axes x,y only; panels enter as 2D fields",
+ "representation": "225 screen cells x 9ch (smd2,cum2,rgb3,xy2); no t tokens/emb",
+ "params": {
+  "with_fork": 10804,
+  "without_fork": 2642
+ },
+ "epochs": [
+  4,
+  2
+ ],
+ "external_intelligence_in_loop": false,
+ "folds": {
+  "idle": {
+   "with_fork": {
+    "mae_vs_actual": 17.9266,
+    "spacing_ratio": 0.2044,
+    "spacing_corr": -0.5431,
+    "boundary16_median": 0.9661
+   },
+   "without_fork": {
+    "mae_vs_actual": 18.9425,
+    "spacing_ratio": 0.2195,
+    "spacing_corr": -0.4042,
+    "boundary16_median": 1.0211
+   },
+   "shuffled_screen": {
+    "mae_vs_actual": 21.8318,
+    "spacing_ratio": 0.8485,
+    "spacing_corr": 0.9758,
+    "boundary16_median": 1.0545
+   },
+   "oracle_cum": {
+    "mae_vs_actual": 12.2566,
+    "spacing_ratio": 1.0954,
+    "spacing_corr": 0.9166,
+    "boundary16_median": 1.1109
+   },
+   "copy": {
+    "mae_vs_actual": 12.9212,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1164
+   },
+   "train_loss": {
+    "with_fork": [
+     0.43182,
+     0.47494
+    ],
+    "without_fork": [
+     0.42647,
+     0.55996
+    ],
+    "shuffled_screen": [
+     0.49177,
+     0.60308
+    ]
+   }
+  },
+  "making_something": {
+   "with_fork": {
+    "mae_vs_actual": 21.1056,
+    "spacing_ratio": 0.1134,
+    "spacing_corr": 0.4852,
+    "boundary16_median": 1.0342
+   },
+   "without_fork": {
+    "mae_vs_actual": 19.9361,
+    "spacing_ratio": 0.176,
+    "spacing_corr": 0.5903,
+    "boundary16_median": 0.9418
+   },
+   "shuffled_screen": {
+    "mae_vs_actual": 21.6817,
+    "spacing_ratio": 0.5193,
+    "spacing_corr": -0.6935,
+    "boundary16_median": 1.0235
+   },
+   "oracle_cum": {
+    "mae_vs_actual": 13.7386,
+    "spacing_ratio": 1.1181,
+    "spacing_corr": 0.4664,
+    "boundary16_median": 1.0307
+   },
+   "copy": {
+    "mae_vs_actual": 15.2491,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0969
+   },
+   "train_loss": {
+    "with_fork": [
+     0.44045,
+     0.46617
+    ],
+    "without_fork": [
+     0.43485,
+     0.56165
+    ],
+    "shuffled_screen": [
+     0.50001,
+     0.60631
+    ]
+   }
+  },
+  "milestone_level_up": {
+   "with_fork": {
+    "mae_vs_actual": 31.1921,
+    "spacing_ratio": 0.0121,
+    "spacing_corr": 0.1188,
+    "boundary16_median": 1.1458
+   },
+   "without_fork": {
+    "mae_vs_actual": 31.4726,
+    "spacing_ratio": 0.0356,
+    "spacing_corr": 0.0037,
+    "boundary16_median": 0.9404
+   },
+   "shuffled_screen": {
+    "mae_vs_actual": 31.7898,
+    "spacing_ratio": 0.1037,
+    "spacing_corr": -0.2666,
+    "boundary16_median": 1.0564
+   },
+   "oracle_cum": {
+    "mae_vs_actual": 24.9136,
+    "spacing_ratio": 0.7513,
+    "spacing_corr": 0.7957,
+    "boundary16_median": 1.0164
+   },
+   "copy": {
+    "mae_vs_actual": 30.5933,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1179
+   },
+   "train_loss": {
+    "with_fork": [
+     0.31064,
+     0.35035
+    ],
+    "without_fork": [
+     0.30229,
+     0.43116
+    ],
+    "shuffled_screen": [
+     0.34512,
+     0.47163
+    ]
+   }
+  },
+  "waking": {
+   "with_fork": {
+    "mae_vs_actual": 46.1277,
+    "spacing_ratio": 0.0598,
+    "spacing_corr": -0.3217,
+    "boundary16_median": 1.0625
+   },
+   "without_fork": {
+    "mae_vs_actual": 46.736,
+    "spacing_ratio": 0.0886,
+    "spacing_corr": 0.1162,
+    "boundary16_median": 1.0931
+   },
+   "shuffled_screen": {
+    "mae_vs_actual": 45.4149,
+    "spacing_ratio": 0.4947,
+    "spacing_corr": -0.1096,
+    "boundary16_median": 1.088
+   },
+   "oracle_cum": {
+    "mae_vs_actual": 36.5149,
+    "spacing_ratio": 0.7006,
+    "spacing_corr": 0.8888,
+    "boundary16_median": 1.0441
+   },
+   "copy": {
+    "mae_vs_actual": 43.6443,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0475
+   },
+   "train_loss": {
+    "with_fork": [
+     0.32541,
+     0.36695
+    ],
+    "without_fork": [
+     0.31114,
+     0.43982
+    ],
+    "shuffled_screen": [
+     0.37037,
+     0.45829
+    ]
+   }
+  },
+  "working": {
+   "with_fork": {
+    "mae_vs_actual": 13.317,
+    "spacing_ratio": 0.1956,
+    "spacing_corr": -0.2319,
+    "boundary16_median": 1.0869
+   },
+   "without_fork": {
+    "mae_vs_actual": 15.6932,
+    "spacing_ratio": 0.3119,
+    "spacing_corr": -0.1596,
+    "boundary16_median": 0.9804
+   },
+   "shuffled_screen": {
+    "mae_vs_actual": 22.3984,
+    "spacing_ratio": 1.6972,
+    "spacing_corr": 0.3263,
+    "boundary16_median": 1.0088
+   },
+   "oracle_cum": {
+    "mae_vs_actual": 8.7993,
+    "spacing_ratio": 1.0911,
+    "spacing_corr": 0.8048,
+    "boundary16_median": 1.087
+   },
+   "copy": {
+    "mae_vs_actual": 8.2419,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1171
+   },
+   "train_loss": {
+    "with_fork": [
+     0.44527,
+     0.47814
+    ],
+    "without_fork": [
+     0.43414,
+     0.58007
+    ],
+    "shuffled_screen": [
+     0.50927,
+     0.65689
+    ]
+   }
+  }
+ },
+ "mean": {
+  "with_fork": {
+   "mae_vs_actual": 25.9338,
+   "spacing_ratio": 0.1171,
+   "spacing_corr": -0.0985,
+   "boundary16_median": 1.0591
+  },
+  "without_fork": {
+   "mae_vs_actual": 26.5561,
+   "spacing_ratio": 0.1663,
+   "spacing_corr": 0.0293,
+   "boundary16_median": 0.9954
+  },
+  "shuffled_screen": {
+   "mae_vs_actual": 28.6233,
+   "spacing_ratio": 0.7327,
+   "spacing_corr": 0.0465,
+   "boundary16_median": 1.0462
+  },
+  "oracle_cum": {
+   "mae_vs_actual": 19.2446,
+   "spacing_ratio": 0.9513,
+   "spacing_corr": 0.7745,
+   "boundary16_median": 1.0578
+  },
+  "copy": {
+   "mae_vs_actual": 22.13,
+   "spacing_ratio": 0.0,
+   "spacing_corr": NaN,
+   "boundary16_median": 1.0992
+  }
+ },
+ "bars": {
+  "B1_fork_mae_lt_copy": false,
+  "B2_fork_ratio_0.3_1.5": false,
+  "B3_fork_corr_gt_0.3": false,
+  "B4_fork_lt_nofork": true,
+  "B5_fork_lt_shuffled_screen": true,
+  "B6_nofork_mae_lt_copy": false
+ },
+ "step3_pass": false,
+ "fork_verdict": true,
+ "runtime_s": 782.1,
+ "owner_verdict": "UNJUDGED",
+ "likeness": "UNKNOWN owner eyes"
+}

@@ -1,0 +1,71 @@
+{
+ "synthetic": {
+  "1": {
+   "r2_by_dimension": {
+    "1": 0.9959,
+    "2": 0.9959,
+    "3": 0.9959,
+    "4": 0.9959,
+    "5": 0.9959
+   },
+   "identified_dimension": 1,
+   "rule": "smallest D within 95% of best loop-blocked per-cell equal-budget R2; never squeeze below it"
+  },
+  "2": {
+   "r2_by_dimension": {
+    "1": -0.0011,
+    "2": 0.996,
+    "3": 0.996,
+    "4": 0.996,
+    "5": 0.996
+   },
+   "identified_dimension": 2,
+   "rule": "smallest D within 95% of best loop-blocked per-cell equal-budget R2; never squeeze below it"
+  },
+  "3": {
+   "r2_by_dimension": {
+    "1": -0.0025,
+    "2": -0.0035,
+    "3": 0.996,
+    "4": 0.996,
+    "5": 0.996
+   },
+   "identified_dimension": 3,
+   "rule": "smallest D within 95% of best loop-blocked per-cell equal-budget R2; never squeeze below it"
+  },
+  "4": {
+   "r2_by_dimension": {
+    "1": -0.0006,
+    "2": -0.0019,
+    "3": -0.002,
+    "4": 0.9961,
+    "5": 0.9961
+   },
+   "identified_dimension": 4,
+   "rule": "smallest D within 95% of best loop-blocked per-cell equal-budget R2; never squeeze below it"
+  },
+  "5": {
+   "r2_by_dimension": {
+    "1": -0.0011,
+    "2": -0.0016,
+    "3": -0.0013,
+    "4": -0.0016,
+    "5": 0.996
+   },
+   "identified_dimension": 5,
+   "rule": "smallest D within 95% of best loop-blocked per-cell equal-budget R2; never squeeze below it"
+  }
+ },
+ "real_motion": {
+  "r2_by_dimension": {
+   "1": 0.0052,
+   "2": 0.0012,
+   "3": 0.0013,
+   "4": -0.0016,
+   "5": -0.0319
+  },
+  "identified_dimension": 1,
+  "rule": "smallest D within 95% of best loop-blocked per-cell equal-budget R2; never squeeze below it"
+ },
+ "method": "per-cell, loop-blocked CV, equal budget 16, UNKNOWN if best R2<=0"
+}

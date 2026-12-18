@@ -1,0 +1,96 @@
+{
+ "B5_painted_hand_detection": {
+  "idle": {
+   "frames": 12,
+   "hands_per_frame": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "detection_rate": 0.5833333333333334
+  },
+  "making_something": {
+   "frames": 12,
+   "hands_per_frame": [
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "detection_rate": 0.8333333333333334
+  },
+  "milestone_level_up": {
+   "frames": 12,
+   "hands_per_frame": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "detection_rate": 0.6666666666666666
+  },
+  "waking": {
+   "frames": 12,
+   "hands_per_frame": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "detection_rate": 0.4166666666666667
+  },
+  "working": {
+   "frames": 12,
+   "hands_per_frame": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "detection_rate": 1.0
+  }
+ },
+ "verdict": "DETECTED_accuracy_UNKNOWN",
+ "bound": "imported MediaPipe Apache-2.0, params not claimed, accuracy UNKNOWN no GT"
+}

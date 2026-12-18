@@ -1,0 +1,18 @@
+{
+ "frames": 60,
+ "decoded_mp4_mae": 1.3685,
+ "spacing_median_actual": 2.0277,
+ "spacing_median_restored": 1.941,
+ "spacing_ratio": 0.9573,
+ "spacing_corr": 0.9997,
+ "boundary16_actual": 1.1011,
+ "boundary16_restored": 1.1017,
+ "precompression_race28_K480": {
+  "main_mae": 0.4463,
+  "main_helper_mae": 0.402,
+  "copy_mae": 12.9212,
+  "spacing_corr": 0.9993,
+  "boundary16": 1.074,
+  "actual_boundary16": 1.076
+ }
+}

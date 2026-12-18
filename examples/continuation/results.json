@@ -1,0 +1,366 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (exact assets/clips only)",
+  "protocol": {
+    "file": "docs/UPPER_BODY_PROTOCOL.md",
+    "sha256": "e99c6cf19170417256eebaa3b72a555b22e7d136783a3b08f5c0c6210885f0b9",
+    "pre_registered_before_scoring": true,
+    "tuning_after_scoring": false
+  },
+  "models": {
+    "pose_landmarker_lite.task": {
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "licence": "Apache-2.0 (MediaPipe framework + Google model card)",
+      "trainable_by_uai": 0,
+      "imported_parameters": "not_claimed"
+    },
+    "hand_landmarker.task": {
+      "bytes": 7819105,
+      "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "licence": "Apache-2.0 (MediaPipe framework + Google model card)",
+      "trainable_by_uai": 0,
+      "imported_parameters": "not_claimed"
+    },
+    "face_landmarker.task": {
+      "bytes": 3758596,
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "licence": "Apache-2.0 (MediaPipe framework + Google model card)",
+      "trainable_by_uai": 0,
+      "imported_parameters": "not_claimed"
+    }
+  },
+  "upper_body": {
+    "images": [
+      {
+        "name": "owner_reference",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 9,
+          "total": 9,
+          "failed": [],
+          "anatomy_gate": "pass_bounded",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 0,
+        "hand_eval": [],
+        "handedness": [],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      },
+      {
+        "name": "model_sheet_v1",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 9,
+          "total": 9,
+          "failed": [],
+          "anatomy_gate": "pass_bounded",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 1,
+        "hand_eval": [
+          {
+            "landmarks": 21,
+            "chains_positive": true
+          }
+        ],
+        "handedness": [
+          "Left"
+        ],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      },
+      {
+        "name": "avatar_activated",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 9,
+          "total": 9,
+          "failed": [],
+          "anatomy_gate": "pass_bounded",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 0,
+        "hand_eval": [],
+        "handedness": [],
+        "faces_detected": 1,
+        "face_landmarks": 478
+      },
+      {
+        "name": "frame_idle",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 8,
+          "total": 9,
+          "failed": [
+            "elbow_angle_l"
+          ],
+          "anatomy_gate": "fail",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 1,
+        "hand_eval": [
+          {
+            "landmarks": 21,
+            "chains_positive": true
+          }
+        ],
+        "handedness": [
+          "Left"
+        ],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      },
+      {
+        "name": "frame_working",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 8,
+          "total": 9,
+          "failed": [
+            "forearm_ratio_l"
+          ],
+          "anatomy_gate": "fail",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 1,
+        "hand_eval": [
+          {
+            "landmarks": 21,
+            "chains_positive": true
+          }
+        ],
+        "handedness": [
+          "Right"
+        ],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      },
+      {
+        "name": "frame_making",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 9,
+          "total": 9,
+          "failed": [],
+          "anatomy_gate": "pass_bounded",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 0,
+        "hand_eval": [],
+        "handedness": [],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      },
+      {
+        "name": "frame_milestone",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 9,
+          "total": 9,
+          "failed": [],
+          "anatomy_gate": "pass_bounded",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 2,
+        "hand_eval": [
+          {
+            "landmarks": 21,
+            "chains_positive": true
+          },
+          {
+            "landmarks": 21,
+            "chains_positive": true
+          }
+        ],
+        "handedness": [
+          "Right",
+          "Left"
+        ],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      },
+      {
+        "name": "frame_waking",
+        "upper_body": {
+          "pose_detected": true,
+          "passed": 8,
+          "total": 9,
+          "failed": [
+            "elbow_angle_l"
+          ],
+          "anatomy_gate": "fail",
+          "identity_gate": "not_established_by_pose",
+          "legs_excluded": "23-32"
+        },
+        "hands_detected": 0,
+        "hand_eval": [],
+        "handedness": [],
+        "faces_detected": 1,
+        "face_landmarks": 478
+      },
+      {
+        "name": "control_blank",
+        "upper_body": {
+          "pose_detected": false,
+          "anatomy_gate": "not_established",
+          "passed": 0,
+          "total": 1,
+          "failed": [
+            "pose_detected"
+          ]
+        },
+        "hands_detected": 0,
+        "hand_eval": [],
+        "handedness": [],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      },
+      {
+        "name": "control_noise",
+        "upper_body": {
+          "pose_detected": false,
+          "anatomy_gate": "not_established",
+          "passed": 0,
+          "total": 1,
+          "failed": [
+            "pose_detected"
+          ]
+        },
+        "hands_detected": 0,
+        "hand_eval": [],
+        "handedness": [],
+        "faces_detected": 0,
+        "face_landmarks": 0
+      }
+    ],
+    "pass_bounded": 5,
+    "of": 8,
+    "controls_detected": 0,
+    "hands_detected_total": 5,
+    "faces_detected_total": 2,
+    "prior_full_body": "0/8 stands, not rescued"
+  },
+  "video": {
+    "video": "avatars/avatar-1797025422350540551-1-attempt-98faed5014ba.mp4",
+    "fps": 24.0,
+    "sampled_frames": 60,
+    "detected": 60,
+    "detection_rate": 1.0,
+    "wrist_max_jump_norm": 0.3892248055996813,
+    "wrist_mean_jump_norm": 0.14200077205911524,
+    "mode": "VIDEO running mode, every 2nd frame",
+    "ground_truth": "none"
+  },
+  "cross_subject_cmu": {
+    "clips": {
+      "02_01": {
+        "bytes": 260091,
+        "sha256": "cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e",
+        "frames_file": 344,
+        "sampled30fps": 86,
+        "mse": {
+          "ridge": 0.026867579193136946,
+          "persistence": 0.05721951054060299,
+          "linear": 0.006965223611279116
+        },
+        "ridge_params": 7098,
+        "ridge_beats_both": false
+      },
+      "08_01": {
+        "bytes": 211678,
+        "sha256": "4e6cc1e0aa8b6b112be25b6aab5db8f176094181280b2c8ebcf903ede66e6e98",
+        "frames_file": 278,
+        "sampled30fps": 70,
+        "mse": {
+          "ridge": 0.01459220758897371,
+          "persistence": 0.09952392114814755,
+          "linear": 0.013848231399329891
+        },
+        "ridge_params": 7098,
+        "ridge_beats_both": false
+      },
+      "16_01": {
+        "bytes": 244676,
+        "sha256": "f989be024ec2b26099300707e182c0b96c22fdf7843757f0ba36e75a475c309c",
+        "frames_file": 323,
+        "sampled30fps": 81,
+        "mse": {
+          "ridge": 0.2800718687917207,
+          "persistence": 0.00844502075674738,
+          "linear": 0.009284950712479091
+        },
+        "ridge_params": 7098,
+        "ridge_beats_both": false
+      },
+      "35_01": {
+        "bytes": 270282,
+        "sha256": "91d947f840845d00054dd331cb7e5c6a0195ee56406dc43273dbdc26467bc066",
+        "frames_file": 359,
+        "sampled30fps": 90,
+        "mse": {
+          "ridge": 0.04572715163337521,
+          "persistence": 0.0500962331450081,
+          "linear": 0.005857554040386105
+        },
+        "ridge_params": 7098,
+        "ridge_beats_both": false
+      }
+    },
+    "terms": "CMU free research/commercial product, no direct resale; ack mocap.cs.cmu.edu NSF EIA-0196217",
+    "bound": "trial 01 each subject; action labels not verified identical across subjects from mirror alone"
+  },
+  "motion_transfer": {
+    "target": "UAI skeleton at 0.8x CMU bone lengths",
+    "max_bone_deviation": 3.552713678800501e-15,
+    "min_direction_cosine": 0.9999999999998017,
+    "frames": 90,
+    "joints": [
+      "Hips",
+      "Head",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot"
+    ]
+  },
+  "local_edit": {
+    "joint": "LeftHand",
+    "frames": [
+      20,
+      35
+    ],
+    "outside_frames_bit_identical": true,
+    "other_joints_bit_identical": true,
+    "edited_frames": 15,
+    "max_delta": 2.000000000000001
+  },
+  "long_consistency": {
+    "loops": 10,
+    "frames": 900,
+    "seam_jump_norm_all_joints": 252.51991063483413,
+    "bone_length_range_max": 0.10914233803217677,
+    "bound": "loop seam is a real discontinuity, reported not smoothed"
+  },
+  "bounds": [
+    "No ground-truth landmarks: accuracy UNKNOWN",
+    "Identity/likeness not established; owner eye final",
+    "Imported Google models, not UAI-trained",
+    "No general/pro claim"
+  ]
+}

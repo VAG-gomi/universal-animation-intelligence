@@ -1,0 +1,884 @@
+{
+ "organ_separation": {
+  "A_codec_reconstruction": "race17-20: stored measurements rebuild pixels; NOT eye understanding",
+  "B_eye_traceability": "race23: what moved where when, confidence+provenance, UNKNOWN honest; no reconstruction"
+ },
+ "provenance": "actual_animation only, 5 loops x120 panels, machine-only, no external intelligence",
+ "clips": {
+  "idle": {
+   "summary": {
+    "mean_cost": 0.0774,
+    "mean_confidence": 0.9378,
+    "mean_displacement_px": 0.023,
+    "unknown_link_fraction": 0.0033
+   },
+   "secondary_lag": {
+    "hair_vs_cardigan": {
+     "lag_frames": 7,
+     "r": 0.412,
+     "claim": true,
+     "status": "TRACED"
+    },
+    "skirt_vs_cardigan": {
+     "lag_frames": 11,
+     "r": 0.21,
+     "claim": false,
+     "status": "UNKNOWN"
+    },
+    "blush_vs_skin": {
+     "lag_frames": 0,
+     "r": 0.924,
+     "claim": true,
+     "status": "TRACED"
+    }
+   },
+   "regions": {
+    "hair": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.0099,
+     "total_path_px": 120.18,
+     "area_min": 6205,
+     "area_max": 8924,
+     "area_cv": 0.115,
+     "reliability": "TRACED_PROXY"
+    },
+    "blush": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.7618,
+     "total_path_px": 90.65,
+     "area_min": 1590,
+     "area_max": 2506,
+     "area_cv": 0.118,
+     "reliability": "TRACED_PROXY"
+    },
+    "cardigan": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.5113,
+     "total_path_px": 60.84,
+     "area_min": 13913,
+     "area_max": 15953,
+     "area_cv": 0.045,
+     "reliability": "TRACED_PROXY"
+    },
+    "skirt": {
+     "unknown_panels": 0,
+     "mean_speed_px": 6.3774,
+     "total_path_px": 758.91,
+     "area_min": 132,
+     "area_max": 783,
+     "area_cv": 0.479,
+     "reliability": "UNKNOWN_PROXY"
+    },
+    "skin": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.4573,
+     "total_path_px": 54.42,
+     "area_min": 2809,
+     "area_max": 3702,
+     "area_cv": 0.102,
+     "reliability": "TRACED_PROXY"
+    }
+   },
+   "query_panels_30_60": {
+    "interval_panels": [
+     30,
+     60
+    ],
+    "top_movers": [
+     {
+      "chain": 113,
+      "token": 86,
+      "dx": 0.0,
+      "dy": 20.0,
+      "path_px": 20.0,
+      "steps": 9,
+      "gx": 2,
+      "gy": 7
+     },
+     {
+      "chain": 11,
+      "token": 5,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 5,
+      "gy": 0
+     },
+     {
+      "chain": 72,
+      "token": 8,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 8,
+      "gy": 0
+     },
+     {
+      "chain": 33,
+      "token": 81,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 9,
+      "gy": 6
+     },
+     {
+      "chain": 22,
+      "token": 139,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 7,
+      "gy": 11
+     }
+    ],
+    "regions": {
+     "hair": {
+      "mean_speed_px": 1.0099,
+      "unknown_panels": 0
+     },
+     "blush": {
+      "mean_speed_px": 0.7618,
+      "unknown_panels": 0
+     },
+     "cardigan": {
+      "mean_speed_px": 0.5113,
+      "unknown_panels": 0
+     },
+     "skirt": {
+      "mean_speed_px": 6.3774,
+      "unknown_panels": 0
+     },
+     "skin": {
+      "mean_speed_px": 0.4573,
+      "unknown_panels": 0
+     }
+    }
+   }
+  },
+  "making_something": {
+   "summary": {
+    "mean_cost": 0.0818,
+    "mean_confidence": 0.9272,
+    "mean_displacement_px": 0.005,
+    "unknown_link_fraction": 0.0001
+   },
+   "secondary_lag": {
+    "hair_vs_cardigan": {
+     "lag_frames": 12,
+     "r": -0.215,
+     "claim": false,
+     "status": "UNKNOWN"
+    },
+    "skirt_vs_cardigan": {
+     "lag_frames": 0,
+     "r": 0.424,
+     "claim": true,
+     "status": "TRACED"
+    },
+    "blush_vs_skin": {
+     "lag_frames": -3,
+     "r": 0.254,
+     "claim": false,
+     "status": "UNKNOWN"
+    }
+   },
+   "regions": {
+    "hair": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.5066,
+     "total_path_px": 60.28,
+     "area_min": 5023,
+     "area_max": 6536,
+     "area_cv": 0.075,
+     "reliability": "TRACED_PROXY"
+    },
+    "blush": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.8446,
+     "total_path_px": 100.5,
+     "area_min": 1495,
+     "area_max": 2389,
+     "area_cv": 0.096,
+     "reliability": "TRACED_PROXY"
+    },
+    "cardigan": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.6076,
+     "total_path_px": 72.3,
+     "area_min": 8279,
+     "area_max": 9748,
+     "area_cv": 0.043,
+     "reliability": "TRACED_PROXY"
+    },
+    "skirt": {
+     "unknown_panels": 0,
+     "mean_speed_px": 2.4871,
+     "total_path_px": 295.97,
+     "area_min": 278,
+     "area_max": 1043,
+     "area_cv": 0.296,
+     "reliability": "TRACED_PROXY"
+    },
+    "skin": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.6398,
+     "total_path_px": 76.14,
+     "area_min": 2020,
+     "area_max": 3052,
+     "area_cv": 0.093,
+     "reliability": "TRACED_PROXY"
+    }
+   },
+   "query_panels_30_60": {
+    "interval_panels": [
+     30,
+     60
+    ],
+    "top_movers": [
+     {
+      "chain": 12,
+      "token": 5,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 5,
+      "gy": 0
+     },
+     {
+      "chain": 22,
+      "token": 16,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 4,
+      "gy": 1
+     },
+     {
+      "chain": 18,
+      "token": 127,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 7,
+      "gy": 10
+     },
+     {
+      "chain": 37,
+      "token": 42,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 6,
+      "gy": 3
+     },
+     {
+      "chain": 9,
+      "token": 111,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 3,
+      "gy": 9
+     }
+    ],
+    "regions": {
+     "hair": {
+      "mean_speed_px": 0.5066,
+      "unknown_panels": 0
+     },
+     "blush": {
+      "mean_speed_px": 0.8446,
+      "unknown_panels": 0
+     },
+     "cardigan": {
+      "mean_speed_px": 0.6076,
+      "unknown_panels": 0
+     },
+     "skirt": {
+      "mean_speed_px": 2.4871,
+      "unknown_panels": 0
+     },
+     "skin": {
+      "mean_speed_px": 0.6398,
+      "unknown_panels": 0
+     }
+    }
+   }
+  },
+  "milestone_level_up": {
+   "summary": {
+    "mean_cost": 0.2523,
+    "mean_confidence": 0.8215,
+    "mean_displacement_px": 0.204,
+    "unknown_link_fraction": 0.0189
+   },
+   "secondary_lag": {
+    "hair_vs_cardigan": {
+     "lag_frames": 0,
+     "r": 0.287,
+     "claim": false,
+     "status": "UNKNOWN"
+    },
+    "skirt_vs_cardigan": {
+     "lag_frames": -4,
+     "r": 0.28,
+     "claim": false,
+     "status": "UNKNOWN"
+    },
+    "blush_vs_skin": {
+     "lag_frames": -1,
+     "r": 0.532,
+     "claim": true,
+     "status": "TRACED"
+    }
+   },
+   "regions": {
+    "hair": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.4863,
+     "total_path_px": 176.86,
+     "area_min": 7754,
+     "area_max": 9681,
+     "area_cv": 0.053,
+     "reliability": "TRACED_PROXY"
+    },
+    "blush": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.9238,
+     "total_path_px": 228.94,
+     "area_min": 1070,
+     "area_max": 2285,
+     "area_cv": 0.214,
+     "reliability": "TRACED_PROXY"
+    },
+    "cardigan": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.4167,
+     "total_path_px": 168.59,
+     "area_min": 7457,
+     "area_max": 11784,
+     "area_cv": 0.099,
+     "reliability": "TRACED_PROXY"
+    },
+    "skirt": {
+     "unknown_panels": 0,
+     "mean_speed_px": 3.3652,
+     "total_path_px": 400.46,
+     "area_min": 1151,
+     "area_max": 2700,
+     "area_cv": 0.169,
+     "reliability": "UNKNOWN_PROXY"
+    },
+    "skin": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.7922,
+     "total_path_px": 213.27,
+     "area_min": 1348,
+     "area_max": 3210,
+     "area_cv": 0.24,
+     "reliability": "TRACED_PROXY"
+    }
+   },
+   "query_panels_30_60": {
+    "interval_panels": [
+     30,
+     60
+    ],
+    "top_movers": [
+     {
+      "chain": 216,
+      "token": 50,
+      "dx": 40.0,
+      "dy": -40.0,
+      "path_px": 68.28,
+      "steps": 12,
+      "gx": 2,
+      "gy": 4
+     },
+     {
+      "chain": 210,
+      "token": 113,
+      "dx": -20.0,
+      "dy": -40.0,
+      "path_px": 48.28,
+      "steps": 30,
+      "gx": 5,
+      "gy": 9
+     },
+     {
+      "chain": 159,
+      "token": 87,
+      "dx": 20.0,
+      "dy": 20.0,
+      "path_px": 40.0,
+      "steps": 12,
+      "gx": 3,
+      "gy": 7
+     },
+     {
+      "chain": 292,
+      "token": 102,
+      "dx": -40.0,
+      "dy": 0.0,
+      "path_px": 40.0,
+      "steps": 16,
+      "gx": 6,
+      "gy": 8
+     },
+     {
+      "chain": 197,
+      "token": 92,
+      "dx": -20.0,
+      "dy": 20.0,
+      "path_px": 28.28,
+      "steps": 30,
+      "gx": 8,
+      "gy": 7
+     }
+    ],
+    "regions": {
+     "hair": {
+      "mean_speed_px": 1.4863,
+      "unknown_panels": 0
+     },
+     "blush": {
+      "mean_speed_px": 1.9238,
+      "unknown_panels": 0
+     },
+     "cardigan": {
+      "mean_speed_px": 1.4167,
+      "unknown_panels": 0
+     },
+     "skirt": {
+      "mean_speed_px": 3.3652,
+      "unknown_panels": 0
+     },
+     "skin": {
+      "mean_speed_px": 1.7922,
+      "unknown_panels": 0
+     }
+    }
+   }
+  },
+  "waking": {
+   "summary": {
+    "mean_cost": 0.1703,
+    "mean_confidence": 0.8752,
+    "mean_displacement_px": 0.179,
+    "unknown_link_fraction": 0.0122
+   },
+   "secondary_lag": {
+    "hair_vs_cardigan": {
+     "lag_frames": -3,
+     "r": 0.209,
+     "claim": false,
+     "status": "UNKNOWN"
+    },
+    "skirt_vs_cardigan": {
+     "lag_frames": 7,
+     "r": 0.333,
+     "claim": true,
+     "status": "TRACED"
+    },
+    "blush_vs_skin": {
+     "lag_frames": 2,
+     "r": 0.608,
+     "claim": true,
+     "status": "TRACED"
+    }
+   },
+   "regions": {
+    "hair": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.7833,
+     "total_path_px": 212.21,
+     "area_min": 4540,
+     "area_max": 8461,
+     "area_cv": 0.164,
+     "reliability": "TRACED_PROXY"
+    },
+    "blush": {
+     "unknown_panels": 0,
+     "mean_speed_px": 2.534,
+     "total_path_px": 301.54,
+     "area_min": 1870,
+     "area_max": 4060,
+     "area_cv": 0.175,
+     "reliability": "TRACED_PROXY"
+    },
+    "cardigan": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.17,
+     "total_path_px": 139.23,
+     "area_min": 14605,
+     "area_max": 22832,
+     "area_cv": 0.145,
+     "reliability": "TRACED_PROXY"
+    },
+    "skirt": {
+     "unknown_panels": 0,
+     "mean_speed_px": 5.1408,
+     "total_path_px": 611.75,
+     "area_min": 364,
+     "area_max": 1675,
+     "area_cv": 0.284,
+     "reliability": "UNKNOWN_PROXY"
+    },
+    "skin": {
+     "unknown_panels": 0,
+     "mean_speed_px": 1.7366,
+     "total_path_px": 206.66,
+     "area_min": 3847,
+     "area_max": 8942,
+     "area_cv": 0.242,
+     "reliability": "TRACED_PROXY"
+    }
+   },
+   "query_panels_30_60": {
+    "interval_panels": [
+     30,
+     60
+    ],
+    "top_movers": [
+     {
+      "chain": 146,
+      "token": 50,
+      "dx": 20.0,
+      "dy": 20.0,
+      "path_px": 68.28,
+      "steps": 11,
+      "gx": 2,
+      "gy": 4
+     },
+     {
+      "chain": 152,
+      "token": 74,
+      "dx": -20.0,
+      "dy": -20.0,
+      "path_px": 68.28,
+      "steps": 6,
+      "gx": 2,
+      "gy": 6
+     },
+     {
+      "chain": 173,
+      "token": 37,
+      "dx": 60.0,
+      "dy": 0.0,
+      "path_px": 60.0,
+      "steps": 3,
+      "gx": 1,
+      "gy": 3
+     },
+     {
+      "chain": 50,
+      "token": 27,
+      "dx": -20.0,
+      "dy": 0.0,
+      "path_px": 48.28,
+      "steps": 6,
+      "gx": 3,
+      "gy": 2
+     },
+     {
+      "chain": 135,
+      "token": 50,
+      "dx": 0.0,
+      "dy": 20.0,
+      "path_px": 48.28,
+      "steps": 8,
+      "gx": 2,
+      "gy": 4
+     }
+    ],
+    "regions": {
+     "hair": {
+      "mean_speed_px": 1.7833,
+      "unknown_panels": 0
+     },
+     "blush": {
+      "mean_speed_px": 2.534,
+      "unknown_panels": 0
+     },
+     "cardigan": {
+      "mean_speed_px": 1.17,
+      "unknown_panels": 0
+     },
+     "skirt": {
+      "mean_speed_px": 5.1408,
+      "unknown_panels": 0
+     },
+     "skin": {
+      "mean_speed_px": 1.7366,
+      "unknown_panels": 0
+     }
+    }
+   }
+  },
+  "working": {
+   "summary": {
+    "mean_cost": 0.0201,
+    "mean_confidence": 0.9804,
+    "mean_displacement_px": 0.0,
+    "unknown_link_fraction": 0.0
+   },
+   "secondary_lag": {
+    "hair_vs_cardigan": {
+     "lag_frames": 2,
+     "r": 0.285,
+     "claim": false,
+     "status": "UNKNOWN"
+    },
+    "skirt_vs_cardigan": {
+     "lag_frames": 3,
+     "r": 0.154,
+     "claim": false,
+     "status": "UNKNOWN"
+    },
+    "blush_vs_skin": {
+     "lag_frames": -11,
+     "r": -0.179,
+     "claim": false,
+     "status": "UNKNOWN"
+    }
+   },
+   "regions": {
+    "hair": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.2691,
+     "total_path_px": 32.02,
+     "area_min": 5514,
+     "area_max": 5836,
+     "area_cv": 0.016,
+     "reliability": "TRACED_PROXY"
+    },
+    "blush": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.4094,
+     "total_path_px": 48.71,
+     "area_min": 688,
+     "area_max": 841,
+     "area_cv": 0.046,
+     "reliability": "TRACED_PROXY"
+    },
+    "cardigan": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.3051,
+     "total_path_px": 36.31,
+     "area_min": 10010,
+     "area_max": 10226,
+     "area_cv": 0.005,
+     "reliability": "TRACED_PROXY"
+    },
+    "skirt": {
+     "unknown_panels": 0,
+     "mean_speed_px": 3.5644,
+     "total_path_px": 424.16,
+     "area_min": 83,
+     "area_max": 136,
+     "area_cv": 0.122,
+     "reliability": "UNKNOWN_PROXY"
+    },
+    "skin": {
+     "unknown_panels": 0,
+     "mean_speed_px": 0.1677,
+     "total_path_px": 19.96,
+     "area_min": 2604,
+     "area_max": 2838,
+     "area_cv": 0.024,
+     "reliability": "TRACED_PROXY"
+    }
+   },
+   "query_panels_30_60": {
+    "interval_panels": [
+     30,
+     60
+    ],
+    "top_movers": [
+     {
+      "chain": 41,
+      "token": 50,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 2,
+      "gy": 4
+     },
+     {
+      "chain": 12,
+      "token": 130,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 10,
+      "gy": 10
+     },
+     {
+      "chain": 1,
+      "token": 133,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 1,
+      "gy": 11
+     },
+     {
+      "chain": 3,
+      "token": 135,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 3,
+      "gy": 11
+     },
+     {
+      "chain": 4,
+      "token": 136,
+      "dx": 0.0,
+      "dy": 0.0,
+      "path_px": 0.0,
+      "steps": 30,
+      "gx": 4,
+      "gy": 11
+     }
+    ],
+    "regions": {
+     "hair": {
+      "mean_speed_px": 0.2691,
+      "unknown_panels": 0
+     },
+     "blush": {
+      "mean_speed_px": 0.4094,
+      "unknown_panels": 0
+     },
+     "cardigan": {
+      "mean_speed_px": 0.3051,
+      "unknown_panels": 0
+     },
+     "skirt": {
+      "mean_speed_px": 3.5644,
+      "unknown_panels": 0
+     },
+     "skin": {
+      "mean_speed_px": 0.1677,
+      "unknown_panels": 0
+     }
+    }
+   }
+  }
+ },
+ "falsifiers": {
+  "idle": {
+   "shuffled": {
+    "mean_cost": 0.5024,
+    "ordered_mean_cost": 0.0774,
+    "cost_ratio": 6.491,
+    "unknown_fraction": 0.1171,
+    "ordered_unknown_fraction": 0.0033
+   },
+   "reversed": {
+    "displacement_sign_corr": 1.0
+   },
+   "splice_other_loop": {
+    "splice_panel": 60,
+    "cost_at_splice": 1.7,
+    "median_cost": 0.0251,
+    "spike_ratio": 67.729
+   }
+  },
+  "making_something": {
+   "shuffled": {
+    "mean_cost": 0.5215,
+    "ordered_mean_cost": 0.0818,
+    "cost_ratio": 6.375,
+    "unknown_fraction": 0.1091,
+    "ordered_unknown_fraction": 0.0001
+   },
+   "reversed": {
+    "displacement_sign_corr": 1.0
+   },
+   "splice_other_loop": {
+    "splice_panel": 60,
+    "cost_at_splice": 1.4608,
+    "median_cost": 0.0913,
+    "spike_ratio": 16.0
+   }
+  },
+  "milestone_level_up": {
+   "shuffled": {
+    "mean_cost": 0.9575,
+    "ordered_mean_cost": 0.2523,
+    "cost_ratio": 3.795,
+    "unknown_fraction": 0.2544,
+    "ordered_unknown_fraction": 0.0189
+   },
+   "reversed": {
+    "displacement_sign_corr": 1.0
+   },
+   "splice_other_loop": {
+    "splice_panel": 60,
+    "cost_at_splice": 1.6163,
+    "median_cost": 0.1667,
+    "spike_ratio": 9.696
+   }
+  },
+  "waking": {
+   "shuffled": {
+    "mean_cost": 1.0301,
+    "ordered_mean_cost": 0.1703,
+    "cost_ratio": 6.049,
+    "unknown_fraction": 0.2905,
+    "ordered_unknown_fraction": 0.0122
+   },
+   "reversed": {
+    "displacement_sign_corr": 1.0
+   },
+   "splice_other_loop": {
+    "splice_panel": 60,
+    "cost_at_splice": 1.4832,
+    "median_cost": 0.0861,
+    "spike_ratio": 17.226
+   }
+  },
+  "working": {
+   "shuffled": {
+    "mean_cost": 0.1728,
+    "ordered_mean_cost": 0.0201,
+    "cost_ratio": 8.597,
+    "unknown_fraction": 0.0108,
+    "ordered_unknown_fraction": 0.0
+   },
+   "reversed": {
+    "displacement_sign_corr": 1.0
+   },
+   "splice_other_loop": {
+    "splice_panel": 60,
+    "cost_at_splice": 1.8716,
+    "median_cost": 0.0543,
+    "spike_ratio": 34.468
+   }
+  }
+ },
+ "bars": {
+  "B1_shuffled_cost_higher_5of5": true,
+  "B2_reversed_sign_corr_gt0.8_5of5": true,
+  "B3_splice_spike_gt1.5_5of5": true,
+  "B4_unknown_reported": true,
+  "B5_lag_claims_gated": true,
+  "B6_provenance_hashes_120": true
+ }
+}

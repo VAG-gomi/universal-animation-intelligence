@@ -1,0 +1,243 @@
+{
+ "app": "UAI full stack v1",
+ "protocol_sha256": "151df313aca11510b3532a8e1b8de0fbee0dacead3df622fe2b3fbc11d5a69bb",
+ "instruction": "Miss Shy Lady idle shyly",
+ "plan": {
+  "instruction": "Miss Shy Lady idle shyly",
+  "verb": "idle",
+  "abstain": false,
+  "capacitor": {
+   "desire": 0.3,
+   "fear": 0.65,
+   "charge": 0.195,
+   "expression_cap": 0.61,
+   "leak": "one small leak before release",
+   "shyness_never_zero": true
+  },
+  "preserve": [
+   "identity anchors",
+   "shyness in every situation"
+  ],
+  "modify": [
+   "idle acting",
+   "timing/spacing"
+  ],
+  "avoid": [
+   "ghosting additive delta",
+   "identity-as-motor",
+   "crossfade as motion proof",
+   "trend art"
+  ]
+ },
+ "construction_provenance": "restored main race26+28 K480, seen-loop memorised trajectory, declared; NOT unseen generation",
+ "stages_seconds": {
+  "executive_creative": 0.0,
+  "eye_trace_st": 10.434,
+  "jepa": 2.033,
+  "construction_declared_source": 0.002,
+  "step12_identity_anatomy_observer": 0.946,
+  "evaluator": 2.818,
+  "step6_memory_cora_observer": 0.0,
+  "step7_efficiency_observer": 0.0
+ },
+ "trace_summary": {
+  "mean_cost": 0.0613,
+  "mean_confidence": 0.9698,
+  "mean_displacement_px": 0.009,
+  "unknown_fraction": 0.0475,
+  "occluded_fraction": 0.0199,
+  "ambiguous_fraction": 0.0012,
+  "mean_threshold": 0.2505,
+  "mean_birth": 155.34,
+  "mean_death": 155.34
+ },
+ "st_mean_confidence": 0.9319,
+ "jepa": {
+  "horizons": {
+   "1": {
+    "jepa_decoded_mse": 0.29707716205486967,
+    "persistence_mse": 0.09502983137028867,
+    "linear_mse": 0.10826460921322298,
+    "latent_mse": 0.24087027491560717,
+    "shuffled_latent_mse": 0.9983589687962462
+   },
+   "4": {
+    "jepa_decoded_mse": 0.3272437150243349,
+    "persistence_mse": 0.19457829572058885,
+    "linear_mse": 0.29226142801705574,
+    "latent_mse": 0.45053797350053926,
+    "shuffled_latent_mse": 1.0189804707889658
+   },
+   "8": {
+    "jepa_decoded_mse": 0.39033969996370077,
+    "persistence_mse": 0.33632261526547963,
+    "linear_mse": 0.5022665446222344,
+    "latent_mse": 0.8623429610385267,
+    "shuffled_latent_mse": 1.2445201780429826
+   },
+   "15": {
+    "jepa_decoded_mse": 0.4708240197860158,
+    "persistence_mse": 0.4901765286435494,
+    "linear_mse": 0.6694774788143337,
+    "latent_mse": 1.352397576461524,
+    "shuffled_latent_mse": 1.3786920300460435
+   }
+  },
+  "effective_rank": 6.12075412800951,
+  "mean_std": 1.2997401888540163,
+  "params_trainable": 1872,
+  "feature_dim": 28,
+  "latent_dim": 8
+ },
+ "step12_observer": {
+  "boundary16_actual_median": 1.0748,
+  "boundary16_construction_median": 1.0707,
+  "boundary_excess": -0.0041,
+  "local_cell_mae_median": 1.3101,
+  "anatomy_pose": "UNKNOWN (AttributeError)",
+  "likeness": "UNKNOWN_owner_eyes",
+  "applied_to_output": false,
+  "note": "inside step1+2, report only; never gate/shrink/freeze"
+ },
+ "evaluator": {
+  "mae": 1.3685,
+  "spacing_ratio": 0.9573,
+  "spacing_corr": 0.9997,
+  "findings": [
+   {
+    "finding": "moving_not_frozen",
+    "verdict": "PASS",
+    "expected": "spacing ratio>=0.5",
+    "observed": 0.9573,
+    "component": "construction",
+    "revision": "none"
+   },
+   {
+    "finding": "timing_corr",
+    "verdict": "PASS",
+    "expected": "spacing corr>=0.9",
+    "observed": 0.9997,
+    "component": "temporal",
+    "revision": "none"
+   },
+   {
+    "finding": "no_ghost_boundary",
+    "verdict": "PASS",
+    "expected": "boundary excess<=0.05",
+    "observed": -0.0041,
+    "component": "construction",
+    "revision": "none"
+   },
+   {
+    "finding": "mae_bounded_seen",
+    "verdict": "PASS",
+    "expected": "MAE<=3 seen-loop",
+    "observed": 1.3685,
+    "component": "construction",
+    "revision": "none"
+   }
+  ]
+ },
+ "step6_cora": {
+  "canon_count": 4,
+  "inferred_or_unverified_or_rejected_in_canon": false,
+  "associated_correction_seqs": [
+   2,
+   3
+  ],
+  "ghost_seq": 2,
+  "heldout_recall_seqs": [
+   2
+  ],
+  "heldout_recall_ok": true,
+  "shuffled_control_recall_empty": true,
+  "contradictions": [
+   {
+    "a": 2,
+    "b": 4,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 2,
+    "b": 6,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 7,
+    "b": 8,
+    "kind": "episodic",
+    "resolution": "surface for owner ruling; never average"
+   }
+  ],
+  "anchor_strength_after_forget": [
+   1.0
+  ],
+  "applied_to_output": false,
+  "bound": "store/association mechanics only; human-like memory / CORA general intelligence NOT claimed"
+ },
+ "step7_efficiency": {
+  "stage_seconds": {
+   "executive_creative": 0.0,
+   "eye_trace_st": 10.434,
+   "jepa": 2.033,
+   "construction_declared_source": 0.002,
+   "step12_identity_anatomy_observer": 0.946,
+   "evaluator": 2.818,
+   "step6_memory_cora_observer": 0.0,
+   "step7_efficiency_observer": 0.0
+  },
+  "total_seconds": 17.211,
+  "S_C_compute_pixel_saving_observer240": 0.75,
+  "R_Q_quality_retained": {
+   "spacing_ratio": 0.9573,
+   "mae": 1.3685
+  },
+  "long_generated": "NOT_ESTABLISHED beyond 60 panels",
+  "phone_fps": "UNKNOWN_no_owner_device_measurement",
+  "applied_to_output": false
+ },
+ "bars": {
+  "B1_all_stages": true,
+  "B2_observers_no_change": true,
+  "B3_moving": true,
+  "B4_st_contract_clean": true,
+  "B5_jepa_losses_shown": true,
+  "B6_cora_verified_only": true,
+  "B7_evaluator_and_abstain": true,
+  "B8_video_60f": true,
+  "B9_bounds_present": true
+ },
+ "video_probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "width": 1440,
+    "height": 480,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "60"
+   }
+  ]
+ },
+ "bounds": {
+  "unseen_generalisation": "FAIL races31-39 kept",
+  "likeness": "UNKNOWN_owner_eyes",
+  "long_generated": "NOT_ESTABLISHED beyond 60 panels",
+  "phone_fps": "UNKNOWN",
+  "general_UAI": "NOT claimed; integrated app of bounded organs"
+ }
+}

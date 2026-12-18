@@ -1,0 +1,2395 @@
+{
+  "protocol_sha256": "8641ec0c20a4ca5588241ed987e45a217a0e10b23dc18823364583b99e3b6e85",
+  "evidence_class": "EXPERIMENTAL EVIDENCE (exact assets/settings)",
+  "method": "JEPA exactly as race-6C (context encoder 42->64 tanh->16, predictor [z_ctx, horizon one-hot] 20->64 tanh->16, EMA target decay 0.996, masking p=0.30, Adam lr 0.003, epochs 800, batch 64, seed 7, ridge decoder lambda 1.0 train-split only), retrained deterministically; hybrid_blend direct + w_h*(jepa_decoded-direct), w_h least squares on train origins clipped [0,1]; hybrid_residual_ridge direct + R_h([z_ctx, z_pred-z_ctx, 1]), ridge lambda 10.0, bias unpenalised; shuffled-latent residual control feature rows permuted on train fit AND test apply, seed 11 single stream (order in hybrid.py docstring)",
+  "hybrid_fit": {
+    "train_origins": "t in [3, split-h) per clip (same set ridge_direct_fit fits on; target inside train split)",
+    "eval_origins": "t in [max(split,4), T-h) as race-5/6",
+    "residual_ridge_lambda": 10.0,
+    "residual_bias_penalised": false,
+    "shuffle_seed": 11,
+    "in_sample_bound": "hybrid fit on in-sample train predictions (JEPA/decoder/direct fit on same train split), per protocol"
+  },
+  "parameter_counts": {
+    "persistence": {
+      "learned_per_horizon": 0,
+      "total_stored": 0
+    },
+    "linear": {
+      "learned_per_horizon": 0,
+      "total_stored": 0
+    },
+    "ridge_direct_h": {
+      "learned_per_horizon": 2,
+      "total_stored_all_horizons": 8
+    },
+    "jepa_decoded": {
+      "jepa": {
+        "context_encoder_trainable": 3792,
+        "predictor_trainable": 2384,
+        "trainable_total": 6176,
+        "ema_target_encoder_non_trainable": 3792,
+        "ridge_decoder_separate": 714,
+        "standardisation_mean": 42,
+        "standardisation_std": 42,
+        "imported": 0
+      },
+      "shared_across_horizons_total_stored": 10766
+    },
+    "hybrid_blend": {
+      "learned_per_horizon_incremental": 3,
+      "detail": "direct 2 + blend w 1 per horizon, plus shared JEPA/decoder/standardisation",
+      "total_stored_all_horizons": 10778
+    },
+    "hybrid_residual_ridge": {
+      "learned_per_horizon_incremental": 1388,
+      "detail": "direct 2 + residual ridge 33*42=1386 per horizon, plus shared JEPA/decoder/standardisation",
+      "total_stored_all_horizons": 16318
+    },
+    "shuffled_latent_residual": {
+      "learned_per_horizon_incremental": 1388,
+      "detail": "control, identical count to hybrid_residual_ridge",
+      "total_stored_all_horizons": 16318
+    },
+    "imported": 0
+  },
+  "within_clip": {
+    "per_clip": {
+      "02_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05818140403008417,
+            "4": 0.8851397265067539,
+            "8": 3.0137277397611424,
+            "15": 5.62625944851239
+          },
+          "linear": {
+            "1": 0.006626885680757468,
+            "4": 0.36670370070655484,
+            "8": 2.8948736742224037,
+            "15": 17.646454247778202
+          },
+          "ridge_direct_h": {
+            "1": 0.004907451706205128,
+            "4": 0.2241569167400593,
+            "8": 1.4361524226407114,
+            "15": 3.860904778098155
+          },
+          "jepa_decoded": {
+            "1": 0.1583184601126928,
+            "4": 0.25974749756266247,
+            "8": 0.6108550008016012,
+            "15": 0.34912846110377366
+          },
+          "hybrid_blend": {
+            "1": 0.007008145186023442,
+            "4": 0.2283417082293526,
+            "8": 0.6108550008016012,
+            "15": 0.34912846110377366
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.00436118815030446,
+            "4": 0.13146728129561308,
+            "8": 0.6029515799040871,
+            "15": 1.1739232091837095
+          },
+          "shuffled_latent_residual": {
+            "1": 0.006351333826424465,
+            "4": 0.28003450131040486,
+            "8": 1.9942872260752396,
+            "15": 4.315150394600256
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.17895537286481558,
+            "w_clipped": 0.17895537286481558,
+            "direct_a": 0.919826685361148,
+            "direct_b": 0.5641237543074984,
+            "n_train_origins": 47,
+            "n_test_origins": 34,
+            "residual_W_frobenius_norm": 0.23114674929203544,
+            "shuffled_W_frobenius_norm": 0.22556725766826846,
+            "train_mse": {
+              "ridge_direct_h": 0.0032504360815647435,
+              "jepa_decoded": 0.017352567736568923,
+              "hybrid_blend": 0.0025470741696023273,
+              "hybrid_residual_ridge": 0.001890492470707942
+            }
+          },
+          "4": {
+            "w_raw": 0.9455819291732316,
+            "w_clipped": 0.9455819291732316,
+            "direct_a": 0.7362826287285251,
+            "direct_b": 4.214683370567297,
+            "n_train_origins": 44,
+            "n_test_origins": 31,
+            "residual_W_frobenius_norm": 1.5836079053663656,
+            "shuffled_W_frobenius_norm": 1.4173181311616212,
+            "train_mse": {
+              "ridge_direct_h": 0.17704769622463704,
+              "jepa_decoded": 0.021340848144309647,
+              "hybrid_blend": 0.020823436222109148,
+              "hybrid_residual_ridge": 0.054328082940370725
+            }
+          },
+          "8": {
+            "w_raw": 1.0192114243253672,
+            "w_clipped": 1.0,
+            "direct_a": 0.41595048237320353,
+            "direct_b": 9.87219847842991,
+            "n_train_origins": 40,
+            "n_test_origins": 27,
+            "residual_W_frobenius_norm": 3.220065843319856,
+            "shuffled_W_frobenius_norm": 3.4709057163938404,
+            "train_mse": {
+              "ridge_direct_h": 1.3127710833951178,
+              "jepa_decoded": 0.02332325709978324,
+              "hybrid_blend": 0.023323257099783237,
+              "hybrid_residual_ridge": 0.2118324343400509
+            }
+          },
+          "15": {
+            "w_raw": 1.0116219843689709,
+            "w_clipped": 1.0,
+            "direct_a": -0.03597465235485584,
+            "direct_b": 14.331310313841024,
+            "n_train_origins": 33,
+            "n_test_origins": 20,
+            "residual_W_frobenius_norm": 4.334253841279495,
+            "shuffled_W_frobenius_norm": 5.151912035414604,
+            "train_mse": {
+              "ridge_direct_h": 3.3309337246521,
+              "jepa_decoded": 0.021340619554691326,
+              "hybrid_blend": 0.021340619554691333,
+              "hybrid_residual_ridge": 0.2582103139268292
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.15258211783313613,
+            "latent_mse": 0.11895927426840885,
+            "variance_hinge": 0.0010483057621515982,
+            "covariance": 0.8143634450643922
+          },
+          "origins_per_epoch": 50,
+          "optimiser_steps": 800
+        },
+        "decoder_train_mse": 0.0026663190740789278,
+        "fit_seconds": 1.590850675999718,
+        "split": 51,
+        "bytes": 260091,
+        "sha256": "cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e",
+        "bvh_frames": 344,
+        "sampled_frames": 86
+      },
+      "05_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.03088214007259213,
+            "4": 0.4422659421100356,
+            "8": 1.3882543121233133,
+            "15": 2.8235119646384814
+          },
+          "linear": {
+            "1": 0.004229040490535264,
+            "4": 0.18886910218352376,
+            "8": 1.6290131080028414,
+            "15": 9.758943484385355
+          },
+          "ridge_direct_h": {
+            "1": 0.003914301843534073,
+            "4": 0.1346379151827227,
+            "8": 0.8168941587830424,
+            "15": 2.390160905063553
+          },
+          "jepa_decoded": {
+            "1": 0.7195402561602215,
+            "4": 0.694362759205472,
+            "8": 0.5937911476027611,
+            "15": 0.44893446904177164
+          },
+          "hybrid_blend": {
+            "1": 0.022297233080637538,
+            "4": 0.46663183949874604,
+            "8": 0.5892647021135756,
+            "15": 0.44893446904177164
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.00424971613087756,
+            "4": 0.11472767156832038,
+            "8": 0.45772439540214716,
+            "15": 0.8689593783837789
+          },
+          "shuffled_latent_residual": {
+            "1": 0.005220411119606578,
+            "4": 0.1853097189624877,
+            "8": 1.2800128222969784,
+            "15": 3.2078172686832653
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.17126704797684256,
+            "w_clipped": 0.17126704797684256,
+            "direct_a": 0.9028864220977553,
+            "direct_b": 0.3295259808224122,
+            "n_train_origins": 86,
+            "n_test_origins": 59,
+            "residual_W_frobenius_norm": 0.2436287332483955,
+            "shuffled_W_frobenius_norm": 0.2916767575693389,
+            "train_mse": {
+              "ridge_direct_h": 0.003955181102140622,
+              "jepa_decoded": 0.02394980845513001,
+              "hybrid_blend": 0.0030631341713353737,
+              "hybrid_residual_ridge": 0.002478958561495908
+            }
+          },
+          "4": {
+            "w_raw": 0.8183319952140299,
+            "w_clipped": 0.8183319952140299,
+            "direct_a": 0.6809320032709717,
+            "direct_b": 3.0742992966679594,
+            "n_train_origins": 83,
+            "n_test_origins": 56,
+            "residual_W_frobenius_norm": 1.4103585659335196,
+            "shuffled_W_frobenius_norm": 1.4594193537353108,
+            "train_mse": {
+              "ridge_direct_h": 0.14926425977196467,
+              "jepa_decoded": 0.0282635960096099,
+              "hybrid_blend": 0.021991187163065928,
+              "hybrid_residual_ridge": 0.049748893387369306
+            }
+          },
+          "8": {
+            "w_raw": 0.9946896145145131,
+            "w_clipped": 0.9946896145145131,
+            "direct_a": 0.3520070447518241,
+            "direct_b": 7.045250451004569,
+            "n_train_origins": 79,
+            "n_test_origins": 52,
+            "residual_W_frobenius_norm": 3.0195785713555465,
+            "shuffled_W_frobenius_norm": 3.1447687933090887,
+            "train_mse": {
+              "ridge_direct_h": 0.9422359952491856,
+              "jepa_decoded": 0.022379572062348203,
+              "hybrid_blend": 0.022353353471105303,
+              "hybrid_residual_ridge": 0.16855340918644673
+            }
+          },
+          "15": {
+            "w_raw": 1.018799161104915,
+            "w_clipped": 1.0,
+            "direct_a": 0.004696453399376085,
+            "direct_b": 10.406979694998817,
+            "n_train_origins": 72,
+            "n_test_origins": 45,
+            "residual_W_frobenius_norm": 4.064094966573535,
+            "shuffled_W_frobenius_norm": 6.060693540099517,
+            "train_mse": {
+              "ridge_direct_h": 2.607507356702723,
+              "jepa_decoded": 0.03570386157427927,
+              "hybrid_blend": 0.03570386157427927,
+              "hybrid_residual_ridge": 0.2548258129165938
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.20823269989883814,
+            "latent_mse": 0.17941647448822043,
+            "variance_hinge": 0.007375595499668913,
+            "covariance": 0.5360157477737205
+          },
+          "origins_per_epoch": 89,
+          "optimiser_steps": 1600
+        },
+        "decoder_train_mse": 0.011202352146130223,
+        "fit_seconds": 3.423618594999425,
+        "split": 90,
+        "bytes": 454149,
+        "sha256": "3d33195f4bee48b2dd2a742dc26044ce5bb09651ae9d67a5acbf50b44e3b17b1",
+        "bvh_frames": 599,
+        "sampled_frames": 150
+      },
+      "08_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.09855530273813932,
+            "4": 1.3851932239256464,
+            "8": 4.171881955480728,
+            "15": 7.698117038428445
+          },
+          "linear": {
+            "1": 0.014225748810243185,
+            "4": 0.7412115764048702,
+            "8": 5.26812917927181,
+            "15": 35.249180881811135
+          },
+          "ridge_direct_h": {
+            "1": 0.012720412244993831,
+            "4": 0.46668191226310834,
+            "8": 2.579896904719013,
+            "15": 4.593875563654349
+          },
+          "jepa_decoded": {
+            "1": 0.20652106431137204,
+            "4": 0.16560278739310086,
+            "8": 0.08993823881493977,
+            "15": 0.15978883454749576
+          },
+          "hybrid_blend": {
+            "1": 0.01870248612236956,
+            "4": 0.1316787624771762,
+            "8": 0.08993823881493977,
+            "15": 0.15978883454749576
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.011462719059231416,
+            "4": 0.28725810504767296,
+            "8": 1.1563079527171674,
+            "15": 1.3645915381454679
+          },
+          "shuffled_latent_residual": {
+            "1": 0.01459202608374623,
+            "4": 0.4828412834790108,
+            "8": 4.606057705857601,
+            "15": 4.0642865611960595
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.25673778940234815,
+            "w_clipped": 0.25673778940234815,
+            "direct_a": 0.8930999630114514,
+            "direct_b": 0.6131209494041919,
+            "n_train_origins": 38,
+            "n_test_origins": 27,
+            "residual_W_frobenius_norm": 0.27276485793419203,
+            "shuffled_W_frobenius_norm": 0.27889448084146656,
+            "train_mse": {
+              "ridge_direct_h": 0.007259629203021192,
+              "jepa_decoded": 0.026329982505489128,
+              "hybrid_blend": 0.00467597915169107,
+              "hybrid_residual_ridge": 0.004389587376905998
+            }
+          },
+          "4": {
+            "w_raw": 0.9063023024292408,
+            "w_clipped": 0.9063023024292408,
+            "direct_a": 0.6251132292478649,
+            "direct_b": 4.326082990763249,
+            "n_train_origins": 35,
+            "n_test_origins": 24,
+            "residual_W_frobenius_norm": 1.9807262267748469,
+            "shuffled_W_frobenius_norm": 2.0490733954506175,
+            "train_mse": {
+              "ridge_direct_h": 0.3995135112567096,
+              "jepa_decoded": 0.04199032595681025,
+              "hybrid_blend": 0.03812769897257662,
+              "hybrid_residual_ridge": 0.10518040790581316
+            }
+          },
+          "8": {
+            "w_raw": 1.0396797477791047,
+            "w_clipped": 1.0,
+            "direct_a": 0.29473600380912407,
+            "direct_b": 9.761435839409076,
+            "n_train_origins": 31,
+            "n_test_origins": 20,
+            "residual_W_frobenius_norm": 3.986171696327522,
+            "shuffled_W_frobenius_norm": 5.067279448624598,
+            "train_mse": {
+              "ridge_direct_h": 2.4743171300449136,
+              "jepa_decoded": 0.05347090952386037,
+              "hybrid_blend": 0.05347090952386037,
+              "hybrid_residual_ridge": 0.3321439220288322
+            }
+          },
+          "15": {
+            "w_raw": 1.0320372748786593,
+            "w_clipped": 1.0,
+            "direct_a": -0.09520798179664601,
+            "direct_b": 14.985180129582805,
+            "n_train_origins": 24,
+            "n_test_origins": 13,
+            "residual_W_frobenius_norm": 5.331310532366346,
+            "shuffled_W_frobenius_norm": 5.887819508073457,
+            "train_mse": {
+              "ridge_direct_h": 5.751773046970355,
+              "jepa_decoded": 0.05979709845483204,
+              "hybrid_blend": 0.05979709845483203,
+              "hybrid_residual_ridge": 0.6298883187771702
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.16404874694210803,
+            "latent_mse": 0.12411316894471994,
+            "variance_hinge": 0.0017390264786411524,
+            "covariance": 0.9549137879686729
+          },
+          "origins_per_epoch": 41,
+          "optimiser_steps": 800
+        },
+        "decoder_train_mse": 0.006852131238351717,
+        "fit_seconds": 1.7099408340000082,
+        "split": 42,
+        "bytes": 211678,
+        "sha256": "4e6cc1e0aa8b6b112be25b6aab5db8f176094181280b2c8ebcf903ede66e6e98",
+        "bvh_frames": 278,
+        "sampled_frames": 70
+      },
+      "09_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.23640609750295546,
+            "4": 2.89649585519799,
+            "8": 5.728743956681322,
+            "15": null
+          },
+          "linear": {
+            "1": 0.03957683453723048,
+            "4": 2.285056108112382,
+            "8": 15.66830345332947,
+            "15": null
+          },
+          "ridge_direct_h": {
+            "1": 0.02383555135501337,
+            "4": 1.0891010778398391,
+            "8": 4.114405153383973,
+            "15": null
+          },
+          "jepa_decoded": {
+            "1": 0.23838446279602019,
+            "4": 0.3780439794230188,
+            "8": 0.4569395135139233,
+            "15": null
+          },
+          "hybrid_blend": {
+            "1": 0.027901221299075078,
+            "4": 0.3780439794230188,
+            "8": 0.4569395135139232,
+            "15": null
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.024702073252004558,
+            "4": 0.995708720165007,
+            "8": 3.6606066057531326,
+            "15": null
+          },
+          "shuffled_latent_residual": {
+            "1": 0.030678529278544638,
+            "4": 1.4895216514041418,
+            "8": 4.722117716837012,
+            "15": null
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.3465758390982189,
+            "w_clipped": 0.3465758390982189,
+            "direct_a": 0.837577335861651,
+            "direct_b": 0.6129553596998796,
+            "n_train_origins": 18,
+            "n_test_origins": 14,
+            "residual_W_frobenius_norm": 0.48101139820061495,
+            "shuffled_W_frobenius_norm": 0.45544855087483826,
+            "train_mse": {
+              "ridge_direct_h": 0.02406056877710182,
+              "jepa_decoded": 0.0460486830664675,
+              "hybrid_blend": 0.015453390468284223,
+              "hybrid_residual_ridge": 0.011556329499972578
+            }
+          },
+          "4": {
+            "w_raw": 1.0000524792798597,
+            "w_clipped": 1.0,
+            "direct_a": 0.4749911626013812,
+            "direct_b": 3.766348286483639,
+            "n_train_origins": 15,
+            "n_test_origins": 11,
+            "residual_W_frobenius_norm": 3.4393988875756123,
+            "shuffled_W_frobenius_norm": 3.5302886307319943,
+            "train_mse": {
+              "ridge_direct_h": 1.148684702799305,
+              "jepa_decoded": 0.029169277700536983,
+              "hybrid_blend": 0.029169277700536983,
+              "hybrid_residual_ridge": 0.11574685462095728
+            }
+          },
+          "8": {
+            "w_raw": 1.0251679764600525,
+            "w_clipped": 1.0,
+            "direct_a": 0.053528009212153206,
+            "direct_b": 8.041776693103417,
+            "n_train_origins": 11,
+            "n_test_origins": 7,
+            "residual_W_frobenius_norm": 8.144798478664267,
+            "shuffled_W_frobenius_norm": 8.239435290032365,
+            "train_mse": {
+              "ridge_direct_h": 4.7763564262687135,
+              "jepa_decoded": 0.039315845331439184,
+              "hybrid_blend": 0.03931584533143919,
+              "hybrid_residual_ridge": 0.3083100924138213
+            }
+          },
+          "15": {
+            "w_raw": 0.991981126930575,
+            "w_clipped": 0.991981126930575,
+            "direct_a": -0.30262080376056105,
+            "direct_b": 7.383956624487086,
+            "n_train_origins": 4,
+            "n_test_origins": 0,
+            "residual_W_frobenius_norm": 5.295068894431021,
+            "shuffled_W_frobenius_norm": 8.142228133683046,
+            "train_mse": {
+              "ridge_direct_h": 1.5668725915269366,
+              "jepa_decoded": 0.05300307035869256,
+              "hybrid_blend": 0.05290413838235372,
+              "hybrid_residual_ridge": 0.060111607062349706
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.14714653640950603,
+            "latent_mse": 0.07065911879118787,
+            "variance_hinge": 0.017468864341429177,
+            "covariance": 1.4754638319222249
+          },
+          "origins_per_epoch": 21,
+          "optimiser_steps": 800
+        },
+        "decoder_train_mse": 0.007361173042091882,
+        "fit_seconds": 1.207591835999665,
+        "split": 22,
+        "bytes": 116013,
+        "sha256": "90641ccca814b9d8d59f63576a548bb5612477364462d142a9f741268fbe3b78",
+        "bvh_frames": 149,
+        "sampled_frames": 37
+      },
+      "13_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.005131279829489476,
+            "4": 0.07598074946702787,
+            "8": 0.27364899698707534,
+            "15": 0.7602925679759089
+          },
+          "linear": {
+            "1": 0.000575274807578968,
+            "4": 0.017778716858322375,
+            "8": 0.1289784001101209,
+            "15": 0.6860070468383257
+          },
+          "ridge_direct_h": {
+            "1": 0.0005600172457102184,
+            "4": 0.016142287692612577,
+            "8": 0.10527745420401262,
+            "15": 0.48154300106093634
+          },
+          "jepa_decoded": {
+            "1": 4.970596235613584,
+            "4": 4.931273129698999,
+            "8": 5.3254245854787605,
+            "15": 7.022866868831796
+          },
+          "hybrid_blend": {
+            "1": 0.0039033055542704756,
+            "4": 0.3357578935287182,
+            "8": 2.3788114645630167,
+            "15": 6.632220066741906
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.002432587183906282,
+            "4": 0.09090374865527383,
+            "8": 0.3611058840310149,
+            "15": 2.3462413340069084
+          },
+          "shuffled_latent_residual": {
+            "1": 0.0012008061756761618,
+            "4": 0.03112762812002169,
+            "8": 0.15814578071089827,
+            "15": 0.6078331962293865
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.02674434269791545,
+            "w_clipped": 0.02674434269791545,
+            "direct_a": 0.9416225184836317,
+            "direct_b": 0.007821897295128446,
+            "n_train_origins": 343,
+            "n_test_origins": 231,
+            "residual_W_frobenius_norm": 0.15750357684761784,
+            "shuffled_W_frobenius_norm": 0.11600621287478956,
+            "train_mse": {
+              "ridge_direct_h": 0.0007134284963878986,
+              "jepa_decoded": 0.10244361428021094,
+              "hybrid_blend": 0.0006365530085156054,
+              "hybrid_residual_ridge": 0.0005866869861006771
+            }
+          },
+          "4": {
+            "w_raw": 0.2600403714989215,
+            "w_clipped": 0.2600403714989215,
+            "direct_a": 0.8416345378161577,
+            "direct_b": 1.1736838547397181,
+            "n_train_origins": 340,
+            "n_test_origins": 228,
+            "residual_W_frobenius_norm": 1.253683044257592,
+            "shuffled_W_frobenius_norm": 0.5869963319073873,
+            "train_mse": {
+              "ridge_direct_h": 0.022765771295254433,
+              "jepa_decoded": 0.08409578165931349,
+              "hybrid_blend": 0.014124325360394742,
+              "hybrid_residual_ridge": 0.013466980763279918
+            }
+          },
+          "8": {
+            "w_raw": 0.6665002465207766,
+            "w_clipped": 0.6665002465207766,
+            "direct_a": 0.6704067363535081,
+            "direct_b": 3.419354150567896,
+            "n_train_origins": 336,
+            "n_test_origins": 224,
+            "residual_W_frobenius_norm": 3.495760275056556,
+            "shuffled_W_frobenius_norm": 1.3915577439720117,
+            "train_mse": {
+              "ridge_direct_h": 0.1599297861967723,
+              "jepa_decoded": 0.07887241777728173,
+              "hybrid_blend": 0.05179927598057092,
+              "hybrid_residual_ridge": 0.06501284563948986
+            }
+          },
+          "15": {
+            "w_raw": 0.970845817192896,
+            "w_clipped": 0.970845817192896,
+            "direct_a": 0.4186216083230307,
+            "direct_b": 6.288701982171262,
+            "n_train_origins": 329,
+            "n_test_origins": 217,
+            "residual_W_frobenius_norm": 6.74281222270448,
+            "shuffled_W_frobenius_norm": 2.8936770577385222,
+            "train_mse": {
+              "ridge_direct_h": 0.7357118982239043,
+              "jepa_decoded": 0.08852937152097429,
+              "hybrid_blend": 0.08794522766092938,
+              "hybrid_residual_ridge": 0.14991752101332484
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.0798878378658384,
+            "latent_mse": 0.05643525114796072,
+            "variance_hinge": 0.003009045275622466,
+            "covariance": 0.5110885360563807
+          },
+          "origins_per_epoch": 346,
+          "optimiser_steps": 4800
+        },
+        "decoder_train_mse": 0.07770457172246886,
+        "fit_seconds": 8.206087762999232,
+        "split": 347,
+        "bytes": 1747390,
+        "sha256": "f9e1fa1da61569a14ca8ecd7bd7782e02a55e6189351148e958c9b75ab89889f",
+        "bvh_frames": 2314,
+        "sampled_frames": 579
+      },
+      "16_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.00825951031960225,
+            "4": 0.07450350978577285,
+            "8": 0.16380907747343854,
+            "15": 0.23174680550594362
+          },
+          "linear": {
+            "1": 0.009317098472346904,
+            "4": 0.13501979665939237,
+            "8": 0.6685584493575947,
+            "15": 3.3571607333850473
+          },
+          "ridge_direct_h": {
+            "1": 0.011883791056284725,
+            "4": 0.17297456134621522,
+            "8": 0.33767653096116435,
+            "15": 0.929483991408108
+          },
+          "jepa_decoded": {
+            "1": 0.09985683014167526,
+            "4": 0.19244230871348061,
+            "8": 0.20730748528916332,
+            "15": 1.0408629876022957
+          },
+          "hybrid_blend": {
+            "1": 0.015070782000985302,
+            "4": 0.15693437105706626,
+            "8": 0.20730748528916332,
+            "15": 1.0408629876022957
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.013525968649469674,
+            "4": 0.23053218379540652,
+            "8": 0.5471462346840961,
+            "15": 2.203692361000316
+          },
+          "shuffled_latent_residual": {
+            "1": 0.01273577485109118,
+            "4": 0.22110188851803,
+            "8": 0.5909509432075438,
+            "15": 1.3818018925712976
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.27774658570309896,
+            "w_clipped": 0.27774658570309896,
+            "direct_a": 0.7952580620291526,
+            "direct_b": 0.44298447490774984,
+            "n_train_origins": 44,
+            "n_test_origins": 32,
+            "residual_W_frobenius_norm": 0.2322477752496007,
+            "shuffled_W_frobenius_norm": 0.18299342081478312,
+            "train_mse": {
+              "ridge_direct_h": 0.002746818672798051,
+              "jepa_decoded": 0.009479369262337925,
+              "hybrid_blend": 0.0015783995767444654,
+              "hybrid_residual_ridge": 0.0010391165345088674
+            }
+          },
+          "4": {
+            "w_raw": 0.8828001637471665,
+            "w_clipped": 0.8828001637471665,
+            "direct_a": 0.5396947074115227,
+            "direct_b": 2.7017441681811842,
+            "n_train_origins": 41,
+            "n_test_origins": 29,
+            "residual_W_frobenius_norm": 1.0501691926528973,
+            "shuffled_W_frobenius_norm": 0.8516750500331856,
+            "train_mse": {
+              "ridge_direct_h": 0.08283799359215756,
+              "jepa_decoded": 0.012412694094286686,
+              "hybrid_blend": 0.011149178513075822,
+              "hybrid_residual_ridge": 0.013208477294624535
+            }
+          },
+          "8": {
+            "w_raw": 1.0114376690317481,
+            "w_clipped": 1.0,
+            "direct_a": 0.2297452835407834,
+            "direct_b": 3.879186081307713,
+            "n_train_origins": 37,
+            "n_test_origins": 25,
+            "residual_W_frobenius_norm": 1.6824468154512264,
+            "shuffled_W_frobenius_norm": 2.0058436641651523,
+            "train_mse": {
+              "ridge_direct_h": 0.3898740848766548,
+              "jepa_decoded": 0.010342256778705301,
+              "hybrid_blend": 0.0103422567787053,
+              "hybrid_residual_ridge": 0.021300436565643448
+            }
+          },
+          "15": {
+            "w_raw": 1.0197873544543394,
+            "w_clipped": 1.0,
+            "direct_a": -0.06461415682883381,
+            "direct_b": 7.717511006346119,
+            "n_train_origins": 30,
+            "n_test_origins": 18,
+            "residual_W_frobenius_norm": 2.3296185116973818,
+            "shuffled_W_frobenius_norm": 2.334774270562946,
+            "train_mse": {
+              "ridge_direct_h": 0.8370340845688626,
+              "jepa_decoded": 0.010873198045364811,
+              "hybrid_blend": 0.010873198045364811,
+              "hybrid_residual_ridge": 0.020554210712491375
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.27529205840262694,
+            "latent_mse": 0.23845757388684735,
+            "variance_hinge": 0.003773925710594247,
+            "covariance": 0.8265139701296336
+          },
+          "origins_per_epoch": 47,
+          "optimiser_steps": 800
+        },
+        "decoder_train_mse": 0.0011053364942279782,
+        "fit_seconds": 1.3620486950003396,
+        "split": 48,
+        "bytes": 244676,
+        "sha256": "f989be024ec2b26099300707e182c0b96c22fdf7843757f0ba36e75a475c309c",
+        "bvh_frames": 323,
+        "sampled_frames": 81
+      },
+      "20_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.037172565269636706,
+            "4": 0.4343876406948075,
+            "8": 0.8041787339242575,
+            "15": 0.9664928938796437
+          },
+          "linear": {
+            "1": 0.01145238113909263,
+            "4": 0.6439341458875825,
+            "8": 3.485032974591285,
+            "15": 9.954125213016736
+          },
+          "ridge_direct_h": {
+            "1": 0.005614837073010276,
+            "4": 0.22618929752332137,
+            "8": 0.6884650775699619,
+            "15": 0.9112400949548958
+          },
+          "jepa_decoded": {
+            "1": 0.25273529471175804,
+            "4": 0.38785597469850785,
+            "8": 0.3959944774874077,
+            "15": 0.635123909761237
+          },
+          "hybrid_blend": {
+            "1": 0.006764255453568443,
+            "4": 0.26067579668050056,
+            "8": 0.3959944774874077,
+            "15": 0.635123909761237
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.006052761219046328,
+            "4": 0.2354555038216811,
+            "8": 0.5504496998313659,
+            "15": 0.6992994502197315
+          },
+          "shuffled_latent_residual": {
+            "1": 0.006355477181116464,
+            "4": 0.25799406308975537,
+            "8": 0.8262579991828765,
+            "15": 1.045075275102946
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.11064479819276729,
+            "w_clipped": 0.11064479819276729,
+            "direct_a": 0.7751373581909693,
+            "direct_b": 0.7039589462654283,
+            "n_train_origins": 189,
+            "n_test_origins": 128,
+            "residual_W_frobenius_norm": 0.3291804370855168,
+            "shuffled_W_frobenius_norm": 0.2654874210918913,
+            "train_mse": {
+              "ridge_direct_h": 0.004840961167262526,
+              "jepa_decoded": 0.07675650788225785,
+              "hybrid_blend": 0.0037103616089246313,
+              "hybrid_residual_ridge": 0.0035134362592361993
+            }
+          },
+          "4": {
+            "w_raw": 0.7487009134444534,
+            "w_clipped": 0.7487009134444534,
+            "direct_a": 0.27842671906644456,
+            "direct_b": 3.8186236381257035,
+            "n_train_origins": 186,
+            "n_test_origins": 125,
+            "residual_W_frobenius_norm": 2.4183095733164603,
+            "shuffled_W_frobenius_norm": 1.61991625083113,
+            "train_mse": {
+              "ridge_direct_h": 0.23446549210526568,
+              "jepa_decoded": 0.09514591695545441,
+              "hybrid_blend": 0.07745759700151603,
+              "hybrid_residual_ridge": 0.10578143592571244
+            }
+          },
+          "8": {
+            "w_raw": 1.0303598847253868,
+            "w_clipped": 1.0,
+            "direct_a": -0.04367862243486917,
+            "direct_b": 4.451715113935921,
+            "n_train_origins": 182,
+            "n_test_origins": 121,
+            "residual_W_frobenius_norm": 4.774510388815736,
+            "shuffled_W_frobenius_norm": 3.024442624002467,
+            "train_mse": {
+              "ridge_direct_h": 0.8043362687227212,
+              "jepa_decoded": 0.07709566554458205,
+              "hybrid_blend": 0.07709566554458204,
+              "hybrid_residual_ridge": 0.1575256452944115
+            }
+          },
+          "15": {
+            "w_raw": 1.0035003874707036,
+            "w_clipped": 1.0,
+            "direct_a": -0.03872586907340304,
+            "direct_b": 2.2750700470764658,
+            "n_train_origins": 175,
+            "n_test_origins": 114,
+            "residual_W_frobenius_norm": 4.427409297986592,
+            "shuffled_W_frobenius_norm": 3.550258803681799,
+            "train_mse": {
+              "ridge_direct_h": 0.9390843425135842,
+              "jepa_decoded": 0.10234113165701621,
+              "hybrid_blend": 0.10234113165701621,
+              "hybrid_residual_ridge": 0.09356526166616429
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.32034255536646755,
+            "latent_mse": 0.2961036071038048,
+            "variance_hinge": 0.003886522613418169,
+            "covariance": 0.5088106412311156
+          },
+          "origins_per_epoch": 192,
+          "optimiser_steps": 2400
+        },
+        "decoder_train_mse": 0.035879988757098226,
+        "fit_seconds": 5.366963375000523,
+        "split": 193,
+        "bytes": 975030,
+        "sha256": "bc200ceee9cd238c6b9d507d428dc09e8dce69dda30924e2eb7f9b988032ae70",
+        "bvh_frames": 1286,
+        "sampled_frames": 322
+      },
+      "25_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.024151920920373465,
+            "4": 0.36230623592487265,
+            "8": 1.2546894905539305,
+            "15": 3.2690502535260606
+          },
+          "linear": {
+            "1": 0.0021390235384096605,
+            "4": 0.11781313152138018,
+            "8": 0.9700136550503318,
+            "15": 5.143265584138391
+          },
+          "ridge_direct_h": {
+            "1": 0.0017431418316575529,
+            "4": 0.08271626721634937,
+            "8": 0.6266208002617909,
+            "15": 2.528538520523899
+          },
+          "jepa_decoded": {
+            "1": 2.9083891869173404,
+            "4": 3.017650151285932,
+            "8": 3.207829984576979,
+            "15": 3.758462408227448
+          },
+          "hybrid_blend": {
+            "1": 0.006083123558954492,
+            "4": 0.5662753799706328,
+            "8": 2.506162887784864,
+            "15": 3.758462408227448
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.004435721282261637,
+            "4": 0.14273274159264637,
+            "8": 0.8155001760085794,
+            "15": 3.2099432880902543
+          },
+          "shuffled_latent_residual": {
+            "1": 0.0022645932124668983,
+            "4": 0.09585562483373622,
+            "8": 0.7052435631505533,
+            "15": 2.700240958427217
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.04287418142062807,
+            "w_clipped": 0.04287418142062807,
+            "direct_a": 0.9019668074732942,
+            "direct_b": 0.31835280330990495,
+            "n_train_origins": 239,
+            "n_test_origins": 161,
+            "residual_W_frobenius_norm": 0.17104576875913632,
+            "shuffled_W_frobenius_norm": 0.10924003097270715,
+            "train_mse": {
+              "ridge_direct_h": 0.0009078887552438662,
+              "jepa_decoded": 0.05470350776035464,
+              "hybrid_blend": 0.0007997272194872292,
+              "hybrid_residual_ridge": 0.0006790476881760488
+            }
+          },
+          "4": {
+            "w_raw": 0.4258020996058084,
+            "w_clipped": 0.4258020996058084,
+            "direct_a": 0.6993640170672439,
+            "direct_b": 2.6281808332307435,
+            "n_train_origins": 236,
+            "n_test_origins": 158,
+            "residual_W_frobenius_norm": 1.2525777487520717,
+            "shuffled_W_frobenius_norm": 0.693725846903595,
+            "train_mse": {
+              "ridge_direct_h": 0.03522007614202547,
+              "jepa_decoded": 0.05000074450948697,
+              "hybrid_blend": 0.01716131065127304,
+              "hybrid_residual_ridge": 0.01802862558973374
+            }
+          },
+          "8": {
+            "w_raw": 0.8714093666176064,
+            "w_clipped": 0.8714093666176064,
+            "direct_a": 0.43490469848194424,
+            "direct_b": 4.980141586682309,
+            "n_train_origins": 232,
+            "n_test_origins": 154,
+            "residual_W_frobenius_norm": 3.277613019214413,
+            "shuffled_W_frobenius_norm": 1.642109534068666,
+            "train_mse": {
+              "ridge_direct_h": 0.22211950853151222,
+              "jepa_decoded": 0.046183643332405336,
+              "hybrid_blend": 0.04226721481430985,
+              "hybrid_residual_ridge": 0.0730279191134608
+            }
+          },
+          "15": {
+            "w_raw": 1.033492404100513,
+            "w_clipped": 1.0,
+            "direct_a": 0.2043863037137897,
+            "direct_b": 5.961627222607026,
+            "n_train_origins": 225,
+            "n_test_origins": 147,
+            "residual_W_frobenius_norm": 5.1681251151079675,
+            "shuffled_W_frobenius_norm": 3.0527083713367986,
+            "train_mse": {
+              "ridge_direct_h": 0.7214793003523572,
+              "jepa_decoded": 0.07386059367383288,
+              "hybrid_blend": 0.07386059367383288,
+              "hybrid_residual_ridge": 0.11425273775626213
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.2550981322046066,
+            "latent_mse": 0.23295532007630737,
+            "variance_hinge": 0.0027550807037204686,
+            "covariance": 0.48469328561446967
+          },
+          "origins_per_epoch": 242,
+          "optimiser_steps": 3200
+        },
+        "decoder_train_mse": 0.04120673678305154,
+        "fit_seconds": 7.6763482159994965,
+        "split": 243,
+        "bytes": 1235325,
+        "sha256": "bc3a2d104500ec5ce699b68708d6cd2158e1784adac04fc735a0ca88976f78b1",
+        "bvh_frames": 1619,
+        "sampled_frames": 405
+      },
+      "35_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05079992669186455,
+            "4": 0.7715473623637449,
+            "8": 2.653594979545448,
+            "15": 5.244453182124836
+          },
+          "linear": {
+            "1": 0.005806539716168166,
+            "4": 0.3311095938824472,
+            "8": 2.3214375318800307,
+            "15": 14.33044323829057
+          },
+          "ridge_direct_h": {
+            "1": 0.004153256969849021,
+            "4": 0.2046381466160671,
+            "8": 1.2866857827464202,
+            "15": 3.897706136246952
+          },
+          "jepa_decoded": {
+            "1": 0.21025072306290335,
+            "4": 0.11832301470064338,
+            "8": 0.28942542497673374,
+            "15": 0.3005314582820659
+          },
+          "hybrid_blend": {
+            "1": 0.006084804155097697,
+            "4": 0.105512258227053,
+            "8": 0.28942542497673374,
+            "15": 0.3095700420926989
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.004590762913137038,
+            "4": 0.1458063273660647,
+            "8": 0.42774685948956714,
+            "15": 0.7449170462345132
+          },
+          "shuffled_latent_residual": {
+            "1": 0.00566005916708163,
+            "4": 0.3045590035764072,
+            "8": 2.295065843809128,
+            "15": 7.15458887214564
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.17715022423212265,
+            "w_clipped": 0.17715022423212265,
+            "direct_a": 0.9058402219764943,
+            "direct_b": 0.394170623699653,
+            "n_train_origins": 50,
+            "n_test_origins": 35,
+            "residual_W_frobenius_norm": 0.24838434811563156,
+            "shuffled_W_frobenius_norm": 0.23299107299640745,
+            "train_mse": {
+              "ridge_direct_h": 0.004660444148748764,
+              "jepa_decoded": 0.023606476152807088,
+              "hybrid_blend": 0.0037396316733444386,
+              "hybrid_residual_ridge": 0.00289503538341239
+            }
+          },
+          "4": {
+            "w_raw": 0.9432505572823404,
+            "w_clipped": 0.9432505572823404,
+            "direct_a": 0.7357670495409308,
+            "direct_b": 2.8903220377392214,
+            "n_train_origins": 47,
+            "n_test_origins": 32,
+            "residual_W_frobenius_norm": 1.59828473515486,
+            "shuffled_W_frobenius_norm": 1.5258665334746664,
+            "train_mse": {
+              "ridge_direct_h": 0.19099306517528494,
+              "jepa_decoded": 0.027141001619497042,
+              "hybrid_blend": 0.02654575651611201,
+              "hybrid_residual_ridge": 0.06142214769195918
+            }
+          },
+          "8": {
+            "w_raw": 1.0428688816027931,
+            "w_clipped": 1.0,
+            "direct_a": 0.4287414488564414,
+            "direct_b": 7.128031958775493,
+            "n_train_origins": 43,
+            "n_test_origins": 28,
+            "residual_W_frobenius_norm": 3.3084458019876113,
+            "shuffled_W_frobenius_norm": 4.445930831005437,
+            "train_mse": {
+              "ridge_direct_h": 1.2996608219851915,
+              "jepa_decoded": 0.0381198491555336,
+              "hybrid_blend": 0.0381198491555336,
+              "hybrid_residual_ridge": 0.23071352515013632
+            }
+          },
+          "15": {
+            "w_raw": 0.9910055192347952,
+            "w_clipped": 0.9910055192347952,
+            "direct_a": -0.04184395771503102,
+            "direct_b": 11.189432503746051,
+            "n_train_origins": 36,
+            "n_test_origins": 21,
+            "residual_W_frobenius_norm": 4.163503001071574,
+            "shuffled_W_frobenius_norm": 5.682635464161038,
+            "train_mse": {
+              "ridge_direct_h": 3.4304779966592958,
+              "jepa_decoded": 0.03432919261491479,
+              "hybrid_blend": 0.03404940883321573,
+              "hybrid_residual_ridge": 0.35412375125498335
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.19678214529898097,
+            "latent_mse": 0.16925201353900962,
+            "variance_hinge": 0.0,
+            "covariance": 0.6882532939992835
+          },
+          "origins_per_epoch": 53,
+          "optimiser_steps": 800
+        },
+        "decoder_train_mse": 0.0039057084475578895,
+        "fit_seconds": 1.2094800459999533,
+        "split": 54,
+        "bytes": 270282,
+        "sha256": "91d947f840845d00054dd331cb7e5c6a0195ee56406dc43273dbdc26467bc066",
+        "bvh_frames": 359,
+        "sampled_frames": 90
+      },
+      "49_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.036156975813965736,
+            "4": 0.5145873277032553,
+            "8": 1.591458671022891,
+            "15": 3.10848981554058
+          },
+          "linear": {
+            "1": 0.003332322027884998,
+            "4": 0.18796137055907014,
+            "8": 1.7079333623798605,
+            "15": 9.928698209416957
+          },
+          "ridge_direct_h": {
+            "1": 0.002795297367963806,
+            "4": 0.11196709821338825,
+            "8": 0.7917545254127595,
+            "15": 2.4427409491775447
+          },
+          "jepa_decoded": {
+            "1": 0.05560748592192026,
+            "4": 0.05325655483117088,
+            "8": 0.0558898737046298,
+            "15": 0.08251226438430363
+          },
+          "hybrid_blend": {
+            "1": 0.002505031747231673,
+            "4": 0.03521498521327315,
+            "8": 0.0558898737046298,
+            "15": 0.08251226438430363
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.002269827276846618,
+            "4": 0.04155441651748517,
+            "8": 0.16683414071297709,
+            "15": 0.2911898777795061
+          },
+          "shuffled_latent_residual": {
+            "1": 0.003427498912138471,
+            "4": 0.13712314113272764,
+            "8": 1.0551862640795957,
+            "15": 3.3318863279603628
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "w_raw": 0.13952534933818314,
+            "w_clipped": 0.13952534933818314,
+            "direct_a": 0.9243252582868392,
+            "direct_b": 0.2597348614402161,
+            "n_train_origins": 93,
+            "n_test_origins": 65,
+            "residual_W_frobenius_norm": 0.2836517669394466,
+            "shuffled_W_frobenius_norm": 0.23722838113228256,
+            "train_mse": {
+              "ridge_direct_h": 0.0034348003567537273,
+              "jepa_decoded": 0.024675433713050317,
+              "hybrid_blend": 0.00286125340718988,
+              "hybrid_residual_ridge": 0.0019056741788858246
+            }
+          },
+          "4": {
+            "w_raw": 0.8460474503843007,
+            "w_clipped": 0.8460474503843007,
+            "direct_a": 0.7362349808380511,
+            "direct_b": 3.0468819903063933,
+            "n_train_origins": 90,
+            "n_test_origins": 62,
+            "residual_W_frobenius_norm": 1.4291045143193424,
+            "shuffled_W_frobenius_norm": 1.4127598663121868,
+            "train_mse": {
+              "ridge_direct_h": 0.1278751805455503,
+              "jepa_decoded": 0.02478488629958322,
+              "hybrid_blend": 0.021254470149833872,
+              "hybrid_residual_ridge": 0.043171768997394465
+            }
+          },
+          "8": {
+            "w_raw": 1.0374913303961206,
+            "w_clipped": 1.0,
+            "direct_a": 0.429019783585537,
+            "direct_b": 7.376728746194369,
+            "n_train_origins": 86,
+            "n_test_origins": 58,
+            "residual_W_frobenius_norm": 3.056502232932237,
+            "shuffled_W_frobenius_norm": 2.8264870566849796,
+            "train_mse": {
+              "ridge_direct_h": 0.8809784790268129,
+              "jepa_decoded": 0.02674955625940849,
+              "hybrid_blend": 0.026749556259408485,
+              "hybrid_residual_ridge": 0.16571492204312288
+            }
+          },
+          "15": {
+            "w_raw": 1.0293102552682944,
+            "w_clipped": 1.0,
+            "direct_a": 0.07377458412668764,
+            "direct_b": 10.428875005399098,
+            "n_train_origins": 79,
+            "n_test_origins": 51,
+            "residual_W_frobenius_norm": 4.300712593689978,
+            "shuffled_W_frobenius_norm": 4.984264842635632,
+            "train_mse": {
+              "ridge_direct_h": 2.873587300078601,
+              "jepa_decoded": 0.04256021566301372,
+              "hybrid_blend": 0.04256021566301374,
+              "hybrid_residual_ridge": 0.23734071401654414
+            }
+          }
+        },
+        "jepa_parameters": {
+          "context_encoder_trainable": 3792,
+          "predictor_trainable": 2384,
+          "trainable_total": 6176,
+          "ema_target_encoder_non_trainable": 3792,
+          "ridge_decoder_separate": 714,
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "imported": 0
+        },
+        "jepa_train_losses": {
+          "final_epoch_mean": {
+            "total": 0.20803112718587702,
+            "latent_mse": 0.17068362770428747,
+            "variance_hinge": 0.011447457347908694,
+            "covariance": 0.647501053342021
+          },
+          "origins_per_epoch": 96,
+          "optimiser_steps": 1600
+        },
+        "decoder_train_mse": 0.010070115934204179,
+        "fit_seconds": 2.7449401180001587,
+        "split": 97,
+        "bytes": 494610,
+        "sha256": "fadb2e2dcb715da96c766cd127987cedbe626b6943d6835189cd40c8ba9a2a92",
+        "bvh_frames": 653,
+        "sampled_frames": 163
+      }
+    },
+    "summary": {
+      "mean_mse_by_method_horizon": {
+        "persistence": {
+          "1": 0.05856971231887033,
+          "4": 0.7842407573679908,
+          "8": 2.1043987913553552,
+          "15": 3.3031571077924764
+        },
+        "linear": {
+          "1": 0.009728114922024772,
+          "4": 0.5015457242775525,
+          "8": 3.474227378819575,
+          "15": 11.783808737673414
+        },
+        "ridge_direct_h": {
+          "1": 0.007212805869422199,
+          "4": 0.27292054806336835,
+          "8": 1.2783828810682851,
+          "15": 2.448465993354266
+        },
+        "jepa_decoded": {
+          "1": 0.9820199999749489,
+          "4": 1.0198558157512987,
+          "8": 1.12333957322469,
+          "15": 1.53313462908691
+        },
+        "hybrid_blend": {
+          "1": 0.01163203881582137,
+          "4": 0.2665066974305538,
+          "8": 0.7580589069049856,
+          "15": 1.49073371594477
+        },
+        "hybrid_residual_ridge": {
+          "1": 0.007808332511708556,
+          "4": 0.2416146699825171,
+          "8": 0.8746373528534134,
+          "15": 1.4336397203382427
+        },
+        "shuffled_latent_residual": {
+          "1": 0.008848650980789272,
+          "4": 0.34854685044267225,
+          "8": 1.8233325865207426,
+          "15": 3.089853416324048
+        }
+      },
+      "wins_vs_ridge_direct_h": {
+        "persistence": {
+          "1": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 9
+          }
+        },
+        "linear": {
+          "1": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 9
+          }
+        },
+        "jepa_decoded": {
+          "1": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 4,
+            "ties": 0,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 8,
+            "ties": 0,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 6,
+            "ties": 0,
+            "denominator": 9
+          }
+        },
+        "hybrid_blend": {
+          "1": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 5,
+            "ties": 0,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 8,
+            "ties": 0,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 6,
+            "ties": 0,
+            "denominator": 9
+          }
+        },
+        "hybrid_residual_ridge": {
+          "1": {
+            "wins": 3,
+            "ties": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 6,
+            "ties": 0,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 7,
+            "ties": 0,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 6,
+            "ties": 0,
+            "denominator": 9
+          }
+        },
+        "shuffled_latent_residual": {
+          "1": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 9
+          }
+        }
+      },
+      "best_method_counts_per_horizon": {
+        "1": {
+          "hybrid_residual_ridge": 3,
+          "ridge_direct_h": 6,
+          "persistence": 1
+        },
+        "4": {
+          "hybrid_residual_ridge": 2,
+          "hybrid_blend": 3,
+          "jepa_decoded": 1,
+          "ridge_direct_h": 3,
+          "persistence": 1
+        },
+        "8": {
+          "hybrid_residual_ridge": 2,
+          "jepa_decoded": 4,
+          "hybrid_blend": 1,
+          "ridge_direct_h": 2,
+          "persistence": 1
+        },
+        "15": {
+          "jepa_decoded": 6,
+          "ridge_direct_h": 2,
+          "persistence": 1
+        }
+      },
+      "denominator_per_horizon": {
+        "1": 10,
+        "4": 10,
+        "8": 10,
+        "15": 9
+      }
+    },
+    "bars": {
+      "hybrid_blend": {
+        "mean_le_direct_per_horizon": {
+          "1": false,
+          "4": true,
+          "8": true,
+          "15": true
+        },
+        "short_horizon_bar_h1_and_h4": false,
+        "long_horizon_retention_h8_and_h15": true
+      },
+      "hybrid_residual_ridge": {
+        "mean_le_direct_per_horizon": {
+          "1": false,
+          "4": true,
+          "8": true,
+          "15": true
+        },
+        "short_horizon_bar_h1_and_h4": false,
+        "long_horizon_retention_h8_and_h15": true
+      },
+      "shuffled_vs_residual": {
+        "1": {
+          "shuffled_mean": 0.008848650980789272,
+          "residual_mean": 0.007808332511708556,
+          "shuffled_le_residual": false
+        },
+        "4": {
+          "shuffled_mean": 0.34854685044267225,
+          "residual_mean": 0.2416146699825171,
+          "shuffled_le_residual": false
+        },
+        "8": {
+          "shuffled_mean": 1.8233325865207426,
+          "residual_mean": 0.8746373528534134,
+          "shuffled_le_residual": false
+        },
+        "15": {
+          "shuffled_mean": 3.089853416324048,
+          "residual_mean": 1.4336397203382427,
+          "shuffled_le_residual": false
+        }
+      }
+    }
+  },
+  "cross_clip_pooled": {
+    "train_clips": [
+      "02_01",
+      "05_01",
+      "08_01",
+      "09_01",
+      "13_01"
+    ],
+    "test_clips": [
+      "16_01",
+      "20_01",
+      "25_01",
+      "35_01",
+      "49_01"
+    ],
+    "pooled_hybrid_fit_per_horizon": {
+      "1": {
+        "w_raw": 0.03353378639603887,
+        "w_clipped": 0.03353378639603887,
+        "n_train_origins_pooled": 532,
+        "residual_W_frobenius_norm": 0.2711628447599256,
+        "shuffled_W_frobenius_norm": 0.20697665938106832
+      },
+      "4": {
+        "w_raw": 0.3493367805832928,
+        "w_clipped": 0.3493367805832928,
+        "n_train_origins_pooled": 517,
+        "residual_W_frobenius_norm": 2.2100672194506297,
+        "shuffled_W_frobenius_norm": 1.1788979683928267
+      },
+      "8": {
+        "w_raw": 0.8051620532417895,
+        "w_clipped": 0.8051620532417895,
+        "n_train_origins_pooled": 497,
+        "residual_W_frobenius_norm": 4.813382663708896,
+        "shuffled_W_frobenius_norm": 2.5217398145638303
+      },
+      "15": {
+        "w_raw": 0.9519646616204301,
+        "w_clipped": 0.9519646616204301,
+        "n_train_origins_pooled": 462,
+        "residual_W_frobenius_norm": 7.494307474483605,
+        "shuffled_W_frobenius_norm": 3.9783924096624923
+      }
+    },
+    "jepa_parameters": {
+      "context_encoder_trainable": 3792,
+      "predictor_trainable": 2384,
+      "trainable_total": 6176,
+      "ema_target_encoder_non_trainable": 3792,
+      "ridge_decoder_separate": 714,
+      "standardisation_mean": 42,
+      "standardisation_std": 42,
+      "imported": 0
+    },
+    "jepa_train_losses": {
+      "final_epoch_mean": {
+        "total": 0.1332213410765758,
+        "latent_mse": 0.11307526465968118,
+        "variance_hinge": 0.0025493041676412425,
+        "covariance": 0.43991930623133485
+      },
+      "origins_per_epoch": 547,
+      "optimiser_steps": 7200
+    },
+    "decoder_train_mse": 0.19797219546944758,
+    "fit_seconds": 12.031692978999672,
+    "per_test_clip": {
+      "16_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.00825951031960225,
+            "4": 0.07450350978577285,
+            "8": 0.16380907747343854,
+            "15": 0.23174680550594362
+          },
+          "linear": {
+            "1": 0.009317098472346904,
+            "4": 0.13501979665939237,
+            "8": 0.6685584493575947,
+            "15": 3.3571607333850473
+          },
+          "ridge_direct_h": {
+            "1": 0.011883791056284725,
+            "4": 0.17297456134621522,
+            "8": 0.33767653096116435,
+            "15": 0.929483991408108
+          },
+          "jepa_decoded": {
+            "1": 0.3823680816567827,
+            "4": 0.563220973341443,
+            "8": 0.7414722152909313,
+            "15": 0.955330628026544
+          },
+          "hybrid_blend": {
+            "1": 0.011623473564351807,
+            "4": 0.15078052729741803,
+            "8": 0.5125308365672873,
+            "15": 0.8730083718231122
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.012242076545184095,
+            "4": 0.20568438395574876,
+            "8": 0.4267736679178692,
+            "15": 1.3200827026092972
+          },
+          "shuffled_latent_residual": {
+            "1": 0.012132918271550946,
+            "4": 0.1789583154170096,
+            "8": 0.3690973562982139,
+            "15": 0.9893102665106189
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "direct_a_per_test_clip": 0.7952580620291526,
+            "direct_b_per_test_clip": 0.44298447490774984,
+            "n_test_origins": 32
+          },
+          "4": {
+            "direct_a_per_test_clip": 0.5396947074115227,
+            "direct_b_per_test_clip": 2.7017441681811842,
+            "n_test_origins": 29
+          },
+          "8": {
+            "direct_a_per_test_clip": 0.2297452835407834,
+            "direct_b_per_test_clip": 3.879186081307713,
+            "n_test_origins": 25
+          },
+          "15": {
+            "direct_a_per_test_clip": -0.06461415682883381,
+            "direct_b_per_test_clip": 7.717511006346119,
+            "n_test_origins": 18
+          }
+        },
+        "split": 48,
+        "bytes": 244676,
+        "sha256": "f989be024ec2b26099300707e182c0b96c22fdf7843757f0ba36e75a475c309c",
+        "bvh_frames": 323,
+        "sampled_frames": 81
+      },
+      "20_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.037172565269636706,
+            "4": 0.4343876406948075,
+            "8": 0.8041787339242575,
+            "15": 0.9664928938796437
+          },
+          "linear": {
+            "1": 0.01145238113909263,
+            "4": 0.6439341458875825,
+            "8": 3.485032974591285,
+            "15": 9.954125213016736
+          },
+          "ridge_direct_h": {
+            "1": 0.005614837073010276,
+            "4": 0.22618929752332137,
+            "8": 0.6884650775699619,
+            "15": 0.9112400949548958
+          },
+          "jepa_decoded": {
+            "1": 2.6691334268860554,
+            "4": 2.485644186281323,
+            "8": 2.3635534931639164,
+            "15": 2.2415653541327747
+          },
+          "hybrid_blend": {
+            "1": 0.0077404965103262495,
+            "4": 0.42562597527680796,
+            "8": 1.6588164414233348,
+            "15": 2.06889782162683
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.007600856276657358,
+            "4": 0.35268904652850824,
+            "8": 1.3691909518621446,
+            "15": 2.2009642134359386
+          },
+          "shuffled_latent_residual": {
+            "1": 0.006394401876167973,
+            "4": 0.2442065965697143,
+            "8": 0.9054059004174598,
+            "15": 1.2168808941133586
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "direct_a_per_test_clip": 0.7751373581909693,
+            "direct_b_per_test_clip": 0.7039589462654283,
+            "n_test_origins": 128
+          },
+          "4": {
+            "direct_a_per_test_clip": 0.27842671906644456,
+            "direct_b_per_test_clip": 3.8186236381257035,
+            "n_test_origins": 125
+          },
+          "8": {
+            "direct_a_per_test_clip": -0.04367862243486917,
+            "direct_b_per_test_clip": 4.451715113935921,
+            "n_test_origins": 121
+          },
+          "15": {
+            "direct_a_per_test_clip": -0.03872586907340304,
+            "direct_b_per_test_clip": 2.2750700470764658,
+            "n_test_origins": 114
+          }
+        },
+        "split": 193,
+        "bytes": 975030,
+        "sha256": "bc200ceee9cd238c6b9d507d428dc09e8dce69dda30924e2eb7f9b988032ae70",
+        "bvh_frames": 1286,
+        "sampled_frames": 322
+      },
+      "25_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.024151920920373465,
+            "4": 0.36230623592487265,
+            "8": 1.2546894905539305,
+            "15": 3.2690502535260606
+          },
+          "linear": {
+            "1": 0.0021390235384096605,
+            "4": 0.11781313152138018,
+            "8": 0.9700136550503318,
+            "15": 5.143265584138391
+          },
+          "ridge_direct_h": {
+            "1": 0.0017431418316575529,
+            "4": 0.08271626721634937,
+            "8": 0.6266208002617909,
+            "15": 2.528538520523899
+          },
+          "jepa_decoded": {
+            "1": 4.673046731190765,
+            "4": 4.658925027876903,
+            "8": 4.810023534665955,
+            "15": 4.982607803468493
+          },
+          "hybrid_blend": {
+            "1": 0.006125188790298863,
+            "4": 0.5890007598519003,
+            "8": 3.2107643542601108,
+            "15": 4.641031925668355
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.0033685874660985228,
+            "4": 0.20369557018278667,
+            "8": 1.2844210482320686,
+            "15": 3.6540765701451243
+          },
+          "shuffled_latent_residual": {
+            "1": 0.0025599379660303234,
+            "4": 0.0988181576305645,
+            "8": 0.8562349101043711,
+            "15": 2.9294849210167504
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "direct_a_per_test_clip": 0.9019668074732942,
+            "direct_b_per_test_clip": 0.31835280330990495,
+            "n_test_origins": 161
+          },
+          "4": {
+            "direct_a_per_test_clip": 0.6993640170672439,
+            "direct_b_per_test_clip": 2.6281808332307435,
+            "n_test_origins": 158
+          },
+          "8": {
+            "direct_a_per_test_clip": 0.43490469848194424,
+            "direct_b_per_test_clip": 4.980141586682309,
+            "n_test_origins": 154
+          },
+          "15": {
+            "direct_a_per_test_clip": 0.2043863037137897,
+            "direct_b_per_test_clip": 5.961627222607026,
+            "n_test_origins": 147
+          }
+        },
+        "split": 243,
+        "bytes": 1235325,
+        "sha256": "bc3a2d104500ec5ce699b68708d6cd2158e1784adac04fc735a0ca88976f78b1",
+        "bvh_frames": 1619,
+        "sampled_frames": 405
+      },
+      "35_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05079992669186455,
+            "4": 0.7715473623637449,
+            "8": 2.653594979545448,
+            "15": 5.244453182124836
+          },
+          "linear": {
+            "1": 0.005806539716168166,
+            "4": 0.3311095938824472,
+            "8": 2.3214375318800307,
+            "15": 14.33044323829057
+          },
+          "ridge_direct_h": {
+            "1": 0.004153256969849021,
+            "4": 0.2046381466160671,
+            "8": 1.2866857827464202,
+            "15": 3.897706136246952
+          },
+          "jepa_decoded": {
+            "1": 0.4189426376874214,
+            "4": 0.48840779483631686,
+            "8": 0.5736003422101736,
+            "15": 0.5711695274371527
+          },
+          "hybrid_blend": {
+            "1": 0.003947246063468166,
+            "4": 0.1441209577248358,
+            "8": 0.5097496540173152,
+            "15": 0.5679077629444509
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.0038873747035631672,
+            "4": 0.16347059797096433,
+            "8": 0.727238796739512,
+            "15": 0.8816386473093278
+          },
+          "shuffled_latent_residual": {
+            "1": 0.004271041717389004,
+            "4": 0.2101642958829949,
+            "8": 1.330745899102913,
+            "15": 3.912446120088356
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "direct_a_per_test_clip": 0.9058402219764943,
+            "direct_b_per_test_clip": 0.394170623699653,
+            "n_test_origins": 35
+          },
+          "4": {
+            "direct_a_per_test_clip": 0.7357670495409308,
+            "direct_b_per_test_clip": 2.8903220377392214,
+            "n_test_origins": 32
+          },
+          "8": {
+            "direct_a_per_test_clip": 0.4287414488564414,
+            "direct_b_per_test_clip": 7.128031958775493,
+            "n_test_origins": 28
+          },
+          "15": {
+            "direct_a_per_test_clip": -0.04184395771503102,
+            "direct_b_per_test_clip": 11.189432503746051,
+            "n_test_origins": 21
+          }
+        },
+        "split": 54,
+        "bytes": 270282,
+        "sha256": "91d947f840845d00054dd331cb7e5c6a0195ee56406dc43273dbdc26467bc066",
+        "bvh_frames": 359,
+        "sampled_frames": 90
+      },
+      "49_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.036156975813965736,
+            "4": 0.5145873277032553,
+            "8": 1.591458671022891,
+            "15": 3.10848981554058
+          },
+          "linear": {
+            "1": 0.003332322027884998,
+            "4": 0.18796137055907014,
+            "8": 1.7079333623798605,
+            "15": 9.928698209416957
+          },
+          "ridge_direct_h": {
+            "1": 0.002795297367963806,
+            "4": 0.11196709821338825,
+            "8": 0.7917545254127595,
+            "15": 2.4427409491775447
+          },
+          "jepa_decoded": {
+            "1": 0.37770919162763106,
+            "4": 0.41338087421409053,
+            "8": 0.45483814187096483,
+            "15": 0.5291789052900495
+          },
+          "hybrid_blend": {
+            "1": 0.002515870920472337,
+            "4": 0.0863558040260864,
+            "8": 0.35806090247547,
+            "15": 0.5226983261944398
+          },
+          "hybrid_residual_ridge": {
+            "1": 0.0025090333038772887,
+            "4": 0.08652959182184808,
+            "8": 0.4301835432172208,
+            "15": 0.745885999741176
+          },
+          "shuffled_latent_residual": {
+            "1": 0.0031856501628406493,
+            "4": 0.119806388411895,
+            "8": 0.8384275102707793,
+            "15": 2.5131374772915698
+          }
+        },
+        "per_horizon_detail": {
+          "1": {
+            "direct_a_per_test_clip": 0.9243252582868392,
+            "direct_b_per_test_clip": 0.2597348614402161,
+            "n_test_origins": 65
+          },
+          "4": {
+            "direct_a_per_test_clip": 0.7362349808380511,
+            "direct_b_per_test_clip": 3.0468819903063933,
+            "n_test_origins": 62
+          },
+          "8": {
+            "direct_a_per_test_clip": 0.429019783585537,
+            "direct_b_per_test_clip": 7.376728746194369,
+            "n_test_origins": 58
+          },
+          "15": {
+            "direct_a_per_test_clip": 0.07377458412668764,
+            "direct_b_per_test_clip": 10.428875005399098,
+            "n_test_origins": 51
+          }
+        },
+        "split": 97,
+        "bytes": 494610,
+        "sha256": "fadb2e2dcb715da96c766cd127987cedbe626b6943d6835189cd40c8ba9a2a92",
+        "bvh_frames": 653,
+        "sampled_frames": 163
+      }
+    },
+    "summary": {
+      "mean_mse_by_method_horizon": {
+        "persistence": {
+          "1": 0.031308179803088546,
+          "4": 0.4314664152944906,
+          "8": 1.293546190503993,
+          "15": 2.564046590115413
+        },
+        "linear": {
+          "1": 0.006409472978780471,
+          "4": 0.28316760770197447,
+          "8": 1.8305951946518206,
+          "15": 8.54273859564954
+        },
+        "ridge_direct_h": {
+          "1": 0.005238064859753077,
+          "4": 0.15969707418306825,
+          "8": 0.7462405433904195,
+          "15": 2.14194193846228
+        },
+        "jepa_decoded": {
+          "1": 1.7042400138097311,
+          "4": 1.7219157713100153,
+          "8": 1.7886975454403884,
+          "15": 1.8559704436710027
+        },
+        "hybrid_blend": {
+          "1": 0.006390455169783485,
+          "4": 0.2791768048354097,
+          "8": 1.2499844377487037,
+          "15": 1.7347088416514378
+        },
+        "hybrid_residual_ridge": {
+          "1": 0.005921585659076087,
+          "4": 0.2024138380919712,
+          "8": 0.847561601593763,
+          "15": 1.760529626648173
+        },
+        "shuffled_latent_residual": {
+          "1": 0.005708789998795779,
+          "4": 0.17039075078243565,
+          "8": 0.8599823152387476,
+          "15": 2.312251935804131
+        }
+      },
+      "wins_vs_ridge_direct_h": {
+        "persistence": {
+          "1": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 5
+          }
+        },
+        "linear": {
+          "1": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 1,
+            "ties": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          }
+        },
+        "jepa_decoded": {
+          "1": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 2,
+            "ties": 0,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 2,
+            "ties": 0,
+            "denominator": 5
+          }
+        },
+        "hybrid_blend": {
+          "1": {
+            "wins": 3,
+            "ties": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 3,
+            "ties": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 2,
+            "ties": 0,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 3,
+            "ties": 0,
+            "denominator": 5
+          }
+        },
+        "hybrid_residual_ridge": {
+          "1": {
+            "wins": 2,
+            "ties": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 2,
+            "ties": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 2,
+            "ties": 0,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 2,
+            "ties": 0,
+            "denominator": 5
+          }
+        },
+        "shuffled_latent_residual": {
+          "1": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 0,
+            "ties": 0,
+            "denominator": 5
+          }
+        }
+      },
+      "best_method_counts_per_horizon": {
+        "1": {
+          "persistence": 1,
+          "ridge_direct_h": 2,
+          "hybrid_residual_ridge": 2
+        },
+        "4": {
+          "persistence": 1,
+          "ridge_direct_h": 2,
+          "hybrid_blend": 2
+        },
+        "8": {
+          "persistence": 1,
+          "ridge_direct_h": 2,
+          "hybrid_blend": 2
+        },
+        "15": {
+          "persistence": 1,
+          "ridge_direct_h": 2,
+          "hybrid_blend": 2
+        }
+      },
+      "denominator_per_horizon": {
+        "1": 5,
+        "4": 5,
+        "8": 5,
+        "15": 5
+      }
+    },
+    "bars_secondary_descriptive": {
+      "hybrid_blend": {
+        "mean_le_direct_per_horizon": {
+          "1": false,
+          "4": false,
+          "8": false,
+          "15": true
+        },
+        "short_horizon_bar_h1_and_h4": false,
+        "long_horizon_retention_h8_and_h15": false
+      },
+      "hybrid_residual_ridge": {
+        "mean_le_direct_per_horizon": {
+          "1": false,
+          "4": false,
+          "8": false,
+          "15": true
+        },
+        "short_horizon_bar_h1_and_h4": false,
+        "long_horizon_retention_h8_and_h15": false
+      },
+      "shuffled_vs_residual": {
+        "1": {
+          "shuffled_mean": 0.005708789998795779,
+          "residual_mean": 0.005921585659076087,
+          "shuffled_le_residual": true
+        },
+        "4": {
+          "shuffled_mean": 0.17039075078243565,
+          "residual_mean": 0.2024138380919712,
+          "shuffled_le_residual": true
+        },
+        "8": {
+          "shuffled_mean": 0.8599823152387476,
+          "residual_mean": 0.847561601593763,
+          "shuffled_le_residual": false
+        },
+        "15": {
+          "shuffled_mean": 2.312251935804131,
+          "residual_mean": 1.760529626648173,
+          "shuffled_le_residual": false
+        }
+      }
+    },
+    "asymmetry": "ridge_direct_h is per-test-clip fitted; JEPA and hybrid weights/residual are pooled-train fitted"
+  },
+  "bound": "10 existing CMU clips, action identity unverified, chronological 60/40 split, hips-relative file units, 30fps sampled; BVH is solved mocap, not perception; single JEPA seed (7); hybrid fit on in-sample train predictions; no tuning after scoring; negative results kept; no general/pro/likeness claim"
+}

@@ -1,0 +1,690 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (exact assets only)",
+  "protocol": {
+    "file": "docs/RACE2_PROTOCOL.md",
+    "sha256": "1ffc0f4c609d1db6372f12174865a332464ab5b478e29c59c4c676f433a6d533",
+    "pre_registered_before_scoring": true,
+    "tuning_after_scoring": false
+  },
+  "model": {
+    "model": "MediaPipe Pose Landmarker Lite (BlazePose GHUM 3D)",
+    "maker": "Google LLC / MediaPipe authors",
+    "licence": "Apache-2.0 (framework + upstream model card)",
+    "source_url": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task",
+    "file_bytes": 5777746,
+    "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+    "sha256_matches_published": true,
+    "parameters": {
+      "trainable_by_uai": 0,
+      "imported": "not_claimed (not calculated from checkpoint)",
+      "total_claimed": null
+    },
+    "scope_limit": "pose landmarks only; not identity recognition/surveillance (model-card out-of-scope uses)"
+  },
+  "ground_truth": {
+    "images": [
+      {
+        "style": "capsule",
+        "pose": "stand",
+        "image": "gt_capsule_stand.png",
+        "detected": false
+      },
+      {
+        "style": "capsule",
+        "pose": "wave",
+        "image": "gt_capsule_wave.png",
+        "detected": false
+      },
+      {
+        "style": "capsule",
+        "pose": "walk_step",
+        "image": "gt_capsule_walk_step.png",
+        "detected": true,
+        "mpjpe_norm": 0.19077833522313686,
+        "mpjpe_over_torso": 0.7337628277812956,
+        "pck_0.2_torso": 0.07692307692307693,
+        "pck_0.5_torso": 0.23076923076923078,
+        "max_err_norm": 0.30262266982405744,
+        "per_joint_err": {
+          "nose": 0.02549149078943529,
+          "left_shoulder": 0.15295608751485507,
+          "right_shoulder": 0.14622898509638865,
+          "left_elbow": 0.2790096458997618,
+          "right_elbow": 0.271444917182707,
+          "left_wrist": 0.21043082537882904,
+          "right_wrist": 0.20015756877891536,
+          "left_hip": 0.08612977770191015,
+          "right_hip": 0.0827929754004957,
+          "left_knee": 0.21170748957357416,
+          "right_knee": 0.21372979638661485,
+          "left_ankle": 0.2974161283732343,
+          "right_ankle": 0.30262266982405744
+        }
+      },
+      {
+        "style": "capsule",
+        "pose": "shy_clutch",
+        "image": "gt_capsule_shy_clutch.png",
+        "detected": false
+      },
+      {
+        "style": "anime",
+        "pose": "stand",
+        "image": "gt_anime_stand.png",
+        "detected": false
+      },
+      {
+        "style": "anime",
+        "pose": "wave",
+        "image": "gt_anime_wave.png",
+        "detected": false
+      },
+      {
+        "style": "anime",
+        "pose": "walk_step",
+        "image": "gt_anime_walk_step.png",
+        "detected": true,
+        "mpjpe_norm": 0.192653926902648,
+        "mpjpe_over_torso": 0.7409766419332615,
+        "pck_0.2_torso": 0.07692307692307693,
+        "pck_0.5_torso": 0.23076923076923078,
+        "max_err_norm": 0.2971301938610618,
+        "per_joint_err": {
+          "nose": 0.02846971531738292,
+          "left_shoulder": 0.1521541606213212,
+          "right_shoulder": 0.1467120364379369,
+          "left_elbow": 0.2804481376143771,
+          "right_elbow": 0.2691706418638903,
+          "left_wrist": 0.2100544403460505,
+          "right_wrist": 0.20633390559530754,
+          "left_hip": 0.10469501189079224,
+          "right_hip": 0.09326526495880016,
+          "left_knee": 0.21356244953415246,
+          "right_knee": 0.20898662768425263,
+          "left_ankle": 0.2971301938610618,
+          "right_ankle": 0.29351846400909853
+        }
+      },
+      {
+        "style": "anime",
+        "pose": "shy_clutch",
+        "image": "gt_anime_shy_clutch.png",
+        "detected": false
+      },
+      {
+        "style": "stick",
+        "pose": "stand",
+        "image": "gt_stick_stand.png",
+        "detected": false
+      },
+      {
+        "style": "stick",
+        "pose": "wave",
+        "image": "gt_stick_wave.png",
+        "detected": false
+      },
+      {
+        "style": "stick",
+        "pose": "walk_step",
+        "image": "gt_stick_walk_step.png",
+        "detected": false
+      },
+      {
+        "style": "stick",
+        "pose": "shy_clutch",
+        "image": "gt_stick_shy_clutch.png",
+        "detected": false
+      }
+    ],
+    "by_style": {
+      "capsule": {
+        "detected": 1,
+        "of": 4,
+        "mpjpe_over_torso_mean": 0.7337628277812956,
+        "pck_0.2_torso_mean": 0.07692307692307693,
+        "pck_0.5_torso_mean": 0.23076923076923078
+      },
+      "anime": {
+        "detected": 1,
+        "of": 4,
+        "mpjpe_over_torso_mean": 0.7409766419332615,
+        "pck_0.2_torso_mean": 0.07692307692307693,
+        "pck_0.5_torso_mean": 0.23076923076923078
+      },
+      "stick": {
+        "detected": 0,
+        "of": 4,
+        "mpjpe_over_torso_mean": null,
+        "pck_0.2_torso_mean": null,
+        "pck_0.5_torso_mean": null
+      }
+    },
+    "controls": [
+      {
+        "name": "control_blank.png",
+        "detected": false
+      },
+      {
+        "name": "control_noise.png",
+        "detected": false
+      }
+    ]
+  },
+  "anime_adaptation": {
+    "raw": {
+      "detected": 1,
+      "of": 4,
+      "mpjpe_over_torso_mean": 0.7409766419332615,
+      "per_pose": [
+        {
+          "pose": "stand",
+          "detected": false
+        },
+        {
+          "pose": "wave",
+          "detected": false
+        },
+        {
+          "pose": "walk_step",
+          "detected": true,
+          "mpjpe_norm": 0.192653926902648,
+          "mpjpe_over_torso": 0.7409766419332615,
+          "pck_0.2_torso": 0.07692307692307693,
+          "pck_0.5_torso": 0.23076923076923078,
+          "max_err_norm": 0.2971301938610618,
+          "per_joint_err": {
+            "nose": 0.02846971531738292,
+            "left_shoulder": 0.1521541606213212,
+            "right_shoulder": 0.1467120364379369,
+            "left_elbow": 0.2804481376143771,
+            "right_elbow": 0.2691706418638903,
+            "left_wrist": 0.2100544403460505,
+            "right_wrist": 0.20633390559530754,
+            "left_hip": 0.10469501189079224,
+            "right_hip": 0.09326526495880016,
+            "left_knee": 0.21356244953415246,
+            "right_knee": 0.20898662768425263,
+            "left_ankle": 0.2971301938610618,
+            "right_ankle": 0.29351846400909853
+          }
+        },
+        {
+          "pose": "shy_clutch",
+          "detected": false
+        }
+      ]
+    },
+    "upscale2x": {
+      "detected": 1,
+      "of": 4,
+      "mpjpe_over_torso_mean": 0.7481878289839566,
+      "per_pose": [
+        {
+          "pose": "stand",
+          "detected": false
+        },
+        {
+          "pose": "wave",
+          "detected": false
+        },
+        {
+          "pose": "walk_step",
+          "detected": true,
+          "mpjpe_norm": 0.19452883553582873,
+          "mpjpe_over_torso": 0.7481878289839566,
+          "pck_0.2_torso": 0.07692307692307693,
+          "pck_0.5_torso": 0.23076923076923078,
+          "max_err_norm": 0.29844620917267406,
+          "per_joint_err": {
+            "nose": 0.03280851689019342,
+            "left_shoulder": 0.15176076228418345,
+            "right_shoulder": 0.14958437214510412,
+            "left_elbow": 0.28093162117054366,
+            "right_elbow": 0.27075176147462165,
+            "left_wrist": 0.21014970295863858,
+            "right_wrist": 0.2021779063160292,
+            "left_hip": 0.11252498853506902,
+            "right_hip": 0.10058180037078887,
+            "left_knee": 0.21894045982364252,
+            "right_knee": 0.20650589001376166,
+            "left_ankle": 0.29844620917267406,
+            "right_ankle": 0.29371087081052333
+          }
+        },
+        {
+          "pose": "shy_clutch",
+          "detected": false
+        }
+      ]
+    },
+    "contrast": {
+      "detected": 1,
+      "of": 4,
+      "mpjpe_over_torso_mean": 0.7286637587983674,
+      "per_pose": [
+        {
+          "pose": "stand",
+          "detected": false
+        },
+        {
+          "pose": "wave",
+          "detected": false
+        },
+        {
+          "pose": "walk_step",
+          "detected": true,
+          "mpjpe_norm": 0.18945257728757553,
+          "mpjpe_over_torso": 0.7286637587983674,
+          "pck_0.2_torso": 0.07692307692307693,
+          "pck_0.5_torso": 0.23076923076923078,
+          "max_err_norm": 0.3005766269879626,
+          "per_joint_err": {
+            "nose": 0.04161303384582888,
+            "left_shoulder": 0.14821887857117824,
+            "right_shoulder": 0.14534928263796615,
+            "left_elbow": 0.27669105162348023,
+            "right_elbow": 0.26351214983219384,
+            "left_wrist": 0.19917180907756954,
+            "right_wrist": 0.19834020543711645,
+            "left_hip": 0.09525261183932733,
+            "right_hip": 0.08981418901245079,
+            "left_knee": 0.20314647839676522,
+            "right_knee": 0.2054608555981234,
+            "left_ankle": 0.295736331878519,
+            "right_ankle": 0.3005766269879626
+          }
+        },
+        {
+          "pose": "shy_clutch",
+          "detected": false
+        }
+      ]
+    },
+    "sharpen": {
+      "detected": 1,
+      "of": 4,
+      "mpjpe_over_torso_mean": 0.7364373000173828,
+      "per_pose": [
+        {
+          "pose": "stand",
+          "detected": false
+        },
+        {
+          "pose": "wave",
+          "detected": false
+        },
+        {
+          "pose": "walk_step",
+          "detected": true,
+          "mpjpe_norm": 0.19147369800451955,
+          "mpjpe_over_torso": 0.7364373000173828,
+          "pck_0.2_torso": 0.07692307692307693,
+          "pck_0.5_torso": 0.23076923076923078,
+          "max_err_norm": 0.29695762576203827,
+          "per_joint_err": {
+            "nose": 0.03742528173725542,
+            "left_shoulder": 0.15379706961849623,
+            "right_shoulder": 0.1447620700076937,
+            "left_elbow": 0.2781502647829217,
+            "right_elbow": 0.2686941837485422,
+            "left_wrist": 0.21249687469653245,
+            "right_wrist": 0.2066254655419307,
+            "left_hip": 0.09282121425727892,
+            "right_hip": 0.09551524524747154,
+            "left_knee": 0.20268841405456195,
+            "right_knee": 0.2044848026078481,
+            "left_ankle": 0.29473956199618345,
+            "right_ankle": 0.29695762576203827
+          }
+        },
+        {
+          "pose": "shy_clutch",
+          "detected": false
+        }
+      ]
+    }
+  },
+  "predictor": {
+    "clips": {
+      "02_01": {
+        "mse": {
+          "persistence": 0.05721951054060299,
+          "linear": 0.006965223611279116,
+          "accel_damped": 0.005746506059886304,
+          "kalman_cv": 0.3142385037612293,
+          "ridge_small": 0.004987513534101317,
+          "ridge_large": 0.026867579193136946
+        },
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.9185198735387771,
+          0.5613969090485755
+        ],
+        "ridge_large_params": 7098,
+        "split": 51,
+        "n_test": 35,
+        "beats_linear": {
+          "persistence": false,
+          "accel_damped": true,
+          "kalman_cv": false,
+          "ridge_small": true,
+          "ridge_large": false
+        }
+      },
+      "08_01": {
+        "mse": {
+          "persistence": 0.09952392114814755,
+          "linear": 0.013848231399329891,
+          "accel_damped": 0.012515869732063525,
+          "kalman_cv": 0.5277129327226746,
+          "ridge_small": 0.012322396447339049,
+          "ridge_large": 0.01459220758897371
+        },
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.8955017964124626,
+          0.6113236527727491
+        ],
+        "ridge_large_params": 7098,
+        "split": 42,
+        "n_test": 28,
+        "beats_linear": {
+          "persistence": false,
+          "accel_damped": true,
+          "kalman_cv": false,
+          "ridge_small": true,
+          "ridge_large": false
+        }
+      },
+      "16_01": {
+        "mse": {
+          "persistence": 0.00844502075674738,
+          "linear": 0.009284950712479091,
+          "accel_damped": 0.011587837598855049,
+          "kalman_cv": 0.04618531295225981,
+          "ridge_small": 0.011729214528720607,
+          "ridge_large": 0.2800718687917207
+        },
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.795124585366943,
+          0.4418485904396271
+        ],
+        "ridge_large_params": 7098,
+        "split": 48,
+        "n_test": 33,
+        "beats_linear": {
+          "persistence": true,
+          "accel_damped": false,
+          "kalman_cv": false,
+          "ridge_small": false,
+          "ridge_large": false
+        }
+      },
+      "35_01": {
+        "mse": {
+          "persistence": 0.0500962331450081,
+          "linear": 0.005857554040386105,
+          "accel_damped": 0.004738341706478944,
+          "kalman_cv": 0.26778826662193533,
+          "ridge_small": 0.004079952018711371,
+          "ridge_large": 0.04572715163337521
+        },
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.9012194035761102,
+          0.41552928084901014
+        ],
+        "ridge_large_params": 7098,
+        "split": 54,
+        "n_test": 36,
+        "beats_linear": {
+          "persistence": false,
+          "accel_damped": true,
+          "kalman_cv": false,
+          "ridge_small": true,
+          "ridge_large": false
+        }
+      }
+    },
+    "mean_mse": {
+      "persistence": 0.05382117139762651,
+      "linear": 0.00898898994086855,
+      "accel_damped": 0.008647138774320955,
+      "kalman_cv": 0.2889812540145248,
+      "ridge_small": 0.008279769132218086,
+      "ridge_large": 0.09181470180180164
+    },
+    "wins_vs_linear_of_4": {
+      "persistence": 1,
+      "accel_damped": 3,
+      "kalman_cv": 0,
+      "ridge_small": 3,
+      "ridge_large": 0
+    },
+    "bound": "chronological split, trial01 each subject, action identity unverified"
+  },
+  "construct3d": {
+    "project_json_bytes": 281526,
+    "reload_equal": true,
+    "joints": 31,
+    "frames": 359,
+    "fps": 120.00048000192001,
+    "bone_length_max_deviation": 4.884981308350689e-15,
+    "capsule_obj": {
+      "vertices": 320,
+      "faces": 320,
+      "finite": true,
+      "face_indices_in_range": true,
+      "bones": 20
+    },
+    "obj_bytes": 14379,
+    "bvh_roundtrip_max_frame_diff": 0.0,
+    "bvh_roundtrip_bound": "6-decimal float formatting"
+  },
+  "roundtrip2d": {
+    "edited_joint": "shoulder_r",
+    "delta_deg": 20.0,
+    "reload_scene_equal": true,
+    "frames_total": 49,
+    "frames_changed_vs_original": 23,
+    "evaluation_passed": 8,
+    "evaluation_total": 8,
+    "evaluation": {
+      "passed": 8,
+      "total": 8,
+      "findings": [
+        {
+          "requirement": "scene_schema_valid",
+          "expected": "no validation errors",
+          "observed": "0 validation error(s)",
+          "status": "pass",
+          "failure": null,
+          "affected": [
+            "scene"
+          ],
+          "evidence": [],
+          "proposed_correction": null
+        },
+        {
+          "requirement": "joint_limits_respected",
+          "expected": "every joint angle within its [min, max] limit in every frame",
+          "observed": "0 violation(s) in 49 frame(s)",
+          "status": "pass",
+          "failure": null,
+          "affected": [],
+          "evidence": [],
+          "proposed_correction": null
+        },
+        {
+          "requirement": "bone_lengths_constant",
+          "expected": "max deviation from nominal bone length <= 1e-06",
+          "observed": "max deviation 5.551e-17",
+          "status": "pass",
+          "failure": null,
+          "affected": [],
+          "evidence": {
+            "worst_bone": "elbow_r->wrist_r",
+            "max_deviation": 5.551115123125783e-17
+          },
+          "proposed_correction": null
+        },
+        {
+          "requirement": "motion_continuity",
+          "expected": "max joint delta between consecutive frames <= 30.0 deg",
+          "observed": "max delta 18.576 deg",
+          "status": "pass",
+          "failure": null,
+          "affected": [],
+          "evidence": {
+            "worst_joint": "shoulder_r",
+            "max_delta_deg": 18.576388888888914
+          },
+          "proposed_correction": null
+        },
+        {
+          "requirement": "exactly_two_wrist_endpoints",
+          "expected": "2 wrist endpoints present in every frame",
+          "observed": "2 wrist endpoint(s): ['wrist_l', 'wrist_r']; present in every frame: True",
+          "status": "pass",
+          "failure": null,
+          "affected": [
+            "wrist_l",
+            "wrist_r"
+          ],
+          "evidence": {
+            "wrist_endpoints": [
+              "wrist_l",
+              "wrist_r"
+            ],
+            "frames": 49
+          },
+          "proposed_correction": null
+        },
+        {
+          "requirement": "timing_monotonic",
+          "expected": "frame times strictly increasing from 0 to duration_s",
+          "observed": "49 frame(s), first=0.0, last=2.0",
+          "status": "pass",
+          "failure": null,
+          "affected": [
+            "frames"
+          ],
+          "evidence": {
+            "times_head": [
+              0.0,
+              0.041666666666666664,
+              0.08333333333333333
+            ],
+            "times_tail": [
+              1.9166666666666667,
+              1.9583333333333333,
+              2.0
+            ]
+          },
+          "proposed_correction": null
+        },
+        {
+          "requirement": "identity_anchors_present",
+          "expected": "character.identity_anchors is a non-empty list of strings",
+          "observed": "1 anchor(s)",
+          "status": "pass",
+          "failure": null,
+          "affected": [
+            "character.identity_anchors"
+          ],
+          "evidence": {
+            "identity_anchors": [
+              "unspecified_identity_anchor"
+            ]
+          },
+          "proposed_correction": null
+        },
+        {
+          "requirement": "keyframe_coverage",
+          "expected": ">=2 keyframes covering t=0 through t=duration_s",
+          "observed": "5 keyframe(s), first=0.0, last=2.0",
+          "status": "pass",
+          "failure": null,
+          "affected": [
+            "keyframes"
+          ],
+          "evidence": {
+            "keyframe_times": [
+              0.0,
+              0.5,
+              1.0,
+              1.5,
+              2.0
+            ]
+          },
+          "proposed_correction": null
+        }
+      ]
+    }
+  },
+  "filtering": {
+    "synthetic_gt": {
+      "seed": 7,
+      "noise_sigma": 0.01,
+      "frames": 240,
+      "filters": {
+        "raw": {
+          "rmse_vs_gt": 0.009346985334037196,
+          "jitter": 0.01841022013751974,
+          "lag_frames_x": 0
+        },
+        "ema_a0.5": {
+          "rmse_vs_gt": 0.013928733953117004,
+          "jitter": 0.007263221509345376,
+          "lag_frames_x": -1
+        },
+        "one_euro": {
+          "rmse_vs_gt": 0.03903909988081999,
+          "jitter": 0.003037074520447657,
+          "lag_frames_x": -3
+        },
+        "kalman_cv": {
+          "rmse_vs_gt": 0.018780283748541748,
+          "jitter": 0.005150004534427971,
+          "lag_frames_x": -1
+        }
+      }
+    },
+    "real_video": {
+      "video": "avatar-1797025422350540551-1-attempt-98faed5014ba.mp4",
+      "fps": 24.0,
+      "frames": 120,
+      "detected": 120,
+      "detection_rate": 1.0,
+      "filters": {
+        "raw": {
+          "jitter": 0.049667902101399534,
+          "mean_jump": 0.08423710243061404,
+          "std_mean": 0.1001063241022421
+        },
+        "ema_a0.5": {
+          "jitter": 0.0200209509037719,
+          "mean_jump": 0.0439765807142111,
+          "std_mean": 0.0918422855628961
+        },
+        "one_euro": {
+          "jitter": 0.007652854015277368,
+          "mean_jump": 0.02434417516812458,
+          "std_mean": 0.08199429869161194
+        },
+        "kalman_cv": {
+          "jitter": 0.013385465075416577,
+          "mean_jump": 0.04042742740123971,
+          "std_mean": 0.0983639458910539
+        }
+      },
+      "ground_truth": "none; jitter reduction is not accuracy"
+    }
+  },
+  "bounds": [
+    "Synthetic GT = this renderer only, not real humans/anime generally",
+    "Imported MediaPipe model; identity/likeness not established",
+    "No general/pro claim; prior failures stand"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "bars": {
+  "B1_completeness": true,
+  "B2_codec_separation": true,
+  "B3_unknown_honest": true,
+  "B4_shuffled_falsifier": true,
+  "B5_jepa_connect": true
+ },
+ "step1_contract_pass": true,
+ "forbidden_keys": {
+  "idle": [],
+  "making_something": [],
+  "milestone_level_up": [],
+  "waking": [],
+  "working": []
+ },
+ "shuffled_ratios": {
+  "idle": 6.165678504850005,
+  "making_something": 4.2063698163726295,
+  "milestone_level_up": 4.261591034319288,
+  "waking": 6.307030231742133,
+  "working": 3.0981376576854753
+ },
+ "jepa": {
+  "horizons": {
+   "1": {
+    "jepa_decoded_mse": 0.2970771620548642,
+    "persistence_mse": 0.09502983137028867,
+    "linear_mse": 0.10826460921322306,
+    "latent_mse": 0.24087027491560578,
+    "shuffled_latent_mse": 0.9983589687962292
+   },
+   "4": {
+    "jepa_decoded_mse": 0.3272437150243279,
+    "persistence_mse": 0.19457829572058885,
+    "linear_mse": 0.2922614280170568,
+    "latent_mse": 0.4505379735005286,
+    "shuffled_latent_mse": 1.0189804707889505
+   },
+   "8": {
+    "jepa_decoded_mse": 0.3903396999636947,
+    "persistence_mse": 0.33632261526547963,
+    "linear_mse": 0.502266544622237,
+    "latent_mse": 0.8623429610385065,
+    "shuffled_latent_mse": 1.2445201780429567
+   },
+   "15": {
+    "jepa_decoded_mse": 0.47082401978601035,
+    "persistence_mse": 0.4901765286435494,
+    "linear_mse": 0.6694774788143326,
+    "latent_mse": 1.352397576461497,
+    "shuffled_latent_mse": 1.3786920300460166
+   }
+  },
+  "effective_rank": 6.12075412800965,
+  "mean_std": 1.2997401888540234,
+  "params_trainable": 1872,
+  "feature_dim": 28,
+  "latent_dim": 8
+ },
+ "video_probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "60"
+   }
+  ]
+ },
+ "bound": "region/pose proxies, camera/articulation UNKNOWN, identity UNKNOWN; JEPA verdict separate"
+}

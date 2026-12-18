@@ -1,0 +1,846 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (these images / synthetic hands only)",
+  "protocol": {
+    "file": "docs/RACE6_PROTOCOL.md",
+    "sha256": "56d434b6e343a69b668514984d082936c73ab4c018c59fe885de366e6cbe600c",
+    "pre_registered_before_scoring": true,
+    "tuning_after_scoring": false
+  },
+  "models": {
+    "pose_landmarker_lite.task": {
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "licence": "Apache-2.0 (MediaPipe framework + Google model card)",
+      "trainable_by_uai": 0,
+      "imported_parameters": "not_claimed"
+    },
+    "hand_landmarker.task": {
+      "bytes": 7819105,
+      "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "licence": "Apache-2.0 (MediaPipe framework + Google model card)",
+      "trainable_by_uai": 0,
+      "imported_parameters": "not_claimed"
+    }
+  },
+  "descriptor_v2": {
+    "features": [
+      "masked_palette",
+      "spatial_colour_moments",
+      "edge_orientation_mask",
+      "mask_shape",
+      "pose_proportions"
+    ],
+    "weights": "equal (mean of available per-feature normalised distances)",
+    "mask": "corner-median background, RGB distance > 0.15 normalised; empty -> all-ones",
+    "learned_parameters": 0
+  },
+  "reference": "owner_reference",
+  "images": [
+    {
+      "name": "owner_reference",
+      "kind": "genuine",
+      "path": "user/files/1002039962_0_qw60.jpg",
+      "sha256": "7982abc8e88298985e0734d6a5c0af19973206ab6e9bd463d199c50535eec1a3",
+      "pose_detected": true,
+      "mask_area_fraction": 0.593079,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.0,
+        "components": {
+          "masked_palette": 0.0,
+          "spatial_colour_moments": 0.0,
+          "edge_orientation_mask": 0.0,
+          "mask_shape": 0.0,
+          "pose_proportions": 0.0
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "model_sheet_v1",
+      "kind": "genuine",
+      "path": "your_files/uai-model-sheet/model-sheet-v1.webp",
+      "sha256": "9ee67ae1338f78a020745c639278546cf03740c727d60ba259446cd5031bdc02",
+      "pose_detected": true,
+      "mask_area_fraction": 0.500061,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.260129,
+        "components": {
+          "masked_palette": 0.283883,
+          "spatial_colour_moments": 0.042147,
+          "edge_orientation_mask": 0.190366,
+          "mask_shape": 0.039534,
+          "pose_proportions": 0.744715
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "avatar_activated",
+      "kind": "genuine",
+      "path": "avatars/avatar-1797025422350540551-1.webp",
+      "sha256": "f34170ba8d2bff3c362fa86aba55fc6ec19da375fdb7d2231055ac2f14867b49",
+      "pose_detected": true,
+      "mask_area_fraction": 0.578308,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.092633,
+        "components": {
+          "masked_palette": 0.216019,
+          "spatial_colour_moments": 0.064162,
+          "edge_orientation_mask": 0.03955,
+          "mask_shape": 0.038171,
+          "pose_proportions": 0.105261
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_idle",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-idle.webp",
+      "sha256": "249fca350c9d26f56ee60bf2e89649afcaa2b08ac4efdcbd51dd795016cb8691",
+      "pose_detected": true,
+      "mask_area_fraction": 0.6427,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.107208,
+        "components": {
+          "masked_palette": 0.195582,
+          "spatial_colour_moments": 0.052803,
+          "edge_orientation_mask": 0.041967,
+          "mask_shape": 0.040238,
+          "pose_proportions": 0.205449
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_working",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-working.webp",
+      "sha256": "0402d38eff681766a69b18a69096123375512f1c6bb446a13bd71fc8943df800",
+      "pose_detected": true,
+      "mask_area_fraction": 0.359131,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.20332,
+        "components": {
+          "masked_palette": 0.133634,
+          "spatial_colour_moments": 0.095945,
+          "edge_orientation_mask": 0.116306,
+          "mask_shape": 0.10977,
+          "pose_proportions": 0.560944
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_making",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-making_something.webp",
+      "sha256": "31ebc03b8100905113cbbd8283a80e982615c2e3c45de03d139b4cf5bbbfe9ba",
+      "pose_detected": true,
+      "mask_area_fraction": 0.441345,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.180444,
+        "components": {
+          "masked_palette": 0.288509,
+          "spatial_colour_moments": 0.076433,
+          "edge_orientation_mask": 0.075887,
+          "mask_shape": 0.104222,
+          "pose_proportions": 0.357168
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_milestone",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-milestone_level_up.webp",
+      "sha256": "bfb30c3a38b9af5d33e7a69ff05d1251c72a687529f420a0ea7d77788ce1b1ca",
+      "pose_detected": true,
+      "mask_area_fraction": 0.609192,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.191091,
+        "components": {
+          "masked_palette": 0.344036,
+          "spatial_colour_moments": 0.074992,
+          "edge_orientation_mask": 0.142682,
+          "mask_shape": 0.039742,
+          "pose_proportions": 0.354002
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_waking",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-waking.webp",
+      "sha256": "cce8fa4f462fea9f4d219658df78f75617caddc7e483af98f80ab2ad401d4051",
+      "pose_detected": true,
+      "mask_area_fraction": 0.655884,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.140256,
+        "components": {
+          "masked_palette": 0.196814,
+          "spatial_colour_moments": 0.048477,
+          "edge_orientation_mask": 0.03488,
+          "mask_shape": 0.04069,
+          "pose_proportions": 0.380422
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_hue90",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_hue90.png",
+      "sha256": "b42231507930a31731362e6e1e6f0f277928694485713d1236afcc575ca3cab3",
+      "pose_detected": false,
+      "mask_area_fraction": 0.5755,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.21471,
+        "components": {
+          "masked_palette": 0.839341,
+          "spatial_colour_moments": 0.004157,
+          "edge_orientation_mask": 0.01034,
+          "mask_shape": 0.005002,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "decoy_hue180",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_hue180.png",
+      "sha256": "454a8e622568029f458f78a1a68644072d35a321ddac50e6ef3cf193f4213e13",
+      "pose_detected": false,
+      "mask_area_fraction": 0.587524,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.212643,
+        "components": {
+          "masked_palette": 0.841065,
+          "spatial_colour_moments": 0.004847,
+          "edge_orientation_mask": 0.002927,
+          "mask_shape": 0.001732,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "decoy_grayscale",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_grayscale.png",
+      "sha256": "b38c715f02ff5fb20338114265d414c29159f47cbe99597f951305f975da8b95",
+      "pose_detected": false,
+      "mask_area_fraction": 0.570251,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.150424,
+        "components": {
+          "masked_palette": 0.585057,
+          "spatial_colour_moments": 0.003527,
+          "edge_orientation_mask": 0.006692,
+          "mask_shape": 0.00642,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "decoy_swap_rb",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_swap_rb.png",
+      "sha256": "f58bfba54148a35d5f6ac364f0a76b9651068b0effce9beb94762fcb6687ef84",
+      "pose_detected": false,
+      "mask_area_fraction": 0.593079,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.178324,
+        "components": {
+          "masked_palette": 0.700525,
+          "spatial_colour_moments": 0.003639,
+          "edge_orientation_mask": 0.009134,
+          "mask_shape": 0.0,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "decoy_invert",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_invert.png",
+      "sha256": "141335c901905912a0d2287bb0bff8346ba49961c1a80801b9bdb01f350d6b31",
+      "pose_detected": false,
+      "mask_area_fraction": 0.593079,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.235549,
+        "components": {
+          "masked_palette": 0.877225,
+          "spatial_colour_moments": 0.064869,
+          "edge_orientation_mask": 0.0001,
+          "mask_shape": 0.0,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "inv_flip",
+      "kind": "invariance",
+      "path": "uai/examples/race6/generated/inv_flip.png",
+      "sha256": "a27e9d9e886f9c6a80612f3c859289241a631d9725f950e2fbecc210e79fdb07",
+      "pose_detected": false,
+      "mask_area_fraction": 0.593079,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.07443,
+        "components": {
+          "masked_palette": 0.0,
+          "spatial_colour_moments": 0.079603,
+          "edge_orientation_mask": 0.206642,
+          "mask_shape": 0.011474,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "inv_brightness110",
+      "kind": "invariance",
+      "path": "uai/examples/race6/generated/inv_brightness110.png",
+      "sha256": "bd556992e6f825e57fca25dfd4d7622a460816da7ceaf4d2d79e5857623c6394",
+      "pose_detected": true,
+      "mask_area_fraction": 0.635864,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.038932,
+        "components": {
+          "masked_palette": 0.02389,
+          "spatial_colour_moments": 0.004547,
+          "edge_orientation_mask": 0.017127,
+          "mask_shape": 0.011365,
+          "pose_proportions": 0.137734
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "inv_blur1",
+      "kind": "invariance",
+      "path": "uai/examples/race6/generated/inv_blur1.png",
+      "sha256": "5b275b0be3234f7882aedc14f60e89996e097ecf309b5492e73430942a189b77",
+      "pose_detected": true,
+      "mask_area_fraction": 0.590759,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.064899,
+        "components": {
+          "masked_palette": 0.007163,
+          "spatial_colour_moments": 0.000604,
+          "edge_orientation_mask": 0.001975,
+          "mask_shape": 0.000737,
+          "pose_proportions": 0.314018
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "control_blank",
+      "kind": "control",
+      "path": "uai/examples/race6/generated/control_blank.png",
+      "sha256": "0896ca37267cc14821f37d1ddecaf752ed8bc993d35072c3c74780907304228e",
+      "pose_detected": false,
+      "mask_area_fraction": 1.0,
+      "mask_fallback_all_ones": true,
+      "distance_to_reference": {
+        "combined": 0.313359,
+        "components": {
+          "masked_palette": 0.585057,
+          "spatial_colour_moments": 0.067876,
+          "edge_orientation_mask": 0.5,
+          "mask_shape": 0.100504,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "control_noise",
+      "kind": "control",
+      "path": "uai/examples/race6/generated/control_noise.png",
+      "sha256": "332b4956b4c8cbde9c60514d0b2b799966cdbf75b5ffdb22efc089668d862cee",
+      "pose_detected": false,
+      "mask_area_fraction": 0.000854,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.412391,
+        "components": {
+          "masked_palette": 0.909841,
+          "spatial_colour_moments": 0.061914,
+          "edge_orientation_mask": 0.532726,
+          "mask_shape": 0.145083,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    },
+    {
+      "name": "decoy_avatar_option_1",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-1.webp",
+      "sha256": "0af8759253ece051acd3fe7732ebd860593177b0ba4ca13c1e67fccaa8e72373",
+      "pose_detected": true,
+      "mask_area_fraction": 0.657288,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.199468,
+        "components": {
+          "masked_palette": 0.198077,
+          "spatial_colour_moments": 0.051425,
+          "edge_orientation_mask": 0.033603,
+          "mask_shape": 0.041643,
+          "pose_proportions": 0.67259
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_avatar_option_2",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-2.webp",
+      "sha256": "a3575e7012aa4cbc3abaf477774a2b5efe0b4b7ad74f38428ce20adebbf3c368",
+      "pose_detected": true,
+      "mask_area_fraction": 0.585693,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.129408,
+        "components": {
+          "masked_palette": 0.168698,
+          "spatial_colour_moments": 0.067724,
+          "edge_orientation_mask": 0.040853,
+          "mask_shape": 0.039885,
+          "pose_proportions": 0.329882
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_avatar_option_3",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-3.webp",
+      "sha256": "ff753c4f8732df033f41d8e0df68a664a9551d544a067e07f5f7f0e8736ade1a",
+      "pose_detected": true,
+      "mask_area_fraction": 0.67749,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.109698,
+        "components": {
+          "masked_palette": 0.104527,
+          "spatial_colour_moments": 0.059897,
+          "edge_orientation_mask": 0.041736,
+          "mask_shape": 0.042683,
+          "pose_proportions": 0.299647
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_avatar_option_4",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-4.webp",
+      "sha256": "bd69145e42002760f4338cfafc3edaab82d6216d76683bd40e5329cbcb7fb7cf",
+      "pose_detected": false,
+      "mask_area_fraction": 0.655762,
+      "mask_fallback_all_ones": false,
+      "distance_to_reference": {
+        "combined": 0.090227,
+        "components": {
+          "masked_palette": 0.225993,
+          "spatial_colour_moments": 0.062456,
+          "edge_orientation_mask": 0.030816,
+          "mask_shape": 0.041644,
+          "pose_proportions": null
+        },
+        "missing_components": [
+          "pose_proportions"
+        ]
+      }
+    }
+  ],
+  "identity_summary": {
+    "genuine_queries": 7,
+    "decoys_other_avatar": 4,
+    "decoys_anchor_breaking": 5,
+    "genuine_distance_min_max": [
+      0.092633,
+      0.260129
+    ],
+    "decoy_distance_min_max": [
+      0.090227,
+      0.235549
+    ],
+    "invariance_distance_min_max": [
+      0.038932,
+      0.07443
+    ],
+    "control_distances": [
+      0.313359,
+      0.412391
+    ],
+    "auroc_genuine_vs_all_decoys": 0.5238095238095238,
+    "auroc_genuine_vs_other_avatar": 0.32142857142857145,
+    "auroc_genuine_vs_anchor_breaking": 0.6857142857142857,
+    "margin_min_decoy_minus_max_genuine": -0.169902,
+    "descriptor_verdict": "descriptor_does_not_separate_on_this_set",
+    "race5_comparison_published": {
+      "margin": -0.13680199999999998,
+      "auroc_all": 0.7301587301587301,
+      "auroc_other_avatar": 0.5,
+      "auroc_anchor_breaking": 0.9142857142857143
+    },
+    "likeness": "UNKNOWN (owner eye remains identity gate; separation/non-separation is not identity proof)"
+  },
+  "hand_gate_gt": {
+    "valid_pass": "2/2",
+    "defect_fail": "6/6",
+    "per_case": {
+      "valid_right": {
+        "expected": "pass_bounded",
+        "verdict": "pass_bounded",
+        "failed": [],
+        "detail": {
+          "handedness": "Right",
+          "in_frame": "21/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 0.9062,
+            "middle": 1.0061,
+            "ring": 0.9365,
+            "little": 0.7279
+          },
+          "worst_phalanx_fraction_factor": 1.0106,
+          "min_interior_angle_deg": 176.67,
+          "min_tip_separation_over_palm": 0.2968,
+          "chirality_cross_z": -0.0058
+        }
+      },
+      "valid_left": {
+        "expected": "pass_bounded",
+        "verdict": "pass_bounded",
+        "failed": [],
+        "detail": {
+          "handedness": "Left",
+          "in_frame": "21/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 0.9062,
+            "middle": 1.0061,
+            "ring": 0.9365,
+            "little": 0.7279
+          },
+          "worst_phalanx_fraction_factor": 1.0106,
+          "min_interior_angle_deg": 176.67,
+          "min_tip_separation_over_palm": 0.2968,
+          "chirality_cross_z": 0.0058
+        }
+      },
+      "defect_merged_fingers": {
+        "expected": "fail",
+        "verdict": "fail",
+        "failed": [
+          "g_tip_separation_over_palm>=0.03"
+        ],
+        "detail": {
+          "handedness": "Right",
+          "in_frame": "21/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 1.0917,
+            "middle": 1.0061,
+            "ring": 0.9365,
+            "little": 0.7279
+          },
+          "worst_phalanx_fraction_factor": 1.5325,
+          "min_interior_angle_deg": 134.28,
+          "min_tip_separation_over_palm": 0.0,
+          "chirality_cross_z": -0.0058
+        }
+      },
+      "defect_elongated_finger_2p5x": {
+        "expected": "fail",
+        "verdict": "fail",
+        "failed": [
+          "e_middle_over_palm_in_[0.4,1.8]"
+        ],
+        "detail": {
+          "handedness": "Right",
+          "in_frame": "20/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 0.9062,
+            "middle": 2.5151,
+            "ring": 0.9365,
+            "little": 0.7279
+          },
+          "worst_phalanx_fraction_factor": 1.0106,
+          "min_interior_angle_deg": 176.67,
+          "min_tip_separation_over_palm": 0.3397,
+          "chirality_cross_z": -0.0058
+        }
+      },
+      "defect_reversed_joint_hyperextension": {
+        "expected": "fail",
+        "verdict": "fail",
+        "failed": [
+          "f_interior_angles_in_[60,180]"
+        ],
+        "detail": {
+          "handedness": "Right",
+          "in_frame": "21/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 0.9062,
+            "middle": 1.0061,
+            "ring": 0.9365,
+            "little": 0.7279
+          },
+          "worst_phalanx_fraction_factor": 1.0106,
+          "min_interior_angle_deg": 0.0,
+          "min_tip_separation_over_palm": 0.2968,
+          "chirality_cross_z": -0.0058
+        }
+      },
+      "defect_extra_long_phalanx_ratio": {
+        "expected": "fail",
+        "verdict": "fail",
+        "failed": [
+          "d_phalanx_fraction_factor<=2.0"
+        ],
+        "detail": {
+          "handedness": "Right",
+          "in_frame": "21/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 0.8955,
+            "middle": 1.0061,
+            "ring": 0.9365,
+            "little": 0.7279
+          },
+          "worst_phalanx_fraction_factor": 7.0,
+          "min_interior_angle_deg": 176.67,
+          "min_tip_separation_over_palm": 0.2968,
+          "chirality_cross_z": -0.0058
+        }
+      },
+      "defect_missing_finger_collapsed": {
+        "expected": "fail",
+        "verdict": "fail",
+        "failed": [
+          "c_positive_segment_lengths"
+        ],
+        "detail": {
+          "handedness": "Right",
+          "in_frame": "21/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 0.9062,
+            "middle": 1.0061,
+            "ring": 0.9365
+          },
+          "worst_phalanx_fraction_factor": 1.0087,
+          "min_interior_angle_deg": 177.29,
+          "min_tip_separation_over_palm": 0.2968,
+          "chirality_cross_z": -0.0058
+        }
+      },
+      "defect_mirrored_handedness": {
+        "expected": "fail",
+        "verdict": "fail",
+        "failed": [
+          "h_chirality_matches_handedness"
+        ],
+        "detail": {
+          "handedness": "Right",
+          "in_frame": "21/21",
+          "palm_world": 0.100499,
+          "finger_over_palm": {
+            "thumb": 0.796,
+            "index": 0.9062,
+            "middle": 1.0061,
+            "ring": 0.9365,
+            "little": 0.7279
+          },
+          "worst_phalanx_fraction_factor": 1.0106,
+          "min_interior_angle_deg": 176.67,
+          "min_tip_separation_over_palm": 0.2968,
+          "chirality_cross_z": 0.0058
+        }
+      }
+    }
+  },
+  "hand_controls": {
+    "control_blank": {
+      "verdict": "not_established",
+      "hands_detected": 0
+    },
+    "control_noise": {
+      "verdict": "not_established",
+      "hands_detected": 0
+    }
+  },
+  "rendered_synthetic_hands": {
+    "variants": [
+      {
+        "name": "render_right_rot0",
+        "expected_handedness": "Right",
+        "rotation_deg": 0.0,
+        "scale": 1.0,
+        "path": "uai/examples/race6/generated/render_right_rot0.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      },
+      {
+        "name": "render_right_rot-25",
+        "expected_handedness": "Right",
+        "rotation_deg": -25.0,
+        "scale": 1.0,
+        "path": "uai/examples/race6/generated/render_right_rot-25.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      },
+      {
+        "name": "render_right_rot25",
+        "expected_handedness": "Right",
+        "rotation_deg": 25.0,
+        "scale": 1.0,
+        "path": "uai/examples/race6/generated/render_right_rot25.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      },
+      {
+        "name": "render_left_rot0",
+        "expected_handedness": "Left",
+        "rotation_deg": 0.0,
+        "scale": 1.0,
+        "path": "uai/examples/race6/generated/render_left_rot0.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      },
+      {
+        "name": "render_left_rot-25",
+        "expected_handedness": "Left",
+        "rotation_deg": -25.0,
+        "scale": 1.0,
+        "path": "uai/examples/race6/generated/render_left_rot-25.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      },
+      {
+        "name": "render_left_rot25",
+        "expected_handedness": "Left",
+        "rotation_deg": 25.0,
+        "scale": 1.0,
+        "path": "uai/examples/race6/generated/render_left_rot25.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      },
+      {
+        "name": "render_right_small",
+        "expected_handedness": "Right",
+        "rotation_deg": 0.0,
+        "scale": 0.7,
+        "path": "uai/examples/race6/generated/render_right_small.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      },
+      {
+        "name": "render_left_small",
+        "expected_handedness": "Left",
+        "rotation_deg": 0.0,
+        "scale": 0.7,
+        "path": "uai/examples/race6/generated/render_left_small.png",
+        "hands_detected": 0,
+        "detected": false,
+        "detected_handedness": [],
+        "handedness_match": null,
+        "gate_v2_per_hand": [],
+        "landmark_accuracy": "UNKNOWN (undetected)"
+      }
+    ],
+    "detection_rate": "0/8",
+    "detection_rate_fraction": 0.0
+  },
+  "bounds": [
+    "Likeness UNKNOWN: descriptor separation/non-separation on 7 genuine vs 9 in-family decoys is not same-girl identity proof; owner eye remains the gate.",
+    "Foreground mask is corner-colour heuristic: images whose subject touches corners or whose background is textured can mask wrongly; mask area fractions reported per image.",
+    "Spatial colour moments and shape moments are crop- and pose-sensitive; pose proportions descriptor only.",
+    "Hand GT is synthetic planar geometry (z=0): gate pass/fail counts validate criteria against planted defects, not painted-hand correctness.",
+    "Chirality check validated on synthetic convention only; palm-vs-back ambiguity means it is not asserted for painted/MediaPipe hands (gate_v2_per_hand on renders is descriptive).",
+    "Finger-count claim only from landmark geometry, not image; landmarker always emits 21 points/hand.",
+    "Rendered-hand detection rate is for flat synthetic renders only; landmark accuracy UNKNOWN.",
+    "Imported Google models, not UAI-trained; no general/pro/likeness claim."
+  ]
+}

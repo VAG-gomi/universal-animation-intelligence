@@ -1,0 +1,230 @@
+{
+ "protocol_sha256": "dcccad6339bf81cfa83a19bf21baae608eafdf2533b997a456d079ba2db2a9cf",
+ "aigrim_local_tests": "npm test ALL PASS; examples cnn/datatypes/optimizers/sweep/transformer exit0; analytic loss 2.3063->0.00957",
+ "external_intelligence_in_loop": false,
+ "observers_law": "identity/anatomy step1+2 report only",
+ "folds": {
+  "idle": {
+   "aigrim": {
+    "mae_vs_actual": 17.0817,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 0.9809
+   },
+   "shuffled": {
+    "mae_vs_actual": 24.4349,
+    "spacing_ratio": 5.2038,
+    "spacing_corr": -0.0375,
+    "boundary16_median": 1.1129
+   },
+   "oracle_token": {
+    "mae_vs_actual": 17.0861,
+    "spacing_ratio": 0.0,
+    "spacing_corr": -0.1066,
+    "boundary16_median": 0.9541
+   },
+   "copy": {
+    "mae_vs_actual": 12.9212,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1164
+   },
+   "train_loss": {
+    "aigrim": [
+     4.1808,
+     0.2813
+    ],
+    "shuffled": [
+     4.171,
+     1.3767
+    ]
+   },
+   "gen_tokens_unique": 1
+  },
+  "making_something": {
+   "aigrim": {
+    "mae_vs_actual": 19.8207,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0457
+   },
+   "shuffled": {
+    "mae_vs_actual": 19.4459,
+    "spacing_ratio": 1.8377,
+    "spacing_corr": -0.0847,
+    "boundary16_median": 1.037
+   },
+   "oracle_token": {
+    "mae_vs_actual": 17.4296,
+    "spacing_ratio": 0.0,
+    "spacing_corr": 0.2364,
+    "boundary16_median": 1.0263
+   },
+   "copy": {
+    "mae_vs_actual": 15.2491,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0969
+   },
+   "train_loss": {
+    "aigrim": [
+     4.1779,
+     0.3219
+    ],
+    "shuffled": [
+     4.1684,
+     1.4141
+    ]
+   },
+   "gen_tokens_unique": 1
+  },
+  "milestone_level_up": {
+   "aigrim": {
+    "mae_vs_actual": 30.7418,
+    "spacing_ratio": 0.0,
+    "spacing_corr": 0.0279,
+    "boundary16_median": 1.0234
+   },
+   "shuffled": {
+    "mae_vs_actual": 30.9928,
+    "spacing_ratio": 0.0,
+    "spacing_corr": -0.2908,
+    "boundary16_median": 1.1556
+   },
+   "oracle_token": {
+    "mae_vs_actual": 30.3825,
+    "spacing_ratio": 0.0,
+    "spacing_corr": -0.0385,
+    "boundary16_median": 1.0328
+   },
+   "copy": {
+    "mae_vs_actual": 30.5933,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1179
+   },
+   "train_loss": {
+    "aigrim": [
+     4.1787,
+     0.299
+    ],
+    "shuffled": [
+     4.1685,
+     1.4117
+    ]
+   },
+   "gen_tokens_unique": 2
+  },
+  "waking": {
+   "aigrim": {
+    "mae_vs_actual": 44.6529,
+    "spacing_ratio": 0.0,
+    "spacing_corr": -0.0559,
+    "boundary16_median": 1.0434
+   },
+   "shuffled": {
+    "mae_vs_actual": 45.0347,
+    "spacing_ratio": 0.8674,
+    "spacing_corr": 0.4321,
+    "boundary16_median": 1.0818
+   },
+   "oracle_token": {
+    "mae_vs_actual": 43.6219,
+    "spacing_ratio": 0.0,
+    "spacing_corr": 0.3185,
+    "boundary16_median": 1.0486
+   },
+   "copy": {
+    "mae_vs_actual": 43.6443,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0475
+   },
+   "train_loss": {
+    "aigrim": [
+     4.1664,
+     0.3349
+    ],
+    "shuffled": [
+     4.1639,
+     1.4391
+    ]
+   },
+   "gen_tokens_unique": 7
+  },
+  "working": {
+   "aigrim": {
+    "mae_vs_actual": 11.5129,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.226
+   },
+   "shuffled": {
+    "mae_vs_actual": 14.7393,
+    "spacing_ratio": 0.0,
+    "spacing_corr": -0.1007,
+    "boundary16_median": 1.1548
+   },
+   "oracle_token": {
+    "mae_vs_actual": 12.4296,
+    "spacing_ratio": 0.0,
+    "spacing_corr": 0.0434,
+    "boundary16_median": 1.226
+   },
+   "copy": {
+    "mae_vs_actual": 8.2419,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1171
+   },
+   "train_loss": {
+    "aigrim": [
+     4.1679,
+     0.2966
+    ],
+    "shuffled": [
+     4.1643,
+     1.4066
+    ]
+   },
+   "gen_tokens_unique": 1
+  }
+ },
+ "mean": {
+  "aigrim": {
+   "mae_vs_actual": 24.762,
+   "spacing_ratio": 0.0,
+   "spacing_corr": -0.014,
+   "boundary16_median": 1.0639
+  },
+  "shuffled": {
+   "mae_vs_actual": 26.9295,
+   "spacing_ratio": 1.5818,
+   "spacing_corr": -0.0163,
+   "boundary16_median": 1.1084
+  },
+  "oracle_token": {
+   "mae_vs_actual": 24.1899,
+   "spacing_ratio": 0.0,
+   "spacing_corr": 0.0906,
+   "boundary16_median": 1.0576
+  },
+  "copy": {
+   "mae_vs_actual": 22.13,
+   "spacing_ratio": 0.0,
+   "spacing_corr": null,
+   "boundary16_median": 1.0992
+  }
+ },
+ "bars": {
+  "B1_mae_lt_copy": false,
+  "B2_ratio_0.3_1.5": false,
+  "B3_corr_gt_0.3": false,
+  "B4_mae_lt_shuffled": true
+ },
+ "step3_pass": false,
+ "runtime_s": 473.7,
+ "owner_verdict": "UNJUDGED",
+ "likeness": "UNKNOWN owner eyes",
+ "aggregation_note": "copy spacing_corr mean null (all folds null); mechanical NaN fix post-scoring, no numbers changed"
+}

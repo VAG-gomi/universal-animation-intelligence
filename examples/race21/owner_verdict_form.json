@@ -1,0 +1,15 @@
+{
+ "provenance": "race21_generated_idle_prediction",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "UNJUDGED",
+  "motion": "UNJUDGED",
+  "timing": "UNJUDGED",
+  "acting": "UNJUDGED",
+  "secondary": "UNJUDGED",
+  "world": "UNJUDGED",
+  "no_loss": "UNJUDGED"
+ },
+ "notes": "owner eyes judge generated sequence; learning already unlocked by race20 100% PASS",
+ "learning_unlocked": false
+}

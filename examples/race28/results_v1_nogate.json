@@ -1,0 +1,459 @@
+{
+ "protocol": "Race28: fix the helper (owner: we can fix the problem).\n\nRace27 helper FAIL diagnosis: per-block DC+detail-gain cannot learn\nphase-specific missing detail. Diagnostic probes before this design\n(declared, coeff space only, no NN result yet):\n- Residual (actual - main recon) is orthogonal to the main subspace;\n  local linear features of the main replica (laplacian, centre-blur)\n  correlate ~0.002 with residual -> sharpening/gain cannot fix it.\n- Residual PC-channel coefficients are anti-correlated lag-1\n  (alpha -0.26 K320 / -0.45 K480, per-channel mean -0.38/-0.50):\n  missing detail sign-flips panel to panel (race25 sign-flip signal).\n- Main generation error = resid_future - resid_seed exactly\n  (seed-anchored construction carries seed residual into every\n  panel). So a helper that predicts resid_future and subtracts the\n  known resid_seed can help; predicting 0 == unanchored recon,\n  included as its own arm so gain decomposition is honest.\n\nHelper NN v2, phase-specific residual channels:\n- Channels = residual PC channels j=K..599 (280 @K320, 120 @K480).\n- Shared per-channel MLP: input [resid coeff now (normalised),\n  phase Fourier harmonics 1..8 of source phase, channel features\n  (index fraction, log eigenvalue)] -> next-panel resid coeff.\n  Linear skip a*r (a learned) + MLP correction.\n- Training: rebuild-error transitions from all 5 actual loops,\n  excluding any transition touching idle test horizon 3..62\n  (source or target). No external intelligence, no own-output\n  training (targets are main-rebuild errors on actual panels).\n- Generation: rollout helper 60 steps from seed resid coeff\n  (seed panel 2, phase advancing); correction coeff delta =\n  pred_resid_future - resid_seed, converted to panel weights over\n  the 600 deviation panels and streamed from race26 cache.\n- Controls: main alone (seed-anchored, race26/27), main+helper,\n  main+shuffled-helper (targets shuffled across samples, same\n  architecture/training), unanchored recon (pred resid = 0),\n  copy-seed.\n\nBars fixed before NN training:\n B1 main MAE matches race27 (K320 3.1055, K480 0.4477) within .01\n B2 helper MAE < main, both K\n B3 helper MAE < shuffled-helper, both K\n B4 helper MAE < unanchored recon MAE, both K (learned prediction\n    must beat predicting zero residual, not only unanchoring)\n B5 helper spacing_corr >= 0.99, both K\n B6 helper boundary16 <= actual + 0.02, both K\n B7 videos exist, 60 frames\nHelper established only if B2+B3+B4 at both K. Any fail kept.\n\nBounds: seen-loop memorised main subspace stands; helper predicts\nrebuild-error dynamics, not novel acting; LOCO FAIL stands.\n",
+ "external_intelligence_in_loop": false,
+ "ablation": {
+  "K_320": {
+   "K": 320,
+   "K_var_frac": 0.9861,
+   "residual_channels": 280,
+   "helper_params": 1346,
+   "helper_train_loss_history": [
+    0.8736,
+    0.83594,
+    0.82682,
+    0.8224,
+    0.81853,
+    0.81467,
+    0.81024,
+    0.80478,
+    0.79802,
+    0.79158,
+    0.78607,
+    0.78264,
+    0.78116,
+    0.77926,
+    0.77661,
+    0.77576,
+    0.77381,
+    0.77192,
+    0.77091,
+    0.76916,
+    0.76758,
+    0.76569,
+    0.76446,
+    0.76328,
+    0.76145,
+    0.76102,
+    0.7597,
+    0.75813,
+    0.75724,
+    0.75642
+   ],
+   "shuffled_control_loss_history": [
+    0.95381,
+    0.95328,
+    0.95346,
+    0.95305,
+    0.95316,
+    0.95351,
+    0.95341,
+    0.95332,
+    0.95324,
+    0.95305,
+    0.9532,
+    0.95309,
+    0.95304,
+    0.95309,
+    0.95297,
+    0.953,
+    0.95305,
+    0.95284,
+    0.95278,
+    0.95288,
+    0.9529,
+    0.95279,
+    0.95293,
+    0.95291,
+    0.95282,
+    0.95308,
+    0.95316,
+    0.9528,
+    0.95295,
+    0.95281
+   ],
+   "learned_AR_skip_a": -0.2471,
+   "shuffled_AR_skip_a": -0.0011,
+   "main_alone": {
+    "deep_vs_actual": {
+     "mae": 3.1054,
+     "mae_per_channel": [
+      3.2017,
+      3.0656,
+      3.0488
+     ],
+     "psnr_db": 30.339,
+     "exact_pixel_frac": 0.0262,
+     "pct_diff_le_1": 0.4124,
+     "pct_diff_gt_5": 0.170623,
+     "max_diff": 232,
+     "per_frame_mae_first_mid_last": [
+      2.8778,
+      2.6774,
+      3.6864
+     ],
+     "per_frame_mae_max": 3.8853,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 1.7922,
+     "spacing_abs_error_mean": 0.3767,
+     "spacing_corr": 0.9956
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 15.0406,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0794,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.0509,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 15.4892,
+     "laplacian_ratio_gen_over_actual": 1.1461
+    }
+   },
+   "main_plus_helper": {
+    "deep_vs_actual": {
+     "mae": 1.8329,
+     "mae_per_channel": [
+      1.8905,
+      1.8079,
+      1.8002
+     ],
+     "psnr_db": 34.513,
+     "exact_pixel_frac": 0.026,
+     "pct_diff_le_1": 0.5262,
+     "pct_diff_gt_5": 0.090355,
+     "max_diff": 158,
+     "per_frame_mae_first_mid_last": [
+      2.1568,
+      1.3913,
+      2.3097
+     ],
+     "per_frame_mae_max": 2.7673,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 1.8277,
+     "spacing_abs_error_mean": 0.3707,
+     "spacing_corr": 0.9959
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 14.4327,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0658,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.0492,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 13.14,
+     "laplacian_ratio_gen_over_actual": 0.9723
+    }
+   },
+   "main_plus_shuffled_helper": {
+    "deep_vs_actual": {
+     "mae": 1.8222,
+     "mae_per_channel": [
+      1.8801,
+      1.797,
+      1.7895
+     ],
+     "psnr_db": 34.508,
+     "exact_pixel_frac": 0.026,
+     "pct_diff_le_1": 0.5304,
+     "pct_diff_gt_5": 0.089771,
+     "max_diff": 154,
+     "per_frame_mae_first_mid_last": [
+      2.0615,
+      1.3925,
+      2.2992
+     ],
+     "per_frame_mae_max": 2.757,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 1.8255,
+     "spacing_abs_error_mean": 0.3785,
+     "spacing_corr": 0.9957
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 14.4265,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0661,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.0494,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 13.1145,
+     "laplacian_ratio_gen_over_actual": 0.9704
+    }
+   },
+   "unanchored_recon": {
+    "deep_vs_actual": {
+     "mae": 1.8204,
+     "mae_per_channel": [
+      1.8784,
+      1.7952,
+      1.7877
+     ],
+     "psnr_db": 34.51,
+     "exact_pixel_frac": 0.026,
+     "pct_diff_le_1": 0.5312,
+     "pct_diff_gt_5": 0.089701,
+     "max_diff": 154,
+     "per_frame_mae_first_mid_last": [
+      2.0627,
+      1.3889,
+      2.2933
+     ],
+     "per_frame_mae_max": 2.7594,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 1.8252,
+     "spacing_abs_error_mean": 0.3789,
+     "spacing_corr": 0.9957
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 14.4258,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0661,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.0495,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 13.1115,
+     "laplacian_ratio_gen_over_actual": 0.9702
+    }
+   },
+   "bars": {
+    "B1_main_mae_matches_race27_within_0.01": true,
+    "B2_helper_beats_main": true,
+    "B3_helper_beats_shuffled": false,
+    "B4_helper_beats_unanchored_recon": false,
+    "B5_spacing_corr_ge_0.99": true,
+    "B6_boundary16_le_actual_plus_0.02": true
+   }
+  },
+  "K_480": {
+   "K": 480,
+   "K_var_frac": 0.9984,
+   "residual_channels": 120,
+   "helper_params": 1346,
+   "helper_train_loss_history": [
+    0.86409,
+    0.76191,
+    0.72447,
+    0.72496,
+    0.71531,
+    0.71032,
+    0.70687,
+    0.70299,
+    0.70016,
+    0.69775,
+    0.69585,
+    0.69386,
+    0.69236,
+    0.69108,
+    0.68946,
+    0.68857,
+    0.6876,
+    0.68673,
+    0.6856,
+    0.68441,
+    0.68359,
+    0.6826,
+    0.68169,
+    0.68101,
+    0.68051,
+    0.67886,
+    0.67796,
+    0.67632,
+    0.67565,
+    0.67379
+   ],
+   "shuffled_control_loss_history": [
+    0.93492,
+    0.93418,
+    0.93402,
+    0.93409,
+    0.93385,
+    0.9339,
+    0.93395,
+    0.93395,
+    0.9339,
+    0.93384,
+    0.93379,
+    0.93363,
+    0.93383,
+    0.9337,
+    0.93363,
+    0.93374,
+    0.93344,
+    0.93345,
+    0.93351,
+    0.93364,
+    0.93334,
+    0.9335,
+    0.93345,
+    0.93345,
+    0.93329,
+    0.93315,
+    0.93322,
+    0.93314,
+    0.93299,
+    0.93296
+   ],
+   "learned_AR_skip_a": -0.1543,
+   "shuffled_AR_skip_a": 0.0076,
+   "main_alone": {
+    "deep_vs_actual": {
+     "mae": 0.4463,
+     "mae_per_channel": [
+      0.4507,
+      0.4378,
+      0.4503
+     ],
+     "psnr_db": 43.076,
+     "exact_pixel_frac": 0.0752,
+     "pct_diff_le_1": 0.8816,
+     "pct_diff_gt_5": 0.014486,
+     "max_diff": 101,
+     "per_frame_mae_first_mid_last": [
+      0.303,
+      0.6328,
+      0.1175
+     ],
+     "per_frame_mae_max": 0.8847,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 2.2408,
+     "spacing_abs_error_mean": 0.0543,
+     "spacing_corr": 0.9993
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 14.2262,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0738,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.0555,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 13.4929,
+     "laplacian_ratio_gen_over_actual": 0.9984
+    }
+   },
+   "main_plus_helper": {
+    "deep_vs_actual": {
+     "mae": 0.4035,
+     "mae_per_channel": [
+      0.4084,
+      0.3952,
+      0.4067
+     ],
+     "psnr_db": 43.236,
+     "exact_pixel_frac": 0.026,
+     "pct_diff_le_1": 0.8894,
+     "pct_diff_gt_5": 0.014015,
+     "max_diff": 97,
+     "per_frame_mae_first_mid_last": [
+      0.1572,
+      0.634,
+      0.0623
+     ],
+     "per_frame_mae_max": 0.8208,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 2.2353,
+     "spacing_abs_error_mean": 0.0547,
+     "spacing_corr": 0.9993
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 14.2169,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0741,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.056,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 13.4445,
+     "laplacian_ratio_gen_over_actual": 0.9948
+    }
+   },
+   "main_plus_shuffled_helper": {
+    "deep_vs_actual": {
+     "mae": 0.4044,
+     "mae_per_channel": [
+      0.4094,
+      0.3961,
+      0.4076
+     ],
+     "psnr_db": 43.224,
+     "exact_pixel_frac": 0.026,
+     "pct_diff_le_1": 0.8889,
+     "pct_diff_gt_5": 0.014067,
+     "max_diff": 97,
+     "per_frame_mae_first_mid_last": [
+      0.1986,
+      0.6342,
+      0.0364
+     ],
+     "per_frame_mae_max": 0.8197,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 2.2406,
+     "spacing_abs_error_mean": 0.0549,
+     "spacing_corr": 0.9993
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 14.2171,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0741,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.056,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 13.4451,
+     "laplacian_ratio_gen_over_actual": 0.9949
+    }
+   },
+   "unanchored_recon": {
+    "deep_vs_actual": {
+     "mae": 0.4024,
+     "mae_per_channel": [
+      0.4075,
+      0.3941,
+      0.4056
+     ],
+     "psnr_db": 43.226,
+     "exact_pixel_frac": 0.026,
+     "pct_diff_le_1": 0.8893,
+     "pct_diff_gt_5": 0.01406,
+     "max_diff": 97,
+     "per_frame_mae_first_mid_last": [
+      0.1993,
+      0.6342,
+      0.0345
+     ],
+     "per_frame_mae_max": 0.8197,
+     "spacing_original_median": 2.1926,
+     "spacing_replica_median": 2.2405,
+     "spacing_abs_error_mean": 0.0548,
+     "spacing_corr": 0.9993
+    },
+    "copy_seed_mae": 12.9212,
+    "shuffled_gen_mae": 14.2165,
+    "breaking_diagnostics": {
+     "boundary_ratio_16px_actual": 1.0762,
+     "boundary_ratio_16px_gen": 1.0742,
+     "boundary_ratio_8px_actual": 1.0583,
+     "boundary_ratio_8px_gen": 1.056,
+     "laplacian_energy_actual": 13.5144,
+     "laplacian_energy_gen": 13.4431,
+     "laplacian_ratio_gen_over_actual": 0.9947
+    }
+   },
+   "bars": {
+    "B1_main_mae_matches_race27_within_0.01": true,
+    "B2_helper_beats_main": true,
+    "B3_helper_beats_shuffled": true,
+    "B4_helper_beats_unanchored_recon": false,
+    "B5_spacing_corr_ge_0.99": true,
+    "B6_boundary16_le_actual_plus_0.02": true
+   }
+  }
+ },
+ "helper_established_B2_B3_B4_both_K": false,
+ "video_shows": "actual | main | main+fixed-helper, K480 and K320",
+ "bound": "seen-loop memorised main subspace; helper predicts rebuild-error residual dynamics; LOCO FAIL stands",
+ "runtime_s": 319.3,
+ "protocol_sha256": "c3961cfd9fa03cabba3859f18a92b0c42f8c5cb3e9ac156d00138c98fd5aa939"
+}

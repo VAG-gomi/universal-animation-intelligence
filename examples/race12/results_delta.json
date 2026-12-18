@@ -1,0 +1,54 @@
+{
+ "loco_delta": {
+  "1": {
+   "persistence": 0.01181,
+   "linear": 0.01439,
+   "ridge": 0.09956,
+   "jepa": 0.01212
+  },
+  "4": {
+   "persistence": 0.09249,
+   "linear": 0.19472,
+   "ridge": 1.926,
+   "jepa": 0.11091
+  },
+  "8": {
+   "persistence": 0.23409,
+   "linear": 0.83554,
+   "ridge": 5.17282,
+   "jepa": 0.30029
+  },
+  "15": {
+   "persistence": 0.41565,
+   "linear": 3.00199,
+   "ridge": 4.64247,
+   "jepa": 0.58225
+  }
+ },
+ "within_frame_holdout_delta": {
+  "1": {
+   "persistence": 0.00972,
+   "linear": 0.01173,
+   "ridge": 0.00953,
+   "jepa": 0.00942
+  },
+  "4": {
+   "persistence": 0.07769,
+   "linear": 0.17899,
+   "ridge": 0.09723,
+   "jepa": 0.09093
+  },
+  "8": {
+   "persistence": 0.19443,
+   "linear": 0.65397,
+   "ridge": 0.29265,
+   "jepa": 0.25694
+  },
+  "15": {
+   "persistence": 0.39932,
+   "linear": 1.82995,
+   "ridge": 0.69965,
+   "jepa": 0.41564
+  }
+ }
+}

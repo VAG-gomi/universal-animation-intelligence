@@ -1,0 +1,133 @@
+{
+ "protocol_sha256": "7ed704fa22ae3b7b598a0d07af7c7b13dfb0bdee4421b3707f504e3368f67678",
+ "owner_ruling": "step1+2 added too, observers/evaluators only",
+ "bars": {
+  "B1_main_pixel_identical_pre_encode": true,
+  "B2_spacing_unchanged": true,
+  "B3_step1_St_observer": true,
+  "B4_jepa_observer": true,
+  "B5_step2_identity_anatomy_reported_not_applied": true,
+  "B6_observer_only_audit": true
+ },
+ "main_unchanged": {
+  "maxdiff_main_pre_encode": 0,
+  "maxdiff_actual_pre_encode": 0,
+  "spacing_median_actual": 2.0277,
+  "spacing_median_main": 1.941,
+  "spacing_ratio": 0.9573,
+  "spacing_ratio_restored_verification": 0.9573,
+  "spacing_corr": 0.9997,
+  "spacing_ratio_post_encode": 0.9599,
+  "decoded_main_mae_vs_restored_panels": 1.8032
+ },
+ "step1_observer": {
+  "contract": "S_t_v1 on restored main, 60 panels",
+  "trace_summary": {
+   "mean_cost": 0.0613,
+   "mean_confidence": 0.9698,
+   "mean_displacement_px": 0.009,
+   "unknown_fraction": 0.0475,
+   "occluded_fraction": 0.0199,
+   "ambiguous_fraction": 0.0012,
+   "mean_threshold": 0.2505,
+   "mean_birth": 155.34,
+   "mean_death": 155.34
+  },
+  "mean_confidence": 0.9319,
+  "mean_unknown_frac": 0.0481,
+  "forbidden_keys": [],
+  "shuffled_ratio": 4.779,
+  "jepa": {
+   "horizons": {
+    "1": {
+     "jepa_decoded_mse": 0.29707716205486967,
+     "persistence_mse": 0.09502983137028867,
+     "linear_mse": 0.10826460921322298,
+     "latent_mse": 0.24087027491560717,
+     "shuffled_latent_mse": 0.9983589687962462
+    },
+    "4": {
+     "jepa_decoded_mse": 0.3272437150243349,
+     "persistence_mse": 0.19457829572058885,
+     "linear_mse": 0.29226142801705574,
+     "latent_mse": 0.45053797350053926,
+     "shuffled_latent_mse": 1.0189804707889658
+    },
+    "8": {
+     "jepa_decoded_mse": 0.39033969996370077,
+     "persistence_mse": 0.33632261526547963,
+     "linear_mse": 0.5022665446222344,
+     "latent_mse": 0.8623429610385267,
+     "shuffled_latent_mse": 1.2445201780429826
+    },
+    "15": {
+     "jepa_decoded_mse": 0.4708240197860158,
+     "persistence_mse": 0.4901765286435494,
+     "linear_mse": 0.6694774788143337,
+     "latent_mse": 1.352397576461524,
+     "shuffled_latent_mse": 1.3786920300460435
+    }
+   },
+   "effective_rank": 6.12075412800951,
+   "mean_std": 1.2997401888540163,
+   "params_trainable": 1872,
+   "feature_dim": 28,
+   "latent_dim": 8
+  },
+  "jepa_losses_kept": "loses h1/h4/h8 vs persistence, wins h15 only (race29 narrow)"
+ },
+ "step2_observer": {
+  "main": {
+   "label": "restored_main",
+   "descriptor_v2_distance_to_owner_ref_median": 0.1385,
+   "descriptor_v2_note": "report only; known blind to ghosting (race34 deep read), not a gate",
+   "boundary16_median": 1.0859,
+   "boundary16_seed": 1.1435,
+   "pose_detect_rate": 1.0,
+   "hand_detect_rate": 0.8333,
+   "wrist_range": 0.408791,
+   "race35_v2_verdict_report_only": {
+    "accepted": true,
+    "reasons": [],
+    "median_boundary16_excess": -0.0576,
+    "seed_boundary16": 1.1435
+   },
+   "panel_boundary_reject_rate_report_only": 0.0167,
+   "applied_to_output": false
+  },
+  "actual": {
+   "label": "actual",
+   "descriptor_v2_distance_to_owner_ref_median": 0.1386,
+   "descriptor_v2_note": "report only; known blind to ghosting (race34 deep read), not a gate",
+   "boundary16_median": 1.0848,
+   "boundary16_seed": 1.1459,
+   "pose_detect_rate": 0.9167,
+   "hand_detect_rate": 0.8333,
+   "wrist_range": 0.341354,
+   "race35_v2_verdict_report_only": {
+    "accepted": true,
+    "reasons": [],
+    "median_boundary16_excess": -0.0611,
+    "seed_boundary16": 1.1459
+   },
+   "panel_boundary_reject_rate_report_only": 0.0167,
+   "applied_to_output": false
+  }
+ },
+ "observer_only_audit_hits": [],
+ "video_probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "width": 1440,
+    "height": 480,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "60"
+   }
+  ]
+ },
+ "runtime_s": 35.7,
+ "bound": "observers report only, never applied; seen-loop memorised main; unseen FAIL stands; likeness UNKNOWN owner-eye; MediaPipe imported params not claimed, accuracy UNKNOWN",
+ "owner_verdict": "UNJUDGED"
+}

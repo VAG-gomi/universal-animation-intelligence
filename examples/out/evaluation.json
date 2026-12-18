@@ -1,0 +1,128 @@
+[
+  {
+    "requirement": "scene_schema_valid",
+    "expected": "no validation errors",
+    "observed": "0 validation error(s)",
+    "status": "pass",
+    "failure": null,
+    "affected": [
+      "scene"
+    ],
+    "evidence": [],
+    "proposed_correction": null
+  },
+  {
+    "requirement": "joint_limits_respected",
+    "expected": "every joint angle within its [min, max] limit in every frame",
+    "observed": "0 violation(s) in 49 frame(s)",
+    "status": "pass",
+    "failure": null,
+    "affected": [],
+    "evidence": [],
+    "proposed_correction": null
+  },
+  {
+    "requirement": "bone_lengths_constant",
+    "expected": "max deviation from nominal bone length <= 1e-06",
+    "observed": "max deviation 5.551e-17",
+    "status": "pass",
+    "failure": null,
+    "affected": [],
+    "evidence": {
+      "worst_bone": "elbow_r->wrist_r",
+      "max_deviation": 5.551115123125783e-17
+    },
+    "proposed_correction": null
+  },
+  {
+    "requirement": "motion_continuity",
+    "expected": "max joint delta between consecutive frames <= 30.0 deg",
+    "observed": "max delta 18.576 deg",
+    "status": "pass",
+    "failure": null,
+    "affected": [],
+    "evidence": {
+      "worst_joint": "shoulder_r",
+      "max_delta_deg": 18.576388888888914
+    },
+    "proposed_correction": null
+  },
+  {
+    "requirement": "exactly_two_wrist_endpoints",
+    "expected": "2 wrist endpoints present in every frame",
+    "observed": "2 wrist endpoint(s): ['wrist_l', 'wrist_r']; present in every frame: True",
+    "status": "pass",
+    "failure": null,
+    "affected": [
+      "wrist_l",
+      "wrist_r"
+    ],
+    "evidence": {
+      "wrist_endpoints": [
+        "wrist_l",
+        "wrist_r"
+      ],
+      "frames": 49
+    },
+    "proposed_correction": null
+  },
+  {
+    "requirement": "timing_monotonic",
+    "expected": "frame times strictly increasing from 0 to duration_s",
+    "observed": "49 frame(s), first=0.0, last=2.0",
+    "status": "pass",
+    "failure": null,
+    "affected": [
+      "frames"
+    ],
+    "evidence": {
+      "times_head": [
+        0.0,
+        0.041666666666666664,
+        0.08333333333333333
+      ],
+      "times_tail": [
+        1.9166666666666667,
+        1.9583333333333333,
+        2.0
+      ]
+    },
+    "proposed_correction": null
+  },
+  {
+    "requirement": "identity_anchors_present",
+    "expected": "character.identity_anchors is a non-empty list of strings",
+    "observed": "1 anchor(s)",
+    "status": "pass",
+    "failure": null,
+    "affected": [
+      "character.identity_anchors"
+    ],
+    "evidence": {
+      "identity_anchors": [
+        "unspecified_identity_anchor"
+      ]
+    },
+    "proposed_correction": null
+  },
+  {
+    "requirement": "keyframe_coverage",
+    "expected": ">=2 keyframes covering t=0 through t=duration_s",
+    "observed": "5 keyframe(s), first=0.0, last=2.0",
+    "status": "pass",
+    "failure": null,
+    "affected": [
+      "keyframes"
+    ],
+    "evidence": {
+      "keyframe_times": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ]
+    },
+    "proposed_correction": null
+  }
+]

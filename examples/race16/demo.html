@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8"><title>UAI Replication Gate</title>
+<style>body{font-family:system-ui;background:#111;color:#eee;max-width:900px;margin:auto;padding:16px}
+.row{display:flex;gap:12px;flex-wrap:wrap}figure{flex:1;min-width:260px}video{width:100%;background:#fff}
+.warn{border:2px solid #e8a33d;padding:10px;border-radius:8px}select{margin:4px}</style>
+<h1>UAI Replication Gate — eye → .uai → replica → owner eyes</h1>
+<p class="warn"><b>PLACEHOLDER ONLY — NOT OWNER GATE.</b> Avatar idle loop test of the harness.
+Owner gate = owner-provided video, replicated, judged by owner actual eyes.
+<b>Learning LOCKED</b> until every field PASS.</p>
+<div class="row">
+<figure><figcaption>Original (placeholder)</figcaption>
+<video src="original_placeholder.mp4" controls loop muted autoplay playsinline></video></figure>
+<figure><figcaption>Replica from .uai only (NPC, no original access)</figcaption>
+<video src="replica_placeholder.mp4" controls loop muted autoplay playsinline></video></figure>
+</div>
+<p>Placeholder score: MAE 13.16 vs copy-first 17.92, PSNR 18.65 dB, shuffled-flow MAE 28.20.
+.uai 934,020 B, declared reference frame 0 + 2,290 sparse quantized residual blocks.
+Honest bound: block-flow replica is crude; owner eye would judge loss, numbers do not pass it.</p>
+<h2>Owner-eye verdict form</h2>
+<div id="form"></div>
+<button onclick="save()">Download verdict JSON</button>
+<script>
+const fields=["identity","motion","timing","acting","secondary","world","no_loss"];
+document.getElementById("form").innerHTML=fields.map(f=>
+ `<label>${f} <select id="${f}"><option>UNJUDGED</option><option>PASS</option><option>FAIL</option></select></label><br>`).join("");
+function save(){const v={judge:"owner_actual_eyes",fields:{},notes:""};
+ fields.forEach(f=>v.fields[f]=document.getElementById(f).value);
+ v.learning_unlocked=fields.every(f=>v.fields[f]==="PASS");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(v,null,1)],{type:"application/json"}));
+ a.download="owner_verdict.json";a.click();}
+</script>

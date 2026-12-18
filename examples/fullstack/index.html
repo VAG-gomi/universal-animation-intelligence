@@ -1,0 +1,70 @@
+<!doctype html><meta charset=utf-8><title>UAI Full Stack</title>
+<body style="font-family:system-ui;background:#101016;color:#eee;max-width:1100px;margin:auto">
+<h1>UAI Full Stack</h1>
+<p>actual | construction (seen-loop declared) | system dashboard.
+Unseen acting FAIL kept; likeness UNKNOWN owner eyes.</p>
+<video controls autoplay loop muted style="width:100%"
+ src="actual_vs_construction_vs_fullstack_idle.mp4"></video>
+<h2>Plan an instruction</h2>
+<input id=i value="Miss Shy Lady waves shyly" style="width:70%">
+<button onclick="fetch('/api/plan',{method:'POST',headers:{'Content-Type':'application/json'},
+body:JSON.stringify({instruction:i.value})}).then(r=>r.json()).then(j=>o.textContent=JSON.stringify(j,null,1))">Plan</button>
+<pre id=o></pre><h2>Results summary</h2><pre>{
+ "bars": {
+  "B1_all_stages": true,
+  "B2_observers_no_change": true,
+  "B3_moving": true,
+  "B4_st_contract_clean": true,
+  "B5_jepa_losses_shown": true,
+  "B6_cora_verified_only": true,
+  "B7_evaluator_and_abstain": true,
+  "B8_video_60f": true,
+  "B9_bounds_present": true
+ },
+ "evaluator": {
+  "mae": 1.3685,
+  "spacing_ratio": 0.9573,
+  "spacing_corr": 0.9997,
+  "findings": [
+   {
+    "finding": "moving_not_frozen",
+    "verdict": "PASS",
+    "expected": "spacing ratio>=0.5",
+    "observed": 0.9573,
+    "component": "construction",
+    "revision": "none"
+   },
+   {
+    "finding": "timing_corr",
+    "verdict": "PASS",
+    "expected": "spacing corr>=0.9",
+    "observed": 0.9997,
+    "component": "temporal",
+    "revision": "none"
+   },
+   {
+    "finding": "no_ghost_boundary",
+    "verdict": "PASS",
+    "expected": "boundary excess<=0.05",
+    "observed": -0.0041,
+    "component": "construction",
+    "revision": "none"
+   },
+   {
+    "finding": "mae_bounded_seen",
+    "verdict": "PASS",
+    "expected": "MAE<=3 seen-loop",
+    "observed": 1.3685,
+    "component": "construction",
+    "revision": "none"
+   }
+  ]
+ },
+ "bounds": {
+  "unseen_generalisation": "FAIL races31-39 kept",
+  "likeness": "UNKNOWN_owner_eyes",
+  "long_generated": "NOT_ESTABLISHED beyond 60 panels",
+  "phone_fps": "UNKNOWN",
+  "general_UAI": "NOT claimed; integrated app of bounded organs"
+ }
+}</pre></body>

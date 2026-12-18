@@ -1,0 +1,1430 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>UAI Race6 Demo</title>
+<style>body{font-family:system-ui;background:#111;color:#eee;max-width:900px;margin:auto;padding:20px}
+section{background:#1d1d24;padding:16px;margin:16px 0;border-radius:12px}
+canvas{background:#222;width:100%}table{border-collapse:collapse;margin:10px 0;width:100%}
+td,th{border:1px solid #444;padding:4px 8px;text-align:left;font-size:14px}
+pre{overflow:auto;font-size:12px}code{color:#8cf}</style>
+<h1>UAI Race6 — integrated demo (bounded, not general/pro/likeness)</h1>
+<p>Protocol docs/RACE6_PROTOCOL.md sha256 56d434b6e343a69b…,
+pre-registered; failures kept; no tuning after scoring.
+Static local page, no external requests.</p>
+<section><h2>A. Blend budget — clamp by construction</h2>
+<p>Plan-time per segment+shared joint scale
+<code>s = min(1, hi'/max_pos, lo'/min_neg)</code>, inner margin
+0.01&deg;, no posthoc clamp.
+Bars: evaluation 8/8 count <b>9/9</b>,
+keyframe exceedance 0: <b>True</b>,
+sampled-frame exceedance 0: <b>True</b>,
+clamp events 0: <b>True</b>.
+Race-5 arms and the unscaled control shown for comparison; no arm
+promoted post-hoc.</p>
+<table><tr><th>arm</th><th>eval 8/8</th><th>kf exceed</th>
+<th>sampled exceed</th><th>clamp applied</th><th>mean range ratio</th>
+<th>mean correlation</th></tr><tr><td>additive_budget</td><td>9/9</td><td>0</td><td>0</td><td>0</td><td>2.701</td><td>0.509</td></tr><tr><td>additive_unscaled</td><td>4/9</td><td>18</td><td>113</td><td>0</td><td>2.807</td><td>0.509</td></tr><tr><td>ownership</td><td>9/9</td><td>0</td><td>0</td><td>0</td><td>1.379</td><td>0.477</td></tr><tr><td>additive_clamped</td><td>6/9</td><td>0</td><td>3</td><td>18</td><td>2.702</td><td>0.505</td></tr><tr><td>mean</td><td>9/9</td><td>0</td><td>0</td><td>0</td><td>1.404</td><td>0.509</td></tr><tr><td>max_abs</td><td>9/9</td><td>0</td><td>0</td><td>0</td><td>2.716</td><td>0.482</td></tr></table>
+<table><tr><th>instruction (additive_budget)</th><th>eval</th>
+<th>kf exceed</th><th>sampled exceed</th><th>min s</th>
+<th>range ratio</th><th>correlation</th></tr><tr><td>wave while bow</td><td>8/8</td><td>0</td><td>0</td><td>1.0000</td><td>4.755</td><td>0.042</td></tr><tr><td>bow while reaching</td><td>8/8</td><td>0</td><td>0</td><td>0.9089</td><td>3.146</td><td>0.333</td></tr><tr><td>hide while wave then bow</td><td>8/8</td><td>0</td><td>0</td><td>0.8095</td><td>2.200</td><td>0.567</td></tr><tr><td>reach while hide</td><td>8/8</td><td>0</td><td>0</td><td>1.0000</td><td>2.183</td><td>0.714</td></tr><tr><td>wave while wave</td><td>8/8</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr><tr><td>wave while hide</td><td>8/8</td><td>0</td><td>0</td><td>0.8095</td><td>2.200</td><td>0.567</td></tr><tr><td>dance while wave</td><td>8/8</td><td>0</td><td>0</td><td>0.6264</td><td>1.634</td><td>0.950</td></tr><tr><td>clap while bow</td><td>8/8</td><td>0</td><td>0</td><td>1.0000</td><td>3.583</td><td>0.044</td></tr><tr><td>spin while hide then jump</td><td>8/8</td><td>0</td><td>0</td><td>0.9236</td><td>1.910</td><td>0.858</td></tr></table>
+<canvas id="blendChart" width="800" height="200"></canvas></section>
+<section><h2>B. Identity descriptor v2 + hand gate ground truth</h2><p>Embedded from examples/race6/identity_hand.json.</p><details><summary>full results JSON</summary><pre>{
+ &quot;evidence_class&quot;: &quot;EXPERIMENTAL EVIDENCE (these images / synthetic hands only)&quot;,
+ &quot;protocol&quot;: {
+  &quot;file&quot;: &quot;docs/RACE6_PROTOCOL.md&quot;,
+  &quot;sha256&quot;: &quot;56d434b6e343a69b668514984d082936c73ab4c018c59fe885de366e6cbe600c&quot;,
+  &quot;pre_registered_before_scoring&quot;: true,
+  &quot;tuning_after_scoring&quot;: false
+ },
+ &quot;models&quot;: {
+  &quot;pose_landmarker_lite.task&quot;: {
+   &quot;bytes&quot;: 5777746,
+   &quot;sha256&quot;: &quot;59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a&quot;,
+   &quot;licence&quot;: &quot;Apache-2.0 (MediaPipe framework + Google model card)&quot;,
+   &quot;trainable_by_uai&quot;: 0,
+   &quot;imported_parameters&quot;: &quot;not_claimed&quot;
+  },
+  &quot;hand_landmarker.task&quot;: {
+   &quot;bytes&quot;: 7819105,
+   &quot;sha256&quot;: &quot;fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1&quot;,
+   &quot;licence&quot;: &quot;Apache-2.0 (MediaPipe framework + Google model card)&quot;,
+   &quot;trainable_by_uai&quot;: 0,
+   &quot;imported_parameters&quot;: &quot;not_claimed&quot;
+  }
+ },
+ &quot;descriptor_v2&quot;: {
+  &quot;features&quot;: [
+   &quot;masked_palette&quot;,
+   &quot;spatial_colour_moments&quot;,
+   &quot;edge_orientation_mask&quot;,
+   &quot;mask_shape&quot;,
+   &quot;pose_proportions&quot;
+  ],
+  &quot;weights&quot;: &quot;equal (mean of available per-feature normalised distances)&quot;,
+  &quot;mask&quot;: &quot;corner-median background, RGB distance &gt; 0.15 normalised; empty -&gt; all-ones&quot;,
+  &quot;learned_parameters&quot;: 0
+ },
+ &quot;reference&quot;: &quot;owner_reference&quot;,
+ &quot;images&quot;: [
+  {
+   &quot;name&quot;: &quot;owner_reference&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;user/files/1002039962_0_qw60.jpg&quot;,
+   &quot;sha256&quot;: &quot;7982abc8e88298985e0734d6a5c0af19973206ab6e9bd463d199c50535eec1a3&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.593079,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.0,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.0,
+     &quot;spatial_colour_moments&quot;: 0.0,
+     &quot;edge_orientation_mask&quot;: 0.0,
+     &quot;mask_shape&quot;: 0.0,
+     &quot;pose_proportions&quot;: 0.0
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;model_sheet_v1&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;your_files/uai-model-sheet/model-sheet-v1.webp&quot;,
+   &quot;sha256&quot;: &quot;9ee67ae1338f78a020745c639278546cf03740c727d60ba259446cd5031bdc02&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.500061,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.260129,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.283883,
+     &quot;spatial_colour_moments&quot;: 0.042147,
+     &quot;edge_orientation_mask&quot;: 0.190366,
+     &quot;mask_shape&quot;: 0.039534,
+     &quot;pose_proportions&quot;: 0.744715
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;avatar_activated&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;avatars/avatar-1797025422350540551-1.webp&quot;,
+   &quot;sha256&quot;: &quot;f34170ba8d2bff3c362fa86aba55fc6ec19da375fdb7d2231055ac2f14867b49&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.578308,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.092633,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.216019,
+     &quot;spatial_colour_moments&quot;: 0.064162,
+     &quot;edge_orientation_mask&quot;: 0.03955,
+     &quot;mask_shape&quot;: 0.038171,
+     &quot;pose_proportions&quot;: 0.105261
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;frame_idle&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;avatars/.frames/static-1797025422350540551-1-idle.webp&quot;,
+   &quot;sha256&quot;: &quot;249fca350c9d26f56ee60bf2e89649afcaa2b08ac4efdcbd51dd795016cb8691&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.6427,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.107208,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.195582,
+     &quot;spatial_colour_moments&quot;: 0.052803,
+     &quot;edge_orientation_mask&quot;: 0.041967,
+     &quot;mask_shape&quot;: 0.040238,
+     &quot;pose_proportions&quot;: 0.205449
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;frame_working&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;avatars/.frames/static-1797025422350540551-1-working.webp&quot;,
+   &quot;sha256&quot;: &quot;0402d38eff681766a69b18a69096123375512f1c6bb446a13bd71fc8943df800&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.359131,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.20332,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.133634,
+     &quot;spatial_colour_moments&quot;: 0.095945,
+     &quot;edge_orientation_mask&quot;: 0.116306,
+     &quot;mask_shape&quot;: 0.10977,
+     &quot;pose_proportions&quot;: 0.560944
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;frame_making&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;avatars/.frames/static-1797025422350540551-1-making_something.webp&quot;,
+   &quot;sha256&quot;: &quot;31ebc03b8100905113cbbd8283a80e982615c2e3c45de03d139b4cf5bbbfe9ba&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.441345,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.180444,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.288509,
+     &quot;spatial_colour_moments&quot;: 0.076433,
+     &quot;edge_orientation_mask&quot;: 0.075887,
+     &quot;mask_shape&quot;: 0.104222,
+     &quot;pose_proportions&quot;: 0.357168
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;frame_milestone&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;avatars/.frames/static-1797025422350540551-1-milestone_level_up.webp&quot;,
+   &quot;sha256&quot;: &quot;bfb30c3a38b9af5d33e7a69ff05d1251c72a687529f420a0ea7d77788ce1b1ca&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.609192,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.191091,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.344036,
+     &quot;spatial_colour_moments&quot;: 0.074992,
+     &quot;edge_orientation_mask&quot;: 0.142682,
+     &quot;mask_shape&quot;: 0.039742,
+     &quot;pose_proportions&quot;: 0.354002
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;frame_waking&quot;,
+   &quot;kind&quot;: &quot;genuine&quot;,
+   &quot;path&quot;: &quot;avatars/.frames/static-1797025422350540551-1-waking.webp&quot;,
+   &quot;sha256&quot;: &quot;cce8fa4f462fea9f4d219658df78f75617caddc7e483af98f80ab2ad401d4051&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.655884,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.140256,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.196814,
+     &quot;spatial_colour_moments&quot;: 0.048477,
+     &quot;edge_orientation_mask&quot;: 0.03488,
+     &quot;mask_shape&quot;: 0.04069,
+     &quot;pose_proportions&quot;: 0.380422
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_hue90&quot;,
+   &quot;kind&quot;: &quot;decoy_anchor_breaking&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/decoy_hue90.png&quot;,
+   &quot;sha256&quot;: &quot;b42231507930a31731362e6e1e6f0f277928694485713d1236afcc575ca3cab3&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.5755,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.21471,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.839341,
+     &quot;spatial_colour_moments&quot;: 0.004157,
+     &quot;edge_orientation_mask&quot;: 0.01034,
+     &quot;mask_shape&quot;: 0.005002,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_hue180&quot;,
+   &quot;kind&quot;: &quot;decoy_anchor_breaking&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/decoy_hue180.png&quot;,
+   &quot;sha256&quot;: &quot;454a8e622568029f458f78a1a68644072d35a321ddac50e6ef3cf193f4213e13&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.587524,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.212643,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.841065,
+     &quot;spatial_colour_moments&quot;: 0.004847,
+     &quot;edge_orientation_mask&quot;: 0.002927,
+     &quot;mask_shape&quot;: 0.001732,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_grayscale&quot;,
+   &quot;kind&quot;: &quot;decoy_anchor_breaking&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/decoy_grayscale.png&quot;,
+   &quot;sha256&quot;: &quot;b38c715f02ff5fb20338114265d414c29159f47cbe99597f951305f975da8b95&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.570251,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.150424,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.585057,
+     &quot;spatial_colour_moments&quot;: 0.003527,
+     &quot;edge_orientation_mask&quot;: 0.006692,
+     &quot;mask_shape&quot;: 0.00642,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_swap_rb&quot;,
+   &quot;kind&quot;: &quot;decoy_anchor_breaking&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/decoy_swap_rb.png&quot;,
+   &quot;sha256&quot;: &quot;f58bfba54148a35d5f6ac364f0a76b9651068b0effce9beb94762fcb6687ef84&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.593079,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.178324,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.700525,
+     &quot;spatial_colour_moments&quot;: 0.003639,
+     &quot;edge_orientation_mask&quot;: 0.009134,
+     &quot;mask_shape&quot;: 0.0,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_invert&quot;,
+   &quot;kind&quot;: &quot;decoy_anchor_breaking&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/decoy_invert.png&quot;,
+   &quot;sha256&quot;: &quot;141335c901905912a0d2287bb0bff8346ba49961c1a80801b9bdb01f350d6b31&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.593079,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.235549,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.877225,
+     &quot;spatial_colour_moments&quot;: 0.064869,
+     &quot;edge_orientation_mask&quot;: 0.0001,
+     &quot;mask_shape&quot;: 0.0,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;inv_flip&quot;,
+   &quot;kind&quot;: &quot;invariance&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/inv_flip.png&quot;,
+   &quot;sha256&quot;: &quot;a27e9d9e886f9c6a80612f3c859289241a631d9725f950e2fbecc210e79fdb07&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.593079,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.07443,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.0,
+     &quot;spatial_colour_moments&quot;: 0.079603,
+     &quot;edge_orientation_mask&quot;: 0.206642,
+     &quot;mask_shape&quot;: 0.011474,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;inv_brightness110&quot;,
+   &quot;kind&quot;: &quot;invariance&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/inv_brightness110.png&quot;,
+   &quot;sha256&quot;: &quot;bd556992e6f825e57fca25dfd4d7622a460816da7ceaf4d2d79e5857623c6394&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.635864,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.038932,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.02389,
+     &quot;spatial_colour_moments&quot;: 0.004547,
+     &quot;edge_orientation_mask&quot;: 0.017127,
+     &quot;mask_shape&quot;: 0.011365,
+     &quot;pose_proportions&quot;: 0.137734
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;inv_blur1&quot;,
+   &quot;kind&quot;: &quot;invariance&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/inv_blur1.png&quot;,
+   &quot;sha256&quot;: &quot;5b275b0be3234f7882aedc14f60e89996e097ecf309b5492e73430942a189b77&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.590759,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.064899,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.007163,
+     &quot;spatial_colour_moments&quot;: 0.000604,
+     &quot;edge_orientation_mask&quot;: 0.001975,
+     &quot;mask_shape&quot;: 0.000737,
+     &quot;pose_proportions&quot;: 0.314018
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;control_blank&quot;,
+   &quot;kind&quot;: &quot;control&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/control_blank.png&quot;,
+   &quot;sha256&quot;: &quot;0896ca37267cc14821f37d1ddecaf752ed8bc993d35072c3c74780907304228e&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 1.0,
+   &quot;mask_fallback_all_ones&quot;: true,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.313359,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.585057,
+     &quot;spatial_colour_moments&quot;: 0.067876,
+     &quot;edge_orientation_mask&quot;: 0.5,
+     &quot;mask_shape&quot;: 0.100504,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;control_noise&quot;,
+   &quot;kind&quot;: &quot;control&quot;,
+   &quot;path&quot;: &quot;uai/examples/race6/generated/control_noise.png&quot;,
+   &quot;sha256&quot;: &quot;332b4956b4c8cbde9c60514d0b2b799966cdbf75b5ffdb22efc089668d862cee&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.000854,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.412391,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.909841,
+     &quot;spatial_colour_moments&quot;: 0.061914,
+     &quot;edge_orientation_mask&quot;: 0.532726,
+     &quot;mask_shape&quot;: 0.145083,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_avatar_option_1&quot;,
+   &quot;kind&quot;: &quot;decoy_other_avatar&quot;,
+   &quot;path&quot;: &quot;avatars/avatar-options-1797024823620611362-0-1.webp&quot;,
+   &quot;sha256&quot;: &quot;0af8759253ece051acd3fe7732ebd860593177b0ba4ca13c1e67fccaa8e72373&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.657288,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.199468,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.198077,
+     &quot;spatial_colour_moments&quot;: 0.051425,
+     &quot;edge_orientation_mask&quot;: 0.033603,
+     &quot;mask_shape&quot;: 0.041643,
+     &quot;pose_proportions&quot;: 0.67259
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_avatar_option_2&quot;,
+   &quot;kind&quot;: &quot;decoy_other_avatar&quot;,
+   &quot;path&quot;: &quot;avatars/avatar-options-1797024823620611362-0-2.webp&quot;,
+   &quot;sha256&quot;: &quot;a3575e7012aa4cbc3abaf477774a2b5efe0b4b7ad74f38428ce20adebbf3c368&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.585693,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.129408,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.168698,
+     &quot;spatial_colour_moments&quot;: 0.067724,
+     &quot;edge_orientation_mask&quot;: 0.040853,
+     &quot;mask_shape&quot;: 0.039885,
+     &quot;pose_proportions&quot;: 0.329882
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_avatar_option_3&quot;,
+   &quot;kind&quot;: &quot;decoy_other_avatar&quot;,
+   &quot;path&quot;: &quot;avatars/avatar-options-1797024823620611362-0-3.webp&quot;,
+   &quot;sha256&quot;: &quot;ff753c4f8732df033f41d8e0df68a664a9551d544a067e07f5f7f0e8736ade1a&quot;,
+   &quot;pose_detected&quot;: true,
+   &quot;mask_area_fraction&quot;: 0.67749,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.109698,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.104527,
+     &quot;spatial_colour_moments&quot;: 0.059897,
+     &quot;edge_orientation_mask&quot;: 0.041736,
+     &quot;mask_shape&quot;: 0.042683,
+     &quot;pose_proportions&quot;: 0.299647
+    },
+    &quot;missing_components&quot;: []
+   }
+  },
+  {
+   &quot;name&quot;: &quot;decoy_avatar_option_4&quot;,
+   &quot;kind&quot;: &quot;decoy_other_avatar&quot;,
+   &quot;path&quot;: &quot;avatars/avatar-options-1797024823620611362-0-4.webp&quot;,
+   &quot;sha256&quot;: &quot;bd69145e42002760f4338cfafc3edaab82d6216d76683bd40e5329cbcb7fb7cf&quot;,
+   &quot;pose_detected&quot;: false,
+   &quot;mask_area_fraction&quot;: 0.655762,
+   &quot;mask_fallback_all_ones&quot;: false,
+   &quot;distance_to_reference&quot;: {
+    &quot;combined&quot;: 0.090227,
+    &quot;components&quot;: {
+     &quot;masked_palette&quot;: 0.225993,
+     &quot;spatial_colour_moments&quot;: 0.062456,
+     &quot;edge_orientation_mask&quot;: 0.030816,
+     &quot;mask_shape&quot;: 0.041644,
+     &quot;pose_proportions&quot;: null
+    },
+    &quot;missing_components&quot;: [
+     &quot;pose_proportions&quot;
+    ]
+   }
+  }
+ ],
+ &quot;identity_summary&quot;: {
+  &quot;genuine_queries&quot;: 7,
+  &quot;decoys_other_avatar&quot;: 4,
+  &quot;decoys_anchor_breaking&quot;: 5,
+  &quot;genuine_distance_min_max&quot;: [
+   0.092633,
+   0.260129
+  ],
+  &quot;decoy_distance_min_max&quot;: [
+   0.090227,
+   0.235549
+  ],
+  &quot;invariance_distance_min_max&quot;: [
+   0.038932,
+   0.07443
+  ],
+  &quot;control_distances&quot;: [
+   0.313359,
+   0.412391
+  ],
+  &quot;auroc_genuine_vs_all_decoys&quot;: 0.5238095238095238,
+  &quot;auroc_genuine_vs_other_avatar&quot;: 0.32142857142857145,
+  &quot;auroc_genuine_vs_anchor_breaking&quot;: 0.6857142857142857,
+  &quot;margin_min_decoy_minus_max_genuine&quot;: -0.169902,
+  &quot;descriptor_verdict&quot;: &quot;descriptor_does_not_separate_on_this_set&quot;,
+  &quot;race5_comparison_published&quot;: {
+   &quot;margin&quot;: -0.13680199999999998,
+   &quot;auroc_all&quot;: 0.7301587301587301,
+   &quot;auroc_other_avatar&quot;: 0.5,
+   &quot;auroc_anchor_breaking&quot;: 0.9142857142857143
+  },
+  &quot;likeness&quot;: &quot;UNKNOWN (owner eye remains identity gate; separation/non-separation is not identity proof)&quot;
+ },
+ &quot;hand_gate_gt&quot;: {
+  &quot;valid_pass&quot;: &quot;2/2&quot;,
+  &quot;defect_fail&quot;: &quot;6/6&quot;,
+  &quot;per_case&quot;: {
+   &quot;valid_right&quot;: {
+    &quot;expected&quot;: &quot;pass_bounded&quot;,
+    &quot;verdict&quot;: &quot;pass_bounded&quot;,
+    &quot;failed&quot;: [],
+    &quot;detail&quot;: {
+     &quot;handedness&quot;: &quot;Right&quot;,
+     &quot;in_frame&quot;: &quot;21/21&quot;,
+     &quot;palm_world&quot;: 0.100499,
+     &quot;finger_over_palm&quot;: {
+      &quot;thumb&quot;: 0.796,
+      &quot;index&quot;: 0.9062,
+      &quot;middle&quot;: 1.0061,
+      &quot;ring&quot;: 0.9365,
+      &quot;little&quot;: 0.7279
+     },
+     &quot;worst_phalanx_fraction_factor&quot;: 1.0106,
+     &quot;min_interior_angle_deg&quot;: 176.67,
+     &quot;min_tip_separation_over_palm&quot;: 0.2968,
+     &quot;chirality_cross_z&quot;: -0.0058
+    }
+   },
+   &quot;valid_left&quot;: {
+    &quot;expected&quot;: &quot;pass_bounded&quot;,
+    &quot;verdict&quot;: &quot;pass_bounded&quot;,
+    &quot;failed&quot;: [],
+    &quot;detail&quot;: {
+     &quot;handedness&quot;: &quot;Left&quot;,
+     &quot;in_frame&quot;: &quot;21/21&quot;,
+     &quot;palm_world&quot;: 0.100499,
+     &quot;finger_over_palm&quot;: {
+      &quot;thumb&quot;: 0.796,
+      &quot;index&quot;: 0.9062,
+      &quot;middle&quot;: 1.0061,
+      &quot;ring&quot;: 0.9365,
+      &quot;little&quot;: 0.7279
+     },
+     &quot;worst_phalanx_fraction_factor&quot;: 1.0106,
+     &quot;min_interior_angle_deg&quot;: 176.67,
+     &quot;min_tip_separation_over_palm&quot;: 0.2968,
+     &quot;chirality_cross_z&quot;: 0.0058
+    }
+   },
+   &quot;defect_merged_fingers&quot;: {
+    &quot;expected&quot;: &quot;fail&quot;,
+    &quot;verdict&quot;: &quot;fail&quot;,
+    &quot;failed&quot;: [
+     &quot;g_tip_separation_over_palm&gt;=0.03&quot;
+    ],
+    &quot;detail&quot;: {
+     &quot;handedness&quot;: &quot;Right&quot;,
+     &quot;in_frame&quot;: &quot;21/21&quot;,
+     &quot;palm_world&quot;: 0.100499,
+     &quot;finger_over_palm&quot;: {
+      &quot;thumb&quot;: 0.796,
+      &quot;index&quot;: 1.0917,
+      &quot;middle&quot;: 1.0061,
+      &quot;ring&quot;: 0.9365,
+      &quot;little&quot;: 0.7279
+     },
+     &quot;worst_phalanx_fraction_factor&quot;: 1.5325,
+     &quot;min_interior_angle_deg&quot;: 134.28,
+     &quot;min_tip_separation_over_palm&quot;: 0.0,
+     &quot;chirality_cross_z&quot;: -0.0058
+    }
+   },
+   &quot;defect_elongated_finger_2p5x&quot;: {
+    &quot;expected&quot;: &quot;fail&quot;,
+    &quot;verdict&quot;: &quot;fail&quot;,
+    &quot;failed&quot;: [
+     &quot;e_middle_over_palm_in_[0.4,1.8]&quot;
+    ],
+    &quot;detail&quot;: {
+     &quot;handedness&quot;: &quot;Right&quot;,
+     &quot;in_frame&quot;: &quot;20/21&quot;,
+     &quot;palm_world&quot;: 0.100499,
+     &quot;finger_over_palm&quot;: {
+      &quot;thumb&quot;: 0.796,
+      &quot;index&quot;: 0.9062,
+      &quot;middle&quot;: 2.5151,
+      &quot;ring&quot;: 0.9365,
+      &quot;little&quot;: 0.7279
+     },
+     &quot;worst_phalanx_fraction_factor&quot;: 1.0106,
+     &quot;min_interior_angle_deg&quot;: 176.67,
+     &quot;min_tip_separation_over_palm&quot;: 0.3397,
+     &quot;chirality_cross_z&quot;: -0.0058
+    }
+   },
+   &quot;defect_reversed_joint_hyperextension&quot;: {
+    &quot;expected&quot;: &quot;fail&quot;,
+    &quot;verdict&quot;: &quot;fail&quot;,
+    &quot;failed&quot;: [
+     &quot;f_interior_angles_in_[60,180]&quot;
+    ],
+    &quot;detail&quot;: {
+     &quot;handedness&quot;: &quot;Right&quot;,
+     &quot;in_frame&quot;: &quot;21/21&quot;,
+     &quot;palm_world&quot;: 0.100499,
+     &quot;finger_over_palm&quot;: {
+      &quot;thumb&quot;: 0.796,
+      &quot;index&quot;: 0.9062,
+      &quot;middle&quot;: 1.0061,
+      &quot;ring&quot;: 0.9365,
+      &quot;little&quot;: 0.7279
+     },
+     &quot;worst_phalanx_fraction_factor&quot;: 1.0106,
+     &quot;min_interior_angle_deg&quot;: 0.0,
+     &quot;min_tip_separation_over_palm&quot;: 0.2968,
+     &quot;chirality_cross_z&quot;: -0.0058
+    }
+   },
+   &quot;defect_extra_long_phalanx_ratio&quot;: {
+    &quot;expected&quot;: &quot;fail&quot;,
+    &quot;verdict&quot;: &quot;fail&quot;,
+    &quot;failed&quot;: [
+     &quot;d_phalanx_fraction_factor&lt;=2.0&quot;
+    ],
+    &quot;detail&quot;: {
+     &quot;handedness&quot;: &quot;Right&quot;,
+     &quot;in_frame&quot;: &quot;21/21&quot;,
+     &quot;palm_world&quot;: 0.100499,
+     &quot;finger_over_palm&quot;: {
+      &quot;thumb&quot;: 0.796,
+      &quot;index&quot;: 0.8955,
+      &quot;middle&quot;: 1.0061,
+      &quot;ring&quot;: 0.9365,
+      &quot;little&quot;: 0.7279
+     },
+     &quot;worst_phalanx_fraction_factor&quot;: 7.0,
+     &quot;min_interior_angle_deg&quot;: 176.67,
+     &quot;min_tip_separation_over_palm&quot;: 0.2968,
+     &quot;chirality_cross_z&quot;: -0.0058
+    }
+   },
+   &quot;defect_missing_finger_collapsed&quot;: {
+    &quot;expected&quot;: &quot;fail&quot;,
+    &quot;verdict&quot;: &quot;fail&quot;,
+    &quot;failed&quot;: [
+     &quot;c_positive_segment_lengths&quot;
+    ],
+    &quot;detail&quot;: {
+     &quot;handedness&quot;: &quot;Right&quot;,
+     &quot;in_frame&quot;: &quot;21/21&quot;,
+     &quot;palm_world&quot;: 0.100499,
+     &quot;finger_over_palm&quot;: {
+      &quot;thumb&quot;: 0.796,
+      &quot;index&quot;: 0.9062,
+      &quot;middle&quot;: 1.0061,
+      &quot;ring&quot;: 0.9365
+     },
+     &quot;worst_phalanx_fraction_factor&quot;: 1.0087,
+     &quot;min_interior_angle_deg&quot;: 177.29,
+     &quot;min_tip_separation_over_palm&quot;: 0.2968,
+     &quot;chirality_cross_z&quot;: -0.
+… truncated in demo; full data in JSON file</pre></details></section>
+<section><h2>C. JEPA proper (masked latent, EMA target, anti-collapse)</h2><p>Embedded from examples/race6/jepa.json.</p><p><b>bound:</b> &quot;10 existing CMU clips, action identity unverified, chronological 60/40 split, hips-relative file units, 30fps sampled; BVH is solved mocap, not perception; no tuning after scoring; negative results kept&quot;</p><details><summary>full results JSON</summary><pre>{
+ &quot;protocol_sha256&quot;: &quot;56d434b6e343a69b668514984d082936c73ab4c018c59fe885de366e6cbe600c&quot;,
+ &quot;evidence_class&quot;: &quot;EXPERIMENTAL EVIDENCE (exact assets/settings)&quot;,
+ &quot;architecture&quot;: &quot;JEPA: context encoder 42-&gt;64 tanh-&gt;16, predictor [z_ctx, horizon one-hot] 20-&gt;64 tanh-&gt;16, EMA target encoder decay 0.996 stop-grad, joint-group masking p=0.30, loss latent MSE + 1.0 variance hinge + 0.04 covariance on z_ctx; no decoder in training; ridge decoder (lambda 1.0) fit train-split only for decoded-MSE reporting&quot;,
+ &quot;training&quot;: {
+  &quot;epochs&quot;: 800,
+  &quot;batch&quot;: 64,
+  &quot;optimizer&quot;: &quot;minibatch Adam lr=0.003 betas=(0.9,0.999) eps=1e-8&quot;,
+  &quot;seed&quot;: 7,
+  &quot;ema_decay&quot;: 0.996,
+  &quot;mask_prob_per_joint_group&quot;: 0.3,
+  &quot;var_coeff&quot;: 1.0,
+  &quot;cov_coeff&quot;: 0.04,
+  &quot;horizons&quot;: [
+   1,
+   4,
+   8,
+   15
+  ],
+  &quot;weight_decay&quot;: &quot;none&quot;,
+  &quot;grad_clip&quot;: &quot;none&quot;,
+  &quot;validation_or_early_stopping&quot;: &quot;none&quot;
+ },
+ &quot;anti_collapse_bar&quot;: {
+  &quot;effective_rank_gt&quot;: 2.0,
+  &quot;mean_std_gt&quot;: 0.1,
+  &quot;applied_to&quot;: &quot;context z, test frames&quot;
+ },
+ &quot;baseline_parameters&quot;: {
+  &quot;persistence&quot;: 0,
+  &quot;linear&quot;: 0,
+  &quot;ridge_direct_h_per_horizon_per_clip&quot;: 2
+ },
+ &quot;within_clip&quot;: {
+  &quot;per_variant_per_clip&quot;: {
+   &quot;jepa&quot;: {
+    &quot;02_01&quot;: {
+     &quot;evaluation&quot;: {
+      &quot;per_horizon&quot;: {
+       &quot;1&quot;: {
+        &quot;decoded_mse&quot;: 0.1583184601126928,
+        &quot;latent_mse&quot;: 0.6974203410903118,
+        &quot;latent_mse_shuffled_control&quot;: 2.6141525722024954,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.08231933381229829,
+        &quot;n_origins&quot;: 34
+       },
+       &quot;4&quot;: {
+        &quot;decoded_mse&quot;: 0.25974749756266247,
+        &quot;latent_mse&quot;: 0.9342171950034814,
+        &quot;latent_mse_shuffled_control&quot;: 2.629768942437242,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.08785836990725855,
+        &quot;n_origins&quot;: 31
+       },
+       &quot;8&quot;: {
+        &quot;decoded_mse&quot;: 0.6108550008016012,
+        &quot;latent_mse&quot;: 1.1246766905916772,
+        &quot;latent_mse_shuffled_control&quot;: 2.6713520180254053,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.09574021363055678,
+        &quot;n_origins&quot;: 27
+       },
+       &quot;15&quot;: {
+        &quot;decoded_mse&quot;: 0.34912846110377366,
+        &quot;latent_mse&quot;: 1.5010170798118092,
+        &quot;latent_mse_shuffled_control&quot;: 2.4799712425704,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.09381690412588374,
+        &quot;n_origins&quot;: 20
+       }
+      },
+      &quot;context_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 4.136564888168685,
+       &quot;per_dim_std&quot;: [
+        1.4373328844385596,
+        1.0772211074174758,
+        0.8736399209851392,
+        0.966565232042054,
+        0.845335355119331,
+        1.1805493809913867,
+        1.1644782188567584,
+        0.8937915802801918,
+        0.9500730382394043,
+        1.0145527464667319,
+        0.9265025489696392,
+        1.067843177890293,
+        1.7896486256971342,
+        1.659128591752666,
+        1.0329669548032756,
+        1.3011579594824794
+       ],
+       &quot;mean_std&quot;: 1.1362992077145324,
+       &quot;min_std&quot;: 0.845335355119331,
+       &quot;n&quot;: 35,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;context_z_train_frames&quot;: {
+       &quot;effective_rank&quot;: 8.361060751894966,
+       &quot;per_dim_std&quot;: [
+        1.0181350943907161,
+        0.925942206460132,
+        1.0426509976201652,
+        1.1283138180006573,
+        1.1306227142957126,
+        1.1257577488366322,
+        1.1720679990999447,
+        1.1776873876309353,
+        1.1315668931829443,
+        1.2412463487149374,
+        1.0502465356595703,
+        1.0056892997609113,
+        1.2830986320745164,
+        1.2526387361507545,
+        1.2032065259417493,
+        1.239741599771801
+       ],
+       &quot;mean_std&quot;: 1.1330382835995052,
+       &quot;min_std&quot;: 0.925942206460132,
+       &quot;n&quot;: 51,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;target_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 3.9221703128459704,
+       &quot;per_dim_std&quot;: [
+        1.3489379865990805,
+        1.1361755854199396,
+        0.7447420146914365,
+        0.9146963488006903,
+        0.747577433048011,
+        1.0408788635179886,
+        1.0988504092254385,
+        0.8542296127104421,
+        0.7748271078641559,
+        0.8656094846758138,
+        0.9091072315359009,
+        1.075599374788626,
+        1.656440942260395,
+        1.685753341646243,
+        1.0170510993261608,
+        1.1453725202463103
+       ],
+       &quot;mean_std&quot;: 1.0634905847722895,
+       &quot;min_std&quot;: 0.7447420146914365,
+       &quot;n&quot;: 35,
+       &quot;anti_collapse_pass&quot;: true
+      }
+     },
+     &quot;parameters&quot;: {
+      &quot;context_encoder_trainable&quot;: 3792,
+      &quot;predictor_trainable&quot;: 2384,
+      &quot;trainable_total&quot;: 6176,
+      &quot;ema_target_encoder_non_trainable&quot;: 3792,
+      &quot;ridge_decoder_separate&quot;: 714,
+      &quot;standardisation_mean&quot;: 42,
+      &quot;standardisation_std&quot;: 42,
+      &quot;imported&quot;: 0
+     },
+     &quot;train_losses&quot;: {
+      &quot;final_epoch_mean&quot;: {
+       &quot;total&quot;: 0.15258211783313613,
+       &quot;latent_mse&quot;: 0.11895927426840885,
+       &quot;variance_hinge&quot;: 0.0010483057621515982,
+       &quot;covariance&quot;: 0.8143634450643922
+      },
+      &quot;origins_per_epoch&quot;: 50,
+      &quot;optimiser_steps&quot;: 800
+     },
+     &quot;decoder_train_mse&quot;: 0.0026663190740789278,
+     &quot;fit_seconds&quot;: 0.7826766719999796,
+     &quot;split&quot;: 51,
+     &quot;bytes&quot;: 260091,
+     &quot;sha256&quot;: &quot;cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e&quot;,
+     &quot;bvh_frames&quot;: 344,
+     &quot;sampled_frames&quot;: 86,
+     &quot;mse_by_method_horizon&quot;: {
+      &quot;persistence&quot;: {
+       &quot;1&quot;: 0.05818140403008417,
+       &quot;4&quot;: 0.8851397265067539,
+       &quot;8&quot;: 3.0137277397611424,
+       &quot;15&quot;: 5.62625944851239
+      },
+      &quot;linear&quot;: {
+       &quot;1&quot;: 0.006626885680757468,
+       &quot;4&quot;: 0.36670370070655484,
+       &quot;8&quot;: 2.8948736742224037,
+       &quot;15&quot;: 17.646454247778202
+      },
+      &quot;ridge_direct_h&quot;: {
+       &quot;1&quot;: 0.004907451706205128,
+       &quot;4&quot;: 0.2241569167400593,
+       &quot;8&quot;: 1.4361524226407114,
+       &quot;15&quot;: 3.860904778098155
+      },
+      &quot;race5_nonlinear_latent&quot;: {
+       &quot;1&quot;: 0.23447139104345582,
+       &quot;4&quot;: 0.2275418552015866,
+       &quot;8&quot;: 0.18266163389484447,
+       &quot;15&quot;: 1.2005040079711615
+      },
+      &quot;jepa&quot;: {
+       &quot;1&quot;: 0.1583184601126928,
+       &quot;4&quot;: 0.25974749756266247,
+       &quot;8&quot;: 0.6108550008016012,
+       &quot;15&quot;: 0.34912846110377366
+      }
+     }
+    },
+    &quot;05_01&quot;: {
+     &quot;evaluation&quot;: {
+      &quot;per_horizon&quot;: {
+       &quot;1&quot;: {
+        &quot;decoded_mse&quot;: 0.7195402561602215,
+        &quot;latent_mse&quot;: 1.0859104495879572,
+        &quot;latent_mse_shuffled_control&quot;: 2.5233995346109106,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.470288284692531,
+        &quot;n_origins&quot;: 59
+       },
+       &quot;4&quot;: {
+        &quot;decoded_mse&quot;: 0.694362759205472,
+        &quot;latent_mse&quot;: 1.5603618776043613,
+        &quot;latent_mse_shuffled_control&quot;: 2.506546476967503,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.49327057267614904,
+        &quot;n_origins&quot;: 56
+       },
+       &quot;8&quot;: {
+        &quot;decoded_mse&quot;: 0.5937911476027611,
+        &quot;latent_mse&quot;: 1.9718093849890783,
+        &quot;latent_mse_shuffled_control&quot;: 2.680719655484901,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.5238872565711483,
+        &quot;n_origins&quot;: 52
+       },
+       &quot;15&quot;: {
+        &quot;decoded_mse&quot;: 0.44893446904177164,
+        &quot;latent_mse&quot;: 2.329267176232325,
+        &quot;latent_mse_shuffled_control&quot;: 2.8398842359970167,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.5953583425063611,
+        &quot;n_origins&quot;: 45
+       }
+      },
+      &quot;context_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 5.133025323977362,
+       &quot;per_dim_std&quot;: [
+        0.4962829982670638,
+        1.074182332414147,
+        1.656250417874435,
+        0.8022632386764844,
+        1.768812941811008,
+        1.6995576572252151,
+        1.1154240307367038,
+        0.7133747823372092,
+        0.9980631026041152,
+        1.1237855782060204,
+        1.0539131814922607,
+        1.3313931974483186,
+        1.0692432778902476,
+        1.0588779580198762,
+        1.5757801564044216,
+        0.9242844555213612
+       ],
+       &quot;mean_std&quot;: 1.1538430816830556,
+       &quot;min_std&quot;: 0.4962829982670638,
+       &quot;n&quot;: 60,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;context_z_train_frames&quot;: {
+       &quot;effective_rank&quot;: 12.336032965469734,
+       &quot;per_dim_std&quot;: [
+        1.0266125069576097,
+        1.2294128190938265,
+        1.21251652447935,
+        1.203264717227811,
+        1.1887811712993415,
+        1.1550132810920752,
+        1.2507316766642327,
+        1.0753587157308544,
+        1.1050549268809868,
+        1.1355373335339516,
+        1.1998692411435485,
+        1.2387728875862458,
+        1.3386322224386393,
+        1.1983813641758276,
+        1.1409238574357135,
+        1.1184457369416938
+       ],
+       &quot;mean_std&quot;: 1.1760818114176068,
+       &quot;min_std&quot;: 1.0266125069576097,
+       &quot;n&quot;: 90,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;target_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 5.211917926719697,
+       &quot;per_dim_std&quot;: [
+        0.6216639642916567,
+        1.0902517606529407,
+        1.5421292282753714,
+        0.8208672913541735,
+        1.7584099724979574,
+        1.7968895311913493,
+        1.1302376007670079,
+        0.6484207747341625,
+        1.026418029837828,
+        1.055606785016136,
+        1.1010932723777396,
+        1.292019591096069,
+        1.0838960799148747,
+        1.0298101726477924,
+        1.432673740504324,
+        0.9626459261739533
+       ],
+       &quot;mean_std&quot;: 1.1495646075833335,
+       &quot;min_std&quot;: 0.6216639642916567,
+       &quot;n&quot;: 60,
+       &quot;anti_collapse_pass&quot;: true
+      }
+     },
+     &quot;parameters&quot;: {
+      &quot;context_encoder_trainable&quot;: 3792,
+      &quot;predictor_trainable&quot;: 2384,
+      &quot;trainable_total&quot;: 6176,
+      &quot;ema_target_encoder_non_trainable&quot;: 3792,
+      &quot;ridge_decoder_separate&quot;: 714,
+      &quot;standardisation_mean&quot;: 42,
+      &quot;standardisation_std&quot;: 42,
+      &quot;imported&quot;: 0
+     },
+     &quot;train_losses&quot;: {
+      &quot;final_epoch_mean&quot;: {
+       &quot;total&quot;: 0.20823269989883814,
+       &quot;latent_mse&quot;: 0.17941647448822043,
+       &quot;variance_hinge&quot;: 0.007375595499668913,
+       &quot;covariance&quot;: 0.5360157477737205
+      },
+      &quot;origins_per_epoch&quot;: 89,
+      &quot;optimiser_steps&quot;: 1600
+     },
+     &quot;decoder_train_mse&quot;: 0.011202352146130223,
+     &quot;fit_seconds&quot;: 1.451632239999526,
+     &quot;split&quot;: 90,
+     &quot;bytes&quot;: 454149,
+     &quot;sha256&quot;: &quot;3d33195f4bee48b2dd2a742dc26044ce5bb09651ae9d67a5acbf50b44e3b17b1&quot;,
+     &quot;bvh_frames&quot;: 599,
+     &quot;sampled_frames&quot;: 150,
+     &quot;mse_by_method_horizon&quot;: {
+      &quot;persistence&quot;: {
+       &quot;1&quot;: 0.03088214007259213,
+       &quot;4&quot;: 0.4422659421100356,
+       &quot;8&quot;: 1.3882543121233133,
+       &quot;15&quot;: 2.8235119646384814
+      },
+      &quot;linear&quot;: {
+       &quot;1&quot;: 0.004229040490535264,
+       &quot;4&quot;: 0.18886910218352376,
+       &quot;8&quot;: 1.6290131080028414,
+       &quot;15&quot;: 9.758943484385355
+      },
+      &quot;ridge_direct_h&quot;: {
+       &quot;1&quot;: 0.003914301843534073,
+       &quot;4&quot;: 0.1346379151827227,
+       &quot;8&quot;: 0.8168941587830424,
+       &quot;15&quot;: 2.390160905063553
+      },
+      &quot;race5_nonlinear_latent&quot;: {
+       &quot;1&quot;: 0.4346345531013547,
+       &quot;4&quot;: 0.6840191563140335,
+       &quot;8&quot;: 0.7403526938659953,
+       &quot;15&quot;: 0.6198354869354284
+      },
+      &quot;jepa&quot;: {
+       &quot;1&quot;: 0.7195402561602215,
+       &quot;4&quot;: 0.694362759205472,
+       &quot;8&quot;: 0.5937911476027611,
+       &quot;15&quot;: 0.44893446904177164
+      }
+     }
+    },
+    &quot;08_01&quot;: {
+     &quot;evaluation&quot;: {
+      &quot;per_horizon&quot;: {
+       &quot;1&quot;: {
+        &quot;decoded_mse&quot;: 0.20652106431137204,
+        &quot;latent_mse&quot;: 0.4033584823431383,
+        &quot;latent_mse_shuffled_control&quot;: 2.501903857145089,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.0709882021469659,
+        &quot;n_origins&quot;: 27
+       },
+       &quot;4&quot;: {
+        &quot;decoded_mse&quot;: 0.16560278739310086,
+        &quot;latent_mse&quot;: 0.40787420949913117,
+        &quot;latent_mse_shuffled_control&quot;: 2.095683073358285,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.064021271767721,
+        &quot;n_origins&quot;: 24
+       },
+       &quot;8&quot;: {
+        &quot;decoded_mse&quot;: 0.08993823881493977,
+        &quot;latent_mse&quot;: 0.3534643653535262,
+        &quot;latent_mse_shuffled_control&quot;: 1.6895121583561228,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.04627602680219635,
+        &quot;n_origins&quot;: 20
+       },
+       &quot;15&quot;: {
+        &quot;decoded_mse&quot;: 0.15978883454749576,
+        &quot;latent_mse&quot;: 0.5493381472777729,
+        &quot;latent_mse_shuffled_control&quot;: 1.6510645161123896,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.04416227153772447,
+        &quot;n_origins&quot;: 13
+       }
+      },
+      &quot;context_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 4.700368355918785,
+       &quot;per_dim_std&quot;: [
+        1.2497793697116064,
+        1.1894864625407313,
+        0.6787831815060378,
+        0.6374630333281992,
+        0.7338430457653923,
+        1.0956256722087012,
+        1.2129985897487394,
+        1.2463881160512167,
+        1.0849358937715592,
+        1.0908653068317862,
+        0.6666277371720397,
+        1.132289921745874,
+        0.9297479700475921,
+        1.3177344531666495,
+        1.4744358182476074,
+        1.0460133147680628
+       ],
+       &quot;mean_std&quot;: 1.049188617913237,
+       &quot;min_std&quot;: 0.6374630333281992,
+       &quot;n&quot;: 28,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;context_z_train_frames&quot;: {
+       &quot;effective_rank&quot;: 8.043558902314581,
+       &quot;per_dim_std&quot;: [
+        1.0402413524997491,
+        1.0944588095151093,
+        1.0024414017474341,
+        1.068184952012526,
+        1.137270232878125,
+        1.2476084291853269,
+        1.2433940817968225,
+        1.090218218322774,
+        1.1601327040355844,
+        0.9149764721366742,
+        1.1851082471669876,
+        1.111340192003148,
+        1.1073607963414716,
+        1.2728297245794864,
+        1.1229156708431265,
+        1.040861359688945
+       ],
+       &quot;mean_std&quot;: 1.1149589152970807,
+       &quot;min_std&quot;: 0.9149764721366742,
+       &quot;n&quot;: 42,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;target_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 4.493377453980313,
+       &quot;per_dim_std&quot;: [
+        1.3142178148673564,
+        1.25365034390488,
+        0.7253279985501677,
+        0.6651121152618334,
+        0.7380227245517762,
+        0.8782386965598742,
+        1.1966824200942583,
+        1.3177642372312417,
+        1.1071951868184084,
+        1.0861177708342424,
+        0.6843675874614356,
+        1.194504576183779,
+        0.8079349555110461,
+        1.170394780833719,
+        1.4940425072689298,
+        0.9206849112098995
+       ],
+       &quot;mean_std&quot;: 1.0346411641964282,
+       &quot;min_std&quot;: 0.6651121152618334,
+       &quot;n&quot;: 28,
+       &quot;anti_collapse_pass&quot;: true
+      }
+     },
+     &quot;parameters&quot;: {
+      &quot;context_encoder_trainable&quot;: 3792,
+      &quot;predictor_trainable&quot;: 2384,
+      &quot;trainable_total&quot;: 6176,
+      &quot;ema_target_encoder_non_trainable&quot;: 3792,
+      &quot;ridge_decoder_separate&quot;: 714,
+      &quot;standardisation_mean&quot;: 42,
+      &quot;standardisation_std&quot;: 42,
+      &quot;imported&quot;: 0
+     },
+     &quot;train_losses&quot;: {
+      &quot;final_epoch_mean&quot;: {
+       &quot;total&quot;: 0.16404874694210803,
+       &quot;latent_mse&quot;: 0.12411316894471994,
+       &quot;variance_hinge&quot;: 0.0017390264786411524,
+       &quot;covariance&quot;: 0.9549137879686729
+      },
+      &quot;origins_per_epoch&quot;: 41,
+      &quot;optimiser_steps&quot;: 800
+     },
+     &quot;decoder_train_mse&quot;: 0.006852131238351717,
+     &quot;fit_seconds&quot;: 0.7353535060001377,
+     &quot;split&quot;: 42,
+     &quot;bytes&quot;: 211678,
+     &quot;sha256&quot;: &quot;4e6cc1e0aa8b6b112be25b6aab5db8f176094181280b2c8ebcf903ede66e6e98&quot;,
+     &quot;bvh_frames&quot;: 278,
+     &quot;sampled_frames&quot;: 70,
+     &quot;mse_by_method_horizon&quot;: {
+      &quot;persistence&quot;: {
+       &quot;1&quot;: 0.09855530273813932,
+       &quot;4&quot;: 1.3851932239256464,
+       &quot;8&quot;: 4.171881955480728,
+       &quot;15&quot;: 7.698117038428445
+      },
+      &quot;linear&quot;: {
+       &quot;1&quot;: 0.014225748810243185,
+       &quot;4&quot;: 0.7412115764048702,
+       &quot;8&quot;: 5.26812917927181,
+       &quot;15&quot;: 35.249180881811135
+      },
+      &quot;ridge_direct_h&quot;: {
+       &quot;1&quot;: 0.012720412244993831,
+       &quot;4&quot;: 0.46668191226310834,
+       &quot;8&quot;: 2.579896904719013,
+       &quot;15&quot;: 4.593875563654349
+      },
+      &quot;race5_nonlinear_latent&quot;: {
+       &quot;1&quot;: 0.5924071505601924,
+       &quot;4&quot;: 0.6598315954404311,
+       &quot;8&quot;: 0.39206475412195807,
+       &quot;15&quot;: 0.9075700630811219
+      },
+      &quot;jepa&quot;: {
+       &quot;1&quot;: 0.20652106431137204,
+       &quot;4&quot;: 0.16560278739310086,
+       &quot;8&quot;: 0.08993823881493977,
+       &quot;15&quot;: 0.15978883454749576
+      }
+     }
+    },
+    &quot;09_01&quot;: {
+     &quot;evaluation&quot;: {
+      &quot;per_horizon&quot;: {
+       &quot;1&quot;: {
+        &quot;decoded_mse&quot;: 0.23838446279602019,
+        &quot;latent_mse&quot;: 0.6787703016167628,
+        &quot;latent_mse_shuffled_control&quot;: 2.214102915527046,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.19894102617593987,
+        &quot;n_origins&quot;: 14
+       },
+       &quot;4&quot;: {
+        &quot;decoded_mse&quot;: 0.3780439794230188,
+        &quot;latent_mse&quot;: 0.8550962085354606,
+        &quot;latent_mse_shuffled_control&quot;: 2.459789739759785,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.21888477467097087,
+        &quot;n_origins&quot;: 11
+       },
+       &quot;8&quot;: {
+        &quot;decoded_mse&quot;: 0.4569395135139233,
+        &quot;latent_mse&quot;: 1.157078533978605,
+        &quot;latent_mse_shuffled_control&quot;: 2.261032506889473,
+        &quot;decoded_mse_oracle_target_latent&quot;: 0.2515647047138041,
+        &quot;n_origins&quot;: 7
+       },
+       &quot;15&quot;: {
+        &quot;decoded_mse&quot;: null,
+        &quot;latent_mse&quot;: null,
+        &quot;latent_mse_shuffled_control&quot;: null,
+        &quot;decoded_mse_oracle_target_latent&quot;: null,
+        &quot;n_origins&quot;: 0
+       }
+      },
+      &quot;context_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 4.053736145364041,
+       &quot;per_dim_std&quot;: [
+        1.118170271712012,
+        0.8309395998208466,
+        1.11081003932718,
+        1.1755796108313892,
+        1.2967288668340842,
+        1.1238972443447734,
+        0.877011779494952,
+        1.3516808243387717,
+        0.869758292015337,
+        1.2840283963778591,
+        0.820386399632615,
+        0.8911286134233893,
+        1.1932536577202175,
+        0.7950767656121843,
+        0.9608672507531332,
+        1.1464788330050093
+       ],
+       &quot;mean_std&quot;: 1.0528622778277348,
+       &quot;min_std&quot;: 0.7950767656121843,
+       &quot;n&quot;: 15,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;context_z_train_frames&quot;: {
+       &quot;effective_rank&quot;: 6.7772793057629945,
+       &quot;per_dim_std&quot;: [
+        1.237991089088443,
+        1.0072084210598173,
+        1.235270008933727,
+        0.9778695737558151,
+        1.1626630471535457,
+        1.048844121470978,
+        1.266416264989534,
+        1.0996427099120287,
+        1.1015108095651918,
+        1.2435019854397995,
+        0.9730048167542708,
+        0.9454014082347442,
+        1.2693109622929781,
+        1.1490680996142983,
+        1.000759615614342,
+        0.9736787689674339
+       ],
+       &quot;mean_std&quot;: 1.1057588564279341,
+       &quot;min_std&quot;: 0.9454014082347442,
+       &quot;n&quot;: 22,
+       &quot;anti_collapse_pass&quot;: true
+      },
+      &quot;target_z_test_frames&quot;: {
+       &quot;effective_rank&quot;: 3.859525313581893,
+       &quot;per_dim_std&quot;: [
+        0.950856267229185,
+        0.7988352882798255,
+        1.0133216090449573,
+        1.2158304900666148,
+        1.1825965206506923,
+        1.1073804051735443,
+        0.8876720011484016,
+        1.2091633907618593,
+        0.8335951163403712,
+        1.1888807666636436,
+        0.728118176742573,
+        0.9822124231197084,
+        1.033911156660889,
+        0.7601672564379289,
+        0.9601980061068611,
+        1.0509127778573182
+       ],
+       &quot;mean_std&quot;: 0.9939782282677734,
+       &quot;min_std&quot;: 0.728118176742573,
+       &quot;n&quot;: 15,
+       &quot;anti_collapse_pass&quot;: true
+      }
+     },
+     &quot;parameters&quot;: {
+      &quot;context_encoder_trainable&quot;: 3792,
+      &quot;predictor_trainable&quot;: 2384,
+      &quot;trainable_total&quot;: 6176,
+      &quot;ema_target_encoder_non_trainable&quot;: 3792,
+      &quot;ridge_decoder_separate&quot;: 714,
+      &quot;standardisation_mean&quot;: 42,
+      &quot;standardisation_std&quot;: 42,
+      &quot;imported&quot;: 0
+     },
+     &quot;train_losses&quot;: {
+      &quot;final_epoch_mean&quot;: {
+       &quot;total&quot;: 0.14714653640950603,
+       &quot;latent_mse&quot;: 0.07065911879118787,
+       &quot;variance_hinge&quot;: 0.017468864341429177,
+       &quot;covariance&quot;: 1.4754638319222249
+      },
+      &quot;origins_per_epoch&quot;: 21,
+      &quot;optimiser_steps&quot;: 800
+     },
+     &quot;decoder_train_mse&quot;: 0.007361173042091882,
+     &quot;fit_seconds&quot;: 0.5297335580007712,
+     &quot;split&quot;: 22,
+     &quot;bytes&quot;: 116013,
+     &quot;sha256&quot;: &quot;90641ccca814b9d8d59f63576a548bb5612477364462d142a9f741268fbe3b78&quot;,
+     &quot;bvh_frames&quot;: 149,
+     &quot;sampled_frames&quot;: 37,
+     &quot;mse_by_method_horizon&quot;: {
+      &quot;persistence&quot;: {
+       &quot;1&quot;: 0.23640609750295546,
+       &quot;4&quot;: 2.89649585519799,
+       &quot;8&quot;: 5.728743956681322,
+       &quot;15&quot;: null
+      },
+      &quot;linear&quot;: {
+       &quot;1&quot;:
+… truncated in demo; full data in JSON file</pre></details></section>
+<section><h2>Prior summary (race-5, preserved unrescored)</h2>
+<p>Schema 1.1 learned verbs dance/jump/clap/spin evaluate 8/8, tamper
+11/11 rejected, classification 80/80, swim abstention 20/20. Additive
+blending rescued shared-joint signature but primary bar FAILED epsilon
+joint-limit 6/9 evaluation 8/8 (posthoc clamp) — the failure Part A
+addresses by construction. Nonlinear latent (4122 trainable/horizon)
+beat ridge_direct_h only at h15 within-clip, lost pooled. Identity
+descriptor margin -0.137, AUROC 0.730, other-avatar 0.500 chance,
+likeness UNKNOWN. Painted hand gate 1/8 pass_bounded, 1 fail,
+6 not_established; finger count not directly verified.</p></section>
+<script>
+const data = [{"instruction": "wave while bow", "min_s": 1.0}, {"instruction": "bow while reaching", "min_s": 0.908909090909091}, {"instruction": "hide while wave then bow", "min_s": 0.8094761904761906}, {"instruction": "reach while hide", "min_s": 1.0}, {"instruction": "wave while hide", "min_s": 0.8094761904761906}, {"instruction": "dance while wave", "min_s": 0.6263914965550332}, {"instruction": "clap while bow", "min_s": 1.0}, {"instruction": "spin while hide then jump", "min_s": 0.9235922619038593}];
+const c = document.getElementById('blendChart');
+if (c && data.length) {
+  const x = c.getContext('2d');
+  x.fillStyle = '#eee';
+  x.fillText('additive_budget min scale factor s per instruction (1 = unscaled)', 10, 16);
+  const w = 760 / data.length;
+  data.forEach((d, i) => {
+    const h = 140 * d.min_s;
+    x.fillStyle = d.min_s < 1 ? '#fc8' : '#8cf';
+    x.fillRect(20 + i * w, 180 - h, w - 8, h);
+    x.fillStyle = '#eee';
+    x.fillText(d.min_s.toFixed(3), 20 + i * w, 195);
+  });
+}
+</script>

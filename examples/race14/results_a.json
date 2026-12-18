@@ -1,0 +1,454 @@
+{
+ "protocol_sha256": "64bd8c19fc9ce8bcc7a4ded930167b667ada0f2bbe8c4e2372f27dd9b4e79fa1",
+ "arm": "A",
+ "model": "data/external/mediapipe/pose_landmarker_lite.task",
+ "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+ "feature_dim": 76,
+ "feature_names": [
+  "l_elbow",
+  "r_elbow",
+  "l_knee",
+  "r_knee",
+  "l_shoulder",
+  "r_shoulder",
+  "l_hip",
+  "r_hip",
+  "l_ankle",
+  "r_ankle",
+  "torso_lean",
+  "head_tilt",
+  "nose_x",
+  "nose_y",
+  "l_shoulder_x",
+  "l_shoulder_y",
+  "r_shoulder_x",
+  "r_shoulder_y",
+  "l_elbow_x",
+  "l_elbow_y",
+  "r_elbow_x",
+  "r_elbow_y",
+  "l_wrist_x",
+  "l_wrist_y",
+  "r_wrist_x",
+  "r_wrist_y",
+  "l_hip_x",
+  "l_hip_y",
+  "r_hip_x",
+  "r_hip_y",
+  "l_knee_x",
+  "l_knee_y",
+  "r_knee_x",
+  "r_knee_y",
+  "l_ankle_x",
+  "l_ankle_y",
+  "r_ankle_x",
+  "r_ankle_y",
+  "vel_l_elbow",
+  "vel_r_elbow",
+  "vel_l_knee",
+  "vel_r_knee",
+  "vel_l_shoulder",
+  "vel_r_shoulder",
+  "vel_l_hip",
+  "vel_r_hip",
+  "vel_l_ankle",
+  "vel_r_ankle",
+  "vel_torso_lean",
+  "vel_head_tilt",
+  "vel_nose_x",
+  "vel_nose_y",
+  "vel_l_shoulder_x",
+  "vel_l_shoulder_y",
+  "vel_r_shoulder_x",
+  "vel_r_shoulder_y",
+  "vel_l_elbow_x",
+  "vel_l_elbow_y",
+  "vel_r_elbow_x",
+  "vel_r_elbow_y",
+  "vel_l_wrist_x",
+  "vel_l_wrist_y",
+  "vel_r_wrist_x",
+  "vel_r_wrist_y",
+  "vel_l_hip_x",
+  "vel_l_hip_y",
+  "vel_r_hip_x",
+  "vel_r_hip_y",
+  "vel_l_knee_x",
+  "vel_l_knee_y",
+  "vel_r_knee_x",
+  "vel_r_knee_y",
+  "vel_l_ankle_x",
+  "vel_l_ankle_y",
+  "vel_r_ankle_x",
+  "vel_r_ankle_y"
+ ],
+ "manifest": [
+  {
+   "clip": "avatar_idle",
+   "family": "avatar",
+   "path": "examples/race11/frames/idle/",
+   "sha256": "6cae5d601f8ce190e84421519f278fb4d55fc5f20fdbd7a5a0ed227a0be9eace",
+   "frames": 120,
+   "detected": 120,
+   "detection_rate": 1.0,
+   "max_gap_frames": 0,
+   "mean_core_visibility": 0.6114,
+   "frac_core_landmarks_out_of_frame": 0.4781,
+   "scored": true,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye), alpha on white",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_making_something",
+   "family": "avatar",
+   "path": "examples/race11/frames/making_something/",
+   "sha256": "3429672ca7a335470a33dd1e282cfebdebdf2dd06721e232dac9ff4e8c68e84f",
+   "frames": 120,
+   "detected": 120,
+   "detection_rate": 1.0,
+   "max_gap_frames": 0,
+   "mean_core_visibility": 0.7441,
+   "frac_core_landmarks_out_of_frame": 0.25,
+   "scored": true,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye), alpha on white",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_milestone_level_up",
+   "family": "avatar",
+   "path": "examples/race11/frames/milestone_level_up/",
+   "sha256": "6518df129fa74185e665b026b2ce92bc278e5bc0c45c0bd9b0eacc06f18743f2",
+   "frames": 120,
+   "detected": 120,
+   "detection_rate": 1.0,
+   "max_gap_frames": 0,
+   "mean_core_visibility": 0.5687,
+   "frac_core_landmarks_out_of_frame": 0.4854,
+   "scored": true,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye), alpha on white",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_waking",
+   "family": "avatar",
+   "path": "examples/race11/frames/waking/",
+   "sha256": "ff12daa3b1f1020f7fe16f24c72c764c8dd482cdbca4e166f2a09d9f94167dcd",
+   "frames": 120,
+   "detected": 120,
+   "detection_rate": 1.0,
+   "max_gap_frames": 0,
+   "mean_core_visibility": 0.6748,
+   "frac_core_landmarks_out_of_frame": 0.5396,
+   "scored": true,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye), alpha on white",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_working",
+   "family": "avatar",
+   "path": "examples/race11/frames/working/",
+   "sha256": "2405af835bc7ba95a79c7061443ec9d29620ace5a2d33860afd430fde8016f56",
+   "frames": 120,
+   "detected": 120,
+   "detection_rate": 1.0,
+   "max_gap_frames": 0,
+   "mean_core_visibility": 0.6909,
+   "frac_core_landmarks_out_of_frame": 0.2719,
+   "scored": true,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye), alpha on white",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "pd_feline_follies_1919",
+   "family": "pd",
+   "path": "data/external/race13_pd/feline_240p.webm",
+   "sha256": "8f038d80a43318bbd2639bdec5c062f58a0c90d2f6edc9b5514d385aeee5ad73",
+   "bytes": 6874478,
+   "new_download_bytes": 0,
+   "segment": "75s..175s @6fps",
+   "frames": 600,
+   "detected": 38,
+   "detection_rate": 0.0633,
+   "max_gap_frames": 176,
+   "mean_core_visibility": 0.8205,
+   "frac_core_landmarks_out_of_frame": 0.0,
+   "scored": false,
+   "provenance": "actual_animation",
+   "source": "Wikimedia Commons Feline Follies (1919) 240p transcode; public domain (1919 US film, Commons PD); race13 download, not new bytes",
+   "terms": "public domain; local copy gitignored/not redistributed"
+  },
+  {
+   "clip": "pd_krazy_kat_bugologist_1916",
+   "family": "pd",
+   "path": "data/external/race14_pd/krazy_kat_bugologist_1916_silent.ogv",
+   "sha256": "483827e9ba188ce09fec91328af5169ea68d75a66d59237bd1ba39d54cb3c04e",
+   "bytes": 10614941,
+   "new_download_bytes": 10614941,
+   "segment": "20s..120s @6fps",
+   "frames": 600,
+   "detected": 80,
+   "detection_rate": 0.1333,
+   "max_gap_frames": 167,
+   "mean_core_visibility": 0.8538,
+   "frac_core_landmarks_out_of_frame": 0.0,
+   "scored": false,
+   "provenance": "actual_animation",
+   "source": "Wikimedia Commons File:Krazy Kat Bugologist 1916 silent.ogv; page states public domain in the United States (first publication prior to 1931); George Herriman / Frank Meier, 1916",
+   "terms": "public domain; local copy gitignored/not redistributed"
+  },
+  {
+   "clip": "pd_felix_gets_broadcasted_1923",
+   "family": "pd",
+   "path": "data/external/race14_pd/felix_gets_broadcasted_1923_240p.webm",
+   "sha256": "0f7b868b6969a5769d3b2d3d51349b037098ef122a279c0dd3b3ae1efd97d2d8",
+   "bytes": 8318076,
+   "new_download_bytes": 8318076,
+   "segment": "20s..120s @6fps",
+   "frames": 600,
+   "detected": 45,
+   "detection_rate": 0.075,
+   "max_gap_frames": 174,
+   "mean_core_visibility": 0.8395,
+   "frac_core_landmarks_out_of_frame": 0.0,
+   "scored": false,
+   "provenance": "actual_animation",
+   "source": "Wikimedia Commons File:Felix Gets Broadcasted (1923).ogv, 240p VP9 transcode; Commons page carries PD tag, dated 15 June 1923 (pre-1931 US); added soundtrack not used, frames only",
+   "terms": "public domain; local copy gitignored/not redistributed"
+  }
+ ],
+ "rejected": [
+  {
+   "clip": "humorous_phases_of_funny_faces_1906",
+   "reason": "Commons original 18.97MB exceeds 12MB cap; 240p transcode not generated (404, transcode queue on file page); nothing downloaded/kept",
+   "terms": "PD-old-80-expired / CC-PD-Mark categories on Commons page"
+  }
+ ],
+ "excluded_below_50pct_detection": [
+  "pd_feline_follies_1919",
+  "pd_krazy_kat_bugologist_1916",
+  "pd_felix_gets_broadcasted_1923"
+ ],
+ "new_download_bytes": 18933017,
+ "caps": {
+  "per_file_max": 12000000,
+  "total_new_max": 24000000,
+  "note": "each new file and total under cap in both MB/MiB"
+ },
+ "avatar_loco_delta_mse": {
+  "1": {
+   "per_clip": {
+    "avatar_idle": {
+     "persistence": 8.07593,
+     "linear": 24.69193,
+     "ridge": 17.48892,
+     "jepa": 8.30589
+    },
+    "avatar_making_something": {
+     "persistence": 0.20349,
+     "linear": 0.63539,
+     "ridge": 0.33121,
+     "jepa": 0.37901
+    },
+    "avatar_milestone_level_up": {
+     "persistence": 1.19492,
+     "linear": 3.89235,
+     "ridge": 1.25709,
+     "jepa": 1.30849
+    },
+    "avatar_waking": {
+     "persistence": 6.82632,
+     "linear": 21.90614,
+     "ridge": 12.83079,
+     "jepa": 6.96361
+    },
+    "avatar_working": {
+     "persistence": 1.28773,
+     "linear": 4.04058,
+     "ridge": 1.17856,
+     "jepa": 1.40973
+    }
+   },
+   "persistence": 3.51768,
+   "linear": 11.03328,
+   "ridge": 6.61731,
+   "jepa": 3.67335
+  },
+  "4": {
+   "per_clip": {
+    "avatar_idle": {
+     "persistence": 8.87529,
+     "linear": 162.97924,
+     "ridge": 22.40192,
+     "jepa": 8.75392
+    },
+    "avatar_making_something": {
+     "persistence": 0.18439,
+     "linear": 4.31563,
+     "ridge": 0.33252,
+     "jepa": 0.33573
+    },
+    "avatar_milestone_level_up": {
+     "persistence": 0.98706,
+     "linear": 25.01764,
+     "ridge": 2.0403,
+     "jepa": 1.26281
+    },
+    "avatar_waking": {
+     "persistence": 5.7627,
+     "linear": 143.0623,
+     "ridge": 16.80042,
+     "jepa": 6.32986
+    },
+    "avatar_working": {
+     "persistence": 1.02343,
+     "linear": 26.55112,
+     "ridge": 1.74425,
+     "jepa": 1.34406
+    }
+   },
+   "persistence": 3.36657,
+   "linear": 72.38519,
+   "ridge": 8.66388,
+   "jepa": 3.60528,
+   "ridge_shuffled": 11.58987
+  },
+  "8": {
+   "per_clip": {
+    "avatar_idle": {
+     "persistence": 12.20063,
+     "linear": 608.31212,
+     "ridge": 25.96585,
+     "jepa": 12.61815
+    },
+    "avatar_making_something": {
+     "persistence": 0.19222,
+     "linear": 15.15559,
+     "ridge": 0.43419,
+     "jepa": 0.3458
+    },
+    "avatar_milestone_level_up": {
+     "persistence": 1.04719,
+     "linear": 86.18998,
+     "ridge": 1.69011,
+     "jepa": 1.31548
+    },
+    "avatar_waking": {
+     "persistence": 4.6005,
+     "linear": 430.97651,
+     "ridge": 15.78589,
+     "jepa": 4.93924
+    },
+    "avatar_working": {
+     "persistence": 1.02521,
+     "linear": 92.72971,
+     "ridge": 3.7799,
+     "jepa": 1.30114
+    }
+   },
+   "persistence": 3.81315,
+   "linear": 246.67278,
+   "ridge": 9.53119,
+   "jepa": 4.10396,
+   "ridge_shuffled": 12.25451
+  },
+  "15": {
+   "per_clip": {
+    "avatar_idle": {
+     "persistence": 14.13805,
+     "linear": 1788.98943,
+     "ridge": 25.62723,
+     "jepa": 14.37533
+    },
+    "avatar_making_something": {
+     "persistence": 0.19873,
+     "linear": 47.97069,
+     "ridge": 0.50842,
+     "jepa": 0.4056
+    },
+    "avatar_milestone_level_up": {
+     "persistence": 1.13291,
+     "linear": 287.69123,
+     "ridge": 2.42791,
+     "jepa": 1.39225
+    },
+    "avatar_waking": {
+     "persistence": 5.71609,
+     "linear": 1445.40169,
+     "ridge": 15.05351,
+     "jepa": 6.01873
+    },
+    "avatar_working": {
+     "persistence": 0.98395,
+     "linear": 297.47231,
+     "ridge": 3.77655,
+     "jepa": 1.36223
+    }
+   },
+   "persistence": 4.43395,
+   "linear": 773.50507,
+   "ridge": 9.47872,
+   "jepa": 4.71083
+  }
+ },
+ "cross_family_delta_mse": {},
+ "jepa_params": {
+  "trainable": 8336,
+  "ema_nontrainable": 7724,
+  "decoder_ridge": 988,
+  "imported": 0,
+  "din": 228
+ },
+ "latent_ranks": {
+  "all_trainings": [
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12
+  ],
+  "min": 12,
+  "median": 12.0
+ },
+ "b6_shape_descriptor_race13_cited": {
+  "note": "race13 15d shape descriptor, LOCO over avatar+Feline mixed (not cross-family); cited per protocol B6, not rescored",
+  "avatar_pd_loco_delta_mse": {
+   "8": {
+    "persistence": 0.44438,
+    "jepa": 0.51047
+   },
+   "15": {
+    "persistence": 0.80228,
+    "jepa": 1.26519
+   }
+  }
+ },
+ "bars": {
+  "B1_provenance_0_own_output": "PASS",
+  "B2_detection_reported_excluded_named": "PASS",
+  "B3_primary_transfer_jepa_beats_persistence_h8_h15_one_direction": "FAIL",
+  "B3_detail": {},
+  "B4_shuffled_control_worse_h8_all_settings": "PASS",
+  "B5_latent_rank_ge6_min_over_trainings": "PASS",
+  "B6_semantic_vs_shape_reported": "PASS"
+ }
+}

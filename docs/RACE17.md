@@ -1,0 +1,5 @@
+# Race17 single-panel replication gate
+Owner photo = 1 panel = 1 frame. Eye representation `examples/race17/panel.uai.json` (no original pixels). Artist repainted from representation description only; original NOT passed as generator reference. Side-by-side + scorer in examples/race17. Learning LOCKED until owner all-pass verdict (identity/composition/pose/hair/face/dress/world/colour/line/no-loss).
+
+## Tool-only full-res rerun (owner: matched but blurry/pixel-limited)
+Yes — harness limits: intake resized 622x981 -> 320x320 (aspect squash) and QDIV=2 coarse quantization. Removed machine-only: original 622x981 preserved (edge-pad 624x984, crop back), QDIV=16 finer quantization, larger declared representation 696,571 B, 649,334 nonzero coefficients. Replica MAE 0.4069 / PSNR 53.538 dB vs 320 coarse MAE 3.5705 / 33.756 dB (each vs its own input). No external intelligence/generator/Muse repaint; NPC refusal + no-original audit pass. Bound: DCT measurement/codec-like, not semantic drawing. Learning LOCKED, owner eye unjudged. Files: examples/race17/toolonly_full/.

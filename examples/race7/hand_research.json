@@ -1,0 +1,527 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (8 example images only) + primary-source licence research",
+  "protocol": {
+    "file": "docs/RACE7_PROTOCOL.md",
+    "sha256": "8641ec0c20a4ca5588241ed987e45a217a0e10b23dc18823364583b99e3b6e85",
+    "part": "C",
+    "pre_registered_before_scoring": true,
+    "tuning_after_scoring": false
+  },
+  "candidates": [
+    {
+      "name": "FreiHAND",
+      "primary_source": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreihandDataset.en.html",
+      "content": "130240 training (4x32560) + 3960 evaluation RGB 224x224, 21 3D keypoints, mask, shape (full set)",
+      "licence_primary_text": "provided for research purposes only and without any warranty. Any commercial use is prohibited. If you use the dataset or parts of it in your research, you must cite the respective paper",
+      "download_gate": "none seen on primary page (direct links)",
+      "sizes_primary": "full v2 3.7GB; evaluation+annotations 724MB; 8 example RGB PNGs on the page, HEAD total 712821 bytes",
+      "decision": "download_example_sample_only",
+      "reason": "full archives exceed 20MB cap; the page's example RGB images are parts of the dataset under the same research-only terms, <=20MB, no registration. Research use only, cite Zimmermann et al. ICCV 2019, no redistribution, gitignored."
+    },
+    {
+      "name": "HaGRID (HaGRIDv2)",
+      "primary_source": "https://github.com/hukenovs/hagrid",
+      "content": "1086158 FullHD RGB, gesture classes, hand boxes, MediaPipe-auto-annotated landmarks",
+      "licence_primary_text": "licensed under a variant of Creative Commons Attribution-ShareAlike 4.0; specific licence is a PDF in repo (license/en_us.pdf), text not verified here",
+      "download_gate": "none seen (direct archive links)",
+      "sizes_primary": "full 1.5TB; 512px version 119.4GB; smallest per-gesture archive no_gesture 493.9MB",
+      "decision": "reject_no_download",
+      "reason": "smallest offered archive 493.9MB > 20MB cap and the licence is a 'variant' whose specific terms were not verified from the primary PDF; not clearly permitted at sample size."
+    },
+    {
+      "name": "InterHand2.6M",
+      "primary_source": "https://mks0601.github.io/InterHand2.6M/",
+      "content": "2.59M real RGB frames, single + interacting hands, 3D joint GT",
+      "licence_primary_text": "no licence/terms section on the official page as fetched",
+      "download_gate": "direct S3/Drive links",
+      "sizes_primary": "images 80GB (5fps), 365GB (30fps)",
+      "decision": "reject_no_download",
+      "reason": "size >> 20MB cap and licence not stated on the primary page, so not clearly permitted."
+    },
+    {
+      "name": "HO3D (HO-3D v2/v3)",
+      "primary_source": "https://github.com/shreyashampali/ho3d",
+      "content": "103462 annotated RGB(-D) hand-object images (v3), 3D hand/object pose",
+      "licence_primary_text": "academic research only, free to researchers from educational or research institutes for non-commercial purposes; not redistribute/modificate/commercial use; cite",
+      "download_gate": "OneDrive full-dataset links; no small sample offered",
+      "sizes_primary": "full dataset only; no <=20MB sample on primary page",
+      "decision": "reject_no_download",
+      "reason": "no small sample; full download exceeds cap and terms restrict to educational/research institutes (eligibility not established for this project)."
+    },
+    {
+      "name": "RHD (Rendered Handpose Dataset)",
+      "primary_source": "https://github.com/lmb-freiburg/hand3d",
+      "content": "synthetic rendered hand images with 2D/3D keypoints (41k train / 2.7k eval per literature)",
+      "licence_primary_text": "repo code GPL-2.0; dataset licence not stated on the primary repo page as fetched",
+      "download_gate": "direct dataset link from repo",
+      "sizes_primary": "full dataset; no small sample verified",
+      "decision": "reject_no_download",
+      "reason": "synthetic renders, not photorealistic samples; dataset licence not clearly stated on primary source."
+    },
+    {
+      "name": "NYU hand pose dataset",
+      "primary_source": "primary dataset page not located in this search (Tompson et al. 2014)",
+      "content": "72757 train / 8252 test RGB-D Kinect frames, 36 joints (literature)",
+      "licence_primary_text": "not established from a primary source in this research",
+      "download_gate": "not established from primary source",
+      "sizes_primary": "full dataset only",
+      "decision": "reject_no_download",
+      "reason": "licence/gate not established from primary source; depth-centric Kinect data, no small photorealistic RGB sample verified."
+    },
+    {
+      "name": "MediaPipe sample images",
+      "primary_source": "https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker",
+      "content": "hand landmarker task, code samples, model bundle",
+      "licence_primary_text": "code samples Apache-2.0 / page CC BY 4.0; no sample hand image with a clear image licence located on primary pages",
+      "download_gate": "none for code/model",
+      "sizes_primary": "model bundle already local (race-5/6)",
+      "decision": "reject_no_download",
+      "reason": "no photorealistic sample image whose image licence is clearly stated on a primary source; code/model licence does not cover sample photos."
+    }
+  ],
+  "downloaded": {
+    "source": "FreiHAND dataset page example RGB images",
+    "primary_source": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreihandDataset.en.html",
+    "licence": "research purposes only; commercial use prohibited; cite Zimmermann et al., FreiHAND, ICCV 2019",
+    "files": [
+      {
+        "file": "001_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/001_rgb.png",
+        "bytes": 90818,
+        "sha256": "7979c17d64bc966d7c728010473b9074fa0384514105c4eacc8aa6daf3988051",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/001_rgb.png"
+      },
+      {
+        "file": "006_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/006_rgb.png",
+        "bytes": 88818,
+        "sha256": "94c11734908be3b10463cfb8840646b165a4c3fb950c33c9051650420a977922",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/006_rgb.png"
+      },
+      {
+        "file": "010_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/010_rgb.png",
+        "bytes": 90401,
+        "sha256": "069e49e15eea85c4ab39a3e231c232d4af44d28c1904313a1654b50103efe43d",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/010_rgb.png"
+      },
+      {
+        "file": "012_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/012_rgb.png",
+        "bytes": 90720,
+        "sha256": "1e5ea6af6424e332df73078bad79241fdbde03f1e4ca29262ecc33de0870cf66",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/012_rgb.png"
+      },
+      {
+        "file": "018_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/018_rgb.png",
+        "bytes": 94896,
+        "sha256": "2ac669a90284359fe12641aabe9334f82f35b9bbb18e782bb74f61a1f07f4559",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/018_rgb.png"
+      },
+      {
+        "file": "020_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/020_rgb.png",
+        "bytes": 82727,
+        "sha256": "60683ddd2dc42a1bfa583fcc5c07d046e515d8994e39bae91c99a8b6bd9c08ce",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/020_rgb.png"
+      },
+      {
+        "file": "025_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/025_rgb.png",
+        "bytes": 83070,
+        "sha256": "41c95ab7fe65e9d61f4a580338f973d89b90385b098414980ba1d33ae3142c63",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/025_rgb.png"
+      },
+      {
+        "file": "028_rgb.png",
+        "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/028_rgb.png",
+        "bytes": 91371,
+        "sha256": "825e93bd3ce95a4febeb731de3211015483478cc199a5724502aaf96c2a8bb04",
+        "local_path": "uai/data/external/race7_hands/freihand_examples/028_rgb.png"
+      }
+    ],
+    "total_bytes": 712821,
+    "cap_bytes": 20971520,
+    "registration_or_paid_gate": "none",
+    "storage": "data/external/race7_hands/freihand_examples/",
+    "gitignore_covers_data_external": true,
+    "redistributed": false
+  },
+  "detection_and_gate": {
+    "images": 8,
+    "images_with_hand_detected": 5,
+    "detection_rate": "5/8",
+    "hands_total": 5,
+    "per_hand_gate_v2_verdicts": {
+      "pass_bounded": 4,
+      "fail": 1
+    },
+    "landmark_accuracy": "UNKNOWN (no numeric GT for example images; overlays only)"
+  },
+  "per_image": [
+    {
+      "file": "001_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/001_rgb.png",
+      "bytes": 90818,
+      "sha256": "7979c17d64bc966d7c728010473b9074fa0384514105c4eacc8aa6daf3988051",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/001_rgb.png",
+      "hands_detected": 1,
+      "detected_handedness": [
+        "Right"
+      ],
+      "handedness_scores": [
+        0.9923
+      ],
+      "per_hand_gate_race5": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.085348,
+            "finger_over_palm": {
+              "thumb": 0.675,
+              "index": 0.739,
+              "middle": 1.1056,
+              "ring": 1.0196,
+              "little": 0.7999
+            },
+            "worst_phalanx_fraction_factor": 1.6895,
+            "min_interior_angle_deg": 131.66,
+            "min_tip_separation_over_palm": 0.4047
+          }
+        }
+      ],
+      "per_hand_gate_v2": [
+        {
+          "verdict": "fail",
+          "failed": [
+            "h_chirality_matches_handedness"
+          ],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.085348,
+            "finger_over_palm": {
+              "thumb": 0.675,
+              "index": 0.739,
+              "middle": 1.1056,
+              "ring": 1.0196,
+              "little": 0.7999
+            },
+            "worst_phalanx_fraction_factor": 1.6895,
+            "min_interior_angle_deg": 131.66,
+            "min_tip_separation_over_palm": 0.4047,
+            "chirality_cross_z": 0.000497
+          }
+        }
+      ],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    },
+    {
+      "file": "006_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/006_rgb.png",
+      "bytes": 88818,
+      "sha256": "94c11734908be3b10463cfb8840646b165a4c3fb950c33c9051650420a977922",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/006_rgb.png",
+      "hands_detected": 1,
+      "detected_handedness": [
+        "Right"
+      ],
+      "handedness_scores": [
+        0.8966
+      ],
+      "per_hand_gate_race5": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.093965,
+            "finger_over_palm": {
+              "thumb": 0.8546,
+              "index": 0.8261,
+              "middle": 0.7855,
+              "ring": 0.6532,
+              "little": 0.4946
+            },
+            "worst_phalanx_fraction_factor": 1.9584,
+            "min_interior_angle_deg": 111.68,
+            "min_tip_separation_over_palm": 0.2044
+          }
+        }
+      ],
+      "per_hand_gate_v2": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.093965,
+            "finger_over_palm": {
+              "thumb": 0.8546,
+              "index": 0.8261,
+              "middle": 0.7855,
+              "ring": 0.6532,
+              "little": 0.4946
+            },
+            "worst_phalanx_fraction_factor": 1.9584,
+            "min_interior_angle_deg": 111.68,
+            "min_tip_separation_over_palm": 0.2044,
+            "chirality_cross_z": -0.004792
+          }
+        }
+      ],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    },
+    {
+      "file": "010_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/010_rgb.png",
+      "bytes": 90401,
+      "sha256": "069e49e15eea85c4ab39a3e231c232d4af44d28c1904313a1654b50103efe43d",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/010_rgb.png",
+      "hands_detected": 1,
+      "detected_handedness": [
+        "Right"
+      ],
+      "handedness_scores": [
+        0.9696
+      ],
+      "per_hand_gate_race5": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.093121,
+            "finger_over_palm": {
+              "thumb": 0.7868,
+              "index": 0.6614,
+              "middle": 0.9518,
+              "ring": 0.9331,
+              "little": 0.6486
+            },
+            "worst_phalanx_fraction_factor": 1.6667,
+            "min_interior_angle_deg": 106.11,
+            "min_tip_separation_over_palm": 0.2542
+          }
+        }
+      ],
+      "per_hand_gate_v2": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.093121,
+            "finger_over_palm": {
+              "thumb": 0.7868,
+              "index": 0.6614,
+              "middle": 0.9518,
+              "ring": 0.9331,
+              "little": 0.6486
+            },
+            "worst_phalanx_fraction_factor": 1.6667,
+            "min_interior_angle_deg": 106.11,
+            "min_tip_separation_over_palm": 0.2542,
+            "chirality_cross_z": -0.001325
+          }
+        }
+      ],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    },
+    {
+      "file": "012_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/012_rgb.png",
+      "bytes": 90720,
+      "sha256": "1e5ea6af6424e332df73078bad79241fdbde03f1e4ca29262ecc33de0870cf66",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/012_rgb.png",
+      "hands_detected": 0,
+      "detected_handedness": [],
+      "handedness_scores": [],
+      "per_hand_gate_race5": [],
+      "per_hand_gate_v2": [],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    },
+    {
+      "file": "018_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/018_rgb.png",
+      "bytes": 94896,
+      "sha256": "2ac669a90284359fe12641aabe9334f82f35b9bbb18e782bb74f61a1f07f4559",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/018_rgb.png",
+      "hands_detected": 0,
+      "detected_handedness": [],
+      "handedness_scores": [],
+      "per_hand_gate_race5": [],
+      "per_hand_gate_v2": [],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    },
+    {
+      "file": "020_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/020_rgb.png",
+      "bytes": 82727,
+      "sha256": "60683ddd2dc42a1bfa583fcc5c07d046e515d8994e39bae91c99a8b6bd9c08ce",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/020_rgb.png",
+      "hands_detected": 0,
+      "detected_handedness": [],
+      "handedness_scores": [],
+      "per_hand_gate_race5": [],
+      "per_hand_gate_v2": [],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    },
+    {
+      "file": "025_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/025_rgb.png",
+      "bytes": 83070,
+      "sha256": "41c95ab7fe65e9d61f4a580338f973d89b90385b098414980ba1d33ae3142c63",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/025_rgb.png",
+      "hands_detected": 1,
+      "detected_handedness": [
+        "Right"
+      ],
+      "handedness_scores": [
+        0.9884
+      ],
+      "per_hand_gate_race5": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.087578,
+            "finger_over_palm": {
+              "thumb": 0.5956,
+              "index": 0.7728,
+              "middle": 1.0048,
+              "ring": 0.8435,
+              "little": 0.6723
+            },
+            "worst_phalanx_fraction_factor": 1.356,
+            "min_interior_angle_deg": 148.23,
+            "min_tip_separation_over_palm": 0.3441
+          }
+        }
+      ],
+      "per_hand_gate_v2": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.087578,
+            "finger_over_palm": {
+              "thumb": 0.5956,
+              "index": 0.7728,
+              "middle": 1.0048,
+              "ring": 0.8435,
+              "little": 0.6723
+            },
+            "worst_phalanx_fraction_factor": 1.356,
+            "min_interior_angle_deg": 148.23,
+            "min_tip_separation_over_palm": 0.3441,
+            "chirality_cross_z": -0.004255
+          }
+        }
+      ],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    },
+    {
+      "file": "028_rgb.png",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreiHAND/028_rgb.png",
+      "bytes": 91371,
+      "sha256": "825e93bd3ce95a4febeb731de3211015483478cc199a5724502aaf96c2a8bb04",
+      "local_path": "uai/data/external/race7_hands/freihand_examples/028_rgb.png",
+      "hands_detected": 1,
+      "detected_handedness": [
+        "Right"
+      ],
+      "handedness_scores": [
+        0.9453
+      ],
+      "per_hand_gate_race5": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.089331,
+            "finger_over_palm": {
+              "thumb": 0.8166,
+              "index": 0.7737,
+              "middle": 0.9171,
+              "ring": 0.8383,
+              "little": 0.7455
+            },
+            "worst_phalanx_fraction_factor": 1.4687,
+            "min_interior_angle_deg": 127.87,
+            "min_tip_separation_over_palm": 0.2173
+          }
+        }
+      ],
+      "per_hand_gate_v2": [
+        {
+          "verdict": "pass_bounded",
+          "failed": [],
+          "detail": {
+            "handedness": "Right",
+            "in_frame": "21/21",
+            "palm_world": 0.089331,
+            "finger_over_palm": {
+              "thumb": 0.8166,
+              "index": 0.7737,
+              "middle": 0.9171,
+              "ring": 0.8383,
+              "little": 0.7455
+            },
+            "worst_phalanx_fraction_factor": 1.4687,
+            "min_interior_angle_deg": 127.87,
+            "min_tip_separation_over_palm": 0.2173,
+            "chirality_cross_z": -0.004348
+          }
+        }
+      ],
+      "image_gate_race5_expected_2_hands": {
+        "verdict": "not_established",
+        "bound": "race-5 image gate expects 2 opposite hands (avatar frames); FreiHAND examples show 1 hand, so not_established there is a protocol mismatch, not a hand defect. Per-hand gate is the applicable one."
+      }
+    }
+  ],
+  "bounds": [
+    "Example images are page illustrations (parts of the dataset), not a labelled sample pack: no numeric landmark GT, landmark accuracy UNKNOWN, no accuracy claim.",
+    "8 images, 1 hand each expected by construction of the examples; detection rate is descriptive for these images only, not a detector benchmark.",
+    "Per-hand gate = race-5 criteria a-g + race-6 chirality h; chirality was validated on synthetic convention only, so a chirality failure on a real photo may be palm-vs-back ambiguity, not anatomy failure.",
+    "FreiHAND hands are real hands against composited backgrounds (green-screen post-processing per primary page); transfer to painted avatar hands NOT ESTABLISHED.",
+    "Licence bound: research use only, no commercial use, no redistribution; data stays gitignored. If the project's use stops being research, delete the sample.",
+    "Imported Google hand landmarker (Apache-2.0), 0 trainable-by-UAI parameters. No general/pro claim."
+  ]
+}

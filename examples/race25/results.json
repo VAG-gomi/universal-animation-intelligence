@@ -1,0 +1,596 @@
+{
+ "protocol": "Race25 owner: raw trace shown, need after learning model replicate what it saw. Learn phase/oscillator per macroblock + delta sign-flip from TRACE actual loops (race20 representations + race24 TRACE summaries); generate replica from learned model + seed panel ONLY, no raw trace overlay, no external intelligence, no own-output training; side-by-side actual vs learned replica; deep numbers vs copy; seen-loop = memorized phase advance disclosed; LOCO = generalization arm FAIL kept if worse than copy.",
+ "protocol_sha256": "7e9b4071309c822eb8f39b87b21d9155cf8e69be414b99f69f7987bf007d2495",
+ "external_intelligence_in_loop": false,
+ "own_output_training": false,
+ "raw_trace_overlay_in_replica": false,
+ "seed_only": true,
+ "training_material": "race20 .uai representations of actual loops + race24 TRACE summaries; sha256 below",
+ "representation_sha256": {
+  "idle": "1728715c24dec5c222f7e629ab1bca5f88e4a2c74a30d536755e732e4d0e3f78",
+  "making_something": "297c9f5ac8daf32d0df6df49e69d5040d2dc8a655999bf0bd5f5892fac78f3a9",
+  "milestone_level_up": "1905b48bb91af42840180a2ef3eaa097287c5faddca2d9cca85c3757285f451b",
+  "waking": "a914b81543279be62b61b26725110af5c2c0d66a97e8e82ecb84ebfac13feeaf",
+  "working": "c33eafcd03d5ecd95cdbc4f05948a2aebdeddbbb8bee4df89742cbcdb763901b"
+ },
+ "trace_summaries": {
+  "idle": {
+   "mean_cost": 0.1437,
+   "mean_confidence": 0.9364,
+   "mean_displacement_px": 0.0646,
+   "unknown_fraction": 0.074,
+   "occluded_fraction": 0.0519,
+   "ambiguous_fraction": 0.0027,
+   "mean_threshold": 0.3481,
+   "mean_birth": 182.33,
+   "mean_death": 182.29
+  },
+  "making_something": {
+   "mean_cost": 0.1845,
+   "mean_confidence": 0.8978,
+   "mean_displacement_px": 0.1548,
+   "unknown_fraction": 0.0524,
+   "occluded_fraction": 0.0589,
+   "ambiguous_fraction": 0.0062,
+   "mean_threshold": 0.5158,
+   "mean_birth": 114.9,
+   "mean_death": 114.92
+  },
+  "milestone_level_up": {
+   "mean_cost": 0.3582,
+   "mean_confidence": 0.7712,
+   "mean_displacement_px": 1.7648,
+   "unknown_fraction": 0.0109,
+   "occluded_fraction": 0.1513,
+   "ambiguous_fraction": 0.0674,
+   "mean_threshold": 1.1465,
+   "mean_birth": 234.35,
+   "mean_death": 234.09
+  },
+  "waking": {
+   "mean_cost": 0.2414,
+   "mean_confidence": 0.8472,
+   "mean_displacement_px": 0.8271,
+   "unknown_fraction": 0.0244,
+   "occluded_fraction": 0.0973,
+   "ambiguous_fraction": 0.0428,
+   "mean_threshold": 0.8971,
+   "mean_birth": 196.71,
+   "mean_death": 196.71
+  },
+  "working": {
+   "mean_cost": 0.0544,
+   "mean_confidence": 0.9592,
+   "mean_displacement_px": 0.0065,
+   "unknown_fraction": 0.0262,
+   "occluded_fraction": 0.0038,
+   "ambiguous_fraction": 0.0002,
+   "mean_threshold": 0.2683,
+   "mean_birth": 42.85,
+   "mean_death": 42.84
+  }
+ },
+ "seen_loop": {
+  "train_loops": [
+   "idle",
+   "making_something",
+   "milestone_level_up",
+   "waking",
+   "working"
+  ],
+  "params": {
+   "pc_components_K": 80,
+   "pc_var_frac": 0.9451,
+   "oscillator_theta_channels": 45,
+   "amplitude_map_values": 40500,
+   "sign_flip_rate": 0.2743,
+   "delta_lag1_corr": 0.2535,
+   "trace_confidence_gate": 0.8823599999999999,
+   "median_period_panels": 120.0
+  },
+  "seed": "idle panel 2 only",
+  "horizon": 60,
+  "bound": "memorized phase-trajectory advance; not novel acting",
+  "phase": {
+   "identified_loop": "idle",
+   "identified_phase": 2,
+   "loop_distances": {
+    "idle": 0.8931,
+    "making_something": 2.3372,
+    "milestone_level_up": 1.8287,
+    "waking": 1.8207,
+    "working": 2.6133
+   },
+   "mode": "phase",
+   "deep_vs_actual": {
+    "mae": 11.9364,
+    "mae_per_channel": [
+     12.6828,
+     11.7898,
+     11.3366
+    ],
+    "psnr_db": 19.777,
+    "exact_pixel_frac": 0.02,
+    "pct_diff_le_1": 0.1731,
+    "pct_diff_gt_5": 0.442987,
+    "max_diff": 318,
+    "per_frame_mae_first_mid_last": [
+     3.1452,
+     10.7563,
+     18.2367
+    ],
+    "per_frame_mae_max": 18.2367,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 0.6594,
+    "spacing_abs_error_mean": 1.6867,
+    "spacing_corr": 0.9678
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 15.8595
+  },
+  "oscillator": {
+   "identified_loop": "idle",
+   "identified_phase": 2,
+   "loop_distances": {
+    "idle": 0.8931,
+    "making_something": 2.3372,
+    "milestone_level_up": 1.8287,
+    "waking": 1.8207,
+    "working": 2.6133
+   },
+   "mode": "oscillator",
+   "deep_vs_actual": {
+    "mae": 16.5293,
+    "mae_per_channel": [
+     18.4237,
+     16.1703,
+     14.9938
+    ],
+    "psnr_db": 16.996,
+    "exact_pixel_frac": 0.2178,
+    "pct_diff_le_1": 0.3112,
+    "pct_diff_gt_5": 0.469615,
+    "max_diff": 364,
+    "per_frame_mae_first_mid_last": [
+     3.6456,
+     16.3231,
+     23.9696
+    ],
+    "per_frame_mae_max": 23.9696,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 0.3547,
+    "spacing_abs_error_mean": 2.6446,
+    "spacing_corr": -0.3398
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 16.7595
+  }
+ },
+ "loco": {
+  "idle": {
+   "params": {
+    "pc_components_K": 80,
+    "pc_var_frac": 0.9574,
+    "oscillator_theta_channels": 45,
+    "amplitude_map_values": 40500,
+    "sign_flip_rate": 0.2692,
+    "delta_lag1_corr": 0.2618,
+    "trace_confidence_gate": 0.86885,
+    "median_period_panels": 120.0
+   },
+   "seed": "idle panel 10 only",
+   "phase": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 98,
+    "loop_distances": {
+     "making_something": 2.2234,
+     "milestone_level_up": 1.6839,
+     "waking": 1.6909,
+     "working": 2.4732
+    },
+    "mode": "phase",
+    "deep_vs_actual": {
+     "mae": 31.9293,
+     "mae_per_channel": [
+      35.0961,
+      31.5199,
+      29.172
+     ],
+     "psnr_db": 12.875,
+     "exact_pixel_frac": 0.02,
+     "pct_diff_le_1": 0.1369,
+     "pct_diff_gt_5": 0.654208,
+     "max_diff": 434,
+     "per_frame_mae_first_mid_last": [
+      2.2347,
+      26.0619,
+      40.9378
+     ],
+     "per_frame_mae_max": 49.2913,
+     "spacing_original_median": 3.6474,
+     "spacing_replica_median": 7.5121,
+     "spacing_abs_error_mean": 3.5544,
+     "spacing_corr": 0.2206
+    },
+    "copy_seed_mae": 14.0251,
+    "shuffled_gen_mae": 31.9194
+   },
+   "oscillator": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 98,
+    "loop_distances": {
+     "making_something": 2.2234,
+     "milestone_level_up": 1.6839,
+     "waking": 1.6909,
+     "working": 2.4732
+    },
+    "mode": "oscillator",
+    "deep_vs_actual": {
+     "mae": 44.0689,
+     "mae_per_channel": [
+      46.8302,
+      44.8141,
+      40.5624
+     ],
+     "psnr_db": 11.187,
+     "exact_pixel_frac": 0.1922,
+     "pct_diff_le_1": 0.2383,
+     "pct_diff_gt_5": 0.705455,
+     "max_diff": 429,
+     "per_frame_mae_first_mid_last": [
+      22.5104,
+      44.0654,
+      44.673
+     ],
+     "per_frame_mae_max": 46.7103,
+     "spacing_original_median": 3.6474,
+     "spacing_replica_median": 0.6631,
+     "spacing_abs_error_mean": 3.0267,
+     "spacing_corr": -0.1848
+    },
+    "copy_seed_mae": 14.0251,
+    "shuffled_gen_mae": 43.6032
+   }
+  },
+  "making_something": {
+   "params": {
+    "pc_components_K": 80,
+    "pc_var_frac": 0.9596,
+    "oscillator_theta_channels": 45,
+    "amplitude_map_values": 40500,
+    "sign_flip_rate": 0.2945,
+    "delta_lag1_corr": 0.2195,
+    "trace_confidence_gate": 0.8785000000000001,
+    "median_period_panels": 120.0
+   },
+   "seed": "making_something panel 10 only",
+   "phase": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 96,
+    "loop_distances": {
+     "idle": 2.0159,
+     "milestone_level_up": 1.5019,
+     "waking": 1.7612,
+     "working": 2.5009
+    },
+    "mode": "phase",
+    "deep_vs_actual": {
+     "mae": 30.9082,
+     "mae_per_channel": [
+      33.6735,
+      30.9608,
+      28.0903
+     ],
+     "psnr_db": 13.256,
+     "exact_pixel_frac": 0.02,
+     "pct_diff_le_1": 0.1511,
+     "pct_diff_gt_5": 0.634689,
+     "max_diff": 461,
+     "per_frame_mae_first_mid_last": [
+      3.5583,
+      30.2939,
+      32.5229
+     ],
+     "per_frame_mae_max": 46.3902,
+     "spacing_original_median": 3.2019,
+     "spacing_replica_median": 6.8552,
+     "spacing_abs_error_mean": 3.4155,
+     "spacing_corr": -0.2547
+    },
+    "copy_seed_mae": 15.4364,
+    "shuffled_gen_mae": 31.2102
+   },
+   "oscillator": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 96,
+    "loop_distances": {
+     "idle": 2.0159,
+     "milestone_level_up": 1.5019,
+     "waking": 1.7612,
+     "working": 2.5009
+    },
+    "mode": "oscillator",
+    "deep_vs_actual": {
+     "mae": 37.1551,
+     "mae_per_channel": [
+      44.2984,
+      35.4539,
+      31.7131
+     ],
+     "psnr_db": 12.721,
+     "exact_pixel_frac": 0.2089,
+     "pct_diff_le_1": 0.2634,
+     "pct_diff_gt_5": 0.688978,
+     "max_diff": 404,
+     "per_frame_mae_first_mid_last": [
+      17.5486,
+      38.1855,
+      33.9765
+     ],
+     "per_frame_mae_max": 40.9105,
+     "spacing_original_median": 3.2019,
+     "spacing_replica_median": 0.6892,
+     "spacing_abs_error_mean": 2.6925,
+     "spacing_corr": -0.0165
+    },
+    "copy_seed_mae": 15.4364,
+    "shuffled_gen_mae": 37.4143
+   }
+  },
+  "milestone_level_up": {
+   "params": {
+    "pc_components_K": 80,
+    "pc_var_frac": 0.9701,
+    "oscillator_theta_channels": 45,
+    "amplitude_map_values": 40500,
+    "sign_flip_rate": 0.2584,
+    "delta_lag1_corr": 0.3039,
+    "trace_confidence_gate": 0.91015,
+    "median_period_panels": 120.0
+   },
+   "seed": "milestone_level_up panel 10 only",
+   "phase": {
+    "identified_loop": "waking",
+    "identified_phase": 67,
+    "loop_distances": {
+     "idle": 2.067,
+     "making_something": 2.1755,
+     "waking": 1.905,
+     "working": 2.6706
+    },
+    "mode": "phase",
+    "deep_vs_actual": {
+     "mae": 59.1018,
+     "mae_per_channel": [
+      65.511,
+      58.3449,
+      53.4496
+     ],
+     "psnr_db": 9.324,
+     "exact_pixel_frac": 0.02,
+     "pct_diff_le_1": 0.0698,
+     "pct_diff_gt_5": 0.82241,
+     "max_diff": 454,
+     "per_frame_mae_first_mid_last": [
+      17.7822,
+      61.56,
+      57.0318
+     ],
+     "per_frame_mae_max": 68.731,
+     "spacing_original_median": 14.1021,
+     "spacing_replica_median": 4.7151,
+     "spacing_abs_error_mean": 8.5263,
+     "spacing_corr": 0.2711
+    },
+    "copy_seed_mae": 28.3043,
+    "shuffled_gen_mae": 59.0624
+   },
+   "oscillator": {
+    "identified_loop": "waking",
+    "identified_phase": 67,
+    "loop_distances": {
+     "idle": 2.067,
+     "making_something": 2.1755,
+     "waking": 1.905,
+     "working": 2.6706
+    },
+    "mode": "oscillator",
+    "deep_vs_actual": {
+     "mae": 60.7095,
+     "mae_per_channel": [
+      67.2333,
+      60.1763,
+      54.7188
+     ],
+     "psnr_db": 9.973,
+     "exact_pixel_frac": 0.0255,
+     "pct_diff_le_1": 0.0682,
+     "pct_diff_gt_5": 0.890692,
+     "max_diff": 426,
+     "per_frame_mae_first_mid_last": [
+      33.9167,
+      63.9878,
+      50.9482
+     ],
+     "per_frame_mae_max": 70.4805,
+     "spacing_original_median": 14.1021,
+     "spacing_replica_median": 1.0773,
+     "spacing_abs_error_mean": 12.2857,
+     "spacing_corr": 0.0211
+    },
+    "copy_seed_mae": 28.3043,
+    "shuffled_gen_mae": 60.7996
+   }
+  },
+  "waking": {
+   "params": {
+    "pc_components_K": 80,
+    "pc_var_frac": 0.9454,
+    "oscillator_theta_channels": 45,
+    "amplitude_map_values": 40500,
+    "sign_flip_rate": 0.2547,
+    "delta_lag1_corr": 0.2565,
+    "trace_confidence_gate": 0.89115,
+    "median_period_panels": 120.0
+   },
+   "seed": "waking panel 10 only",
+   "phase": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 93,
+    "loop_distances": {
+     "idle": 2.6905,
+     "making_something": 2.802,
+     "milestone_level_up": 2.2767,
+     "working": 3.3963
+    },
+    "mode": "phase",
+    "deep_vs_actual": {
+     "mae": 57.102,
+     "mae_per_channel": [
+      63.4042,
+      56.3432,
+      51.5586
+     ],
+     "psnr_db": 9.291,
+     "exact_pixel_frac": 0.1083,
+     "pct_diff_le_1": 0.1597,
+     "pct_diff_gt_5": 0.76094,
+     "max_diff": 461,
+     "per_frame_mae_first_mid_last": [
+      6.932,
+      64.2284,
+      66.2067
+     ],
+     "per_frame_mae_max": 74.3159,
+     "spacing_original_median": 9.4437,
+     "spacing_replica_median": 7.166,
+     "spacing_abs_error_mean": 5.0966,
+     "spacing_corr": 0.0055
+    },
+    "copy_seed_mae": 48.8498,
+    "shuffled_gen_mae": 58.7037
+   },
+   "oscillator": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 93,
+    "loop_distances": {
+     "idle": 2.6905,
+     "making_something": 2.802,
+     "milestone_level_up": 2.2767,
+     "working": 3.3963
+    },
+    "mode": "oscillator",
+    "deep_vs_actual": {
+     "mae": 58.8312,
+     "mae_per_channel": [
+      65.8433,
+      57.8139,
+      52.8364
+     ],
+     "psnr_db": 9.317,
+     "exact_pixel_frac": 0.1196,
+     "pct_diff_le_1": 0.1573,
+     "pct_diff_gt_5": 0.795621,
+     "max_diff": 451,
+     "per_frame_mae_first_mid_last": [
+      37.3968,
+      57.3095,
+      50.8803
+     ],
+     "per_frame_mae_max": 74.1077,
+     "spacing_original_median": 9.4437,
+     "spacing_replica_median": 0.6136,
+     "spacing_abs_error_mean": 7.7198,
+     "spacing_corr": -0.0078
+    },
+    "copy_seed_mae": 48.8498,
+    "shuffled_gen_mae": 58.6098
+   }
+  },
+  "working": {
+   "params": {
+    "pc_components_K": 80,
+    "pc_var_frac": 0.9507,
+    "oscillator_theta_channels": 45,
+    "amplitude_map_values": 40500,
+    "sign_flip_rate": 0.2949,
+    "delta_lag1_corr": 0.2259,
+    "trace_confidence_gate": 0.86315,
+    "median_period_panels": 120.0
+   },
+   "seed": "working panel 10 only",
+   "phase": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 81,
+    "loop_distances": {
+     "idle": 2.1535,
+     "making_something": 2.3676,
+     "milestone_level_up": 1.7928,
+     "waking": 1.9925
+    },
+    "mode": "phase",
+    "deep_vs_actual": {
+     "mae": 25.0417,
+     "mae_per_channel": [
+      26.979,
+      24.8371,
+      23.309
+     ],
+     "psnr_db": 14.627,
+     "exact_pixel_frac": 0.02,
+     "pct_diff_le_1": 0.155,
+     "pct_diff_gt_5": 0.596257,
+     "max_diff": 465,
+     "per_frame_mae_first_mid_last": [
+      1.8131,
+      36.0103,
+      26.2598
+     ],
+     "per_frame_mae_max": 41.2269,
+     "spacing_original_median": 1.6665,
+     "spacing_replica_median": 5.2894,
+     "spacing_abs_error_mean": 3.6567,
+     "spacing_corr": 0.5034
+    },
+    "copy_seed_mae": 10.6046,
+    "shuffled_gen_mae": 25.6029
+   },
+   "oscillator": {
+    "identified_loop": "milestone_level_up",
+    "identified_phase": 81,
+    "loop_distances": {
+     "idle": 2.1535,
+     "making_something": 2.3676,
+     "milestone_level_up": 1.7928,
+     "waking": 1.9925
+    },
+    "mode": "oscillator",
+    "deep_vs_actual": {
+     "mae": 48.6264,
+     "mae_per_channel": [
+      50.7546,
+      49.6601,
+      45.4644
+     ],
+     "psnr_db": 10.971,
+     "exact_pixel_frac": 0.2044,
+     "pct_diff_le_1": 0.2497,
+     "pct_diff_gt_5": 0.712588,
+     "max_diff": 415,
+     "per_frame_mae_first_mid_last": [
+      24.6806,
+      50.8224,
+      41.2185
+     ],
+     "per_frame_mae_max": 54.5942,
+     "spacing_original_median": 1.6665,
+     "spacing_replica_median": 0.7393,
+     "spacing_abs_error_mean": 1.2938,
+     "spacing_corr": -0.267
+    },
+    "copy_seed_mae": 10.6046,
+    "shuffled_gen_mae": 48.6807
+   }
+  }
+ }
+}

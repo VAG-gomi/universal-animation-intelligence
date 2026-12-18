@@ -1,0 +1,135 @@
+{
+ "bars": {
+  "1_joint_limits": {
+   "violations": 0,
+   "sample": [],
+   "pass": true
+  },
+  "5_uniqueness": {
+   "min_unique_frac": 0.9874476987447699,
+   "worst_identical_run": 1,
+   "pass": true
+  },
+  "2_foot_contact": {
+   "stance_residual_px_per_frame": 1.4788170688007085e-13,
+   "ground_speed": 2.4,
+   "max_swing_height": 30.0,
+   "pass": true
+  },
+  "3_hair_lag": {
+   "head_omega_peak_frame": 48,
+   "hair_disp_peak_frame": 65,
+   "lag_frames": 17,
+   "max_hair_tip_disp": 115.41320197257045,
+   "pass": true
+  },
+  "4_silhouette_distinct": {
+   "min_pair": 0.026243905275462283,
+   "pairs": {
+    "idle|hears_name": 0.115,
+    "idle|shy_wave": 0.0928,
+    "idle|bow": 0.0778,
+    "idle|walk": 0.0262,
+    "idle|turn": 0.0457,
+    "hears_name|shy_wave": 0.0771,
+    "hears_name|bow": 0.1084,
+    "hears_name|walk": 0.1193,
+    "hears_name|turn": 0.0852,
+    "shy_wave|bow": 0.1063,
+    "shy_wave|walk": 0.0993,
+    "shy_wave|turn": 0.0794,
+    "bow|walk": 0.0805,
+    "bow|turn": 0.0753,
+    "walk|turn": 0.0474
+   },
+   "pass": false
+  },
+  "6_arcs": {
+   "wrist_chord_dev": 71.28278851584751,
+   "foot_chord_dev": 30.0,
+   "pass": true
+  },
+  "7_anticipation_overshoot": {
+   "startle_dip_px": 8.083288528313428,
+   "startle_rise_px": 7.916711471686571,
+   "bow_overshoot_deg": 6.531162302108548,
+   "pass": true
+  },
+  "8_face": {
+   "blink_min_eye_open": 0.05,
+   "blush_rise": 0.65,
+   "pass": true
+  },
+  "9_ik": {
+   "reachable_err": 0.0,
+   "unreachable_end_dist": 183.999999999,
+   "nan": false,
+   "pass": true
+  },
+  "10_budget": {
+   "pose_fk_median_ms": 0.06729100005031796,
+   "secondary_ms_per_frame": 0.097814891660164,
+   "draw_paths_measured_stub": 97,
+   "phone_fps": "UNKNOWN (owner device, demo fps meter)",
+   "pass": true
+  },
+  "11_weight_shift": {
+   "root_x_range": 10.0,
+   "mean_left_stance": 2.5,
+   "mean_right_stance": -2.5,
+   "pass": true
+  }
+ },
+ "acts": {
+  "idle": {
+   "frames": 240,
+   "loop": true,
+   "holds": [],
+   "apex": 60
+  },
+  "hears_name": {
+   "frames": 210,
+   "loop": false,
+   "holds": [
+    [
+     96,
+     132,
+     "frozen shy hold (breath/tremble continue)"
+    ]
+   ],
+   "apex": 78
+  },
+  "shy_wave": {
+   "frames": 240,
+   "loop": false,
+   "holds": [],
+   "apex": 78
+  },
+  "bow": {
+   "frames": 240,
+   "loop": false,
+   "holds": [
+    [
+     108,
+     140,
+     "bow hold (breath continues)"
+    ]
+   ],
+   "apex": 108
+  },
+  "walk": {
+   "frames": 240,
+   "loop": true,
+   "holds": [],
+   "apex": 0
+  },
+  "turn": {
+   "frames": 210,
+   "loop": false,
+   "holds": [],
+   "apex": 72
+  }
+ },
+ "all_pass": false,
+ "claim": "continuous articulated 2D code-drawn character; likeness UNKNOWN, owner eye gate; not pro, not general UAI"
+}

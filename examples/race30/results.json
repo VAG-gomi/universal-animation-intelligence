@@ -1,0 +1,509 @@
+{
+ "bars": {
+  "B1_auroc>=0.90": true,
+  "B2_margin>0": true,
+  "B3_median_genuine<decoy": true,
+  "B4_hand_gt": true
+ },
+ "auroc": 1.0,
+ "margin": 0.0036420000000000063,
+ "genuine": {
+  "n": 63,
+  "median": 0.15383,
+  "max": 0.207621
+ },
+ "decoy": {
+  "n": 29,
+  "median": 0.290015,
+  "min": 0.211263
+ },
+ "hand_gate": {
+  "valid_right": {
+   "verdict": "pass_bounded"
+  },
+  "valid_left": {
+   "verdict": "pass_bounded"
+  },
+  "defect_merged_fingers": {
+   "verdict": "fail"
+  },
+  "defect_elongated_finger_2p5x": {
+   "verdict": "fail"
+  },
+  "defect_reversed_joint_hyperextension": {
+   "verdict": "fail"
+  },
+  "defect_extra_long_phalanx_ratio": {
+   "verdict": "fail"
+  },
+  "defect_missing_finger_collapsed": {
+   "verdict": "fail"
+  },
+  "defect_mirrored_handedness": {
+   "verdict": "fail"
+  }
+ },
+ "items": [
+  {
+   "name": "idle_0",
+   "kind": "genuine",
+   "distance": 0.115013
+  },
+  {
+   "name": "idle_1",
+   "kind": "genuine",
+   "distance": 0.119655
+  },
+  {
+   "name": "idle_2",
+   "kind": "genuine",
+   "distance": 0.125477
+  },
+  {
+   "name": "idle_3",
+   "kind": "genuine",
+   "distance": 0.126337
+  },
+  {
+   "name": "idle_4",
+   "kind": "genuine",
+   "distance": 0.122451
+  },
+  {
+   "name": "idle_5",
+   "kind": "genuine",
+   "distance": 0.117805
+  },
+  {
+   "name": "idle_6",
+   "kind": "genuine",
+   "distance": 0.108826
+  },
+  {
+   "name": "idle_7",
+   "kind": "genuine",
+   "distance": 0.129713
+  },
+  {
+   "name": "idle_8",
+   "kind": "genuine",
+   "distance": 0.145171
+  },
+  {
+   "name": "idle_9",
+   "kind": "genuine",
+   "distance": 0.130676
+  },
+  {
+   "name": "idle_10",
+   "kind": "genuine",
+   "distance": 0.115546
+  },
+  {
+   "name": "idle_11",
+   "kind": "genuine",
+   "distance": 0.111999
+  },
+  {
+   "name": "making_something_0",
+   "kind": "genuine",
+   "distance": 0.157493
+  },
+  {
+   "name": "making_something_1",
+   "kind": "genuine",
+   "distance": 0.154953
+  },
+  {
+   "name": "making_something_2",
+   "kind": "genuine",
+   "distance": 0.156259
+  },
+  {
+   "name": "making_something_3",
+   "kind": "genuine",
+   "distance": 0.169527
+  },
+  {
+   "name": "making_something_4",
+   "kind": "genuine",
+   "distance": 0.159235
+  },
+  {
+   "name": "making_something_5",
+   "kind": "genuine",
+   "distance": 0.145976
+  },
+  {
+   "name": "making_something_6",
+   "kind": "genuine",
+   "distance": 0.152617
+  },
+  {
+   "name": "making_something_7",
+   "kind": "genuine",
+   "distance": 0.146571
+  },
+  {
+   "name": "making_something_8",
+   "kind": "genuine",
+   "distance": 0.151643
+  },
+  {
+   "name": "making_something_9",
+   "kind": "genuine",
+   "distance": 0.164194
+  },
+  {
+   "name": "making_something_10",
+   "kind": "genuine",
+   "distance": 0.171216
+  },
+  {
+   "name": "making_something_11",
+   "kind": "genuine",
+   "distance": 0.160543
+  },
+  {
+   "name": "milestone_level_up_0",
+   "kind": "genuine",
+   "distance": 0.170103
+  },
+  {
+   "name": "milestone_level_up_1",
+   "kind": "genuine",
+   "distance": 0.145357
+  },
+  {
+   "name": "milestone_level_up_2",
+   "kind": "genuine",
+   "distance": 0.15383
+  },
+  {
+   "name": "milestone_level_up_3",
+   "kind": "genuine",
+   "distance": 0.162318
+  },
+  {
+   "name": "milestone_level_up_4",
+   "kind": "genuine",
+   "distance": 0.154862
+  },
+  {
+   "name": "milestone_level_up_5",
+   "kind": "genuine",
+   "distance": 0.155741
+  },
+  {
+   "name": "milestone_level_up_6",
+   "kind": "genuine",
+   "distance": 0.149503
+  },
+  {
+   "name": "milestone_level_up_7",
+   "kind": "genuine",
+   "distance": 0.15805
+  },
+  {
+   "name": "milestone_level_up_8",
+   "kind": "genuine",
+   "distance": 0.16109
+  },
+  {
+   "name": "milestone_level_up_9",
+   "kind": "genuine",
+   "distance": 0.153132
+  },
+  {
+   "name": "milestone_level_up_10",
+   "kind": "genuine",
+   "distance": 0.151541
+  },
+  {
+   "name": "milestone_level_up_11",
+   "kind": "genuine",
+   "distance": 0.159838
+  },
+  {
+   "name": "waking_0",
+   "kind": "genuine",
+   "distance": 0.156387
+  },
+  {
+   "name": "waking_1",
+   "kind": "genuine",
+   "distance": 0.158807
+  },
+  {
+   "name": "waking_2",
+   "kind": "genuine",
+   "distance": 0.134761
+  },
+  {
+   "name": "waking_3",
+   "kind": "genuine",
+   "distance": 0.108295
+  },
+  {
+   "name": "waking_4",
+   "kind": "genuine",
+   "distance": 0.102684
+  },
+  {
+   "name": "waking_5",
+   "kind": "genuine",
+   "distance": 0.097224
+  },
+  {
+   "name": "waking_6",
+   "kind": "genuine",
+   "distance": 0.09698
+  },
+  {
+   "name": "waking_7",
+   "kind": "genuine",
+   "distance": 0.095899
+  },
+  {
+   "name": "waking_8",
+   "kind": "genuine",
+   "distance": 0.092562
+  },
+  {
+   "name": "waking_9",
+   "kind": "genuine",
+   "distance": 0.10635
+  },
+  {
+   "name": "waking_10",
+   "kind": "genuine",
+   "distance": 0.112139
+  },
+  {
+   "name": "waking_11",
+   "kind": "genuine",
+   "distance": 0.142615
+  },
+  {
+   "name": "working_0",
+   "kind": "genuine",
+   "distance": 0.158412
+  },
+  {
+   "name": "working_1",
+   "kind": "genuine",
+   "distance": 0.158309
+  },
+  {
+   "name": "working_2",
+   "kind": "genuine",
+   "distance": 0.157383
+  },
+  {
+   "name": "working_3",
+   "kind": "genuine",
+   "distance": 0.158862
+  },
+  {
+   "name": "working_4",
+   "kind": "genuine",
+   "distance": 0.160952
+  },
+  {
+   "name": "working_5",
+   "kind": "genuine",
+   "distance": 0.160535
+  },
+  {
+   "name": "working_6",
+   "kind": "genuine",
+   "distance": 0.159217
+  },
+  {
+   "name": "working_7",
+   "kind": "genuine",
+   "distance": 0.161692
+  },
+  {
+   "name": "working_8",
+   "kind": "genuine",
+   "distance": 0.15769
+  },
+  {
+   "name": "working_9",
+   "kind": "genuine",
+   "distance": 0.157323
+  },
+  {
+   "name": "working_10",
+   "kind": "genuine",
+   "distance": 0.160996
+  },
+  {
+   "name": "working_11",
+   "kind": "genuine",
+   "distance": 0.159609
+  },
+  {
+   "name": "model_sheet",
+   "kind": "genuine",
+   "distance": 0.138982
+  },
+  {
+   "name": "turnaround_v1",
+   "kind": "genuine",
+   "distance": 0.207621
+  },
+  {
+   "name": "turnaround_v2",
+   "kind": "genuine",
+   "distance": 0.198071
+  },
+  {
+   "name": "owner_panel_different_girl",
+   "kind": "decoy",
+   "distance": 0.243479
+  },
+  {
+   "name": "panel_crop0",
+   "kind": "decoy",
+   "distance": 0.23708
+  },
+  {
+   "name": "panel_crop1",
+   "kind": "decoy",
+   "distance": 0.300204
+  },
+  {
+   "name": "panel_crop2",
+   "kind": "decoy",
+   "distance": 0.238798
+  },
+  {
+   "name": "panel_crop3",
+   "kind": "decoy",
+   "distance": 0.29771
+  },
+  {
+   "name": "hue_rot0",
+   "kind": "decoy",
+   "distance": 0.26742
+  },
+  {
+   "name": "chan_perm0",
+   "kind": "decoy",
+   "distance": 0.267484
+  },
+  {
+   "name": "hue_rot1",
+   "kind": "decoy",
+   "distance": 0.29007
+  },
+  {
+   "name": "chan_perm1",
+   "kind": "decoy",
+   "distance": 0.290015
+  },
+  {
+   "name": "hue_rot2",
+   "kind": "decoy",
+   "distance": 0.303378
+  },
+  {
+   "name": "chan_perm2",
+   "kind": "decoy",
+   "distance": 0.303512
+  },
+  {
+   "name": "hue_rot3",
+   "kind": "decoy",
+   "distance": 0.299211
+  },
+  {
+   "name": "chan_perm3",
+   "kind": "decoy",
+   "distance": 0.298853
+  },
+  {
+   "name": "hue_rot4",
+   "kind": "decoy",
+   "distance": 0.211263
+  },
+  {
+   "name": "chan_perm4",
+   "kind": "decoy",
+   "distance": 0.211501
+  },
+  {
+   "name": "hue_rot5",
+   "kind": "decoy",
+   "distance": 0.26742
+  },
+  {
+   "name": "chan_perm5",
+   "kind": "decoy",
+   "distance": 0.267484
+  },
+  {
+   "name": "hue_rot6",
+   "kind": "decoy",
+   "distance": 0.29007
+  },
+  {
+   "name": "chan_perm6",
+   "kind": "decoy",
+   "distance": 0.290015
+  },
+  {
+   "name": "hue_rot7",
+   "kind": "decoy",
+   "distance": 0.303378
+  },
+  {
+   "name": "chan_perm7",
+   "kind": "decoy",
+   "distance": 0.303512
+  },
+  {
+   "name": "hue_rot8",
+   "kind": "decoy",
+   "distance": 0.299211
+  },
+  {
+   "name": "chan_perm8",
+   "kind": "decoy",
+   "distance": 0.298853
+  },
+  {
+   "name": "hue_rot9",
+   "kind": "decoy",
+   "distance": 0.211263
+  },
+  {
+   "name": "chan_perm9",
+   "kind": "decoy",
+   "distance": 0.211501
+  },
+  {
+   "name": "hue_rot10",
+   "kind": "decoy",
+   "distance": 0.26742
+  },
+  {
+   "name": "chan_perm10",
+   "kind": "decoy",
+   "distance": 0.267484
+  },
+  {
+   "name": "hue_rot11",
+   "kind": "decoy",
+   "distance": 0.29007
+  },
+  {
+   "name": "chan_perm11",
+   "kind": "decoy",
+   "distance": 0.290015
+  }
+ ],
+ "bound": "descriptor 0 learned params; synthetic decoys labelled; likeness UNKNOWN owner-eye; painted hand accuracy in separate mediapipe run"
+}

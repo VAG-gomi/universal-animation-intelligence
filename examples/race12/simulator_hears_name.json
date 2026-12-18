@@ -1,0 +1,6385 @@
+{
+ "scenario": "hears_name",
+ "fps": 24,
+ "priors_from": "race12 actual-animation learning",
+ "ease_profile": [
+  1.0161697115685033,
+  0.9741379395023072,
+  1.0155202201760363
+ ],
+ "hold_frac_prior": 0.12436974789915967,
+ "invariants": {
+  "planted_slide_max": 0.0,
+  "com_in_support_or_step": true,
+  "secondary_lag_frames": {
+   "lag": 6,
+   "abs_r": 0.421
+  },
+  "spacing_min": 0.001550776439279904,
+  "spacing_max": 0.6066743434576878,
+  "spacing_not_constant": true,
+  "charge_before_release": true
+ },
+ "states": [
+  {
+   "t": 0,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 1,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 2,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 3,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 4,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 5,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 6,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 7,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 8,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 9,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 10,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 11,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 12,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 13,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 14,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 15,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 16,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 17,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 18,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 19,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 20,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 21,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 22,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 23,
+   "intention": {
+    "desire": 0.0,
+    "fear": 0.0,
+    "charge": 0.0,
+    "expression_cap": 0.35,
+    "leak": 0.0,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": null
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 24,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.048,
+    "expression_cap": 0.35,
+    "leak": 0.01,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.95
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.0
+  },
+  {
+   "t": 25,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.096,
+    "expression_cap": 0.35,
+    "leak": 0.019,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9497
+   ],
+   "vel": [
+    0.0,
+    -0.0071
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.071
+  },
+  {
+   "t": 26,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.144,
+    "expression_cap": 0.35,
+    "leak": 0.029,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9489
+   ],
+   "vel": [
+    0.0,
+    -0.0185
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.185
+  },
+  {
+   "t": 27,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.192,
+    "expression_cap": 0.35,
+    "leak": 0.038,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9476
+   ],
+   "vel": [
+    0.0,
+    -0.0316
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.316
+  },
+  {
+   "t": 28,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.24,
+    "expression_cap": 0.35,
+    "leak": 0.048,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9458
+   ],
+   "vel": [
+    0.0,
+    -0.044
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.44
+  },
+  {
+   "t": 29,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.288,
+    "expression_cap": 0.35,
+    "leak": 0.058,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9435
+   ],
+   "vel": [
+    0.0,
+    -0.0539
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.539
+  },
+  {
+   "t": 30,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.336,
+    "expression_cap": 0.35,
+    "leak": 0.067,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.941
+   ],
+   "vel": [
+    0.0,
+    -0.0597
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.597
+  },
+  {
+   "t": 31,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.384,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9385
+   ],
+   "vel": [
+    0.0,
+    -0.0607
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.607
+  },
+  {
+   "t": 32,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.432,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9362
+   ],
+   "vel": [
+    0.0,
+    -0.0563
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.563
+  },
+  {
+   "t": 33,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.48,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9342
+   ],
+   "vel": [
+    0.0,
+    -0.0466
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.466
+  },
+  {
+   "t": 34,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.528,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9329
+   ],
+   "vel": [
+    0.0,
+    -0.0323
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.323
+  },
+  {
+   "t": 35,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.576,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9323
+   ],
+   "vel": [
+    0.0,
+    -0.0143
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.143
+  },
+  {
+   "t": 36,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.624,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9325
+   ],
+   "vel": [
+    0.0,
+    0.0061
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.061
+  },
+  {
+   "t": 37,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.672,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9334
+   ],
+   "vel": [
+    0.0,
+    0.0211
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.211
+  },
+  {
+   "t": 38,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.72,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9347
+   ],
+   "vel": [
+    0.0,
+    0.0317
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.317
+  },
+  {
+   "t": 39,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.768,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9364
+   ],
+   "vel": [
+    0.0,
+    0.0388
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.388
+  },
+  {
+   "t": 40,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.816,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9382
+   ],
+   "vel": [
+    0.0,
+    0.0431
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.431
+  },
+  {
+   "t": 41,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.864,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.94
+   ],
+   "vel": [
+    0.0,
+    0.0452
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.452
+  },
+  {
+   "t": 42,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.912,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9419
+   ],
+   "vel": [
+    0.0,
+    0.0458
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.458
+  },
+  {
+   "t": 43,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.96,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9438
+   ],
+   "vel": [
+    0.0,
+    0.0453
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.453
+  },
+  {
+   "t": 44,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9457
+   ],
+   "vel": [
+    0.0,
+    0.0439
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.439
+  },
+  {
+   "t": 45,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9474
+   ],
+   "vel": [
+    0.0,
+    0.0421
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.421
+  },
+  {
+   "t": 46,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9491
+   ],
+   "vel": [
+    0.0,
+    0.0399
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.399
+  },
+  {
+   "t": 47,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9506
+   ],
+   "vel": [
+    0.0,
+    0.0376
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.376
+  },
+  {
+   "t": 48,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9521
+   ],
+   "vel": [
+    0.0,
+    0.0354
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.354
+  },
+  {
+   "t": 49,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0,
+    0.9535
+   ],
+   "vel": [
+    0.001,
+    0.0332
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.5,
+    "R": 0.5
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0,
+     "ang_vel": -0.0005
+    },
+    "skirt": {
+     "angle": -0.0,
+     "ang_vel": -0.0005
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.332
+  },
+  {
+   "t": 50,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0001,
+    0.9548
+   ],
+   "vel": [
+    0.0026,
+    0.0311
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.499,
+    "R": 0.501
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0001,
+     "ang_vel": -0.0013
+    },
+    "skirt": {
+     "angle": -0.0001,
+     "ang_vel": -0.0013
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.312
+  },
+  {
+   "t": 51,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0003,
+    0.956
+   ],
+   "vel": [
+    0.0047,
+    0.0293
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.498,
+    "R": 0.502
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0002,
+     "ang_vel": -0.0023
+    },
+    "skirt": {
+     "angle": -0.0002,
+     "ang_vel": -0.0022
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.297
+  },
+  {
+   "t": 52,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0006,
+    0.9572
+   ],
+   "vel": [
+    0.0071,
+    0.0276
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.497,
+    "R": 0.503
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0003,
+     "ang_vel": -0.0032
+    },
+    "skirt": {
+     "angle": -0.0003,
+     "ang_vel": -0.003
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.285
+  },
+  {
+   "t": 53,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.001,
+    0.9583
+   ],
+   "vel": [
+    0.0096,
+    0.0261
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.495,
+    "R": 0.505
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0005,
+     "ang_vel": -0.0039
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": -0.0036
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.278
+  },
+  {
+   "t": 54,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0015,
+    0.9593
+   ],
+   "vel": [
+    0.0121,
+    0.0248
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.493,
+    "R": 0.507
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0007,
+     "ang_vel": -0.0044
+    },
+    "skirt": {
+     "angle": -0.0006,
+     "ang_vel": -0.0039
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.276
+  },
+  {
+   "t": 55,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0021,
+    0.9603
+   ],
+   "vel": [
+    0.0146,
+    0.0237
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.49,
+    "R": 0.51
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0008,
+     "ang_vel": -0.0046
+    },
+    "skirt": {
+     "angle": -0.0008,
+     "ang_vel": -0.0039
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.278
+  },
+  {
+   "t": 56,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0029,
+    0.9612
+   ],
+   "vel": [
+    0.0169,
+    0.0227
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.487,
+    "R": 0.513
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.001,
+     "ang_vel": -0.0045
+    },
+    "skirt": {
+     "angle": -0.0009,
+     "ang_vel": -0.0036
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.283
+  },
+  {
+   "t": 57,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0036,
+    0.9621
+   ],
+   "vel": [
+    0.0191,
+    0.0219
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.483,
+    "R": 0.517
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0012,
+     "ang_vel": -0.0041
+    },
+    "skirt": {
+     "angle": -0.001,
+     "ang_vel": -0.003
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.291
+  },
+  {
+   "t": 58,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0045,
+    0.963
+   ],
+   "vel": [
+    0.0211,
+    0.0212
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.479,
+    "R": 0.521
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0013,
+     "ang_vel": -0.0034
+    },
+    "skirt": {
+     "angle": -0.0011,
+     "ang_vel": -0.0022
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.3
+  },
+  {
+   "t": 59,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0055,
+    0.9639
+   ],
+   "vel": [
+    0.0229,
+    0.0207
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.475,
+    "R": 0.525
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0014,
+     "ang_vel": -0.0025
+    },
+    "skirt": {
+     "angle": -0.0012,
+     "ang_vel": -0.0012
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.309
+  },
+  {
+   "t": 60,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0062,
+    0.9645
+   ],
+   "vel": [
+    0.0172,
+    0.0147
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.472,
+    "R": 0.528
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0013,
+     "ang_vel": 0.0026
+    },
+    "skirt": {
+     "angle": -0.001,
+     "ang_vel": 0.0039
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.226
+  },
+  {
+   "t": 61,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0067,
+    0.9649
+   ],
+   "vel": [
+    0.0129,
+    0.0104
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.469,
+    "R": 0.531
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0011,
+     "ang_vel": 0.0062
+    },
+    "skirt": {
+     "angle": -0.0007,
+     "ang_vel": 0.0073
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.166
+  },
+  {
+   "t": 62,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0075,
+    0.9655
+   ],
+   "vel": [
+    0.0179,
+    0.0135
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.466,
+    "R": 0.534
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0009,
+     "ang_vel": 0.0042
+    },
+    "skirt": {
+     "angle": -0.0005,
+     "ang_vel": 0.0048
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.224
+  },
+  {
+   "t": 63,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0084,
+    0.9662
+   ],
+   "vel": [
+    0.0221,
+    0.0159
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.462,
+    "R": 0.538
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0008,
+     "ang_vel": 0.0025
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": 0.0027
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.272
+  },
+  {
+   "t": 64,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0095,
+    0.9669
+   ],
+   "vel": [
+    0.0255,
+    0.0178
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.457,
+    "R": 0.543
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0007,
+     "ang_vel": 0.0014
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": 0.0011
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.311
+  },
+  {
+   "t": 65,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0106,
+    0.9677
+   ],
+   "vel": [
+    0.0281,
+    0.0192
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.452,
+    "R": 0.548
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0007,
+     "ang_vel": 0.0007
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": 0.0001
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.34
+  },
+  {
+   "t": 66,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0119,
+    0.9685
+   ],
+   "vel": [
+    0.0302,
+    0.0201
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.446,
+    "R": 0.554
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0007,
+     "ang_vel": 0.0003
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": -0.0005
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.363
+  },
+  {
+   "t": 67,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0132,
+    0.9694
+   ],
+   "vel": [
+    0.0316,
+    0.0208
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.44,
+    "R": 0.56
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0007,
+     "ang_vel": 0.0003
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": -0.0007
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.379
+  },
+  {
+   "t": 68,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0146,
+    0.9703
+   ],
+   "vel": [
+    0.0327,
+    0.0212
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.434,
+    "R": 0.566
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0007,
+     "ang_vel": 0.0005
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": -0.0006
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.39
+  },
+  {
+   "t": 69,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.016,
+    0.9712
+   ],
+   "vel": [
+    0.0334,
+    0.0215
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.427,
+    "R": 0.573
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0006,
+     "ang_vel": 0.0009
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": -0.0002
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.397
+  },
+  {
+   "t": 70,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0174,
+    0.9721
+   ],
+   "vel": [
+    0.0337,
+    0.0216
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.421,
+    "R": 0.579
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0006,
+     "ang_vel": 0.0013
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": 0.0003
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.401
+  },
+  {
+   "t": 71,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 1.0,
+    "expression_cap": 0.35,
+    "leak": 0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0188,
+    0.973
+   ],
+   "vel": [
+    0.0339,
+    0.0217
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.415,
+    "R": 0.585
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0005,
+     "ang_vel": 0.0018
+    },
+    "skirt": {
+     "angle": -0.0004,
+     "ang_vel": 0.0008
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.402
+  },
+  {
+   "t": 72,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.97,
+    "expression_cap": 0.8,
+    "leak": 0.4,
+    "release": 0.17
+   },
+   "com": [
+    0.0202,
+    0.9739
+   ],
+   "vel": [
+    0.0338,
+    0.0217
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.408,
+    "R": 0.592
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0004,
+     "ang_vel": 0.0022
+    },
+    "skirt": {
+     "angle": -0.0003,
+     "ang_vel": 0.0013
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.402
+  },
+  {
+   "t": 73,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.94,
+    "expression_cap": 0.8,
+    "leak": 0.4,
+    "release": 0.14
+   },
+   "com": [
+    0.0216,
+    0.9748
+   ],
+   "vel": [
+    0.0336,
+    0.0216
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.402,
+    "R": 0.598
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0003,
+     "ang_vel": 0.0026
+    },
+    "skirt": {
+     "angle": -0.0003,
+     "ang_vel": 0.0018
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.4
+  },
+  {
+   "t": 74,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.91,
+    "expression_cap": 0.8,
+    "leak": 0.4,
+    "release": 0.11
+   },
+   "com": [
+    0.023,
+    0.9757
+   ],
+   "vel": [
+    0.0334,
+    0.0215
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.396,
+    "R": 0.604
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0002,
+     "ang_vel": 0.0029
+    },
+    "skirt": {
+     "angle": -0.0002,
+     "ang_vel": 0.0021
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.397
+  },
+  {
+   "t": 75,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.88,
+    "expression_cap": 0.8,
+    "leak": 0.4,
+    "release": 0.08
+   },
+   "com": [
+    0.0244,
+    0.9766
+   ],
+   "vel": [
+    0.033,
+    0.0214
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.389,
+    "R": 0.611
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0001,
+     "ang_vel": 0.003
+    },
+    "skirt": {
+     "angle": -0.0001,
+     "ang_vel": 0.0023
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.393
+  },
+  {
+   "t": 76,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.85,
+    "expression_cap": 0.8,
+    "leak": 0.4,
+    "release": 0.05
+   },
+   "com": [
+    0.0257,
+    0.9775
+   ],
+   "vel": [
+    0.0327,
+    0.0213
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.383,
+    "R": 0.617
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0001,
+     "ang_vel": 0.003
+    },
+    "skirt": {
+     "angle": 0.0,
+     "ang_vel": 0.0024
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.39
+  },
+  {
+   "t": 77,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.82,
+    "expression_cap": 0.8,
+    "leak": 0.4,
+    "release": 0.02
+   },
+   "com": [
+    0.0271,
+    0.9783
+   ],
+   "vel": [
+    0.0323,
+    0.0211
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.377,
+    "R": 0.623
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0002,
+     "ang_vel": 0.0029
+    },
+    "skirt": {
+     "angle": 0.0001,
+     "ang_vel": 0.0023
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.386
+  },
+  {
+   "t": 78,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.79,
+    "expression_cap": 0.8,
+    "leak": 0.395,
+    "release": 0.0
+   },
+   "com": [
+    0.0284,
+    0.9792
+   ],
+   "vel": [
+    0.0319,
+    0.021
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.371,
+    "R": 0.629
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0003,
+     "ang_vel": 0.0026
+    },
+    "skirt": {
+     "angle": 0.0002,
+     "ang_vel": 0.0021
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.382
+  },
+  {
+   "t": 79,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.76,
+    "expression_cap": 0.8,
+    "leak": 0.38,
+    "release": 0.0
+   },
+   "com": [
+    0.0297,
+    0.9801
+   ],
+   "vel": [
+    0.0315,
+    0.0209
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.365,
+    "R": 0.635
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0004,
+     "ang_vel": 0.0022
+    },
+    "skirt": {
+     "angle": 0.0003,
+     "ang_vel": 0.0017
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.378
+  },
+  {
+   "t": 80,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.73,
+    "expression_cap": 0.8,
+    "leak": 0.365,
+    "release": 0.0
+   },
+   "com": [
+    0.031,
+    0.981
+   ],
+   "vel": [
+    0.0311,
+    0.0208
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.359,
+    "R": 0.641
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0005,
+     "ang_vel": 0.0017
+    },
+    "skirt": {
+     "angle": 0.0003,
+     "ang_vel": 0.0013
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.374
+  },
+  {
+   "t": 81,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.7,
+    "expression_cap": 0.8,
+    "leak": 0.35,
+    "release": 0.0
+   },
+   "com": [
+    0.0323,
+    0.9818
+   ],
+   "vel": [
+    0.0309,
+    0.0207
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.353,
+    "R": 0.647
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0005,
+     "ang_vel": 0.0012
+    },
+    "skirt": {
+     "angle": 0.0004,
+     "ang_vel": 0.0008
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.372
+  },
+  {
+   "t": 82,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.67,
+    "expression_cap": 0.8,
+    "leak": 0.335,
+    "release": 0.0
+   },
+   "com": [
+    0.0336,
+    0.9827
+   ],
+   "vel": [
+    0.0306,
+    0.0206
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.347,
+    "R": 0.653
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0005,
+     "ang_vel": 0.0006
+    },
+    "skirt": {
+     "angle": 0.0004,
+     "ang_vel": 0.0003
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.369
+  },
+  {
+   "t": 83,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.64,
+    "expression_cap": 0.8,
+    "leak": 0.32,
+    "release": 0.0
+   },
+   "com": [
+    0.0348,
+    0.9835
+   ],
+   "vel": [
+    0.0304,
+    0.0205
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.342,
+    "R": 0.658
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0005,
+     "ang_vel": 0.0
+    },
+    "skirt": {
+     "angle": 0.0004,
+     "ang_vel": -0.0002
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.367
+  },
+  {
+   "t": 84,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.61,
+    "expression_cap": 0.8,
+    "leak": 0.305,
+    "release": 0.0
+   },
+   "com": [
+    0.0361,
+    0.9844
+   ],
+   "vel": [
+    0.0303,
+    0.0205
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.336,
+    "R": 0.664
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0005,
+     "ang_vel": -0.0005
+    },
+    "skirt": {
+     "angle": 0.0003,
+     "ang_vel": -0.0006
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.366
+  },
+  {
+   "t": 85,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.58,
+    "expression_cap": 0.8,
+    "leak": 0.29,
+    "release": 0.0
+   },
+   "com": [
+    0.0374,
+    0.9852
+   ],
+   "vel": [
+    0.0302,
+    0.0197
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.33,
+    "R": 0.67
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0005,
+     "ang_vel": -0.001
+    },
+    "skirt": {
+     "angle": 0.0003,
+     "ang_vel": -0.001
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.36
+  },
+  {
+   "t": 86,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.55,
+    "expression_cap": 0.8,
+    "leak": 0.275,
+    "release": 0.0
+   },
+   "com": [
+    0.0386,
+    0.986
+   ],
+   "vel": [
+    0.0301,
+    0.0183
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.325,
+    "R": 0.675
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0004,
+     "ang_vel": -0.0014
+    },
+    "skirt": {
+     "angle": 0.0002,
+     "ang_vel": -0.0013
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.353
+  },
+  {
+   "t": 87,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.52,
+    "expression_cap": 0.8,
+    "leak": 0.26,
+    "release": 0.0
+   },
+   "com": [
+    0.0399,
+    0.9867
+   ],
+   "vel": [
+    0.0301,
+    0.0167
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.319,
+    "R": 0.681
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0003,
+     "ang_vel": -0.0018
+    },
+    "skirt": {
+     "angle": 0.0002,
+     "ang_vel": -0.0015
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.344
+  },
+  {
+   "t": 88,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.49,
+    "expression_cap": 0.8,
+    "leak": 0.245,
+    "release": 0.0
+   },
+   "com": [
+    0.0411,
+    0.9873
+   ],
+   "vel": [
+    0.0301,
+    0.0149
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.313,
+    "R": 0.687
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0003,
+     "ang_vel": -0.002
+    },
+    "skirt": {
+     "angle": 0.0001,
+     "ang_vel": -0.0016
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.336
+  },
+  {
+   "t": 89,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.46,
+    "expression_cap": 0.8,
+    "leak": 0.23,
+    "release": 0.0
+   },
+   "com": [
+    0.0424,
+    0.9878
+   ],
+   "vel": [
+    0.0301,
+    0.013
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.307,
+    "R": 0.693
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0002,
+     "ang_vel": -0.0021
+    },
+    "skirt": {
+     "angle": 0.0001,
+     "ang_vel": -0.0016
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.328
+  },
+  {
+   "t": 90,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.43,
+    "expression_cap": 0.8,
+    "leak": 0.215,
+    "release": 0.0
+   },
+   "com": [
+    0.0436,
+    0.9883
+   ],
+   "vel": [
+    0.0301,
+    0.0112
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.302,
+    "R": 0.698
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0001,
+     "ang_vel": -0.0021
+    },
+    "skirt": {
+     "angle": -0.0,
+     "ang_vel": -0.0015
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.321
+  },
+  {
+   "t": 91,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.4,
+    "expression_cap": 0.8,
+    "leak": 0.2,
+    "release": 0.0
+   },
+   "com": [
+    0.0449,
+    0.9887
+   ],
+   "vel": [
+    0.0301,
+    0.0095
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.296,
+    "R": 0.704
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0,
+     "ang_vel": -0.002
+    },
+    "skirt": {
+     "angle": -0.0001,
+     "ang_vel": -0.0013
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.316
+  },
+  {
+   "t": 92,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.37,
+    "expression_cap": 0.8,
+    "leak": 0.185,
+    "release": 0.0
+   },
+   "com": [
+    0.0461,
+    0.989
+   ],
+   "vel": [
+    0.0301,
+    0.0079
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.29,
+    "R": 0.71
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0001,
+     "ang_vel": -0.0019
+    },
+    "skirt": {
+     "angle": -0.0001,
+     "ang_vel": -0.0011
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.311
+  },
+  {
+   "t": 93,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.34,
+    "expression_cap": 0.8,
+    "leak": 0.17,
+    "release": 0.0
+   },
+   "com": [
+    0.0474,
+    0.9893
+   ],
+   "vel": [
+    0.0301,
+    0.0065
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.285,
+    "R": 0.715
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0001,
+     "ang_vel": -0.0016
+    },
+    "skirt": {
+     "angle": -0.0001,
+     "ang_vel": -0.0008
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.308
+  },
+  {
+   "t": 94,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.31,
+    "expression_cap": 0.8,
+    "leak": 0.155,
+    "release": 0.0
+   },
+   "com": [
+    0.0486,
+    0.9895
+   ],
+   "vel": [
+    0.0302,
+    0.0053
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.279,
+    "R": 0.721
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0002,
+     "ang_vel": -0.0013
+    },
+    "skirt": {
+     "angle": -0.0002,
+     "ang_vel": -0.0005
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.306
+  },
+  {
+   "t": 95,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.28,
+    "expression_cap": 0.8,
+    "leak": 0.14,
+    "release": 0.0
+   },
+   "com": [
+    0.0499,
+    0.9897
+   ],
+   "vel": [
+    0.0302,
+    0.0042
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.273,
+    "R": 0.727
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0002,
+     "ang_vel": -0.001
+    },
+    "skirt": {
+     "angle": -0.0002,
+     "ang_vel": -0.0002
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.305
+  },
+  {
+   "t": 96,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.25,
+    "expression_cap": 0.8,
+    "leak": 0.125,
+    "release": 0.0
+   },
+   "com": [
+    0.0512,
+    0.9898
+   ],
+   "vel": [
+    0.0302,
+    0.0033
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.267,
+    "R": 0.733
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0003,
+     "ang_vel": -0.0006
+    },
+    "skirt": {
+     "angle": -0.0002,
+     "ang_vel": 0.0001
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.304
+  },
+  {
+   "t": 97,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.22,
+    "expression_cap": 0.8,
+    "leak": 0.11,
+    "release": 0.0
+   },
+   "com": [
+    0.0524,
+    0.9899
+   ],
+   "vel": [
+    0.0293,
+    0.0025
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.262,
+    "R": 0.738
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0003,
+     "ang_vel": 0.0003
+    },
+    "skirt": {
+     "angle": -0.0001,
+     "ang_vel": 0.0008
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.294
+  },
+  {
+   "t": 98,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.19,
+    "expression_cap": 0.8,
+    "leak": 0.095,
+    "release": 0.0
+   },
+   "com": [
+    0.0535,
+    0.99
+   ],
+   "vel": [
+    0.0277,
+    0.0018
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.257,
+    "R": 0.743
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0002,
+     "ang_vel": 0.0014
+    },
+    "skirt": {
+     "angle": -0.0001,
+     "ang_vel": 0.0018
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.277
+  },
+  {
+   "t": 99,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.16,
+    "expression_cap": 0.8,
+    "leak": 0.08,
+    "release": 0.0
+   },
+   "com": [
+    0.0546,
+    0.9901
+   ],
+   "vel": [
+    0.0256,
+    0.0013
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.252,
+    "R": 0.748
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0001,
+     "ang_vel": 0.0027
+    },
+    "skirt": {
+     "angle": 0.0001,
+     "ang_vel": 0.0028
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.256
+  },
+  {
+   "t": 100,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.13,
+    "expression_cap": 0.8,
+    "leak": 0.065,
+    "release": 0.0
+   },
+   "com": [
+    0.0556,
+    0.9901
+   ],
+   "vel": [
+    0.0233,
+    0.0009
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.247,
+    "R": 0.753
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0001,
+     "ang_vel": 0.0038
+    },
+    "skirt": {
+     "angle": 0.0002,
+     "ang_vel": 0.0037
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.233
+  },
+  {
+   "t": 101,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.1,
+    "expression_cap": 0.8,
+    "leak": 0.05,
+    "release": 0.0
+   },
+   "com": [
+    0.0564,
+    0.9901
+   ],
+   "vel": [
+    0.0208,
+    0.0005
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.243,
+    "R": 0.757
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0003,
+     "ang_vel": 0.0047
+    },
+    "skirt": {
+     "angle": 0.0004,
+     "ang_vel": 0.0043
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.208
+  },
+  {
+   "t": 102,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.07,
+    "expression_cap": 0.8,
+    "leak": 0.035,
+    "release": 0.0
+   },
+   "com": [
+    0.0572,
+    0.9901
+   ],
+   "vel": [
+    0.0183,
+    0.0003
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.24,
+    "R": 0.76
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0005,
+     "ang_vel": 0.0054
+    },
+    "skirt": {
+     "angle": 0.0006,
+     "ang_vel": 0.0046
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.183
+  },
+  {
+   "t": 103,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.04,
+    "expression_cap": 0.8,
+    "leak": 0.02,
+    "release": 0.0
+   },
+   "com": [
+    0.0579,
+    0.9901
+   ],
+   "vel": [
+    0.0158,
+    0.0001
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.237,
+    "R": 0.763
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0007,
+     "ang_vel": 0.0057
+    },
+    "skirt": {
+     "angle": 0.0008,
+     "ang_vel": 0.0045
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.158
+  },
+  {
+   "t": 104,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": 0.01,
+    "expression_cap": 0.8,
+    "leak": 0.005,
+    "release": 0.0
+   },
+   "com": [
+    0.0584,
+    0.9901
+   ],
+   "vel": [
+    0.0135,
+    -0.0001
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.234,
+    "R": 0.766
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.001,
+     "ang_vel": 0.0056
+    },
+    "skirt": {
+     "angle": 0.0009,
+     "ang_vel": 0.0041
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.135
+  },
+  {
+   "t": 105,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.02,
+    "expression_cap": 0.8,
+    "leak": -0.01,
+    "release": 0.0
+   },
+   "com": [
+    0.0589,
+    0.9901
+   ],
+   "vel": [
+    0.0113,
+    -0.0002
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.232,
+    "R": 0.768
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0012,
+     "ang_vel": 0.0051
+    },
+    "skirt": {
+     "angle": 0.0011,
+     "ang_vel": 0.0034
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.113
+  },
+  {
+   "t": 106,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.05,
+    "expression_cap": 0.8,
+    "leak": -0.025,
+    "release": 0.0
+   },
+   "com": [
+    0.0593,
+    0.9901
+   ],
+   "vel": [
+    0.0093,
+    -0.0002
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.231,
+    "R": 0.769
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0014,
+     "ang_vel": 0.0044
+    },
+    "skirt": {
+     "angle": 0.0012,
+     "ang_vel": 0.0025
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.093
+  },
+  {
+   "t": 107,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.08,
+    "expression_cap": 0.8,
+    "leak": -0.04,
+    "release": 0.0
+   },
+   "com": [
+    0.0596,
+    0.9901
+   ],
+   "vel": [
+    0.0075,
+    -0.0003
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.229,
+    "R": 0.771
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0015,
+     "ang_vel": 0.0034
+    },
+    "skirt": {
+     "angle": 0.0013,
+     "ang_vel": 0.0014
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.075
+  },
+  {
+   "t": 108,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.11,
+    "expression_cap": 0.8,
+    "leak": -0.055,
+    "release": 0.0
+   },
+   "com": [
+    0.0598,
+    0.9901
+   ],
+   "vel": [
+    0.006,
+    -0.0003
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.228,
+    "R": 0.772
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0016,
+     "ang_vel": 0.0022
+    },
+    "skirt": {
+     "angle": 0.0013,
+     "ang_vel": 0.0002
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.06
+  },
+  {
+   "t": 109,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.14,
+    "expression_cap": 0.8,
+    "leak": -0.07,
+    "release": 0.0
+   },
+   "com": [
+    0.06,
+    0.9901
+   ],
+   "vel": [
+    0.0046,
+    -0.0003
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.227,
+    "R": 0.773
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0016,
+     "ang_vel": 0.0009
+    },
+    "skirt": {
+     "angle": 0.0012,
+     "ang_vel": -0.001
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.046
+  },
+  {
+   "t": 110,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.17,
+    "expression_cap": 0.8,
+    "leak": -0.085,
+    "release": 0.0
+   },
+   "com": [
+    0.0602,
+    0.9901
+   ],
+   "vel": [
+    0.0034,
+    -0.0003
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.227,
+    "R": 0.773
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0016,
+     "ang_vel": -0.0005
+    },
+    "skirt": {
+     "angle": 0.0011,
+     "ang_vel": -0.002
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.034
+  },
+  {
+   "t": 111,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.2,
+    "expression_cap": 0.8,
+    "leak": -0.1,
+    "release": 0.0
+   },
+   "com": [
+    0.0603,
+    0.9901
+   ],
+   "vel": [
+    0.0024,
+    -0.0002
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.226,
+    "R": 0.774
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0015,
+     "ang_vel": -0.0018
+    },
+    "skirt": {
+     "angle": 0.001,
+     "ang_vel": -0.003
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.025
+  },
+  {
+   "t": 112,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.23,
+    "expression_cap": 0.8,
+    "leak": -0.115,
+    "release": 0.0
+   },
+   "com": [
+    0.0603,
+    0.99
+   ],
+   "vel": [
+    0.0016,
+    -0.0002
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.226,
+    "R": 0.774
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0014,
+     "ang_vel": -0.0029
+    },
+    "skirt": {
+     "angle": 0.0009,
+     "ang_vel": -0.0037
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.016
+  },
+  {
+   "t": 113,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.26,
+    "expression_cap": 0.8,
+    "leak": -0.13,
+    "release": 0.0
+   },
+   "com": [
+    0.0604,
+    0.99
+   ],
+   "vel": [
+    0.001,
+    -0.0002
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.226,
+    "R": 0.774
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0012,
+     "ang_vel": -0.004
+    },
+    "skirt": {
+     "angle": 0.0007,
+     "ang_vel": -0.0042
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.01
+  },
+  {
+   "t": 114,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.29,
+    "expression_cap": 0.8,
+    "leak": -0.145,
+    "release": 0.0
+   },
+   "com": [
+    0.0604,
+    0.99
+   ],
+   "vel": [
+    0.0004,
+    -0.0002
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.225,
+    "R": 0.775
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.001,
+     "ang_vel": -0.0048
+    },
+    "skirt": {
+     "angle": 0.0005,
+     "ang_vel": -0.0044
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.005
+  },
+  {
+   "t": 115,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.32,
+    "expression_cap": 0.8,
+    "leak": -0.16,
+    "release": 0.0
+   },
+   "com": [
+    0.0604,
+    0.99
+   ],
+   "vel": [
+    0.0,
+    -0.0002
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.225,
+    "R": 0.775
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0008,
+     "ang_vel": -0.0053
+    },
+    "skirt": {
+     "angle": 0.0003,
+     "ang_vel": -0.0044
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.002
+  },
+  {
+   "t": 116,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.35,
+    "expression_cap": 0.8,
+    "leak": -0.175,
+    "release": 0.0
+   },
+   "com": [
+    0.0604,
+    0.99
+   ],
+   "vel": [
+    -0.0003,
+    -0.0001
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.226,
+    "R": 0.774
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0006,
+     "ang_vel": -0.0056
+    },
+    "skirt": {
+     "angle": 0.0001,
+     "ang_vel": -0.0042
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.003
+  },
+  {
+   "t": 117,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.38,
+    "expression_cap": 0.8,
+    "leak": -0.19,
+    "release": 0.0
+   },
+   "com": [
+    0.0604,
+    0.99
+   ],
+   "vel": [
+    -0.0005,
+    -0.0001
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.226,
+    "R": 0.774
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0004,
+     "ang_vel": -0.0057
+    },
+    "skirt": {
+     "angle": -0.0,
+     "ang_vel": -0.0038
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.005
+  },
+  {
+   "t": 118,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.41,
+    "expression_cap": 0.8,
+    "leak": -0.205,
+    "release": 0.0
+   },
+   "com": [
+    0.0603,
+    0.99
+   ],
+   "vel": [
+    -0.0006,
+    -0.0001
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.226,
+    "R": 0.774
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": 0.0001,
+     "ang_vel": -0.0055
+    },
+    "skirt": {
+     "angle": -0.0002,
+     "ang_vel": -0.0033
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.006
+  },
+  {
+   "t": 119,
+   "intention": {
+    "desire": 0.8,
+    "fear": 0.65,
+    "charge": -0.44,
+    "expression_cap": 0.8,
+    "leak": -0.22,
+    "release": 0.0
+   },
+   "com": [
+    0.0603,
+    0.99
+   ],
+   "vel": [
+    -0.0007,
+    -0.0001
+   ],
+   "feet": {
+    "L": -0.11,
+    "R": 0.11
+   },
+   "planted": {
+    "L": true,
+    "R": true
+   },
+   "weight": {
+    "L": 0.226,
+    "R": 0.774
+   },
+   "support": [
+    -0.11,
+    0.11
+   ],
+   "step_event": null,
+   "planted_slide": 0.0,
+   "secondary": {
+    "hair": {
+     "angle": -0.0001,
+     "ang_vel": -0.0051
+    },
+    "skirt": {
+     "angle": -0.0003,
+     "ang_vel": -0.0026
+    }
+   },
+   "world": {
+    "gravity": -9.81,
+    "ground_y": 0.0,
+    "stimulus": "name_heard"
+   },
+   "spacing_px_equiv": 0.007
+  }
+ ]
+}

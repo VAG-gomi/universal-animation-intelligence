@@ -1,0 +1,17 @@
+{
+  "gate": "single_panel_replication",
+  "fields": {
+    "identity": "PENDING_OWNER_EYE",
+    "composition": "PENDING_OWNER_EYE",
+    "pose": "PENDING_OWNER_EYE",
+    "hair": "PENDING_OWNER_EYE",
+    "face": "PENDING_OWNER_EYE",
+    "dress": "PENDING_OWNER_EYE",
+    "world_background": "PENDING_OWNER_EYE",
+    "colour": "PENDING_OWNER_EYE",
+    "line_detail": "PENDING_OWNER_EYE",
+    "no_loss": "PENDING_OWNER_EYE"
+  },
+  "learning": "LOCKED until all PASS",
+  "owner_verdict": null
+}

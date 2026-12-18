@@ -1,0 +1,39 @@
+{
+ "mae": 1.3685,
+ "spacing_ratio": 0.9573,
+ "spacing_corr": 0.9997,
+ "findings": [
+  {
+   "finding": "moving_not_frozen",
+   "verdict": "PASS",
+   "expected": "spacing ratio>=0.5",
+   "observed": 0.9573,
+   "component": "construction",
+   "revision": "none"
+  },
+  {
+   "finding": "timing_corr",
+   "verdict": "PASS",
+   "expected": "spacing corr>=0.9",
+   "observed": 0.9997,
+   "component": "temporal",
+   "revision": "none"
+  },
+  {
+   "finding": "no_ghost_boundary",
+   "verdict": "PASS",
+   "expected": "boundary excess<=0.05",
+   "observed": -0.0041,
+   "component": "construction",
+   "revision": "none"
+  },
+  {
+   "finding": "mae_bounded_seen",
+   "verdict": "PASS",
+   "expected": "MAE<=3 seen-loop",
+   "observed": 1.3685,
+   "component": "construction",
+   "revision": "none"
+  }
+ ]
+}

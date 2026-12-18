@@ -1,0 +1,160 @@
+{
+  "provenance": "owner_photo",
+  "external_intelligence_used": false,
+  "image_generator_used": false,
+  "claude_description_repaint": false,
+  "limits_removed": {
+    "was": "resize 622x981 -> 320x320 squash, QDIV=2",
+    "now": "622x981 preserved, edge-pad to 624x984, crop back; QDIV=16"
+  },
+  "tradeoff": [
+    {
+      "label": "current_320_qdiv2",
+      "pixels": [
+        320,
+        320
+      ],
+      "aspect_preserved": false,
+      "qdiv": 2.0,
+      "uai_bytes": 82620,
+      "nonzero_coefficients": 81675,
+      "total_coefficients": 307200,
+      "score_vs_its_own_input": {
+        "mae": 3.5705,
+        "psnr_db": 33.756,
+        "mean_colour_baseline_mae": 53.7799
+      }
+    },
+    {
+      "label": "full_qdiv8",
+      "pixels": [
+        622,
+        981
+      ],
+      "aspect_preserved": true,
+      "qdiv": 8.0,
+      "uai_bytes": 578183,
+      "nonzero_coefficients": 601583,
+      "total_coefficients": 1842048,
+      "score_vs_its_own_input": {
+        "mae": 0.7212,
+        "psnr_db": 47.638,
+        "mean_colour_baseline_mae": 54.4321
+      }
+    },
+    {
+      "label": "full_qdiv16",
+      "pixels": [
+        622,
+        981
+      ],
+      "aspect_preserved": true,
+      "qdiv": 16.0,
+      "uai_bytes": 696571,
+      "nonzero_coefficients": 649334,
+      "total_coefficients": 1842048,
+      "score_vs_its_own_input": {
+        "mae": 0.4069,
+        "psnr_db": 53.538,
+        "mean_colour_baseline_mae": 54.4321
+      }
+    }
+  ],
+  "full": {
+    "label": "full_qdiv16",
+    "pixels": [
+      622,
+      981
+    ],
+    "aspect_preserved": true,
+    "qdiv": 16.0,
+    "uai_bytes": 696571,
+    "nonzero_coefficients": 649334,
+    "total_coefficients": 1842048,
+    "score_vs_its_own_input": {
+      "mae": 0.4069,
+      "psnr_db": 53.538,
+      "mean_colour_baseline_mae": 54.4321
+    },
+    "shuffled_score": {
+      "mae": 73.6228,
+      "psnr_db": 8.922,
+      "mean_colour_baseline_mae": 54.4321
+    },
+    "audit": {
+      "stored_original_entries": [],
+      "pass": true
+    },
+    "meta": {
+      "kind": "photo_panel",
+      "source_name": "1002040594_0_relx.jpg",
+      "orig_size": [
+        622,
+        981
+      ],
+      "size": [
+        622,
+        981
+      ],
+      "padded_size": [
+        624,
+        984
+      ],
+      "pad_right": 2,
+      "pad_bottom": 3,
+      "aspect_preserved": true,
+      "resized": false,
+      "n_frames": 1
+    },
+    "manifest": {
+      "format": "uai-panel/1",
+      "provenance": "owner_photo_toolonly_no_external_intelligence",
+      "meta": {
+        "kind": "photo_panel",
+        "source_name": "1002040594_0_relx.jpg",
+        "orig_size": [
+          622,
+          981
+        ],
+        "size": [
+          622,
+          981
+        ],
+        "padded_size": [
+          624,
+          984
+        ],
+        "pad_right": 2,
+        "pad_bottom": 3,
+        "aspect_preserved": true,
+        "resized": false,
+        "n_frames": 1
+      },
+      "declared_original_stored": false,
+      "declared_detail": "quantized 8x8 DCT int16, QDIV=16.0 (measurement layer)",
+      "qdiv": 16.0,
+      "nonzero_coefficients": 649334,
+      "total_coefficients": 1842048,
+      "original_hash": "11704f3b8ac8fe023b565cd3bc7784f4fdb1ed161839351262841df5446edb15",
+      "learning": "LOCKED until owner-eye PASS on all fields",
+      "uai_bytes": 696571
+    }
+  },
+  "npc_original_refusal": "PASS refused: NPC verifier: reconstruction refuses original access",
+  "learning": "LOCKED",
+  "verdict": {
+    "provenance": "owner_photo_toolonly_full",
+    "judge": "owner_actual_eyes",
+    "fields": {
+      "identity": "UNJUDGED",
+      "composition": "UNJUDGED",
+      "colour": "UNJUDGED",
+      "line": "UNJUDGED",
+      "detail": "UNJUDGED",
+      "no_loss": "UNJUDGED"
+    },
+    "notes": "",
+    "learning_unlocked": false
+  },
+  "honest_bound": "DCT measurement/codec-like reconstruction, not semantic understanding or drawing; finer quantization stores more measured detail in a larger declared representation."
+}

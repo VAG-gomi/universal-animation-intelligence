@@ -1,0 +1,522 @@
+{
+ "protocol_sha256": "12e3caadeaf5c4273044ab17debeedbbaaa7e80098cae922a86c655ec4e03631",
+ "provenance": "actual_only",
+ "own_demo_output_training_frames": 0,
+ "A": {
+  "manifest": [
+   {
+    "clip": "avatar_idle",
+    "frames": 120,
+    "detected": 120,
+    "sha256": "6cae5d601f8ce190e84421519f278fb4d55fc5f20fdbd7a5a0ed227a0be9eace",
+    "provenance": "actual_animation",
+    "source": "activated avatar loop race11"
+   },
+   {
+    "clip": "avatar_making_something",
+    "frames": 120,
+    "detected": 120,
+    "sha256": "3429672ca7a335470a33dd1e282cfebdebdf2dd06721e232dac9ff4e8c68e84f",
+    "provenance": "actual_animation",
+    "source": "activated avatar loop race11"
+   },
+   {
+    "clip": "avatar_milestone_level_up",
+    "frames": 120,
+    "detected": 120,
+    "sha256": "6518df129fa74185e665b026b2ce92bc278e5bc0c45c0bd9b0eacc06f18743f2",
+    "provenance": "actual_animation",
+    "source": "activated avatar loop race11"
+   },
+   {
+    "clip": "avatar_waking",
+    "frames": 120,
+    "detected": 120,
+    "sha256": "ff12daa3b1f1020f7fe16f24c72c764c8dd482cdbca4e166f2a09d9f94167dcd",
+    "provenance": "actual_animation",
+    "source": "activated avatar loop race11"
+   },
+   {
+    "clip": "avatar_working",
+    "frames": 120,
+    "detected": 120,
+    "sha256": "2405af835bc7ba95a79c7061443ec9d29620ace5a2d33860afd430fde8016f56",
+    "provenance": "actual_animation",
+    "source": "activated avatar loop race11"
+   }
+  ],
+  "visible_report": {
+   "nose": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 1.0,
+    "avatar_working": 1.0
+   },
+   "l_ear": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 1.0,
+    "avatar_working": 1.0
+   },
+   "r_ear": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 1.0,
+    "avatar_working": 1.0
+   },
+   "l_shoulder": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 1.0,
+    "avatar_working": 1.0
+   },
+   "r_shoulder": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 1.0,
+    "avatar_working": 1.0
+   },
+   "l_elbow": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 0.6333,
+    "avatar_working": 1.0
+   },
+   "r_elbow": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 0.9917,
+    "avatar_waking": 0.9,
+    "avatar_working": 1.0
+   },
+   "l_wrist": {
+    "avatar_idle": 0.9917,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 0.6667,
+    "avatar_working": 1.0
+   },
+   "r_wrist": {
+    "avatar_idle": 1.0,
+    "avatar_making_something": 1.0,
+    "avatar_milestone_level_up": 1.0,
+    "avatar_waking": 0.8167,
+    "avatar_working": 1.0
+   }
+  },
+  "kept_joints": [
+   "nose",
+   "l_ear",
+   "r_ear",
+   "l_shoulder",
+   "r_shoulder"
+  ],
+  "dropped_joints": [
+   "l_elbow",
+   "r_elbow",
+   "l_wrist",
+   "r_wrist"
+  ],
+  "feature_dim": 26,
+  "loco_delta_mse": {
+   "1": {
+    "persistence": 2.38184,
+    "linear": 7.42441,
+    "ridge": 1.33489,
+    "jepa": 2.46401,
+    "per_clip": {
+     "avatar_idle": {
+      "persistence": 2.19974,
+      "linear": 7.15909,
+      "ridge": 1.10193,
+      "jepa": 2.11161
+     },
+     "avatar_making_something": {
+      "persistence": 0.40829,
+      "linear": 1.26819,
+      "ridge": 0.20246,
+      "jepa": 0.63059
+     },
+     "avatar_milestone_level_up": {
+      "persistence": 1.0472,
+      "linear": 3.22986,
+      "ridge": 0.55911,
+      "jepa": 1.11981
+     },
+     "avatar_waking": {
+      "persistence": 7.4706,
+      "linear": 22.93573,
+      "ridge": 4.41852,
+      "jepa": 7.38822
+     },
+     "avatar_working": {
+      "persistence": 0.78339,
+      "linear": 2.5292,
+      "ridge": 0.39245,
+      "jepa": 1.0698
+     }
+    }
+   },
+   "4": {
+    "persistence": 2.407,
+    "linear": 48.84928,
+    "ridge": 1.76872,
+    "jepa": 2.66694,
+    "per_clip": {
+     "avatar_idle": {
+      "persistence": 1.94372,
+      "linear": 48.03517,
+      "ridge": 1.57431,
+      "jepa": 2.341
+     },
+     "avatar_making_something": {
+      "persistence": 0.37516,
+      "linear": 8.57563,
+      "ridge": 0.2652,
+      "jepa": 0.56442
+     },
+     "avatar_milestone_level_up": {
+      "persistence": 0.97937,
+      "linear": 20.4555,
+      "ridge": 0.70429,
+      "jepa": 1.2579
+     },
+     "avatar_waking": {
+      "persistence": 8.07753,
+      "linear": 150.77514,
+      "ridge": 5.74855,
+      "jepa": 8.1993
+     },
+     "avatar_working": {
+      "persistence": 0.6592,
+      "linear": 16.40495,
+      "ridge": 0.55124,
+      "jepa": 0.97208
+     }
+    }
+   },
+   "8": {
+    "persistence": 2.53208,
+    "linear": 167.21135,
+    "ridge": 2.0615,
+    "jepa": 2.77035,
+    "per_clip": {
+     "avatar_idle": {
+      "persistence": 1.74255,
+      "linear": 165.95225,
+      "ridge": 2.49068,
+      "jepa": 2.03448
+     },
+     "avatar_making_something": {
+      "persistence": 0.41661,
+      "linear": 29.69561,
+      "ridge": 0.30989,
+      "jepa": 0.61033
+     },
+     "avatar_milestone_level_up": {
+      "persistence": 1.09533,
+      "linear": 69.54816,
+      "ridge": 0.86646,
+      "jepa": 1.29144
+     },
+     "avatar_waking": {
+      "persistence": 8.70377,
+      "linear": 514.30282,
+      "ridge": 5.97829,
+      "jepa": 8.98283
+     },
+     "avatar_working": {
+      "persistence": 0.70212,
+      "linear": 56.55792,
+      "ridge": 0.66217,
+      "jepa": 0.93267
+     }
+    },
+    "ridge_shuffled_per_fold": [
+     1.71729,
+     0.32278,
+     0.89271,
+     6.69511,
+     0.82385
+    ]
+   },
+   "15": {
+    "persistence": 2.48611,
+    "linear": 467.18559,
+    "ridge": 2.51274,
+    "jepa": 2.91469,
+    "per_clip": {
+     "avatar_idle": {
+      "persistence": 2.07019,
+      "linear": 558.10704,
+      "ridge": 3.74162,
+      "jepa": 2.52016
+     },
+     "avatar_making_something": {
+      "persistence": 0.42402,
+      "linear": 94.04628,
+      "ridge": 0.36298,
+      "jepa": 0.67528
+     },
+     "avatar_milestone_level_up": {
+      "persistence": 1.31838,
+      "linear": 234.16504,
+      "ridge": 0.94179,
+      "jepa": 1.67234
+     },
+     "avatar_waking": {
+      "persistence": 8.00546,
+      "linear": 1264.33104,
+      "ridge": 6.61525,
+      "jepa": 8.5537
+     },
+     "avatar_working": {
+      "persistence": 0.61251,
+      "linear": 185.27854,
+      "ridge": 0.90208,
+      "jepa": 1.15197
+     }
+    }
+   }
+  },
+  "jepa_info_example": {
+   "trainable": 3536,
+   "ema_nontrainable": 2924,
+   "decoder_ridge": 338,
+   "imported": 0,
+   "latent_rank": 12,
+   "din": 78
+  },
+  "rank_min": 12,
+  "bars": {
+   "B1_provenance_0_own_output": true,
+   "B2_visible_joint_report_no_lower_body": true,
+   "B3_primary_jepa_beats_persistence_h8_h15": false,
+   "B4_shuffled_worse_h8_all_folds": false,
+   "B5_rank_ge6_min": true
+  },
+  "bound": "MediaPipe imported perception; detection != correct pose; upper-body only, lower body not observed/invented excluded"
+ },
+ "B": {
+  "clips": {
+   "pd_feline_follies_1919": {
+    "frames": 600,
+    "coverage": 0.9967,
+    "area_frac_mean": 0.0607,
+    "centroid_step_px_median": 36.02,
+    "centroid_step_px_p95": 238.63,
+    "warp_mae": 6.704,
+    "copy_mae": 10.031,
+    "shuffled_warp_mae": 23.339,
+    "provenance": "actual_animation",
+    "path": "data/external/race13_pd/feline_240p.webm",
+    "sha256": "8f038d80a43318bbd2639bdec5c062f58a0c90d2f6edc9b5514d385aeee5ad73",
+    "human_pose_model_used": false
+   },
+   "pd_krazy_kat_bugologist_1916": {
+    "frames": 600,
+    "coverage": 0.98,
+    "area_frac_mean": 0.034,
+    "centroid_step_px_median": 98.92,
+    "centroid_step_px_p95": 258.71,
+    "warp_mae": 6.075,
+    "copy_mae": 7.514,
+    "shuffled_warp_mae": 12.213,
+    "provenance": "actual_animation",
+    "path": "data/external/race14_pd/krazy_kat_bugologist_1916_silent.ogv",
+    "sha256": "483827e9ba188ce09fec91328af5169ea68d75a66d59237bd1ba39d54cb3c04e",
+    "human_pose_model_used": false
+   },
+   "pd_felix_gets_broadcasted_1923": {
+    "frames": 600,
+    "coverage": 0.9933,
+    "area_frac_mean": 0.1078,
+    "centroid_step_px_median": 48.77,
+    "centroid_step_px_p95": 223.13,
+    "warp_mae": 4.853,
+    "copy_mae": 6.678,
+    "shuffled_warp_mae": 12.835,
+    "provenance": "actual_animation",
+    "path": "data/external/race14_pd/felix_gets_broadcasted_1923_240p.webm",
+    "sha256": "0f7b868b6969a5769d3b2d3d51349b037098ef122a279c0dd3b3ae1efd97d2d8",
+    "human_pose_model_used": false
+   }
+  },
+  "bars": {
+   "B6_coverage_reported_no_human_pose": true,
+   "B7_warp_beats_copy_and_shuffled_worse_each_clip": true
+  },
+  "bound": "moving region != character identity; accuracy UNKNOWN no GT; flow/region is cartoon perception, not pose"
+ },
+ "C": {
+  "grammar_windows": 21,
+  "cmu_windows": 16,
+  "stats": {
+   "spacing_cv": {
+    "median": 0.6891,
+    "q1": 0.5033,
+    "q3": 0.9771,
+    "iqr": 0.4738,
+    "mean": 1.0451,
+    "std": 0.995,
+    "n": 21
+   },
+   "hold_frac": {
+    "median": 0.0223,
+    "q1": 0.0,
+    "q3": 0.1117,
+    "iqr": 0.1117,
+    "mean": 0.0903,
+    "std": 0.1474,
+    "n": 21
+   },
+   "log_jerk_ratio": {
+    "median": -0.5443,
+    "q1": -1.4336,
+    "q3": -0.0066,
+    "iqr": 1.427,
+    "mean": -0.7394,
+    "std": 0.7177,
+    "n": 21
+   },
+   "speed_autocorr1": {
+    "median": 0.7878,
+    "q1": 0.3348,
+    "q3": 0.9767,
+    "iqr": 0.642,
+    "mean": 0.6338,
+    "std": 0.3489,
+    "n": 21
+   },
+   "anticipation_ratio": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.012,
+    "iqr": 0.012,
+    "mean": 0.0059,
+    "std": 0.009,
+    "n": 21
+   },
+   "overshoot_ratio": {
+    "median": 0.0205,
+    "q1": 0.0,
+    "q3": 0.0857,
+    "iqr": 0.0857,
+    "mean": 0.0615,
+    "std": 0.0929,
+    "n": 21
+   },
+   "secondary_lag_s": {
+    "median": 0.125,
+    "q1": 0.0,
+    "q3": 0.3167,
+    "iqr": 0.3167,
+    "mean": 0.1496,
+    "std": 0.1468,
+    "n": 21
+   }
+  },
+  "acts": {
+   "hears": {
+    "score": -0.9223,
+    "shuffled_mean": -1.813,
+    "true_ge_shuffled": true
+   },
+   "wave": {
+    "score": -0.7859,
+    "shuffled_mean": -1.4435,
+    "true_ge_shuffled": true
+   },
+   "bow": {
+    "score": -1.8809,
+    "shuffled_mean": -1.7622,
+    "true_ge_shuffled": false
+   },
+   "walk": {
+    "score": -0.5204,
+    "shuffled_mean": -1.5155,
+    "true_ge_shuffled": true
+   },
+   "reach": {
+    "score": -0.8257,
+    "shuffled_mean": -1.4785,
+    "true_ge_shuffled": true
+   }
+  },
+  "bars": {
+   "B8_mean_true_gt_shuffled": true,
+   "B9_wave_and_bow_ge_shuffled": false
+  },
+  "definition": "overshoot_local/anticipation_local/window-match per protocol",
+  "bound": "grammar from actual CMU+avatar only; score != gesture quality proof"
+ },
+ "D": {
+  "frames": 870,
+  "invariants": {
+   "planted_slide_max": 0.0,
+   "ground_contact_ok": true,
+   "com_in_support_or_step": true,
+   "com_support_max_dist_m": 0.1599,
+   "joint_limits_ok": true,
+   "arm_bone_length_err_max": 0.000119,
+   "cup_static_before_grasp": true,
+   "door_table_static_no_contact": true,
+   "grasp_on_contact_only": true,
+   "grasp_frame": 793,
+   "grasp_wrist_cup_dist": 0.0383,
+   "camera_projection_finite": true,
+   "camera_in_frame_fraction": 1.0,
+   "occlusion_depth_consistent": true,
+   "bow_pitch_max_deg": 42.0,
+   "wave_wrist_y_range": 0.3569,
+   "walk_root_translation_m": 0.8498,
+   "steps": 6,
+   "charge_gt_leak_before_release": true,
+   "release_frame": 150,
+   "secondary_lag_frames": 5,
+   "secondary_lag_r": -0.129,
+   "acts_present": [
+    "bow",
+    "hears",
+    "reach",
+    "walk",
+    "wave"
+   ],
+   "all_pass": true
+  },
+  "variant_switches": 2,
+  "bars": {
+   "B10_sim_invariants_pass": true,
+   "B11_render_no_warp_rotation_crossfade": true,
+   "B12_integrated_demo_built": true
+  },
+  "bound": "painted variant keys only; between-key motion is simulator state, picture does not interpolate; likeness/fps UNKNOWN"
+ },
+ "demo_bytes": 904103,
+ "demo_audit_counts": {
+  "globalAlpha": 0,
+  "rotate(": 0,
+  "setTransform(": 0
+ },
+ "bars": {
+  "B1_provenance_0_own_output": true,
+  "B2_visible_joint_report_no_lower_body": true,
+  "B3_primary_jepa_beats_persistence_h8_h15": false,
+  "B4_shuffled_worse_h8_all_folds": false,
+  "B5_rank_ge6_min": true,
+  "B6_coverage_reported_no_human_pose": true,
+  "B7_warp_beats_copy_and_shuffled_worse_each_clip": true,
+  "B8_mean_true_gt_shuffled": true,
+  "B9_wave_and_bow_ge_shuffled": false,
+  "B10_sim_invariants_pass": true,
+  "B11_render_no_warp_rotation_crossfade": true,
+  "B12_integrated_demo_built": true
+ },
+ "claims": "no general/pro/likeness; owner eye + phone fps gates"
+}

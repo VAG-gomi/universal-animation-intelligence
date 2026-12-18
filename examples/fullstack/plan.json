@@ -1,0 +1,27 @@
+{
+ "instruction": "Miss Shy Lady idle shyly",
+ "verb": "idle",
+ "abstain": false,
+ "capacitor": {
+  "desire": 0.3,
+  "fear": 0.65,
+  "charge": 0.195,
+  "expression_cap": 0.61,
+  "leak": "one small leak before release",
+  "shyness_never_zero": true
+ },
+ "preserve": [
+  "identity anchors",
+  "shyness in every situation"
+ ],
+ "modify": [
+  "idle acting",
+  "timing/spacing"
+ ],
+ "avoid": [
+  "ghosting additive delta",
+  "identity-as-motor",
+  "crossfade as motion proof",
+  "trend art"
+ ]
+}

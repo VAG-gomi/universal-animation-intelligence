@@ -1,0 +1,328 @@
+{
+ "protocol_sha256": "512dfd5cf7e4dc086746a0db685e73db77bfcc94592549d1ae9b9e607425af78",
+ "tokens_per_sample": 675,
+ "token_axes": "x,y,t",
+ "channels": 10,
+ "d_model": 16,
+ "external_intelligence_in_loop": false,
+ "observers_law": "identity/anatomy step1+2 report only",
+ "race40_1d_reference": {
+  "mae": 24.762,
+  "spacing_ratio": 0.0
+ },
+ "folds": {
+  "idle": {
+   "attn2d": {
+    "mae_vs_actual": 20.1057,
+    "spacing_ratio": 0.2162,
+    "spacing_corr": -0.6812,
+    "boundary16_median": 1.0532
+   },
+   "shuffled_time": {
+    "mae_vs_actual": 20.1804,
+    "spacing_ratio": 0.2067,
+    "spacing_corr": -0.6642,
+    "boundary16_median": 1.0368
+   },
+   "oracle_delta": {
+    "mae_vs_actual": 12.2566,
+    "spacing_ratio": 1.0954,
+    "spacing_corr": 0.9166,
+    "boundary16_median": 1.1109
+   },
+   "copy": {
+    "mae_vs_actual": 12.9212,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1164
+   },
+   "train_loss": {
+    "attn2d": [
+     0.29935,
+     0.28224
+    ],
+    "shuffled_time": [
+     0.29924,
+     0.28526
+    ]
+   }
+  },
+  "making_something": {
+   "attn2d": {
+    "mae_vs_actual": 19.934,
+    "spacing_ratio": 0.1638,
+    "spacing_corr": 0.4931,
+    "boundary16_median": 1.0168
+   },
+   "shuffled_time": {
+    "mae_vs_actual": 19.8263,
+    "spacing_ratio": 0.1211,
+    "spacing_corr": 0.5564,
+    "boundary16_median": 0.957
+   },
+   "oracle_delta": {
+    "mae_vs_actual": 13.7386,
+    "spacing_ratio": 1.1181,
+    "spacing_corr": 0.4664,
+    "boundary16_median": 1.0307
+   },
+   "copy": {
+    "mae_vs_actual": 15.2491,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0969
+   },
+   "train_loss": {
+    "attn2d": [
+     0.30787,
+     0.29106
+    ],
+    "shuffled_time": [
+     0.30771,
+     0.29426
+    ]
+   }
+  },
+  "milestone_level_up": {
+   "attn2d": {
+    "mae_vs_actual": 30.7859,
+    "spacing_ratio": 0.0135,
+    "spacing_corr": 0.0782,
+    "boundary16_median": 1.0741
+   },
+   "shuffled_time": {
+    "mae_vs_actual": 30.758,
+    "spacing_ratio": 0.0133,
+    "spacing_corr": 0.0659,
+    "boundary16_median": 1.129
+   },
+   "oracle_delta": {
+    "mae_vs_actual": 24.9136,
+    "spacing_ratio": 0.7513,
+    "spacing_corr": 0.7957,
+    "boundary16_median": 1.0164
+   },
+   "copy": {
+    "mae_vs_actual": 30.5933,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1179
+   },
+   "train_loss": {
+    "attn2d": [
+     0.19639,
+     0.18721
+    ],
+    "shuffled_time": [
+     0.19642,
+     0.18897
+    ]
+   }
+  },
+  "waking": {
+   "attn2d": {
+    "mae_vs_actual": 43.5065,
+    "spacing_ratio": 0.0703,
+    "spacing_corr": -0.0964,
+    "boundary16_median": 1.0161
+   },
+   "shuffled_time": {
+    "mae_vs_actual": 44.4431,
+    "spacing_ratio": 0.0832,
+    "spacing_corr": -0.7594,
+    "boundary16_median": 1.0442
+   },
+   "oracle_delta": {
+    "mae_vs_actual": 36.5149,
+    "spacing_ratio": 0.7006,
+    "spacing_corr": 0.8888,
+    "boundary16_median": 1.0441
+   },
+   "copy": {
+    "mae_vs_actual": 43.6443,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0475
+   },
+   "train_loss": {
+    "attn2d": [
+     0.22409,
+     0.21409
+    ],
+    "shuffled_time": [
+     0.22279,
+     0.21453
+    ]
+   }
+  },
+  "working": {
+   "attn2d": {
+    "mae_vs_actual": 14.0992,
+    "spacing_ratio": 0.3628,
+    "spacing_corr": -0.2551,
+    "boundary16_median": 1.2579
+   },
+   "shuffled_time": {
+    "mae_vs_actual": 13.7081,
+    "spacing_ratio": 0.3263,
+    "spacing_corr": -0.2357,
+    "boundary16_median": 1.1874
+   },
+   "oracle_delta": {
+    "mae_vs_actual": 8.7993,
+    "spacing_ratio": 1.0911,
+    "spacing_corr": 0.8048,
+    "boundary16_median": 1.087
+   },
+   "copy": {
+    "mae_vs_actual": 8.2419,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1171
+   },
+   "train_loss": {
+    "attn2d": [
+     0.32306,
+     0.3068
+    ],
+    "shuffled_time": [
+     0.32219,
+     0.30788
+    ]
+   }
+  }
+ },
+ "mean": {
+  "attn2d": {
+   "mae_vs_actual": 25.6863,
+   "spacing_ratio": 0.1653,
+   "spacing_corr": -0.0923,
+   "boundary16_median": 1.0836
+  },
+  "shuffled_time": {
+   "mae_vs_actual": 25.7832,
+   "spacing_ratio": 0.1501,
+   "spacing_corr": -0.2074,
+   "boundary16_median": 1.0709
+  },
+  "oracle_delta": {
+   "mae_vs_actual": 19.2446,
+   "spacing_ratio": 0.9513,
+   "spacing_corr": 0.7745,
+   "boundary16_median": 1.0578
+  },
+  "copy": {
+   "mae_vs_actual": 22.13,
+   "spacing_ratio": 0.0,
+   "spacing_corr": null,
+   "boundary16_median": 1.0992
+  }
+ },
+ "bars": {
+  "B1_mae_lt_copy": false,
+  "B2_ratio_0.3_1.5": false,
+  "B3_corr_gt_0.3": false,
+  "B4_mae_lt_shuffled": true
+ },
+ "step3_pass": false,
+ "runtime_s": 678.8,
+ "owner_verdict": "UNJUDGED",
+ "likeness": "UNKNOWN owner eyes",
+ "dimension_id": {
+  "synthetic_controls": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "folds": {
+   "idle": {
+    "r2_by_dimension": {
+     "1": 0.1103,
+     "2": 0.1022,
+     "3": 0.0924,
+     "4": 0.1228,
+     "5": 0.2186
+    },
+    "identified_dimension": 5,
+    "axes": [
+     "x",
+     "y",
+     "t",
+     "channel",
+     "phase"
+    ],
+    "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+   },
+   "making_something": {
+    "r2_by_dimension": {
+     "1": 0.1194,
+     "2": 0.1099,
+     "3": 0.0991,
+     "4": 0.1324,
+     "5": 0.2434
+    },
+    "identified_dimension": 5,
+    "axes": [
+     "x",
+     "y",
+     "t",
+     "channel",
+     "phase"
+    ],
+    "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+   },
+   "milestone_level_up": {
+    "r2_by_dimension": {
+     "1": 0.2126,
+     "2": 0.2048,
+     "3": 0.1822,
+     "4": 0.172,
+     "5": 0.1623
+    },
+    "identified_dimension": 1,
+    "axes": [
+     "t"
+    ],
+    "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+   },
+   "waking": {
+    "r2_by_dimension": {
+     "1": -0.1438,
+     "2": -0.1366,
+     "3": -0.1696,
+     "4": -0.1807,
+     "5": -0.0625
+    },
+    "identified_dimension": 5,
+    "axes": [
+     "x",
+     "y",
+     "t",
+     "channel",
+     "phase"
+    ],
+    "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+   },
+   "working": {
+    "r2_by_dimension": {
+     "1": -0.0574,
+     "2": -0.0609,
+     "3": -0.0824,
+     "4": -0.0715,
+     "5": -0.0129
+    },
+    "identified_dimension": 5,
+    "axes": [
+     "x",
+     "y",
+     "t",
+     "channel",
+     "phase"
+    ],
+    "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+   }
+  }
+ }
+}

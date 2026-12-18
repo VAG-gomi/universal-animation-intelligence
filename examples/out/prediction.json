@@ -1,0 +1,19 @@
+{
+  "seed": 0,
+  "n_steps": 64,
+  "scenario": "linear",
+  "persistence_mse": 0.00575954633875232,
+  "linear_extrapolation_mse": 1.0675864569145246e-31,
+  "winner": "linear_extrapolation",
+  "scenarios": {
+    "linear": {
+      "persistence_mse": 0.00575954633875232,
+      "linear_extrapolation_mse": 1.0675864569145246e-31
+    },
+    "curved_sine": {
+      "persistence_mse": 0.003171400050980476,
+      "linear_extrapolation_mse": 6.387942130694413e-05
+    }
+  },
+  "note": "Synthetic trajectories only; deterministic baseline comparison, not evidence about real motion or intelligence."
+}

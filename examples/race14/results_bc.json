@@ -1,0 +1,747 @@
+{
+ "protocol_sha256": "64bd8c19fc9ce8bcc7a4ded930167b667ada0f2bbe8c4e2372f27dd9b4e79fa1",
+ "arms": "B+C only (arm A separate)",
+ "simulator": {
+  "meta": {
+   "events": [
+    {
+     "frame": 150,
+     "event": "capacitor_release"
+    },
+    {
+     "frame": 526,
+     "event": "step_start",
+     "side": "l"
+    },
+    {
+     "frame": 542,
+     "event": "foot_plant",
+     "side": "l"
+    },
+    {
+     "frame": 552,
+     "event": "step_start",
+     "side": "r"
+    },
+    {
+     "frame": 568,
+     "event": "foot_plant",
+     "side": "r"
+    },
+    {
+     "frame": 578,
+     "event": "step_start",
+     "side": "l"
+    },
+    {
+     "frame": 594,
+     "event": "foot_plant",
+     "side": "l"
+    },
+    {
+     "frame": 604,
+     "event": "step_start",
+     "side": "r"
+    },
+    {
+     "frame": 620,
+     "event": "foot_plant",
+     "side": "r"
+    },
+    {
+     "frame": 630,
+     "event": "step_start",
+     "side": "l"
+    },
+    {
+     "frame": 646,
+     "event": "foot_plant",
+     "side": "l"
+    },
+    {
+     "frame": 656,
+     "event": "step_start",
+     "side": "r"
+    },
+    {
+     "frame": 672,
+     "event": "foot_plant",
+     "side": "r"
+    },
+    {
+     "frame": 793,
+     "event": "grasp_contact",
+     "wrist_cup_dist": 0.0383
+    }
+   ],
+   "steps": [
+    {
+     "frame": 542,
+     "side": "l",
+     "foot": [
+      -0.4191,
+      -0.11
+     ]
+    },
+    {
+     "frame": 568,
+     "side": "r",
+     "foot": [
+      -0.2862,
+      0.11
+     ]
+    },
+    {
+     "frame": 594,
+     "side": "l",
+     "foot": [
+      -0.0714,
+      -0.11
+     ]
+    },
+    {
+     "frame": 620,
+     "side": "r",
+     "foot": [
+      0.1526,
+      0.11
+     ]
+    },
+    {
+     "frame": 646,
+     "side": "l",
+     "foot": [
+      0.28,
+      -0.11
+     ]
+    },
+    {
+     "frame": 672,
+     "side": "r",
+     "foot": [
+      0.28,
+      0.11
+     ]
+    }
+   ],
+   "release_frame": 150,
+   "grasp_frame": 793,
+   "camera": {
+    "pos": [
+     0.05,
+     1.45,
+     4.35
+    ],
+    "look": [
+     0.0,
+     0.85,
+     0.0
+    ],
+    "fov_deg": 42.0,
+    "width": 960,
+    "height": 720
+   },
+   "segments": {
+    "hears": [
+     0,
+     150
+    ],
+    "wave": [
+     150,
+     330
+    ],
+    "bow": [
+     330,
+     510
+    ],
+    "walk": [
+     510,
+     690
+    ],
+    "reach": [
+     690,
+     870
+    ]
+   },
+   "prior_cited": {
+    "hold_frac": 0.04,
+    "vel_scale": 0.5,
+    "source": "race13 results.json actual-motion prior"
+   }
+  },
+  "invariants": {
+   "planted_slide_max": 0.0,
+   "ground_contact_ok": true,
+   "com_in_support_or_step": true,
+   "com_support_max_dist_m": 0.1599,
+   "joint_limits_ok": true,
+   "arm_bone_length_err_max": 0.000119,
+   "cup_static_before_grasp": true,
+   "door_table_static_no_contact": true,
+   "grasp_on_contact_only": true,
+   "grasp_frame": 793,
+   "grasp_wrist_cup_dist": 0.0383,
+   "camera_projection_finite": true,
+   "camera_in_frame_fraction": 1.0,
+   "occlusion_depth_consistent": true,
+   "bow_pitch_max_deg": 42.0,
+   "wave_wrist_y_range": 0.3569,
+   "walk_root_translation_m": 0.8498,
+   "steps": 6,
+   "charge_gt_leak_before_release": true,
+   "release_frame": 150,
+   "secondary_lag_frames": 5,
+   "secondary_lag_r": -0.129,
+   "acts_present": [
+    "bow",
+    "hears",
+    "reach",
+    "walk",
+    "wave"
+   ],
+   "all_pass": true
+  }
+ },
+ "evaluator": {
+  "grammar_sources": {
+   "cmu": {
+    "manifest": [
+     {
+      "clip": "02_01.bvh",
+      "frames": 344,
+      "fps": 120.0,
+      "windows": 0,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "05_01.bvh",
+      "frames": 599,
+      "fps": 120.0,
+      "windows": 1,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "08_01.bvh",
+      "frames": 278,
+      "fps": 120.0,
+      "windows": 0,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "09_01.bvh",
+      "frames": 149,
+      "fps": 120.0,
+      "windows": 0,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "13_01.bvh",
+      "frames": 2314,
+      "fps": 120.0,
+      "windows": 6,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "16_01.bvh",
+      "frames": 323,
+      "fps": 120.0,
+      "windows": 0,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "20_01.bvh",
+      "frames": 1286,
+      "fps": 120.0,
+      "windows": 3,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "25_01.bvh",
+      "frames": 1619,
+      "fps": 120.0,
+      "windows": 4,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "35_01.bvh",
+      "frames": 359,
+      "fps": 120.0,
+      "windows": 1,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     },
+     {
+      "clip": "49_01.bvh",
+      "frames": 653,
+      "fps": 120.0,
+      "windows": 1,
+      "provenance": "actual_motion",
+      "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217 (local, not redistributed)"
+     }
+    ],
+    "windows": 16,
+    "stats": {
+     "spacing_cv": {
+      "median": 0.6983,
+      "q1": 0.5687,
+      "q3": 1.0636,
+      "iqr": 0.4949,
+      "mean": 1.1592,
+      "std": 1.1076,
+      "n": 16
+     },
+     "hold_frac": {
+      "median": 0.0279,
+      "q1": 0.0,
+      "q3": 0.1145,
+      "iqr": 0.1145,
+      "mean": 0.1027,
+      "std": 0.163,
+      "n": 16
+     },
+     "log_jerk_ratio": {
+      "median": -1.2632,
+      "q1": -1.4931,
+      "q3": -0.3052,
+      "iqr": 1.1879,
+      "mean": -0.9669,
+      "std": 0.6562,
+      "n": 16
+     },
+     "speed_autocorr1": {
+      "median": 0.9223,
+      "q1": 0.3748,
+      "q3": 0.9827,
+      "iqr": 0.6079,
+      "mean": 0.6879,
+      "std": 0.331,
+      "n": 16
+     },
+     "anticipation_ratio": {
+      "median": 0.0005,
+      "q1": 0.0,
+      "q3": 0.0075,
+      "iqr": 0.0075,
+      "mean": 0.0045,
+      "std": 0.0063,
+      "n": 16
+     },
+     "overshoot_ratio": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0598,
+      "iqr": 0.0598,
+      "mean": 0.0916,
+      "std": 0.2374,
+      "n": 16
+     },
+     "secondary_lag_s": {
+      "median": 0.0083,
+      "q1": 0.0,
+      "q3": 0.35,
+      "iqr": 0.35,
+      "mean": 0.1365,
+      "std": 0.163,
+      "n": 16
+     }
+    }
+   },
+   "avatar": {
+    "manifest": [
+     {
+      "clip": "idle",
+      "frames": 120,
+      "fps": 24.0,
+      "windows": 1,
+      "provenance": "actual_animation",
+      "source": "avatar loop S_t region centroids (examples/race11)"
+     },
+     {
+      "clip": "making_something",
+      "frames": 120,
+      "fps": 24.0,
+      "windows": 1,
+      "provenance": "actual_animation",
+      "source": "avatar loop S_t region centroids (examples/race11)"
+     },
+     {
+      "clip": "milestone_level_up",
+      "frames": 120,
+      "fps": 24.0,
+      "windows": 1,
+      "provenance": "actual_animation",
+      "source": "avatar loop S_t region centroids (examples/race11)"
+     },
+     {
+      "clip": "waking",
+      "frames": 120,
+      "fps": 24.0,
+      "windows": 1,
+      "provenance": "actual_animation",
+      "source": "avatar loop S_t region centroids (examples/race11)"
+     },
+     {
+      "clip": "working",
+      "frames": 120,
+      "fps": 24.0,
+      "windows": 1,
+      "provenance": "actual_animation",
+      "source": "avatar loop S_t region centroids (examples/race11)"
+     }
+    ],
+    "windows": 5,
+    "stats": {
+     "spacing_cv": {
+      "median": 0.6837,
+      "q1": 0.4476,
+      "q3": 0.9101,
+      "iqr": 0.4625,
+      "mean": 0.6799,
+      "std": 0.2386,
+      "n": 5
+     },
+     "hold_frac": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0986,
+      "iqr": 0.0986,
+      "mean": 0.0507,
+      "std": 0.0646,
+      "n": 5
+     },
+     "log_jerk_ratio": {
+      "median": 0.015,
+      "q1": 0.0013,
+      "q3": 0.091,
+      "iqr": 0.0897,
+      "mean": -0.0112,
+      "std": 0.2994,
+      "n": 5
+     },
+     "speed_autocorr1": {
+      "median": 0.3646,
+      "q1": 0.1492,
+      "q3": 0.7878,
+      "iqr": 0.6386,
+      "mean": 0.4607,
+      "std": 0.3483,
+      "n": 5
+     },
+     "anticipation_ratio": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0298,
+      "iqr": 0.0298,
+      "mean": 0.0127,
+      "std": 0.0156,
+      "n": 5
+     },
+     "overshoot_ratio": {
+      "median": 0.3412,
+      "q1": 0.0363,
+      "q3": 0.585,
+      "iqr": 0.5487,
+      "mean": 0.3562,
+      "std": 0.3149,
+      "n": 5
+     },
+     "secondary_lag_s": {
+      "median": 0.1667,
+      "q1": 0.1667,
+      "q3": 0.2083,
+      "iqr": 0.0417,
+      "mean": 0.1917,
+      "std": 0.0565,
+      "n": 5
+     }
+    }
+   },
+   "race13_prior_cited": {
+    "vel_scale": 0.5,
+    "hold_frac": 0.04,
+    "note": "spacing/hold+velocity scale from actual motion/animation; capacitor/spring construction labelled"
+   },
+   "own_demo_output_used": false,
+   "window_s": 3.0,
+   "bound": "avatar S_t = region centroids, not joints; CMU windows are unlabelled mocap segments, not matched gestures; grammar comparison is distributional, not likeness/pro/general quality"
+  },
+  "pooled_grammar_stats": {
+   "spacing_cv": {
+    "median": 0.6891,
+    "q1": 0.5033,
+    "q3": 0.9771,
+    "iqr": 0.4738,
+    "mean": 1.0451,
+    "std": 0.995,
+    "n": 21
+   },
+   "hold_frac": {
+    "median": 0.0223,
+    "q1": 0.0,
+    "q3": 0.1117,
+    "iqr": 0.1117,
+    "mean": 0.0903,
+    "std": 0.1474,
+    "n": 21
+   },
+   "log_jerk_ratio": {
+    "median": -0.5443,
+    "q1": -1.4336,
+    "q3": -0.0066,
+    "iqr": 1.427,
+    "mean": -0.7394,
+    "std": 0.7177,
+    "n": 21
+   },
+   "speed_autocorr1": {
+    "median": 0.7878,
+    "q1": 0.3348,
+    "q3": 0.9767,
+    "iqr": 0.642,
+    "mean": 0.6338,
+    "std": 0.3489,
+    "n": 21
+   },
+   "anticipation_ratio": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0124,
+    "iqr": 0.0124,
+    "mean": 0.0065,
+    "std": 0.0101,
+    "n": 21
+   },
+   "overshoot_ratio": {
+    "median": 0.0146,
+    "q1": 0.0,
+    "q3": 0.143,
+    "iqr": 0.143,
+    "mean": 0.1546,
+    "std": 0.2815,
+    "n": 21
+   },
+   "secondary_lag_s": {
+    "median": 0.125,
+    "q1": 0.0,
+    "q3": 0.3167,
+    "iqr": 0.3167,
+    "mean": 0.1496,
+    "std": 0.1468,
+    "n": 21
+   }
+  },
+  "acts": {
+   "hears": {
+    "features": {
+     "spacing_cv": 0.7546,
+     "hold_frac": 0.1208,
+     "log_jerk_ratio": -2.1029,
+     "speed_autocorr1": 0.977,
+     "anticipation_ratio": 0.0199,
+     "overshoot_ratio": 0.0215,
+     "secondary_lag_s": 0.35,
+     "secondary_lag_r": 0.643
+    },
+    "score": -0.919,
+    "feature_abs_z": {
+     "spacing_cv": 0.186,
+     "hold_frac": 1.19,
+     "log_jerk_ratio": 1.473,
+     "speed_autocorr1": 0.398,
+     "anticipation_ratio": 2.163,
+     "overshoot_ratio": 0.065,
+     "secondary_lag_s": 0.958
+    },
+    "controls": {
+     "shuffled": {
+      "mean": -2.1572,
+      "std": 0.5053,
+      "n": 20
+     },
+     "reversed": {
+      "score": -0.4886
+     },
+     "constant_spacing": {
+      "score": -1.1739
+     },
+     "noisy": {
+      "score": -0.6501
+     }
+    },
+    "true_gt_shuffled_mean": true
+   },
+   "wave": {
+    "features": {
+     "spacing_cv": 0.9342,
+     "hold_frac": 0.2514,
+     "log_jerk_ratio": -1.3076,
+     "speed_autocorr1": 0.9499,
+     "anticipation_ratio": 0.0,
+     "overshoot_ratio": 0.8127,
+     "secondary_lag_s": 0.2667,
+     "secondary_lag_r": -0.137
+    },
+    "score": -1.8086,
+    "feature_abs_z": {
+     "spacing_cv": 0.698,
+     "hold_frac": 2.767,
+     "log_jerk_ratio": 0.722,
+     "speed_autocorr1": 0.341,
+     "anticipation_ratio": 0.0,
+     "overshoot_ratio": 7.529,
+     "secondary_lag_s": 0.603
+    },
+    "controls": {
+     "shuffled": {
+      "mean": -1.7362,
+      "std": 0.4259,
+      "n": 20
+     },
+     "reversed": {
+      "score": -1.815
+     },
+     "constant_spacing": {
+      "score": -1.6993
+     },
+     "noisy": {
+      "score": -1.3361
+     }
+    },
+    "true_gt_shuffled_mean": false
+   },
+   "bow": {
+    "features": {
+     "spacing_cv": 0.7699,
+     "hold_frac": 0.2123,
+     "log_jerk_ratio": -2.3815,
+     "speed_autocorr1": 0.9937,
+     "anticipation_ratio": 0.122,
+     "overshoot_ratio": 0.9171,
+     "secondary_lag_s": 0.2333,
+     "secondary_lag_r": 0.945
+    },
+    "score": -3.0223,
+    "feature_abs_z": {
+     "spacing_cv": 0.23,
+     "hold_frac": 2.295,
+     "log_jerk_ratio": 1.737,
+     "speed_autocorr1": 0.433,
+     "anticipation_ratio": 8.0,
+     "overshoot_ratio": 8.0,
+     "secondary_lag_s": 0.461
+    },
+    "controls": {
+     "shuffled": {
+      "mean": -1.8985,
+      "std": 0.4665,
+      "n": 20
+     },
+     "reversed": {
+      "score": -1.9264
+     },
+     "constant_spacing": {
+      "score": -3.1933
+     },
+     "noisy": {
+      "score": -2.5417
+     }
+    },
+    "true_gt_shuffled_mean": false
+   },
+   "walk": {
+    "features": {
+     "spacing_cv": 0.3851,
+     "hold_frac": 0.0,
+     "log_jerk_ratio": -1.6504,
+     "speed_autocorr1": 0.9758,
+     "anticipation_ratio": 0.0,
+     "overshoot_ratio": 0.0,
+     "secondary_lag_s": 0.3167,
+     "secondary_lag_r": -0.123
+    },
+    "score": -0.5041,
+    "feature_abs_z": {
+     "spacing_cv": 0.865,
+     "hold_frac": 0.269,
+     "log_jerk_ratio": 1.046,
+     "speed_autocorr1": 0.395,
+     "anticipation_ratio": 0.0,
+     "overshoot_ratio": 0.138,
+     "secondary_lag_s": 0.816
+    },
+    "controls": {
+     "shuffled": {
+      "mean": -2.0331,
+      "std": 0.4674,
+      "n": 20
+     },
+     "reversed": {
+      "score": -0.6197
+     },
+     "constant_spacing": {
+      "score": -0.8281
+     },
+     "noisy": {
+      "score": -0.3779
+     }
+    },
+    "true_gt_shuffled_mean": true
+   },
+   "reach": {
+    "features": {
+     "spacing_cv": 0.7045,
+     "hold_frac": 0.1006,
+     "log_jerk_ratio": -2.2108,
+     "speed_autocorr1": 0.9885,
+     "anticipation_ratio": 0.022,
+     "overshoot_ratio": 0.0,
+     "secondary_lag_s": 0.0,
+     "secondary_lag_r": -0.117
+    },
+    "score": -0.8641,
+    "feature_abs_z": {
+     "spacing_cv": 0.044,
+     "hold_frac": 0.945,
+     "log_jerk_ratio": 1.575,
+     "speed_autocorr1": 0.422,
+     "anticipation_ratio": 2.393,
+     "overshoot_ratio": 0.138,
+     "secondary_lag_s": 0.532
+    },
+    "controls": {
+     "shuffled": {
+      "mean": -1.8405,
+      "std": 0.3759,
+      "n": 20
+     },
+     "reversed": {
+      "score": -0.5693
+     },
+     "constant_spacing": {
+      "score": -1.2017
+     },
+     "noisy": {
+      "score": -0.5573
+     }
+    },
+    "true_gt_shuffled_mean": true
+   }
+  },
+  "true_mean_score": -1.4236,
+  "shuffled_mean_score": -1.9331,
+  "B8_true_gt_shuffled_mean": true
+ },
+ "bars": {
+  "B7_simulator_invariants": "PASS",
+  "B8_true_gt_shuffled_mean": "PASS"
+ },
+ "claims_bound": "state diagnostic only, not art; no likeness/pro/general claim; phone fps UNKNOWN"
+}

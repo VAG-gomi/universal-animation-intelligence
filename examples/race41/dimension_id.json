@@ -1,0 +1,97 @@
+{
+ "synthetic_controls": {
+  "1": 1,
+  "2": 2,
+  "3": 3,
+  "4": 4,
+  "5": 5
+ },
+ "folds": {
+  "idle": {
+   "r2_by_dimension": {
+    "1": 0.1103,
+    "2": 0.1022,
+    "3": 0.0924,
+    "4": 0.1228,
+    "5": 0.2186
+   },
+   "identified_dimension": 5,
+   "axes": [
+    "x",
+    "y",
+    "t",
+    "channel",
+    "phase"
+   ],
+   "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+  },
+  "making_something": {
+   "r2_by_dimension": {
+    "1": 0.1194,
+    "2": 0.1099,
+    "3": 0.0991,
+    "4": 0.1324,
+    "5": 0.2434
+   },
+   "identified_dimension": 5,
+   "axes": [
+    "x",
+    "y",
+    "t",
+    "channel",
+    "phase"
+   ],
+   "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+  },
+  "milestone_level_up": {
+   "r2_by_dimension": {
+    "1": 0.2126,
+    "2": 0.2048,
+    "3": 0.1822,
+    "4": 0.172,
+    "5": 0.1623
+   },
+   "identified_dimension": 1,
+   "axes": [
+    "t"
+   ],
+   "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+  },
+  "waking": {
+   "r2_by_dimension": {
+    "1": -0.1438,
+    "2": -0.1366,
+    "3": -0.1696,
+    "4": -0.1807,
+    "5": -0.0625
+   },
+   "identified_dimension": 5,
+   "axes": [
+    "x",
+    "y",
+    "t",
+    "channel",
+    "phase"
+   ],
+   "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+  },
+  "working": {
+   "r2_by_dimension": {
+    "1": -0.0574,
+    "2": -0.0609,
+    "3": -0.0824,
+    "4": -0.0715,
+    "5": -0.0129
+   },
+   "identified_dimension": 5,
+   "axes": [
+    "x",
+    "y",
+    "t",
+    "channel",
+    "phase"
+   ],
+   "rule": "smallest D with probe R2 >= 0.95 * 5D R2; never squeeze below identified D"
+  }
+ }
+}

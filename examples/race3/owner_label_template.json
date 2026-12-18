@@ -1,0 +1,578 @@
+{
+  "format": "uai-owner-landmark-labels",
+  "version": "1.0",
+  "evidence_class": "CONSTRUCTION (template; no labels yet)",
+  "instructions": "Fill x,y normalized [0,1] and visibility 0=absent 1=occluded-estimated 2=visible per joint. Upper-body 7 joints first; full 13 optional. Do not guess absent joints: visibility 0, x/y null.",
+  "labeler": null,
+  "date": null,
+  "images": [
+    {
+      "name": "owner_reference",
+      "path": "workspace/user/files/1002039962_0_qw60.jpg",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    },
+    {
+      "name": "model_sheet_v1",
+      "path": "workspace/your_files/uai-model-sheet/model-sheet-v1.webp",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    },
+    {
+      "name": "avatar_activated",
+      "path": "workspace/avatars/avatar-1797025422350540551-1.webp",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    },
+    {
+      "name": "frame_idle",
+      "path": "workspace/avatars/.frames/static-1797025422350540551-1-idle.webp",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    },
+    {
+      "name": "frame_working",
+      "path": "workspace/avatars/.frames/static-1797025422350540551-1-working.webp",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    },
+    {
+      "name": "frame_making",
+      "path": "workspace/avatars/.frames/static-1797025422350540551-1-making_something.webp",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    },
+    {
+      "name": "frame_milestone",
+      "path": "workspace/avatars/.frames/static-1797025422350540551-1-milestone_level_up.webp",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    },
+    {
+      "name": "frame_waking",
+      "path": "workspace/avatars/.frames/static-1797025422350540551-1-waking.webp",
+      "joints": {
+        "nose": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_shoulder": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_elbow": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_wrist": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_hip": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_knee": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "left_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        },
+        "right_ankle": {
+          "x": null,
+          "y": null,
+          "visibility": null
+        }
+      }
+    }
+  ]
+}

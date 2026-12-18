@@ -1,0 +1,450 @@
+{
+ "protocol_sha256": "34730b783751bc036ba276c31427c88c7b1bd81e3c8602f937f2f0b23b3db595",
+ "manifest": [
+  {
+   "clip": "cmu_02_01",
+   "path": "data/external/cmu/02_01.bvh",
+   "sha256": "cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e",
+   "frames_used": 344,
+   "stride": 1,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_05_01",
+   "path": "data/external/cmu/05_01.bvh",
+   "sha256": "3d33195f4bee48b2dd2a742dc26044ce5bb09651ae9d67a5acbf50b44e3b17b1",
+   "frames_used": 500,
+   "stride": 1,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_08_01",
+   "path": "data/external/cmu/08_01.bvh",
+   "sha256": "4e6cc1e0aa8b6b112be25b6aab5db8f176094181280b2c8ebcf903ede66e6e98",
+   "frames_used": 278,
+   "stride": 1,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_09_01",
+   "path": "data/external/cmu/09_01.bvh",
+   "sha256": "90641ccca814b9d8d59f63576a548bb5612477364462d142a9f741268fbe3b78",
+   "frames_used": 149,
+   "stride": 1,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_13_01",
+   "path": "data/external/cmu/13_01.bvh",
+   "sha256": "f9e1fa1da61569a14ca8ecd7bd7782e02a55e6189351148e958c9b75ab89889f",
+   "frames_used": 500,
+   "stride": 4,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_16_01",
+   "path": "data/external/cmu/16_01.bvh",
+   "sha256": "f989be024ec2b26099300707e182c0b96c22fdf7843757f0ba36e75a475c309c",
+   "frames_used": 323,
+   "stride": 1,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_20_01",
+   "path": "data/external/cmu/20_01.bvh",
+   "sha256": "bc200ceee9cd238c6b9d507d428dc09e8dce69dda30924e2eb7f9b988032ae70",
+   "frames_used": 500,
+   "stride": 2,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_25_01",
+   "path": "data/external/cmu/25_01.bvh",
+   "sha256": "bc3a2d104500ec5ce699b68708d6cd2158e1784adac04fc735a0ca88976f78b1",
+   "frames_used": 500,
+   "stride": 3,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_35_01",
+   "path": "data/external/cmu/35_01.bvh",
+   "sha256": "91d947f840845d00054dd331cb7e5c6a0195ee56406dc43273dbdc26467bc066",
+   "frames_used": 359,
+   "stride": 1,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "cmu_49_01",
+   "path": "data/external/cmu/49_01.bvh",
+   "sha256": "fadb2e2dcb715da96c766cd127987cedbe626b6943d6835189cd40c8ba9a2a92",
+   "frames_used": 500,
+   "stride": 1,
+   "provenance": "actual_motion",
+   "source": "CMU Mocap Database mocap.cs.cmu.edu NSF EIA-0196217",
+   "terms": "free research + commercial products; may not resell data directly even converted; local copy not redistributed"
+  },
+  {
+   "clip": "avatar_idle",
+   "path": "examples/race11/frames/idle/",
+   "sha256": "6cae5d601f8ce190e84421519f278fb4d55fc5f20fdbd7a5a0ed227a0be9eace",
+   "frames_used": 120,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye)",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_making_something",
+   "path": "examples/race11/frames/making_something/",
+   "sha256": "3429672ca7a335470a33dd1e282cfebdebdf2dd06721e232dac9ff4e8c68e84f",
+   "frames_used": 120,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye)",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_milestone_level_up",
+   "path": "examples/race11/frames/milestone_level_up/",
+   "sha256": "6518df129fa74185e665b026b2ce92bc278e5bc0c45c0bd9b0eacc06f18743f2",
+   "frames_used": 120,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye)",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_waking",
+   "path": "examples/race11/frames/waking/",
+   "sha256": "ff12daa3b1f1020f7fe16f24c72c764c8dd482cdbca4e166f2a09d9f94167dcd",
+   "frames_used": 120,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye)",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "avatar_working",
+   "path": "examples/race11/frames/working/",
+   "sha256": "2405af835bc7ba95a79c7061443ec9d29620ace5a2d33860afd430fde8016f56",
+   "frames_used": 120,
+   "provenance": "actual_animation",
+   "source": "activated avatar loop (race11 eye)",
+   "terms": "owner avatar asset, local research"
+  },
+  {
+   "clip": "pd_feline_follies_1919",
+   "path": "data/external/race13_pd/feline_240p.webm",
+   "sha256": "8f038d80a43318bbd2639bdec5c062f58a0c90d2f6edc9b5514d385aeee5ad73",
+   "bytes": 6874478,
+   "frames_used": 600,
+   "segment": "75s..175s @6fps",
+   "provenance": "actual_animation",
+   "source": "Wikimedia Commons Feline Follies (1919) 240p transcode",
+   "terms": "public domain (1919 US film, Commons PD); local copy gitignored/not redistributed"
+  }
+ ],
+ "rejected": [
+  {
+   "clip": "gertie_the_dinosaur_1914",
+   "reason": "240p full file exceeds 12MB cap; 6MB partial contained prologue/titles, animation segment not verified; rejected, file deleted",
+   "terms": "public domain US (1914) per Commons"
+  }
+ ],
+ "total_frames": 5153,
+ "new_download_bytes": 6874478,
+ "cmu_joints": [
+  "Hips",
+  "Spine",
+  "Spine1",
+  "Neck",
+  "Head",
+  "LeftArm",
+  "LeftForeArm",
+  "LeftHand",
+  "RightArm",
+  "RightForeArm",
+  "RightHand",
+  "LeftUpLeg",
+  "LeftLeg",
+  "LeftFoot",
+  "RightUpLeg",
+  "RightLeg",
+  "RightFoot",
+  "LeftShoulder",
+  "RightShoulder"
+ ],
+ "cmu_loco_delta_mse": {
+  "1": {
+   "persistence": 0.00335,
+   "linear": 0.00066,
+   "ridge": 0.00229,
+   "jepa": 0.00334,
+   "per_clip_jepa": [
+    0.00068,
+    0.00056,
+    0.00161,
+    0.00422,
+    0.0097,
+    0.00067,
+    0.00692,
+    0.00788,
+    0.00042,
+    0.00076
+   ],
+   "per_clip_persistence": [
+    0.00092,
+    0.0007,
+    0.00197,
+    0.00523,
+    0.00812,
+    0.00053,
+    0.00687,
+    0.00773,
+    0.00066,
+    0.00077
+   ]
+  },
+  "4": {
+   "persistence": 0.04811,
+   "linear": 0.01473,
+   "ridge": 0.05341,
+   "jepa": 0.04687,
+   "per_clip_jepa": [
+    0.00844,
+    0.00614,
+    0.02188,
+    0.05844,
+    0.13692,
+    0.00759,
+    0.09848,
+    0.11693,
+    0.00482,
+    0.00901
+   ],
+   "per_clip_persistence": [
+    0.01259,
+    0.00804,
+    0.02861,
+    0.07515,
+    0.12134,
+    0.00535,
+    0.09739,
+    0.11482,
+    0.00879,
+    0.00896
+   ],
+   "ridge_shuffled": 2.16962
+  },
+  "8": {
+   "persistence": 0.16981,
+   "linear": 0.10725,
+   "ridge": 0.29689,
+   "jepa": 0.16499,
+   "per_clip_jepa": [
+    0.02964,
+    0.02388,
+    0.08383,
+    0.19338,
+    0.50158,
+    0.02755,
+    0.3213,
+    0.41848,
+    0.01792,
+    0.03232
+   ],
+   "per_clip_persistence": [
+    0.04751,
+    0.02994,
+    0.10877,
+    0.27688,
+    0.44238,
+    0.01844,
+    0.30263,
+    0.4041,
+    0.03339,
+    0.03409
+   ]
+  },
+  "15": {
+   "persistence": 0.45495,
+   "linear": 0.59109,
+   "ridge": 1.04848,
+   "jepa": 0.45455,
+   "per_clip_jepa": [
+    0.08913,
+    0.06763,
+    0.24573,
+    0.60995,
+    1.54653,
+    0.07784,
+    0.62862,
+    1.14416,
+    0.04593,
+    0.08999
+   ],
+   "per_clip_persistence": [
+    0.15239,
+    0.09448,
+    0.341,
+    0.81786,
+    1.27444,
+    0.05546,
+    0.54053,
+    1.05536,
+    0.10693,
+    0.11106
+   ]
+  }
+ },
+ "jepa_params_cmu": {
+  "trainable": 6512,
+  "ema_nontrainable": 5900,
+  "decoder_ridge": 741,
+  "imported": 0,
+  "latent_rank": 12,
+  "din": 171
+ },
+ "avatar_pd_loco_delta_mse": {
+  "1": {
+   "persistence": 0.05686,
+   "linear": 0.1139,
+   "ridge": 0.09149,
+   "jepa": 0.06027,
+   "per_clip_jepa": [
+    0.00101,
+    0.00456,
+    0.00189,
+    0.00444,
+    0.0034,
+    0.34629
+   ],
+   "per_clip_persistence": [
+    0.00037,
+    0.00101,
+    0.00109,
+    0.002,
+    1e-05,
+    0.33669
+   ]
+  },
+  "4": {
+   "persistence": 0.22865,
+   "linear": 1.145,
+   "ridge": 0.75461,
+   "jepa": 0.24956,
+   "per_clip_jepa": [
+    0.00626,
+    0.03554,
+    0.0136,
+    0.04631,
+    0.01515,
+    1.38054
+   ],
+   "per_clip_persistence": [
+    0.00449,
+    0.00579,
+    0.01282,
+    0.02709,
+    7e-05,
+    1.32167
+   ],
+   "ridge_shuffled": 2.69922
+  },
+  "8": {
+   "persistence": 0.44438,
+   "linear": 4.16776,
+   "ridge": 2.02335,
+   "jepa": 0.51047,
+   "per_clip_jepa": [
+    0.0186,
+    0.13804,
+    0.03598,
+    0.09169,
+    0.08499,
+    2.69351
+   ],
+   "per_clip_persistence": [
+    0.01414,
+    0.01568,
+    0.03452,
+    0.07831,
+    0.00019,
+    2.52347
+   ]
+  },
+  "15": {
+   "persistence": 0.80228,
+   "linear": 14.07575,
+   "ridge": 4.41294,
+   "jepa": 1.26519,
+   "per_clip_jepa": [
+    0.04612,
+    0.08573,
+    0.06605,
+    0.17923,
+    0.05843,
+    7.15559
+   ],
+   "per_clip_persistence": [
+    0.03459,
+    0.03421,
+    0.05514,
+    0.15045,
+    0.00048,
+    4.53883
+   ]
+  }
+ },
+ "jepa_params_img": {
+  "trainable": 2480,
+  "ema_nontrainable": 1868,
+  "decoder_ridge": 195,
+  "imported": 0,
+  "latent_rank": 11,
+  "din": 45
+ },
+ "prior": {
+  "vel_scale": 0.5,
+  "hold_frac": 0.04,
+  "note": "spacing/hold+velocity scale from actual motion/animation; capacitor/spring construction labelled"
+ },
+ "simulator_invariants": {
+  "planted_slide_max": 0.0,
+  "com_in_support_or_step": true,
+  "joint_limits_ok": true,
+  "occlusion_consistent": true,
+  "secondary_lag_frames": 14,
+  "secondary_lag_r": -0.961,
+  "spacing_nonconstant": true,
+  "charge_gt_leak_before_release": true,
+  "release_frame": 84,
+  "steps": [],
+  "all_pass": true
+ },
+ "bars": {
+  "B1_provenance": "PASS",
+  "B2_jepa_beats_persistence_h8_h15_cmu": "PASS",
+  "B3_shuffled_worse_h4": "PASS",
+  "B4_rank_ge3": "PASS",
+  "B5_transfer_beats_persistence_h8_h15": "FAIL",
+  "B6_simulator": "PASS"
+ },
+ "disclosed_fixes": [
+  "simulator lag corr init abs(-2) bug fixed post-run; predictor results unchanged, no retraining"
+ ]
+}

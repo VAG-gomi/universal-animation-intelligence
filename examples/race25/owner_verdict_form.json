@@ -1,0 +1,15 @@
+{
+ "provenance": "race25_learned_replica_idle",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "UNJUDGED",
+  "motion": "UNJUDGED",
+  "timing": "UNJUDGED",
+  "acting": "UNJUDGED",
+  "secondary": "UNJUDGED",
+  "world": "UNJUDGED",
+  "no_loss": "UNJUDGED"
+ },
+ "notes": "owner eyes judge learned replica (seed panel only, no trace overlay); seen-loop memorized phase advance disclosed; LOCO in results.json",
+ "learning_unlocked": false
+}

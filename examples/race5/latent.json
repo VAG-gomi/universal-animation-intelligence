@@ -1,0 +1,2533 @@
+{
+  "protocol_sha256": "974300b654168cdff9614ebd18cc513e31eaa27bf1699adb22f631b064715ab1",
+  "evidence_class": "EXPERIMENTAL EVIDENCE (exact assets/settings)",
+  "architecture": "MLP autoencoder 42->32(tanh)->8->32(tanh)->42 standardised space; per-horizon latent MLP [z,dz] 16->32(tanh)->8 delta prediction vs frozen encoder; decoder for decoded-MSE reporting only; JEPA-style, not JEPA",
+  "training": {
+    "ae_epochs": 500,
+    "pred_epochs": 500,
+    "optimizer": "full-batch Adam lr=0.003 betas=(0.9,0.999) eps=1e-8",
+    "weight_decay": 0.0001,
+    "grad_clip_global_norm": 5.0,
+    "ae_seed": 17,
+    "predictor_seed": "1000+h",
+    "validation_or_early_stopping": "none"
+  },
+  "baseline_parameters": {
+    "persistence": 0,
+    "linear": 0,
+    "ridge_direct_h_per_horizon_per_clip": 2
+  },
+  "within_clip": {
+    "per_clip": {
+      "02_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.23447139104345582,
+            "latent_mse": 0.06925774969891538,
+            "latent_mse_shuffled_control": 1.9403384292258872,
+            "reconstruction_mse_at_origins": 0.2233435850763897,
+            "predicted_latent_variance_per_dim": [
+              0.4574142308314651,
+              1.4984050548158736,
+              0.993025477366326,
+              0.90105407459065,
+              0.3582626017827153,
+              0.4716992648821958,
+              0.2882915226460335,
+              2.574291876695994
+            ],
+            "predicted_latent_effective_rank": 2.7483238542987296,
+            "n_origins": 34
+          },
+          "4": {
+            "decoded_mse": 0.2275418552015866,
+            "latent_mse": 0.5972832500709269,
+            "latent_mse_shuffled_control": 2.0523848903713335,
+            "reconstruction_mse_at_origins": 0.20432603080379402,
+            "predicted_latent_variance_per_dim": [
+              0.5691701048568343,
+              0.36374230632147203,
+              2.0086408185408873,
+              0.5446884208408423,
+              0.6081747315980263,
+              1.0798750780237805,
+              0.3709198846036406,
+              1.2315687657749608
+            ],
+            "predicted_latent_effective_rank": 2.8871107519622727,
+            "n_origins": 31
+          },
+          "8": {
+            "decoded_mse": 0.18266163389484447,
+            "latent_mse": 0.7633738733167865,
+            "latent_mse_shuffled_control": 1.8784862704849596,
+            "reconstruction_mse_at_origins": 0.12691223516642167,
+            "predicted_latent_variance_per_dim": [
+              1.3042381697401508,
+              0.2987742314900636,
+              0.5370018562028029,
+              0.625839274970788,
+              1.2170264963944006,
+              0.6279447615027131,
+              0.05410221189533745,
+              0.4829895543296696
+            ],
+            "predicted_latent_effective_rank": 2.7577739688691083,
+            "n_origins": 27
+          },
+          "15": {
+            "decoded_mse": 1.2005040079711615,
+            "latent_mse": 1.42928991718469,
+            "latent_mse_shuffled_control": 1.9690159985439197,
+            "reconstruction_mse_at_origins": 0.08837710384165101,
+            "predicted_latent_variance_per_dim": [
+              0.31914820571995106,
+              0.10148975327393632,
+              0.461032470166541,
+              0.257171569985404,
+              0.09146984951824377,
+              1.0537182591863476,
+              0.1625704699830907,
+              0.29159302298747414
+            ],
+            "predicted_latent_effective_rank": 2.0405900516060886,
+            "n_origins": 20
+          },
+          "30": {
+            "decoded_mse": 0.21768510565082,
+            "latent_mse": 0.93951305154288,
+            "latent_mse_shuffled_control": 0.9939897790101024,
+            "reconstruction_mse_at_origins": 0.09128515417471571,
+            "predicted_latent_variance_per_dim": [
+              0.09285083719042397,
+              0.16375313257367446,
+              0.05949876586741676,
+              0.16604083737646488,
+              0.03371923237438651,
+              0.123077100239638,
+              0.05285966191853429,
+              0.3582252837011041
+            ],
+            "predicted_latent_effective_rank": 1.767151617193738,
+            "n_origins": 5
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05818140403008417,
+            "4": 0.8851397265067538,
+            "8": 3.013727739761142,
+            "15": 5.626259448512389,
+            "30": 0.2435285326174701
+          },
+          "linear": {
+            "1": 0.006626885680757467,
+            "4": 0.36670370070655467,
+            "8": 2.8948736742224024,
+            "15": 17.646454247778202,
+            "30": 33.221002801653206
+          },
+          "ridge_direct_h": {
+            "1": 0.004907451706205137,
+            "4": 0.22415691674005933,
+            "8": 1.4361524226407119,
+            "15": 3.8609047780981562,
+            "30": 0.06349479422305584
+          },
+          "nonlinear_latent": {
+            "1": 0.23447139104345582,
+            "4": 0.2275418552015866,
+            "8": 0.18266163389484447,
+            "15": 1.2005040079711615,
+            "30": 0.21768510565082
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.007597904971653916,
+          "predictor_h1": 0.004076450481177777,
+          "predictor_h4": 0.0052357621692263046,
+          "predictor_h8": 0.006105956544757841,
+          "predictor_h15": 0.006088057936241439,
+          "predictor_h30": 0.0023975337469716155
+        },
+        "fit_seconds": 2.603693363000275,
+        "split": 51,
+        "bytes": 260091,
+        "sha256": "cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e",
+        "bvh_frames": 344,
+        "sampled_frames": 86
+      },
+      "05_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.4346345531013547,
+            "latent_mse": 0.0809107050536382,
+            "latent_mse_shuffled_control": 2.1112084440008463,
+            "reconstruction_mse_at_origins": 0.3843168617820304,
+            "predicted_latent_variance_per_dim": [
+              0.7497295632177455,
+              0.8090768819195051,
+              1.054036099665037,
+              0.873013882551454,
+              0.7907733239492806,
+              0.8427016066583635,
+              1.1714317063892399,
+              0.8534900854016695
+            ],
+            "predicted_latent_effective_rank": 3.4505980860361185,
+            "n_origins": 59
+          },
+          "4": {
+            "decoded_mse": 0.6840191563140335,
+            "latent_mse": 0.7796156890172709,
+            "latent_mse_shuffled_control": 2.0006097126921185,
+            "reconstruction_mse_at_origins": 0.32529960608467307,
+            "predicted_latent_variance_per_dim": [
+              0.5173851170290279,
+              0.5782592813088103,
+              0.6841949371507076,
+              1.3713195929749937,
+              0.7319436889592437,
+              2.7506460763281595,
+              0.48742874206291315,
+              0.8507956406284235
+            ],
+            "predicted_latent_effective_rank": 3.1861005809403937,
+            "n_origins": 56
+          },
+          "8": {
+            "decoded_mse": 0.7403526938659953,
+            "latent_mse": 0.9793333727885405,
+            "latent_mse_shuffled_control": 1.7056854443561262,
+            "reconstruction_mse_at_origins": 0.2817730555006831,
+            "predicted_latent_variance_per_dim": [
+              1.5318675875112444,
+              0.477585971588362,
+              0.33863468924030027,
+              1.1144549936725112,
+              0.41244770406442477,
+              1.2950970566447337,
+              0.44703916977109326,
+              0.6572080212042584
+            ],
+            "predicted_latent_effective_rank": 3.72048831791497,
+            "n_origins": 52
+          },
+          "15": {
+            "decoded_mse": 0.6198354869354284,
+            "latent_mse": 1.0001629723405274,
+            "latent_mse_shuffled_control": 1.7031611268920206,
+            "reconstruction_mse_at_origins": 0.2449330265616266,
+            "predicted_latent_variance_per_dim": [
+              0.5635935178200784,
+              0.9603145579016859,
+              0.5268966722299666,
+              0.6155967729685176,
+              0.5024262618223931,
+              0.3799429931288326,
+              0.3543175709763569,
+              0.47805130292220394
+            ],
+            "predicted_latent_effective_rank": 3.7763655540806824,
+            "n_origins": 45
+          },
+          "30": {
+            "decoded_mse": 0.9288738994286189,
+            "latent_mse": 1.333703302922514,
+            "latent_mse_shuffled_control": 2.028690347751064,
+            "reconstruction_mse_at_origins": 0.19464395999175813,
+            "predicted_latent_variance_per_dim": [
+              2.262881423564098,
+              0.6622627775024874,
+              0.10077191937313813,
+              0.3476426078886838,
+              1.7532851111592744,
+              1.1669217215910754,
+              0.5974823127602881,
+              0.8835974486521293
+            ],
+            "predicted_latent_effective_rank": 1.8350146919154522,
+            "n_origins": 30
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.030882140072592136,
+            "4": 0.44226594211003567,
+            "8": 1.388254312123314,
+            "15": 2.823511964638482,
+            "30": 2.263995871574045
+          },
+          "linear": {
+            "1": 0.004229040490535272,
+            "4": 0.18886910218352382,
+            "8": 1.6290131080028414,
+            "15": 9.758943484385355,
+            "30": 44.77873274516323
+          },
+          "ridge_direct_h": {
+            "1": 0.003914301843534081,
+            "4": 0.13463791518272292,
+            "8": 0.8168941587830426,
+            "15": 2.3901609050635533,
+            "30": 1.1553513287354702
+          },
+          "nonlinear_latent": {
+            "1": 0.4346345531013547,
+            "4": 0.6840191563140335,
+            "8": 0.7403526938659953,
+            "15": 0.6198354869354284,
+            "30": 0.9288738994286189
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.017118871114097923,
+          "predictor_h1": 0.009902863088619306,
+          "predictor_h4": 0.011556891301329872,
+          "predictor_h8": 0.016477475666576057,
+          "predictor_h15": 0.01873896420986514,
+          "predictor_h30": 0.014744409161264708
+        },
+        "fit_seconds": 4.00253941200026,
+        "split": 90,
+        "bytes": 454149,
+        "sha256": "3d33195f4bee48b2dd2a742dc26044ce5bb09651ae9d67a5acbf50b44e3b17b1",
+        "bvh_frames": 599,
+        "sampled_frames": 150
+      },
+      "08_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.5924071505601924,
+            "latent_mse": 0.04706770906755883,
+            "latent_mse_shuffled_control": 3.4199679014094055,
+            "reconstruction_mse_at_origins": 0.6825374194773995,
+            "predicted_latent_variance_per_dim": [
+              0.8125819258078274,
+              2.245341823180967,
+              2.815543381642334,
+              1.1202293386940847,
+              0.28275721300322315,
+              0.5741074686025676,
+              0.4498455442371098,
+              3.6033808880578184
+            ],
+            "predicted_latent_effective_rank": 2.3541838370349475,
+            "n_origins": 27
+          },
+          "4": {
+            "decoded_mse": 0.6598315954404311,
+            "latent_mse": 0.16054570404454843,
+            "latent_mse_shuffled_control": 2.848235370911894,
+            "reconstruction_mse_at_origins": 0.7314184929166646,
+            "predicted_latent_variance_per_dim": [
+              0.9575933940330458,
+              2.2873478193131067,
+              2.548729655554424,
+              0.9216657321800396,
+              0.3574993026366476,
+              0.8015233100498551,
+              0.30986938132741076,
+              3.124663381893605
+            ],
+            "predicted_latent_effective_rank": 2.3450704087205443,
+            "n_origins": 24
+          },
+          "8": {
+            "decoded_mse": 0.39206475412195807,
+            "latent_mse": 0.15128423963346185,
+            "latent_mse_shuffled_control": 2.127115329545305,
+            "reconstruction_mse_at_origins": 0.7971024066240944,
+            "predicted_latent_variance_per_dim": [
+              0.9945355332623441,
+              1.6859355054223173,
+              2.069807433342562,
+              0.6857974781382283,
+              0.4118037283403237,
+              0.450988163654969,
+              0.354639898555089,
+              2.0508312028142246
+            ],
+            "predicted_latent_effective_rank": 2.317522615948416,
+            "n_origins": 20
+          },
+          "15": {
+            "decoded_mse": 0.9075700630811219,
+            "latent_mse": 0.3019759787381964,
+            "latent_mse_shuffled_control": 1.5481704201270359,
+            "reconstruction_mse_at_origins": 1.114903269935446,
+            "predicted_latent_variance_per_dim": [
+              0.9552678952361732,
+              0.2736947877405146,
+              1.4718817482790503,
+              0.25943173725573593,
+              0.350462182300726,
+              0.5293938581506643,
+              0.24203332903616112,
+              1.0663897179754136
+            ],
+            "predicted_latent_effective_rank": 1.7594222799163546,
+            "n_origins": 13
+          },
+          "30": {
+            "decoded_mse": null,
+            "latent_mse": null,
+            "latent_mse_shuffled_control": null,
+            "reconstruction_mse_at_origins": null,
+            "predicted_latent_variance_per_dim": null,
+            "predicted_latent_effective_rank": null,
+            "n_origins": 0
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.09855530273813932,
+            "4": 1.3851932239256464,
+            "8": 4.171881955480728,
+            "15": 7.698117038428445,
+            "30": null
+          },
+          "linear": {
+            "1": 0.014225748810243173,
+            "4": 0.74121157640487,
+            "8": 5.268129179271809,
+            "15": 35.249180881811135,
+            "30": null
+          },
+          "ridge_direct_h": {
+            "1": 0.012720412244993847,
+            "4": 0.46668191226310834,
+            "8": 2.5798969047190106,
+            "15": 4.593875563654351,
+            "30": null
+          },
+          "nonlinear_latent": {
+            "1": 0.5924071505601924,
+            "4": 0.6598315954404311,
+            "8": 0.39206475412195807,
+            "15": 0.9075700630811219,
+            "30": null
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.0051863155166612775,
+          "predictor_h1": 0.0026409385649910763,
+          "predictor_h4": 0.004813537256374465,
+          "predictor_h8": 0.005543969197128257,
+          "predictor_h15": 0.004979852296372835,
+          "predictor_h30": 0.0003375033327133229
+        },
+        "fit_seconds": 2.5911507199998596,
+        "split": 42,
+        "bytes": 211678,
+        "sha256": "4e6cc1e0aa8b6b112be25b6aab5db8f176094181280b2c8ebcf903ede66e6e98",
+        "bvh_frames": 278,
+        "sampled_frames": 70
+      },
+      "09_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.7932181220158457,
+            "latent_mse": 0.19024080762499165,
+            "latent_mse_shuffled_control": 3.507061978079602,
+            "reconstruction_mse_at_origins": 0.7777149917228608,
+            "predicted_latent_variance_per_dim": [
+              1.9235421379899988,
+              1.468645645010031,
+              0.8650978276877005,
+              1.5333552975911888,
+              4.4054841140208625,
+              0.9113809634199109,
+              0.392151642282938,
+              0.7941567869661789
+            ],
+            "predicted_latent_effective_rank": 2.3899944160398237,
+            "n_origins": 14
+          },
+          "4": {
+            "decoded_mse": 0.6070605695325232,
+            "latent_mse": 0.6886109946867296,
+            "latent_mse_shuffled_control": 3.6254815192181784,
+            "reconstruction_mse_at_origins": 0.642482814468357,
+            "predicted_latent_variance_per_dim": [
+              1.225680424329966,
+              0.6026899863838132,
+              0.3359000212519494,
+              0.6247163347715947,
+              4.03872459769155,
+              0.4715039053515863,
+              0.9821167814877565,
+              0.19788280137633957
+            ],
+            "predicted_latent_effective_rank": 1.8090071394020517,
+            "n_origins": 11
+          },
+          "8": {
+            "decoded_mse": 1.1638597172112957,
+            "latent_mse": 0.6198205415646797,
+            "latent_mse_shuffled_control": 2.618349894779165,
+            "reconstruction_mse_at_origins": 0.7295503049225831,
+            "predicted_latent_variance_per_dim": [
+              2.364697025376251,
+              1.0620209983969375,
+              0.6930261924005986,
+              0.2257087046582528,
+              2.4813026029719425,
+              1.350028836122728,
+              0.14725103896225875,
+              0.18535419142073323
+            ],
+            "predicted_latent_effective_rank": 1.4113837239938853,
+            "n_origins": 7
+          },
+          "15": {
+            "decoded_mse": null,
+            "latent_mse": null,
+            "latent_mse_shuffled_control": null,
+            "reconstruction_mse_at_origins": null,
+            "predicted_latent_variance_per_dim": null,
+            "predicted_latent_effective_rank": null,
+            "n_origins": 0
+          },
+          "30": {
+            "decoded_mse": null,
+            "latent_mse": null,
+            "latent_mse_shuffled_control": null,
+            "reconstruction_mse_at_origins": null,
+            "predicted_latent_variance_per_dim": null,
+            "predicted_latent_effective_rank": null,
+            "n_origins": 0
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.2364060975029554,
+            "4": 2.89649585519799,
+            "8": 5.728743956681322,
+            "15": null,
+            "30": null
+          },
+          "linear": {
+            "1": 0.03957683453723051,
+            "4": 2.2850561081123826,
+            "8": 15.668303453329473,
+            "15": null,
+            "30": null
+          },
+          "ridge_direct_h": {
+            "1": 0.023835551355013373,
+            "4": 1.0891010778398396,
+            "8": 4.1144051533839745,
+            "15": null,
+            "30": null
+          },
+          "nonlinear_latent": {
+            "1": 0.7932181220158457,
+            "4": 0.6070605695325232,
+            "8": 1.1638597172112957,
+            "15": null,
+            "30": null
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": null
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 6546,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 6630,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.004490002877734475,
+          "predictor_h1": 0.001824647071562793,
+          "predictor_h4": 0.0030413181903672206,
+          "predictor_h8": 0.0022459463212498617,
+          "predictor_h15": 0.0001021785513139201,
+          "predictor_h30": null
+        },
+        "fit_seconds": 1.6900894790005623,
+        "split": 22,
+        "bytes": 116013,
+        "sha256": "90641ccca814b9d8d59f63576a548bb5612477364462d142a9f741268fbe3b78",
+        "bvh_frames": 149,
+        "sampled_frames": 37
+      },
+      "13_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 4.459916414151282,
+            "latent_mse": 0.00510111050113844,
+            "latent_mse_shuffled_control": 0.9783575152329543,
+            "reconstruction_mse_at_origins": 4.487618881566845,
+            "predicted_latent_variance_per_dim": [
+              0.5532252367320715,
+              0.5506608654378079,
+              0.4113277546371351,
+              0.6724473625840234,
+              0.12385376667632506,
+              1.328669544737504,
+              0.2119330768613346,
+              0.3210088321143048
+            ],
+            "predicted_latent_effective_rank": 1.7587573155001124,
+            "n_origins": 231
+          },
+          "4": {
+            "decoded_mse": 4.555339311620466,
+            "latent_mse": 0.05157515751505525,
+            "latent_mse_shuffled_control": 0.9930079873619508,
+            "reconstruction_mse_at_origins": 4.522682505076981,
+            "predicted_latent_variance_per_dim": [
+              0.4391512242459765,
+              0.4622817627074163,
+              0.3468725232012334,
+              0.5108007165569323,
+              0.1696943003372134,
+              1.587696744297046,
+              0.14742196587050846,
+              0.3157156903106231
+            ],
+            "predicted_latent_effective_rank": 1.5711849717996278,
+            "n_origins": 228
+          },
+          "8": {
+            "decoded_mse": 4.931563840587986,
+            "latent_mse": 0.2657158550333724,
+            "latent_mse_shuffled_control": 1.07237970017045,
+            "reconstruction_mse_at_origins": 4.574630709551295,
+            "predicted_latent_variance_per_dim": [
+              0.3615105941129543,
+              0.8664861956517979,
+              0.2738685867381897,
+              0.4556761207009816,
+              0.5619198857846384,
+              1.2662032134738028,
+              0.1429804635963547,
+              0.25552990136777154
+            ],
+            "predicted_latent_effective_rank": 1.4216335685244403,
+            "n_origins": 224
+          },
+          "15": {
+            "decoded_mse": 6.8797787180293914,
+            "latent_mse": 1.2407853863872036,
+            "latent_mse_shuffled_control": 1.4445410241320464,
+            "reconstruction_mse_at_origins": 4.676440985573141,
+            "predicted_latent_variance_per_dim": [
+              0.39366530727969834,
+              1.8425263995577819,
+              0.28813664372271974,
+              0.13493294151221405,
+              2.7094767905531474,
+              0.8496014933979189,
+              0.0989384683730827,
+              0.3045213752328467
+            ],
+            "predicted_latent_effective_rank": 1.2504098919772595,
+            "n_origins": 217
+          },
+          "30": {
+            "decoded_mse": 7.219106708909009,
+            "latent_mse": 0.987209809903663,
+            "latent_mse_shuffled_control": 0.9910905300253383,
+            "reconstruction_mse_at_origins": 4.809891538249317,
+            "predicted_latent_variance_per_dim": [
+              0.12113811954911516,
+              0.05752809329437499,
+              0.12165076991327672,
+              0.37563472149673083,
+              0.880316632823979,
+              0.3062296430497233,
+              0.5349977278885916,
+              0.8025083687498109
+            ],
+            "predicted_latent_effective_rank": 1.4118309918047325,
+            "n_origins": 202
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.005131279829489476,
+            "4": 0.07598074946702785,
+            "8": 0.27364899698707534,
+            "15": 0.7602925679759088,
+            "30": 1.761587836960952
+          },
+          "linear": {
+            "1": 0.0005752748075789688,
+            "4": 0.017778716858322375,
+            "8": 0.1289784001101209,
+            "15": 0.6860070468383257,
+            "30": 3.52326362824257
+          },
+          "ridge_direct_h": {
+            "1": 0.000560017245710219,
+            "4": 0.016142287692612577,
+            "8": 0.10527745420401256,
+            "15": 0.4815430010609366,
+            "30": 1.5366389511441898
+          },
+          "nonlinear_latent": {
+            "1": 4.459916414151282,
+            "4": 4.555339311620466,
+            "8": 4.931563840587986,
+            "15": 6.8797787180293914,
+            "30": 7.219106708909009
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.01473761871925852,
+          "predictor_h1": 0.0006227995600487791,
+          "predictor_h4": 0.005046480694813596,
+          "predictor_h8": 0.010459444590672126,
+          "predictor_h15": 0.01593174510592928,
+          "predictor_h30": 0.0471368453569122
+        },
+        "fit_seconds": 13.26633550600036,
+        "split": 347,
+        "bytes": 1747390,
+        "sha256": "f9e1fa1da61569a14ca8ecd7bd7782e02a55e6189351148e958c9b75ab89889f",
+        "bvh_frames": 2314,
+        "sampled_frames": 579
+      },
+      "16_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.11846683052291818,
+            "latent_mse": 0.31974315802695796,
+            "latent_mse_shuffled_control": 1.089094710864896,
+            "reconstruction_mse_at_origins": 0.2152810577141009,
+            "predicted_latent_variance_per_dim": [
+              0.9486739147797834,
+              0.25314588371659397,
+              0.5729557968912583,
+              0.21275893565994564,
+              0.6847683949375762,
+              0.6301108816223553,
+              0.13591487084232795,
+              0.12712265543963006
+            ],
+            "predicted_latent_effective_rank": 2.4442426338967143,
+            "n_origins": 32
+          },
+          "4": {
+            "decoded_mse": 0.2975227361414577,
+            "latent_mse": 2.3411739009651757,
+            "latent_mse_shuffled_control": 2.5114140887731446,
+            "reconstruction_mse_at_origins": 0.20452324949785478,
+            "predicted_latent_variance_per_dim": [
+              0.9229185938139411,
+              0.22951585288014334,
+              0.33490199420425104,
+              0.8388570908343568,
+              0.5945179576058012,
+              1.2136485618197264,
+              0.4597961926063358,
+              0.12286255284226813
+            ],
+            "predicted_latent_effective_rank": 2.1446012759011843,
+            "n_origins": 29
+          },
+          "8": {
+            "decoded_mse": 0.8973763828504893,
+            "latent_mse": 3.711642548007959,
+            "latent_mse_shuffled_control": 3.784037013927303,
+            "reconstruction_mse_at_origins": 0.17682299530115148,
+            "predicted_latent_variance_per_dim": [
+              1.4886417199767468,
+              2.4979352086708944,
+              1.3251442055373424,
+              2.2382994922108432,
+              0.9267741026396419,
+              0.8579868104218611,
+              0.556515458402704,
+              1.6205517174496402
+            ],
+            "predicted_latent_effective_rank": 1.7814560233463885,
+            "n_origins": 25
+          },
+          "15": {
+            "decoded_mse": 3.046330597608428,
+            "latent_mse": 4.0089485350832135,
+            "latent_mse_shuffled_control": 3.9730832225930985,
+            "reconstruction_mse_at_origins": 0.11894694830633609,
+            "predicted_latent_variance_per_dim": [
+              0.04602745045880066,
+              0.9544108964396896,
+              0.38738695901967213,
+              1.1564307358426347,
+              0.5104586246188846,
+              0.5579605033376673,
+              0.38893032830878693,
+              0.24138277281014395
+            ],
+            "predicted_latent_effective_rank": 2.002116354975435,
+            "n_origins": 18
+          },
+          "30": {
+            "decoded_mse": 0.5204607929797396,
+            "latent_mse": 3.2697063094849437,
+            "latent_mse_shuffled_control": 3.269835849018015,
+            "reconstruction_mse_at_origins": 0.05659962628483808,
+            "predicted_latent_variance_per_dim": [
+              0.020880822395692233,
+              0.6030191099429352,
+              0.06708071646313389,
+              0.22744048819692017,
+              0.4503716891972242,
+              0.009589195793618487,
+              0.0067225357778866145,
+              0.06706679983077378
+            ],
+            "predicted_latent_effective_rank": 1.025994222297652,
+            "n_origins": 3
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.00825951031960225,
+            "4": 0.07450350978577289,
+            "8": 0.1638090774734386,
+            "15": 0.2317468055059437,
+            "30": 0.7980598612584604
+          },
+          "linear": {
+            "1": 0.009317098472346902,
+            "4": 0.13501979665939234,
+            "8": 0.6685584493575947,
+            "15": 3.3571607333850473,
+            "30": 8.905660221498563
+          },
+          "ridge_direct_h": {
+            "1": 0.011883791056284714,
+            "4": 0.17297456134621547,
+            "8": 0.33767653096116435,
+            "15": 0.9294839914081078,
+            "30": 0.780855344931969
+          },
+          "nonlinear_latent": {
+            "1": 0.11846683052291818,
+            "4": 0.2975227361414577,
+            "8": 0.8973763828504893,
+            "15": 3.046330597608428,
+            "30": 0.5204607929797396
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.007215598035387031,
+          "predictor_h1": 0.003197911584465107,
+          "predictor_h4": 0.011765762753163244,
+          "predictor_h8": 0.019644067235151892,
+          "predictor_h15": 0.029080406594808254,
+          "predictor_h30": 0.0642906168720007
+        },
+        "fit_seconds": 3.010411422999823,
+        "split": 48,
+        "bytes": 244676,
+        "sha256": "f989be024ec2b26099300707e182c0b96c22fdf7843757f0ba36e75a475c309c",
+        "bvh_frames": 323,
+        "sampled_frames": 81
+      },
+      "20_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.18556681784161455,
+            "latent_mse": 0.012460081720080408,
+            "latent_mse_shuffled_control": 0.8713240507425961,
+            "reconstruction_mse_at_origins": 0.18132143392894207,
+            "predicted_latent_variance_per_dim": [
+              0.4224195105496894,
+              0.16456062845519,
+              0.6636041882184334,
+              0.530076475656226,
+              0.5508282701297255,
+              0.5095525309465009,
+              0.29163725546886443,
+              0.2295073549712589
+            ],
+            "predicted_latent_effective_rank": 3.6059635025178403,
+            "n_origins": 128
+          },
+          "4": {
+            "decoded_mse": 0.3420716062362323,
+            "latent_mse": 0.1386412059451962,
+            "latent_mse_shuffled_control": 0.8030734787121152,
+            "reconstruction_mse_at_origins": 0.184538919776099,
+            "predicted_latent_variance_per_dim": [
+              0.37835838796694243,
+              0.27598646045988084,
+              0.4875477905685073,
+              0.6096608386705331,
+              0.40984559963041367,
+              0.4502752710080583,
+              0.2730832321284425,
+              0.14613215862444098
+            ],
+            "predicted_latent_effective_rank": 4.159064201817622,
+            "n_origins": 125
+          },
+          "8": {
+            "decoded_mse": 0.6331412361458304,
+            "latent_mse": 0.24492302523555193,
+            "latent_mse_shuffled_control": 0.7938890213045634,
+            "reconstruction_mse_at_origins": 0.18852915154649622,
+            "predicted_latent_variance_per_dim": [
+              0.36625329804943446,
+              0.2699711160553546,
+              0.5083631179507988,
+              0.4370017921786536,
+              0.3766063527310803,
+              0.3841390981822475,
+              0.2720965023021165,
+              0.12033667481999619
+            ],
+            "predicted_latent_effective_rank": 4.415401482542723,
+            "n_origins": 121
+          },
+          "15": {
+            "decoded_mse": 0.9041175122194115,
+            "latent_mse": 0.3873021711814784,
+            "latent_mse_shuffled_control": 0.8741828783379486,
+            "reconstruction_mse_at_origins": 0.197253757586548,
+            "predicted_latent_variance_per_dim": [
+              0.4706204409972599,
+              0.45696476952755555,
+              0.4410937689924418,
+              0.4697109309555756,
+              0.36340770192948313,
+              0.4428915080815873,
+              0.38665230361089853,
+              0.16004641321251156
+            ],
+            "predicted_latent_effective_rank": 4.555344968767825,
+            "n_origins": 114
+          },
+          "30": {
+            "decoded_mse": 0.7995566415502496,
+            "latent_mse": 0.3680967510122241,
+            "latent_mse_shuffled_control": 0.7798871177925218,
+            "reconstruction_mse_at_origins": 0.21416337463077303,
+            "predicted_latent_variance_per_dim": [
+              0.21009202965169765,
+              0.22321137533611793,
+              0.6479033857840969,
+              0.3735335122919257,
+              0.15499826961226365,
+              0.22313208341585514,
+              0.22093060118308971,
+              0.1934124807003607
+            ],
+            "predicted_latent_effective_rank": 3.3545850703883464,
+            "n_origins": 99
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.037172565269636706,
+            "4": 0.43438764069480756,
+            "8": 0.8041787339242575,
+            "15": 0.9664928938796437,
+            "30": 2.1344264053147097
+          },
+          "linear": {
+            "1": 0.011452381139092633,
+            "4": 0.6439341458875825,
+            "8": 3.485032974591285,
+            "15": 9.954125213016736,
+            "30": 41.875583304939916
+          },
+          "ridge_direct_h": {
+            "1": 0.005614837073010283,
+            "4": 0.22618929752332093,
+            "8": 0.6884650775699618,
+            "15": 0.911240094954896,
+            "30": 2.042714916049659
+          },
+          "nonlinear_latent": {
+            "1": 0.18556681784161455,
+            "4": 0.3420716062362323,
+            "8": 0.6331412361458304,
+            "15": 0.9041175122194115,
+            "30": 0.7995566415502496
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.02674351043188808,
+          "predictor_h1": 0.006813028430057135,
+          "predictor_h4": 0.026056610685695727,
+          "predictor_h8": 0.033565624495029214,
+          "predictor_h15": 0.0646666931710707,
+          "predictor_h30": 0.09247100206345046
+        },
+        "fit_seconds": 8.59781959800057,
+        "split": 193,
+        "bytes": 975030,
+        "sha256": "bc200ceee9cd238c6b9d507d428dc09e8dce69dda30924e2eb7f9b988032ae70",
+        "bvh_frames": 1286,
+        "sampled_frames": 322
+      },
+      "25_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 2.9427817637178277,
+            "latent_mse": 0.0627229812507727,
+            "latent_mse_shuffled_control": 1.4132824416314198,
+            "reconstruction_mse_at_origins": 2.905859606547031,
+            "predicted_latent_variance_per_dim": [
+              0.7146409188533788,
+              0.31442963800795287,
+              1.1026572069706655,
+              0.6799941789932598,
+              1.2120352755168786,
+              0.27254878774447094,
+              0.9643693205215456,
+              0.15547008352077987
+            ],
+            "predicted_latent_effective_rank": 3.0445195339602287,
+            "n_origins": 161
+          },
+          "4": {
+            "decoded_mse": 3.449687467809506,
+            "latent_mse": 0.5353966643819942,
+            "latent_mse_shuffled_control": 1.4975252746840968,
+            "reconstruction_mse_at_origins": 2.934497275229885,
+            "predicted_latent_variance_per_dim": [
+              0.379120994876315,
+              0.38383219324877577,
+              1.7425829468036325,
+              0.4328684185962681,
+              0.5311643757315898,
+              0.5174971637254354,
+              1.1833351943215784,
+              0.12331424434559803
+            ],
+            "predicted_latent_effective_rank": 2.4714481697026947,
+            "n_origins": 158
+          },
+          "8": {
+            "decoded_mse": 3.760270653799315,
+            "latent_mse": 1.2192547789114123,
+            "latent_mse_shuffled_control": 1.4381784903312154,
+            "reconstruction_mse_at_origins": 2.976583428986641,
+            "predicted_latent_variance_per_dim": [
+              0.333334937275694,
+              0.3398173351072518,
+              1.2043138711629187,
+              1.3046743908233482,
+              0.2534279418654907,
+              0.21687698781347334,
+              1.2787284416356337,
+              0.16696691682769177
+            ],
+            "predicted_latent_effective_rank": 3.3774938974505924,
+            "n_origins": 154
+          },
+          "15": {
+            "decoded_mse": 3.9998349322860003,
+            "latent_mse": 1.23966980230066,
+            "latent_mse_shuffled_control": 1.5218152189346108,
+            "reconstruction_mse_at_origins": 3.051751686483143,
+            "predicted_latent_variance_per_dim": [
+              0.4080110893792517,
+              0.4114794270327178,
+              0.8931437372807118,
+              0.7419339713343958,
+              0.2384048669326904,
+              0.4614367600363941,
+              0.9834367916707849,
+              0.22902746352331943
+            ],
+            "predicted_latent_effective_rank": 3.6109412025036995,
+            "n_origins": 147
+          },
+          "30": {
+            "decoded_mse": 4.014500694231792,
+            "latent_mse": 1.8874559667622206,
+            "latent_mse_shuffled_control": 1.586380227636612,
+            "reconstruction_mse_at_origins": 3.2688852029604516,
+            "predicted_latent_variance_per_dim": [
+              0.17354593600815615,
+              0.43280069361096735,
+              0.7185977451702977,
+              0.4021909313298146,
+              0.3568412021676819,
+              0.5376403132479746,
+              0.45752285278699506,
+              0.442381226087189
+            ],
+            "predicted_latent_effective_rank": 3.329926235932013,
+            "n_origins": 132
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.024151920920373472,
+            "4": 0.3623062359248726,
+            "8": 1.2546894905539305,
+            "15": 3.269050253526061,
+            "30": 7.359906082363101
+          },
+          "linear": {
+            "1": 0.002139023538409661,
+            "4": 0.11781313152138015,
+            "8": 0.9700136550503318,
+            "15": 5.143265584138391,
+            "30": 27.663359934220285
+          },
+          "ridge_direct_h": {
+            "1": 0.0017431418316575529,
+            "4": 0.08271626721634916,
+            "8": 0.6266208002617901,
+            "15": 2.5285385205238997,
+            "30": 6.9696656709079745
+          },
+          "nonlinear_latent": {
+            "1": 2.9427817637178277,
+            "4": 3.449687467809506,
+            "8": 3.760270653799315,
+            "15": 3.9998349322860003,
+            "30": 4.014500694231792
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.021754495943257696,
+          "predictor_h1": 0.014305137816621549,
+          "predictor_h4": 0.03338709592043379,
+          "predictor_h8": 0.06604388269711403,
+          "predictor_h15": 0.12821334978687146,
+          "predictor_h30": 0.16291455582330924
+        },
+        "fit_seconds": 10.157727962000536,
+        "split": 243,
+        "bytes": 1235325,
+        "sha256": "bc3a2d104500ec5ce699b68708d6cd2158e1784adac04fc735a0ca88976f78b1",
+        "bvh_frames": 1619,
+        "sampled_frames": 405
+      },
+      "35_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.11277343113817623,
+            "latent_mse": 0.06288007761696142,
+            "latent_mse_shuffled_control": 1.5545873159031798,
+            "reconstruction_mse_at_origins": 0.11875024802454,
+            "predicted_latent_variance_per_dim": [
+              0.47935186049970235,
+              1.0764347222986725,
+              0.8503365669888001,
+              1.1956574663514892,
+              0.30184208481356745,
+              0.7748320958103975,
+              1.075695974403962,
+              0.11696360493945206
+            ],
+            "predicted_latent_effective_rank": 2.751127921071556,
+            "n_origins": 35
+          },
+          "4": {
+            "decoded_mse": 0.1271676064132003,
+            "latent_mse": 0.38971105920402804,
+            "latent_mse_shuffled_control": 1.928564668169389,
+            "reconstruction_mse_at_origins": 0.12372642519428909,
+            "predicted_latent_variance_per_dim": [
+              0.5592873034502069,
+              0.6232022557509193,
+              1.045818654265913,
+              1.2288037491470896,
+              0.414744578474608,
+              1.257721611361779,
+              0.7531384232172311,
+              0.10936128373755474
+            ],
+            "predicted_latent_effective_rank": 3.0037388596137258,
+            "n_origins": 32
+          },
+          "8": {
+            "decoded_mse": 0.1377757486041263,
+            "latent_mse": 0.5958840927297867,
+            "latent_mse_shuffled_control": 1.682050041947464,
+            "reconstruction_mse_at_origins": 0.13335718613298117,
+            "predicted_latent_variance_per_dim": [
+              0.824410877759557,
+              0.452067839788273,
+              0.5136305851455863,
+              0.7357114521848459,
+              0.3701794033315518,
+              1.2946954854719965,
+              0.8675676031374095,
+              0.33283938201846147
+            ],
+            "predicted_latent_effective_rank": 2.7584810318669764,
+            "n_origins": 28
+          },
+          "15": {
+            "decoded_mse": 0.14929540471348646,
+            "latent_mse": 0.6384213974213512,
+            "latent_mse_shuffled_control": 1.4912328996813566,
+            "reconstruction_mse_at_origins": 0.10528584600905963,
+            "predicted_latent_variance_per_dim": [
+              0.3778432513940296,
+              0.9019550241215956,
+              0.5849438640772515,
+              0.5738729897371629,
+              0.25242535220219253,
+              0.37334207647632817,
+              0.29414119064007427,
+              0.48728881270142643
+            ],
+            "predicted_latent_effective_rank": 1.9321938436691475,
+            "n_origins": 21
+          },
+          "30": {
+            "decoded_mse": 0.6463319155733377,
+            "latent_mse": 2.116403482684541,
+            "latent_mse_shuffled_control": 2.133897350742494,
+            "reconstruction_mse_at_origins": 0.13883538406475934,
+            "predicted_latent_variance_per_dim": [
+              0.028294061744083332,
+              0.029525922576009115,
+              0.0648162035760143,
+              0.06011286582774286,
+              0.010550509899800713,
+              0.05771886128234333,
+              0.3472453643607165,
+              0.023584656243474906
+            ],
+            "predicted_latent_effective_rank": 1.53355136070452,
+            "n_origins": 6
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05079992669186455,
+            "4": 0.771547362363745,
+            "8": 2.6535949795454483,
+            "15": 5.244453182124837,
+            "30": 0.2873197066149813
+          },
+          "linear": {
+            "1": 0.0058065397161681555,
+            "4": 0.3311095938824471,
+            "8": 2.3214375318800307,
+            "15": 14.33044323829057,
+            "30": 34.127695394765105
+          },
+          "ridge_direct_h": {
+            "1": 0.004153256969849012,
+            "4": 0.2046381466160672,
+            "8": 1.2866857827464193,
+            "15": 3.897706136246952,
+            "30": 0.04715266948720371
+          },
+          "nonlinear_latent": {
+            "1": 0.11277343113817623,
+            "4": 0.1271676064132003,
+            "8": 0.1377757486041263,
+            "15": 0.14929540471348646,
+            "30": 0.6463319155733377
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.006784845538251654,
+          "predictor_h1": 0.004758911702720309,
+          "predictor_h4": 0.006376232786940953,
+          "predictor_h8": 0.005728031642020669,
+          "predictor_h15": 0.006462869185094276,
+          "predictor_h30": 0.00299374996416043
+        },
+        "fit_seconds": 2.3028534140003103,
+        "split": 54,
+        "bytes": 270282,
+        "sha256": "91d947f840845d00054dd331cb7e5c6a0195ee56406dc43273dbdc26467bc066",
+        "bvh_frames": 359,
+        "sampled_frames": 90
+      },
+      "49_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.12908463345318433,
+            "latent_mse": 0.02374775175387486,
+            "latent_mse_shuffled_control": 1.399735069746143,
+            "reconstruction_mse_at_origins": 0.14156992718298717,
+            "predicted_latent_variance_per_dim": [
+              0.573086538704648,
+              0.44492688487337095,
+              0.4628817275578177,
+              0.8062389555605651,
+              0.8469916379996602,
+              0.6035494907872611,
+              0.7562137657950062,
+              0.6279506613799963
+            ],
+            "predicted_latent_effective_rank": 3.610516864246517,
+            "n_origins": 65
+          },
+          "4": {
+            "decoded_mse": 0.12903019264341023,
+            "latent_mse": 0.13286933707153786,
+            "latent_mse_shuffled_control": 1.3622210574513807,
+            "reconstruction_mse_at_origins": 0.14161731432528718,
+            "predicted_latent_variance_per_dim": [
+              0.5727466804910123,
+              0.468249257337157,
+              0.5764502406596202,
+              0.6725530889744137,
+              0.7833040417327235,
+              0.4654693454533235,
+              0.8476031440986758,
+              0.6889726912718843
+            ],
+            "predicted_latent_effective_rank": 3.637823020341765,
+            "n_origins": 62
+          },
+          "8": {
+            "decoded_mse": 0.1430856445187749,
+            "latent_mse": 0.18400066687334046,
+            "latent_mse_shuffled_control": 1.3598225114250924,
+            "reconstruction_mse_at_origins": 0.13535418916938538,
+            "predicted_latent_variance_per_dim": [
+              0.44732362416940313,
+              0.18120757715496147,
+              0.7860656844451097,
+              0.6568330433596279,
+              0.9191228256675616,
+              0.44906423829725395,
+              0.7863421933228445,
+              0.9038011843871295
+            ],
+            "predicted_latent_effective_rank": 3.607819773201071,
+            "n_origins": 58
+          },
+          "15": {
+            "decoded_mse": 0.1476539400459698,
+            "latent_mse": 0.2268681309367528,
+            "latent_mse_shuffled_control": 1.5358725827826711,
+            "reconstruction_mse_at_origins": 0.11836120848670852,
+            "predicted_latent_variance_per_dim": [
+              0.7467911968294043,
+              0.4851624087985743,
+              0.41902279041312457,
+              0.7216391710241251,
+              1.169637193774401,
+              0.6882710341380265,
+              1.0918231971811903,
+              0.7416380076310614
+            ],
+            "predicted_latent_effective_rank": 3.4651995403653997,
+            "n_origins": 51
+          },
+          "30": {
+            "decoded_mse": 0.14201929421837461,
+            "latent_mse": 0.2598470584291561,
+            "latent_mse_shuffled_control": 1.5706038142172731,
+            "reconstruction_mse_at_origins": 0.10629801309582648,
+            "predicted_latent_variance_per_dim": [
+              0.8342654120971003,
+              0.5870786037935355,
+              0.5661005516181611,
+              0.6260020519726677,
+              0.9525831764675193,
+              0.9075774807092762,
+              0.7200416422908521,
+              1.2341676900892653
+            ],
+            "predicted_latent_effective_rank": 3.2700558918267806,
+            "n_origins": 36
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.03615697581396573,
+            "4": 0.5145873277032553,
+            "8": 1.591458671022891,
+            "15": 3.10848981554058,
+            "30": 2.822030174236705
+          },
+          "linear": {
+            "1": 0.0033323220278849985,
+            "4": 0.1879613705590702,
+            "8": 1.707933362379861,
+            "15": 9.928698209416957,
+            "30": 46.33877099356756
+          },
+          "ridge_direct_h": {
+            "1": 0.002795297367963803,
+            "4": 0.11196709821338816,
+            "8": 0.7917545254127589,
+            "15": 2.442740949177544,
+            "30": 1.230908339155245
+          },
+          "nonlinear_latent": {
+            "1": 0.12908463345318433,
+            "4": 0.12903019264341023,
+            "8": 0.1430856445187749,
+            "15": 0.1476539400459698,
+            "30": 0.14201929421837461
+          }
+        },
+        "parameters": {
+          "standardisation_mean": 42,
+          "standardisation_std": 42,
+          "non_trainable_stored": 84,
+          "encoder": 1640,
+          "decoder": 1674,
+          "autoencoder_trainable": 3314,
+          "predictor_per_horizon": {
+            "1": 808,
+            "4": 808,
+            "8": 808,
+            "15": 808,
+            "30": 808
+          },
+          "trainable_one_horizon": 4122,
+          "trainable_all_horizons": 7354,
+          "stored_values_one_horizon": 4206,
+          "stored_values_all_horizons": 7438,
+          "imported": 0
+        },
+        "final_train_losses": {
+          "autoencoder": 0.0170468550429582,
+          "predictor_h1": 0.010650573264387165,
+          "predictor_h4": 0.0114567142791974,
+          "predictor_h8": 0.015851655172357516,
+          "predictor_h15": 0.01335749031264461,
+          "predictor_h30": 0.01159615682585118
+        },
+        "fit_seconds": 3.6716320420000557,
+        "split": 97,
+        "bytes": 494610,
+        "sha256": "fadb2e2dcb715da96c766cd127987cedbe626b6943d6835189cd40c8ba9a2a92",
+        "bvh_frames": 653,
+        "sampled_frames": 163
+      }
+    },
+    "summary": {
+      "mean_mse_by_method_horizon": {
+        "persistence": {
+          "1": 0.058569712318870315,
+          "4": 0.7842407573679908,
+          "8": 2.1043987913553552,
+          "15": 3.3031571077924764,
+          "30": 2.2088568088675533
+        },
+        "linear": {
+          "1": 0.009728114922024774,
+          "4": 0.5015457242775525,
+          "8": 3.474227378819575,
+          "15": 11.783808737673414,
+          "30": 30.054258628006306
+        },
+        "ridge_direct_h": {
+          "1": 0.007212805869422202,
+          "4": 0.27292054806336835,
+          "8": 1.2783828810682847,
+          "15": 2.4484659933542665,
+          "30": 1.728347751829346
+        },
+        "nonlinear_latent": {
+          "1": 1.000332110754585,
+          "4": 1.1079272097352848,
+          "8": 1.2982152305600616,
+          "15": 1.9838800736544888,
+          "30": 1.8110668815677426
+        }
+      },
+      "nonlinear_wins_vs_baseline": {
+        "persistence": {
+          "1": {
+            "wins": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 6,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 7,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 6,
+            "denominator": 9
+          },
+          "30": {
+            "wins": 6,
+            "denominator": 8
+          }
+        },
+        "linear": {
+          "1": {
+            "wins": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 6,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 7,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 8,
+            "denominator": 9
+          },
+          "30": {
+            "wins": 7,
+            "denominator": 8
+          }
+        },
+        "ridge_direct_h": {
+          "1": {
+            "wins": 0,
+            "denominator": 10
+          },
+          "4": {
+            "wins": 2,
+            "denominator": 10
+          },
+          "8": {
+            "wins": 7,
+            "denominator": 10
+          },
+          "15": {
+            "wins": 6,
+            "denominator": 9
+          },
+          "30": {
+            "wins": 5,
+            "denominator": 8
+          }
+        }
+      },
+      "best_method_counts_per_horizon": {
+        "1": {
+          "ridge_direct_h": 9,
+          "persistence": 1
+        },
+        "4": {
+          "ridge_direct_h": 7,
+          "nonlinear_latent": 2,
+          "persistence": 1
+        },
+        "8": {
+          "nonlinear_latent": 7,
+          "ridge_direct_h": 2,
+          "persistence": 1
+        },
+        "15": {
+          "nonlinear_latent": 6,
+          "ridge_direct_h": 2,
+          "persistence": 1
+        },
+        "30": {
+          "ridge_direct_h": 3,
+          "nonlinear_latent": 5
+        }
+      },
+      "denominator_per_horizon": {
+        "1": 10,
+        "4": 10,
+        "8": 10,
+        "15": 9,
+        "30": 8
+      }
+    }
+  },
+  "cross_clip_pooled": {
+    "train_clips": [
+      "02_01",
+      "05_01",
+      "08_01",
+      "09_01",
+      "13_01"
+    ],
+    "test_clips": [
+      "16_01",
+      "20_01",
+      "25_01",
+      "35_01",
+      "49_01"
+    ],
+    "per_test_clip": {
+      "16_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.4894608336191509,
+            "latent_mse": 0.0016187399460663079,
+            "latent_mse_shuffled_control": 0.057874607696251204,
+            "reconstruction_mse_at_origins": 0.4887050898303038,
+            "predicted_latent_variance_per_dim": [
+              0.02662471800641878,
+              0.010585619336828512,
+              0.08582516129233765,
+              0.0066367377572347395,
+              0.07697880103132448,
+              0.010535086723153855,
+              0.005394424185332254,
+              0.00679870941157291
+            ],
+            "predicted_latent_effective_rank": 1.2726563429972493,
+            "n_origins": 32
+          },
+          "4": {
+            "decoded_mse": 0.5691204313210275,
+            "latent_mse": 0.033261026337272265,
+            "latent_mse_shuffled_control": 0.061583653269858034,
+            "reconstruction_mse_at_origins": 0.4971483629076816,
+            "predicted_latent_variance_per_dim": [
+              0.03159190996505225,
+              0.02357539638576707,
+              0.08909332512257215,
+              0.012028638000494786,
+              0.051490808324723344,
+              0.01064603847549433,
+              0.009629923742371146,
+              0.03518691670974517
+            ],
+            "predicted_latent_effective_rank": 1.832312703515613,
+            "n_origins": 29
+          },
+          "8": {
+            "decoded_mse": 1.1201454528555084,
+            "latent_mse": 0.10130995735872306,
+            "latent_mse_shuffled_control": 0.10665341764491494,
+            "reconstruction_mse_at_origins": 0.5101760661572081,
+            "predicted_latent_variance_per_dim": [
+              0.01453814789500605,
+              0.06946736922536227,
+              0.1495513279845072,
+              0.013039468666131182,
+              0.07246738685546936,
+              0.02257517544419807,
+              0.010303339027195262,
+              0.0626437344508159
+            ],
+            "predicted_latent_effective_rank": 2.154577881586468,
+            "n_origins": 25
+          },
+          "15": {
+            "decoded_mse": 1.0598389593851463,
+            "latent_mse": 0.11841003717330491,
+            "latent_mse_shuffled_control": 0.11665103474370067,
+            "reconstruction_mse_at_origins": 0.5456233351665124,
+            "predicted_latent_variance_per_dim": [
+              0.07543437260380727,
+              0.09809144766523743,
+              0.10463519646741253,
+              0.006461053430407067,
+              0.01691440584814786,
+              0.04807898524050206,
+              0.021423840217845828,
+              0.0388268940615255
+            ],
+            "predicted_latent_effective_rank": 2.411449025191993,
+            "n_origins": 18
+          },
+          "30": {
+            "decoded_mse": 2.9868285365229936,
+            "latent_mse": 0.45733320876108374,
+            "latent_mse_shuffled_control": 0.45773638162263364,
+            "reconstruction_mse_at_origins": 1.4320288876130671,
+            "predicted_latent_variance_per_dim": [
+              0.04174867194686416,
+              0.0017334967310291445,
+              0.0981664934627683,
+              0.08579601914333072,
+              0.00876152434204253,
+              0.16929062176458917,
+              0.0031247751760110874,
+              0.0045925598990613345
+            ],
+            "predicted_latent_effective_rank": 1.0562131548334102,
+            "n_origins": 3
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.00825951031960225,
+            "4": 0.07450350978577289,
+            "8": 0.1638090774734386,
+            "15": 0.2317468055059437,
+            "30": 0.7980598612584604
+          },
+          "linear": {
+            "1": 0.009317098472346902,
+            "4": 0.13501979665939234,
+            "8": 0.6685584493575947,
+            "15": 3.3571607333850473,
+            "30": 8.905660221498563
+          },
+          "ridge_direct_h": {
+            "1": 0.011883791056284714,
+            "4": 0.17297456134621547,
+            "8": 0.33767653096116435,
+            "15": 0.9294839914081078,
+            "30": 0.780855344931969
+          },
+          "nonlinear_latent": {
+            "1": 0.4894608336191509,
+            "4": 0.5691204313210275,
+            "8": 1.1201454528555084,
+            "15": 1.0598389593851463,
+            "30": 2.9868285365229936
+          }
+        },
+        "split": 48,
+        "bytes": 244676,
+        "sha256": "f989be024ec2b26099300707e182c0b96c22fdf7843757f0ba36e75a475c309c",
+        "bvh_frames": 323,
+        "sampled_frames": 81
+      },
+      "20_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 2.4816275079799928,
+            "latent_mse": 0.0033975206578759154,
+            "latent_mse_shuffled_control": 0.4522675734380214,
+            "reconstruction_mse_at_origins": 2.4803468529697827,
+            "predicted_latent_variance_per_dim": [
+              0.053005188797599224,
+              0.03668077600275299,
+              0.5456196596950184,
+              0.044222839909887526,
+              0.2989012126093781,
+              0.12150804875915072,
+              0.2704775848514065,
+              0.3746272063085049
+            ],
+            "predicted_latent_effective_rank": 1.5612161874539519,
+            "n_origins": 128
+          },
+          "4": {
+            "decoded_mse": 2.544141850407971,
+            "latent_mse": 0.08476572686343824,
+            "latent_mse_shuffled_control": 0.37975330682662556,
+            "reconstruction_mse_at_origins": 2.4715689251046298,
+            "predicted_latent_variance_per_dim": [
+              0.07787768732159255,
+              0.05848203279201905,
+              0.27881320644497826,
+              0.07044828144107748,
+              0.21215328936177996,
+              0.154055967640968,
+              0.2524075588298542,
+              0.4478136861823708
+            ],
+            "predicted_latent_effective_rank": 2.180479229722619,
+            "n_origins": 125
+          },
+          "8": {
+            "decoded_mse": 3.277600496430354,
+            "latent_mse": 0.23277232159634606,
+            "latent_mse_shuffled_control": 0.43437787620127594,
+            "reconstruction_mse_at_origins": 2.459847810238314,
+            "predicted_latent_variance_per_dim": [
+              0.0902639197186459,
+              0.11755220424318141,
+              0.47061195174549336,
+              0.05106278513972938,
+              0.09576069891414041,
+              0.2730219334983397,
+              0.49990338934783585,
+              0.13264696538365886
+            ],
+            "predicted_latent_effective_rank": 2.5085979239473226,
+            "n_origins": 121
+          },
+          "15": {
+            "decoded_mse": 4.020392021600848,
+            "latent_mse": 0.4836044601527522,
+            "latent_mse_shuffled_control": 0.5549479644556488,
+            "reconstruction_mse_at_origins": 2.453025458193818,
+            "predicted_latent_variance_per_dim": [
+              0.49546576008729964,
+              0.2153608681352218,
+              0.5449610553692478,
+              0.08599501695046527,
+              0.11288494516774673,
+              0.37744315544159973,
+              0.2847121612055758,
+              0.19986347298755594
+            ],
+            "predicted_latent_effective_rank": 2.8005617962017477,
+            "n_origins": 114
+          },
+          "30": {
+            "decoded_mse": 5.579936650716334,
+            "latent_mse": 0.8369354184625031,
+            "latent_mse_shuffled_control": 0.8276688828718256,
+            "reconstruction_mse_at_origins": 2.431106603989328,
+            "predicted_latent_variance_per_dim": [
+              0.37483499092193423,
+              0.6289624204246594,
+              0.10748825129410906,
+              0.13063307858382348,
+              0.4029245374281404,
+              0.47035904340887763,
+              0.21753379709264573,
+              0.0641218452082011
+            ],
+            "predicted_latent_effective_rank": 2.407323278120344,
+            "n_origins": 99
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.037172565269636706,
+            "4": 0.43438764069480756,
+            "8": 0.8041787339242575,
+            "15": 0.9664928938796437,
+            "30": 2.1344264053147097
+          },
+          "linear": {
+            "1": 0.011452381139092633,
+            "4": 0.6439341458875825,
+            "8": 3.485032974591285,
+            "15": 9.954125213016736,
+            "30": 41.875583304939916
+          },
+          "ridge_direct_h": {
+            "1": 0.005614837073010283,
+            "4": 0.22618929752332093,
+            "8": 0.6884650775699618,
+            "15": 0.911240094954896,
+            "30": 2.042714916049659
+          },
+          "nonlinear_latent": {
+            "1": 2.4816275079799928,
+            "4": 2.544141850407971,
+            "8": 3.277600496430354,
+            "15": 4.020392021600848,
+            "30": 5.579936650716334
+          }
+        },
+        "split": 193,
+        "bytes": 975030,
+        "sha256": "bc200ceee9cd238c6b9d507d428dc09e8dce69dda30924e2eb7f9b988032ae70",
+        "bvh_frames": 1286,
+        "sampled_frames": 322
+      },
+      "25_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 3.5262211784880213,
+            "latent_mse": 0.0032591249058749228,
+            "latent_mse_shuffled_control": 0.7294367541695163,
+            "reconstruction_mse_at_origins": 3.4902043118710493,
+            "predicted_latent_variance_per_dim": [
+              0.5503648087539564,
+              0.17343460400124383,
+              1.011926821326324,
+              0.04463430117264607,
+              0.550406352099522,
+              0.1906502588660631,
+              0.17302418294515115,
+              0.24230019148185675
+            ],
+            "predicted_latent_effective_rank": 2.1489467163012814,
+            "n_origins": 161
+          },
+          "4": {
+            "decoded_mse": 3.9881937096881894,
+            "latent_mse": 0.07556182614814033,
+            "latent_mse_shuffled_control": 0.6545074620810039,
+            "reconstruction_mse_at_origins": 3.543760089340426,
+            "predicted_latent_variance_per_dim": [
+              0.395553403294491,
+              0.20246688357569273,
+              0.44372255883022577,
+              0.13258836740396274,
+              0.455969090340906,
+              0.30609074229118993,
+              0.2405059871127695,
+              0.27365111789959035
+            ],
+            "predicted_latent_effective_rank": 2.6654932405407448,
+            "n_origins": 158
+          },
+          "8": {
+            "decoded_mse": 4.70256422205192,
+            "latent_mse": 0.30063397545566833,
+            "latent_mse_shuffled_control": 0.7857830229862919,
+            "reconstruction_mse_at_origins": 3.619149778477771,
+            "predicted_latent_variance_per_dim": [
+              0.32290927815002485,
+              0.21629686861473485,
+              0.8617376329000732,
+              0.1077312129987575,
+              0.26311499653770254,
+              0.5516979637212212,
+              0.16475441373993713,
+              0.11756916948508075
+            ],
+            "predicted_latent_effective_rank": 2.244325059913688,
+            "n_origins": 154
+          },
+          "15": {
+            "decoded_mse": 6.466962972695153,
+            "latent_mse": 0.735707913719023,
+            "latent_mse_shuffled_control": 1.133117390603773,
+            "reconstruction_mse_at_origins": 3.755561388291574,
+            "predicted_latent_variance_per_dim": [
+              0.7004219246323542,
+              0.37653639180924087,
+              1.3334068370775336,
+              0.19825628231180425,
+              0.20713186903372258,
+              0.5129615825780565,
+              0.19549620405344106,
+              0.11308618881932053
+            ],
+            "predicted_latent_effective_rank": 2.2485039127098543,
+            "n_origins": 147
+          },
+          "30": {
+            "decoded_mse": 9.098784307455741,
+            "latent_mse": 1.3192949861588228,
+            "latent_mse_shuffled_control": 1.274651104840703,
+            "reconstruction_mse_at_origins": 4.106407331692561,
+            "predicted_latent_variance_per_dim": [
+              0.234881817193335,
+              0.4250434579255282,
+              0.2707929542715517,
+              0.16218183570279382,
+              0.5640406405381502,
+              0.277356989663425,
+              0.18268824019269678,
+              0.050014086060255175
+            ],
+            "predicted_latent_effective_rank": 3.15700853381833,
+            "n_origins": 132
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.024151920920373472,
+            "4": 0.3623062359248726,
+            "8": 1.2546894905539305,
+            "15": 3.269050253526061,
+            "30": 7.359906082363101
+          },
+          "linear": {
+            "1": 0.002139023538409661,
+            "4": 0.11781313152138015,
+            "8": 0.9700136550503318,
+            "15": 5.143265584138391,
+            "30": 27.663359934220285
+          },
+          "ridge_direct_h": {
+            "1": 0.0017431418316575529,
+            "4": 0.08271626721634916,
+            "8": 0.6266208002617901,
+            "15": 2.5285385205238997,
+            "30": 6.9696656709079745
+          },
+          "nonlinear_latent": {
+            "1": 3.5262211784880213,
+            "4": 3.9881937096881894,
+            "8": 4.70256422205192,
+            "15": 6.466962972695153,
+            "30": 9.098784307455741
+          }
+        },
+        "split": 243,
+        "bytes": 1235325,
+        "sha256": "bc3a2d104500ec5ce699b68708d6cd2158e1784adac04fc735a0ca88976f78b1",
+        "bvh_frames": 1619,
+        "sampled_frames": 405
+      },
+      "35_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.6698596577970244,
+            "latent_mse": 0.0012218039567243324,
+            "latent_mse_shuffled_control": 0.26585104663180564,
+            "reconstruction_mse_at_origins": 0.693836091530719,
+            "predicted_latent_variance_per_dim": [
+              0.040631893175007615,
+              0.06804667044337011,
+              0.2988446367231448,
+              0.21530505033170436,
+              0.2019401799274025,
+              0.0891220417540036,
+              0.03737289129150299,
+              0.046315470951023556
+            ],
+            "predicted_latent_effective_rank": 1.362172319756639,
+            "n_origins": 35
+          },
+          "4": {
+            "decoded_mse": 0.6295365882618089,
+            "latent_mse": 0.021235768437910297,
+            "latent_mse_shuffled_control": 0.27054235939437954,
+            "reconstruction_mse_at_origins": 0.6843114428513954,
+            "predicted_latent_variance_per_dim": [
+              0.05448077330506021,
+              0.04968179488071477,
+              0.26147182914105455,
+              0.18522226247227622,
+              0.1609632765487221,
+              0.06671162482354698,
+              0.05617363963721858,
+              0.07360154482748167
+            ],
+            "predicted_latent_effective_rank": 1.5972960477523193,
+            "n_origins": 32
+          },
+          "8": {
+            "decoded_mse": 0.5915388334057541,
+            "latent_mse": 0.06945101867591792,
+            "latent_mse_shuffled_control": 0.29428399960231355,
+            "reconstruction_mse_at_origins": 0.6593436188545791,
+            "predicted_latent_variance_per_dim": [
+              0.13166526136841203,
+              0.0646263688972315,
+              0.2379920553377825,
+              0.13787668845971868,
+              0.12012212397492429,
+              0.026557612003009243,
+              0.03937161583019822,
+              0.160218166156677
+            ],
+            "predicted_latent_effective_rank": 2.0080270604763752,
+            "n_origins": 28
+          },
+          "15": {
+            "decoded_mse": 0.6830217975341055,
+            "latent_mse": 0.07981702701125336,
+            "latent_mse_shuffled_control": 0.28829967852101074,
+            "reconstruction_mse_at_origins": 0.6474607151889673,
+            "predicted_latent_variance_per_dim": [
+              0.03308421441137309,
+              0.030908971559256263,
+              0.09019438448151287,
+              0.1680136811742448,
+              0.33129047152267244,
+              0.05209025107565427,
+              0.10354016232343574,
+              0.047509436139658946
+            ],
+            "predicted_latent_effective_rank": 1.456819463972087,
+            "n_origins": 21
+          },
+          "30": {
+            "decoded_mse": 0.7233869675403062,
+            "latent_mse": 0.1842768444518524,
+            "latent_mse_shuffled_control": 0.19540558602096617,
+            "reconstruction_mse_at_origins": 0.6320151233450194,
+            "predicted_latent_variance_per_dim": [
+              0.07521896614465354,
+              0.012426684866224105,
+              0.0081105981832568,
+              0.0031393764219891235,
+              0.025364519097361964,
+              0.024031740190243376,
+              0.005955597935370806,
+              0.042268578640399714
+            ],
+            "predicted_latent_effective_rank": 1.234565203120415,
+            "n_origins": 6
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05079992669186455,
+            "4": 0.771547362363745,
+            "8": 2.6535949795454483,
+            "15": 5.244453182124837,
+            "30": 0.2873197066149813
+          },
+          "linear": {
+            "1": 0.0058065397161681555,
+            "4": 0.3311095938824471,
+            "8": 2.3214375318800307,
+            "15": 14.33044323829057,
+            "30": 34.127695394765105
+          },
+          "ridge_direct_h": {
+            "1": 0.004153256969849012,
+            "4": 0.2046381466160672,
+            "8": 1.2866857827464193,
+            "15": 3.897706136246952,
+            "30": 0.04715266948720371
+          },
+          "nonlinear_latent": {
+            "1": 0.6698596577970244,
+            "4": 0.6295365882618089,
+            "8": 0.5915388334057541,
+            "15": 0.6830217975341055,
+            "30": 0.7233869675403062
+          }
+        },
+        "split": 54,
+        "bytes": 270282,
+        "sha256": "91d947f840845d00054dd331cb7e5c6a0195ee56406dc43273dbdc26467bc066",
+        "bvh_frames": 359,
+        "sampled_frames": 90
+      },
+      "49_01": {
+        "evaluation": {
+          "1": {
+            "decoded_mse": 0.7327364288793834,
+            "latent_mse": 0.0011112130633489476,
+            "latent_mse_shuffled_control": 0.2507865276063193,
+            "reconstruction_mse_at_origins": 0.7582433557464662,
+            "predicted_latent_variance_per_dim": [
+              0.017395150983823916,
+              0.11211279015653798,
+              0.21044689148661838,
+              0.32049769762509633,
+              0.15913718974094052,
+              0.026238761558750247,
+              0.09029250996767117,
+              0.056659998694810206
+            ],
+            "predicted_latent_effective_rank": 1.6233946950931255,
+            "n_origins": 65
+          },
+          "4": {
+            "decoded_mse": 0.7827314916559979,
+            "latent_mse": 0.02194479212995283,
+            "latent_mse_shuffled_control": 0.23403381993955644,
+            "reconstruction_mse_at_origins": 0.7591229751538432,
+            "predicted_latent_variance_per_dim": [
+              0.044818803943488285,
+              0.08087270459914254,
+              0.21236657885495483,
+              0.250490652038525,
+              0.1085120732581366,
+              0.018388849500858246,
+              0.08606635491010299,
+              0.029499755336609167
+            ],
+            "predicted_latent_effective_rank": 1.8774174052904196,
+            "n_origins": 62
+          },
+          "8": {
+            "decoded_mse": 1.1693475351353375,
+            "latent_mse": 0.0885981799065745,
+            "latent_mse_shuffled_control": 0.23600685294982546,
+            "reconstruction_mse_at_origins": 0.7664624075482472,
+            "predicted_latent_variance_per_dim": [
+              0.13539856378734016,
+              0.020972265996789793,
+              0.31296407562712714,
+              0.10336226989077608,
+              0.05215655350565582,
+              0.007031111049434976,
+              0.05189623891512349,
+              0.06253332508484742
+            ],
+            "predicted_latent_effective_rank": 2.1559391150535,
+            "n_origins": 58
+          },
+          "15": {
+            "decoded_mse": 2.0639154269369238,
+            "latent_mse": 0.19411036191039013,
+            "latent_mse_shuffled_control": 0.30215857061585094,
+            "reconstruction_mse_at_origins": 0.7850637455526717,
+            "predicted_latent_variance_per_dim": [
+              0.1190569881834778,
+              0.06254892787464134,
+              0.317700900163972,
+              0.05727832851551081,
+              0.278783437741416,
+              0.11027483996670838,
+              0.04781137903897278,
+              0.09760549820454122
+            ],
+            "predicted_latent_effective_rank": 2.021862203856703,
+            "n_origins": 51
+          },
+          "30": {
+            "decoded_mse": 3.9277582430753872,
+            "latent_mse": 0.3360290540993546,
+            "latent_mse_shuffled_control": 0.33785167610858635,
+            "reconstruction_mse_at_origins": 0.8153073053201959,
+            "predicted_latent_variance_per_dim": [
+              0.09925945177462925,
+              0.4952872247114418,
+              0.27775053668353256,
+              0.22307771754509265,
+              0.25566526188642613,
+              0.09227046671938026,
+              0.0098490707795848,
+              0.04126897763226163
+            ],
+            "predicted_latent_effective_rank": 1.5647833124987272,
+            "n_origins": 36
+          }
+        },
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.03615697581396573,
+            "4": 0.5145873277032553,
+            "8": 1.591458671022891,
+            "15": 3.10848981554058,
+            "30": 2.822030174236705
+          },
+          "linear": {
+            "1": 0.0033323220278849985,
+            "4": 0.1879613705590702,
+            "8": 1.707933362379861,
+            "15": 9.928698209416957,
+            "30": 46.33877099356756
+          },
+          "ridge_direct_h": {
+            "1": 0.002795297367963803,
+            "4": 0.11196709821338816,
+            "8": 0.7917545254127589,
+            "15": 2.442740949177544,
+            "30": 1.230908339155245
+          },
+          "nonlinear_latent": {
+            "1": 0.7327364288793834,
+            "4": 0.7827314916559979,
+            "8": 1.1693475351353375,
+            "15": 2.0639154269369238,
+            "30": 3.9277582430753872
+          }
+        },
+        "split": 97,
+        "bytes": 494610,
+        "sha256": "fadb2e2dcb715da96c766cd127987cedbe626b6943d6835189cd40c8ba9a2a92",
+        "bvh_frames": 653,
+        "sampled_frames": 163
+      }
+    },
+    "summary_on_test_clips": {
+      "mean_mse_by_method_horizon": {
+        "persistence": {
+          "1": 0.031308179803088546,
+          "4": 0.4314664152944907,
+          "8": 1.293546190503993,
+          "15": 2.564046590115413,
+          "30": 2.6803484459575917
+        },
+        "linear": {
+          "1": 0.00640947297878047,
+          "4": 0.2831676077019744,
+          "8": 1.8305951946518206,
+          "15": 8.54273859564954,
+          "30": 31.782213969798285
+        },
+        "ridge_direct_h": {
+          "1": 0.005238064859753073,
+          "4": 0.15969707418306817,
+          "8": 0.7462405433904189,
+          "15": 2.14194193846228,
+          "30": 2.2142593881064103
+        },
+        "nonlinear_latent": {
+          "1": 1.5799811213527146,
+          "4": 1.702744814266999,
+          "8": 2.1722393079757745,
+          "15": 2.8588262356304357,
+          "30": 4.463338941062153
+        }
+      },
+      "nonlinear_wins_vs_baseline": {
+        "persistence": {
+          "1": {
+            "wins": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 1,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 2,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 2,
+            "denominator": 5
+          },
+          "30": {
+            "wins": 0,
+            "denominator": 5
+          }
+        },
+        "linear": {
+          "1": {
+            "wins": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 3,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 4,
+            "denominator": 5
+          },
+          "30": {
+            "wins": 5,
+            "denominator": 5
+          }
+        },
+        "ridge_direct_h": {
+          "1": {
+            "wins": 0,
+            "denominator": 5
+          },
+          "4": {
+            "wins": 0,
+            "denominator": 5
+          },
+          "8": {
+            "wins": 1,
+            "denominator": 5
+          },
+          "15": {
+            "wins": 2,
+            "denominator": 5
+          },
+          "30": {
+            "wins": 0,
+            "denominator": 5
+          }
+        }
+      },
+      "best_method_counts_per_horizon": {
+        "1": {
+          "persistence": 1,
+          "ridge_direct_h": 4
+        },
+        "4": {
+          "persistence": 1,
+          "ridge_direct_h": 4
+        },
+        "8": {
+          "persistence": 1,
+          "ridge_direct_h": 3,
+          "nonlinear_latent": 1
+        },
+        "15": {
+          "persistence": 1,
+          "ridge_direct_h": 2,
+          "nonlinear_latent": 2
+        },
+        "30": {
+          "ridge_direct_h": 5
+        }
+      },
+      "denominator_per_horizon": {
+        "1": 5,
+        "4": 5,
+        "8": 5,
+        "15": 5,
+        "30": 5
+      }
+    },
+    "parameters": {
+      "standardisation_mean": 42,
+      "standardisation_std": 42,
+      "non_trainable_stored": 84,
+      "encoder": 1640,
+      "decoder": 1674,
+      "autoencoder_trainable": 3314,
+      "predictor_per_horizon": {
+        "1": 808,
+        "4": 808,
+        "8": 808,
+        "15": 808,
+        "30": 808
+      },
+      "trainable_one_horizon": 4122,
+      "trainable_all_horizons": 7354,
+      "stored_values_one_horizon": 4206,
+      "stored_values_all_horizons": 7438,
+      "imported": 0
+    },
+    "final_train_losses": {
+      "autoencoder": 0.04652412144995894,
+      "predictor_h1": 0.0010584023304183708,
+      "predictor_h4": 0.010794973328387482,
+      "predictor_h8": 0.020579567248555197,
+      "predictor_h15": 0.02400527250875287,
+      "predictor_h30": 0.04188834156949694
+    },
+    "fit_seconds": 16.003380834999916,
+    "asymmetry": "ridge_direct_h baseline is per-test-clip fitted; nonlinear latent model is pooled-train fitted"
+  },
+  "bound": "10 existing CMU clips, action identity unverified, chronological 60/40 split, hips-relative file units, 30fps sampled; BVH is solved mocap, not perception; no tuning after scoring"
+}

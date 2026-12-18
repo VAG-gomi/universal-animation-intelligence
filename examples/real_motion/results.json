@@ -1,0 +1,105 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (one real clip, chronological split)",
+  "dataset": {
+    "name": "CMU Graphics Lab Motion Capture Database, subject 35 trial 01 (walk), BVH conversion by Bruce Hahne",
+    "source_url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/035/35_01.bvh",
+    "official_terms_url": "https://mocap.cs.cmu.edu/",
+    "licence_terms": "Free for all uses / research; may include in commercially-sold products; may not resell data directly even converted. BVH conversion: no additional restrictions (READMEFIRST.txt).",
+    "acknowledgement": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+    "file_bytes": 270282,
+    "sha256": "91d947f840845d00054dd331cb7e5c6a0195ee56406dc43273dbdc26467bc066",
+    "frames_in_file": 359,
+    "fps_in_file": 120.00048000192001,
+    "joints_in_file": 31,
+    "joint_names": [
+      "Hips",
+      "LHipJoint",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RHipJoint",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase",
+      "LowerBack",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Neck1",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftFingerBase",
+      "LeftHandIndex1",
+      "LThumb",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightFingerBase",
+      "RightHandIndex1",
+      "RThumb"
+    ],
+    "frame0_tpose_excluded": true
+  },
+  "extraction": {
+    "selected_joints": [
+      "Hips",
+      "Head",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot"
+    ],
+    "sampled_frames_30fps": 90,
+    "root_mean_speed_file_units_per_s": 22.955213168471694,
+    "bone_length_max_deviation_file_units": 4.440892098500626e-15,
+    "bone_pairs_checked": 20,
+    "parse_seconds": 0.26905069800068304
+  },
+  "prediction_one_step_30fps": {
+    "split": "chronological train first 54 sampled frames, test remaining 36",
+    "window": 4,
+    "ridge_lambda": 0.001,
+    "trainable_parameters": 7098,
+    "non_trainable_parameters": 0,
+    "total_parameters": 7098,
+    "imported_parameters": 0,
+    "parameter_formula": "(1+4*42)*42",
+    "results": {
+      "ridge_learned": {
+        "mse_file_units2": 0.045727151813545835,
+        "rmse_file_units": 0.21383907924779755
+      },
+      "persistence": {
+        "mse_file_units2": 0.050096233145008086,
+        "rmse_file_units": 0.22382187816432977
+      },
+      "linear_extrapolation": {
+        "mse_file_units2": 0.005857554040386091,
+        "rmse_file_units": 0.07653465907930923
+      }
+    },
+    "learned_beats_both_baselines": false
+  },
+  "representation_test_segment": {
+    "sparse_keyframe_linear": 0.0525665927265306,
+    "persistence_hold": 0.7338674783456043,
+    "keyframe_count": 6,
+    "test_frames": 36
+  },
+  "runtime_seconds_total": 1.6876388170003338,
+  "bounds": "One clip, one subject, one action, chronological split: no cross-subject/action/style generalisation. BVH is already-solved mocap, not image/video perception. File units unconverted. Finger/thumb joints in CMU data are not captured motion (official site) and are not used."
+}

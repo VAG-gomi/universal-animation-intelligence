@@ -1,0 +1,15 @@
+{
+ "provenance": "race28_fixed_helper_idle",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "UNJUDGED",
+  "motion": "UNJUDGED",
+  "timing": "UNJUDGED",
+  "acting": "UNJUDGED",
+  "secondary": "UNJUDGED",
+  "world": "UNJUDGED",
+  "no_loss": "UNJUDGED"
+ },
+ "notes": "owner eyes judge; ablation+bars in results.json",
+ "learning_unlocked": false
+}

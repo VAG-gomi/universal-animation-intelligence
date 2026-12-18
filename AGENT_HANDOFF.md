@@ -1,0 +1,56 @@
+# Agent handoff — UAI current state and help needed
+
+Owner: Shariya Kabir (GitHub VAG-gomi). Character: Miss Shy Lady (long black
+hair, beige cardigan, plaid skirt). This repo was published 2026-12-18 so
+another agent can help. Provide evidence, not claims.
+
+## Goal
+
+Universal Animation Intelligence: watch 2D animation on a screen (forever-2D
+law: every video is 2D, eye logic built around straight 2D screen watching),
+understand acting (intention, weight, timing/spacing, psychology), generate
+unseen acting of the same character. Code never paints her: warp/reuse her own
+pixels; identity/anatomy are observers inside step1+2, never a freezing gate.
+
+## Proven / bounded
+
+- Panel replication identical to owner eyes; 5 avatar loops replicated
+  MAE 0.22-0.35, owner "100% pass" — bounded codec/measurement, not acting.
+- TRACE eye (traceability), TRACE->S_t, JEPA long-horizon, identity AUROC 1.0
+  thin margin; likeness UNKNOWN to owner eyes.
+- Race44: strict 2D screen cells, with-fork beats without-fork, shuffled
+  screen worse — 2D layout is used.
+- Race45: WTA K=6 best-of-K beats MSE-mean control (24.46 < 25.93) — averaging
+  was part of the freeze.
+
+## Failed / not established (kept, do not rescue)
+
+- Unseen acting LOCO races31-45: all FAIL vs copy MAE 22.13. Direction wrong
+  (corr ~0 or negative), movement shrunk (spacing ratio ~0.1-0.2).
+- No literal "always stay still" / "unseen don't move" law exists. Freeze =
+  MSE zero-motion optimum (~2.5x vs persistence) + race33 confidence hold.
+  Forcing magnitude without direction = over-moving/ghosting.
+- Scored blind/holdout sets are burned: no reseeding, no tuning after scoring,
+  no seed searching. Pre-register protocol+bars before scoring.
+- External intelligence must not do the replication/learning for the machine.
+
+## Help needed (in order)
+
+1. Acting data/target design under forever-2D: what data teaches direction/
+   acting modes beyond 5 loops, clean licences only (see
+   docs/RESEARCH_LICENSED_2026-12-17.md; Mixamo ML prohibited, NC sets
+   research-only). Owner Q1-Q4 (data source, download permission, own capture,
+   GPU platform) are still his decisions — propose, do not assume.
+2. Target/loss formulations that preserve direction modes without hallucinating:
+   WTA helped partially; selector (which future) fails unseen.
+3. Independent audit of race44/45 code for leakage/bugs before new architecture.
+
+## Rules for contributors/agents
+
+- Evidence labels: OBSERVED / SOURCE FACT / INFERRED / UNKNOWN. Honest FAIL
+  beats rescued PASS. Report deviations and skipped items first.
+- Owner eye is final for likeness/feeling; numbers alone are not delivery —
+  show video/panels.
+- Do not modify Aigrim upstream; only the fork in third_party/.
+- Dimension law: never squeeze motion below its identified dimension;
+  forever-2D screen representation governs current work.

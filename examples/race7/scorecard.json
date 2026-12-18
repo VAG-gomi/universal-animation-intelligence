@@ -1,0 +1,248 @@
+{
+  "schema": "uai-scorecard/1",
+  "date": "2026-12-17",
+  "spec": "uai-spec-v0.1 section 10 (UAI-001..015)",
+  "protocol": "docs/RACE7_PROTOCOL.md",
+  "protocol_sha256": "8641ec0c20a4ca5588241ed987e45a217a0e10b23dc18823364583b99e3b6e85",
+  "status": "Race-7 A/B/C inserted 2026-12-17; verdicts re-checked, none upgraded: A hybrid short bar FAIL/long PASS within-clip (UAI-004 PASS_BOUNDED stands via ridge_direct_h), B learned metric LOO AUROC 0.905 helps on this set but margin -0.329/likeness UNKNOWN (UAI-005 FAIL stands), C FreiHAND examples detection 5/8 no GT (UAI-001 PARTIAL stands)",
+  "overall": "General UAI NOT claimed. Not every bar passes.",
+  "verdict_enum": [
+    "PASS_BOUNDED",
+    "PARTIAL",
+    "FAIL",
+    "NOT_ESTABLISHED",
+    "NOT_TESTED"
+  ],
+  "verdict_counts": {
+    "PARTIAL": 9,
+    "PASS_BOUNDED": 3,
+    "FAIL": 2,
+    "NOT_ESTABLISHED": 1,
+    "NOT_TESTED": 0
+  },
+  "entries": [
+    {
+      "id": "UAI-001",
+      "tests": "Visual/object recognition",
+      "bar": "scene graph matches ground truth on fixed set; negative controls rejected",
+      "best_evidence_files": [
+        "docs/PERCEPTION.md",
+        "docs/CONTINUATION.md",
+        "docs/RACE2.md",
+        "examples/perception/results.json",
+        "examples/race2/results.json"
+      ],
+      "best_evidence_result": "Imported MediaPipe pose detected 8/8 owner character images, controls 0/2; upper-body anatomy gate pass_bounded 5/8 (full-body 0/8 stands); hands 5 total/8 images, faces 2/8. Synthetic GT: detection capsule 1/4, anime 1/4, stick 0/4, MPJPE/torso 0.734/0.741 on the one detected pose.",
+      "verdict": "PARTIAL",
+      "bound": "No scene-graph/object-recognition test; owner-image landmark accuracy UNKNOWN (no labelled GT, template unlabelled); flat synthetic figures largely undetected/wrong-limb. Race-7 Part C hand-sample result pending parent insertion. Race-7C: FreiHAND 8 example PNGs (research-only terms, 712,821 B, not redistributed) hand detection 5/8, gate 5/5 pass_bounded per detected hand, accuracy UNKNOWN no GT; other candidates rejected licence/size.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-002",
+      "tests": "Motion extraction & reconstruction",
+      "bar": "reconstructed motion within stated joint/trajectory error vs source",
+      "best_evidence_files": [
+        "docs/REAL_MOTION.md",
+        "docs/RACE2.md",
+        "examples/real_motion/results.json",
+        "examples/race2/results.json"
+      ],
+      "best_evidence_result": "CMU 35_01 BVH parsed+FK: 359 frames, 31 joints, bone-length max deviation 4.4e-15; sparse-keyframe reconstruction MSE 0.0526 vs hold 0.7339; 3D project reload equal, BVH re-parse max diff 0.0.",
+      "verdict": "PARTIAL",
+      "bound": "Extraction proven only from solved mocap BVH, not from image/video perception (accuracy UNKNOWN); reconstruction error stated for one clip/representation, no pre-set error threshold met across sources.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-003",
+      "tests": "Temporal understanding",
+      "bar": "action order/duration/anticipation correctly reported and editable",
+      "best_evidence_files": [
+        "docs/STAGE3.md",
+        "docs/RACE3.md",
+        "docs/RACE4.md",
+        "examples/race3/results.json"
+      ],
+      "best_evidence_result": "Temporal timing chart (anticipation/action/hold/settle), compound then/while sequencing, fps-normalised continuity 50/50 authored cases; race-3 integrated 6 instructions eval 8/8 with editable export.",
+      "verdict": "PARTIAL",
+      "bound": "Construction/editing mechanics only: no ground-truth test that reported order/duration/anticipation match a source performance; video wrist continuity poor (mean jump 0.142, max 0.389 normalised, no GT).",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-004",
+      "tests": "Future pose/motion prediction",
+      "bar": "prediction error beats persistence baseline at stated horizon",
+      "best_evidence_files": [
+        "docs/RACE4.md",
+        "docs/RACE6C.md",
+        "examples/race4/results.json",
+        "examples/race6/jepa.json"
+      ],
+      "best_evidence_result": "10 CMU clips, chronological 60/40, 30fps: ridge_direct_h mean MSE h1/h4/h8/h15 = 0.0072/0.2729/1.2784/2.4485 vs persistence 0.0586/0.7842/2.1044/3.3032. JEPA proper wins mean at h8/h15 (1.1233/1.5331) but loses h1 by ~100x (0.9820).",
+      "verdict": "PASS_BOUNDED",
+      "bound": "Within-clip hips-relative file units, action identity unverified; pooled cross-clip direct ridge is per-test-clip fit (labelled asymmetry); absolute long-horizon MSE large; JEPA short-horizon failure stands. Race-7 Part A hybrid result pending parent insertion. Race-7A hybrid: within blend 0.0116/0.2665/0.7581/1.4907, residual 0.0078/0.2416/0.8746/1.4336 vs direct 0.0072/0.2729/1.2784/2.4485; short bar FAIL both (h1), long PASS both within-clip, pooled neither bar, pooled latent not established h<=8.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-005",
+      "tests": "Character identity preservation",
+      "bar": "markers/identity retained across poses/expressions/camera/lighting; owner recognizability",
+      "best_evidence_files": [
+        "docs/RACE5C.md",
+        "docs/RACE6B.md",
+        "examples/race5/identity_hand.json",
+        "examples/race6/identity_hand.json"
+      ],
+      "best_evidence_result": "Identity descriptor v1: margin -0.137, AUROC 0.730 overall / 0.500 vs other-avatar / 0.914 vs anchor-breaking. Masked v2 worse: margin -0.170, AUROC 0.524/0.321/0.686. Painted hand gate 1/8 pass_bounded, 1 fail, 6 not_established.",
+      "verdict": "FAIL",
+      "bound": "Descriptor does not separate genuine from other-avatar decoys on this 7-vs-9 set; likeness UNKNOWN, owner-eye recognizability gate not passed/run as this bar. Race-7 Part B learned-metric result pending parent insertion; even a pass there is this-set only. Race-7B learned metric LOO AUROC 0.905 (other-avatar 0.786) beats race5 0.730 and shuffled 95th 0.698 on this set, but margin -0.329, accuracy 0.750, likeness UNKNOWN.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-006",
+      "tests": "Physical motion & interaction",
+      "bar": "contact/balance/collision plausible under named physical rules, 0 interpenetration",
+      "best_evidence_files": [
+        "docs/STAGE3.md",
+        "docs/STAGES5-8.md",
+        "docs/RACE6A.md",
+        "examples/stages5_8/results.json",
+        "examples/race6/blend.json"
+      ],
+      "best_evidence_result": "Toy physics: projectile gravity/bounce/friction, verlet hair chain max segment error 1.37e-4, volume-preserving squash, balance check; planted unbalanced-physics fault detected; blend budget 9/9 eval 8/8 with 0 joint-limit exceedances.",
+      "verdict": "PARTIAL",
+      "bound": "No contact/collision/interpenetration measurement (0-interpenetration never tested); toy/stylised physics only, not a simulation engine; no cloth/hair settle or torso-interpenetration test on rendered character.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-007",
+      "tests": "Stylised animation rules",
+      "bar": "artistic rules obeyed where chosen; realism not imposed",
+      "best_evidence_files": [
+        "docs/STAGE3.md",
+        "docs/RACE3.md",
+        "docs/RACE4.md",
+        "examples/race3/results.json"
+      ],
+      "best_evidence_result": "Stylised gravity explicitly flagged mode=stylised; camera/light presets measured (close_shy clips 28-33% joint-frames; glow/warm clip bright backgrounds); stricter generative acceptance: generated 0.96-1.00, uniform control 0.00 every action.",
+      "verdict": "PARTIAL",
+      "bound": "Preset/descriptor mechanics on synthetic scenes; style histogram matching barely moves descriptor distance and moves saturation away from target (negative kept); artistic quality/owner-eye style bar not passed.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-008",
+      "tests": "Text-to-animation instruction following",
+      "bar": "blind owner naming >= stated bar; preserve/modify/avoid obeyed",
+      "best_evidence_files": [
+        "docs/RACE3.md",
+        "docs/RACE4.md",
+        "docs/RACE5.md",
+        "examples/race4/results.json",
+        "examples/race5/schema_blend.json"
+      ],
+      "best_evidence_result": "Keyword/compound planner: race-3 integrated 6 unseen instructions eval 8/8; learned novel verbs held-out classification 80/80, generation 7/7 motion checks, unseen swim abstains 20/20; schema 1.1 learned verbs 8/8, tamper 11/11.",
+      "verdict": "PARTIAL",
+      "bound": "Blind owner naming test NOT run (no >=5/6 or equivalent verdict); planner is keyword/prototype mechanics on synthetic templates, not language understanding; preserve/modify/avoid not tested as a blind owner protocol.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-009",
+      "tests": "Motion transfer between characters",
+      "bar": "same motion, compatible bodies, channel isolation held",
+      "best_evidence_files": [
+        "docs/CONTINUATION.md",
+        "examples/continuation/results.json"
+      ],
+      "best_evidence_result": "Transfer to 0.8x skeleton: 90 frames, 14 joints, max bone deviation 3.6e-15, min direction cosine ~1.0.",
+      "verdict": "PARTIAL",
+      "bound": "One uniformly scaled skeleton only; different proportions/topologies, costume/identity channels, and channel isolation under transfer not measured.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-010",
+      "tests": "Local animation editing",
+      "bar": "only Modify components change beyond tolerance",
+      "best_evidence_files": [
+        "docs/CONTINUATION.md",
+        "docs/RACE3.md",
+        "docs/RACE4.md",
+        "examples/continuation/results.json"
+      ],
+      "best_evidence_result": "Local edit LeftHand frames 20-35: outside frames and other joints bit-identical; race-3/race-4 integrated and parallel cases: local-edit outside keyframes bit-identical.",
+      "verdict": "PASS_BOUNDED",
+      "bound": "Synthetic keyframe/project representations only; painted/rendered local edit and identity-preserving edit not established.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-011",
+      "tests": "Editable project construction/export",
+      "bar": "exported project reopens, timeline/rig editable, render matches",
+      "best_evidence_files": [
+        "docs/RACE2.md",
+        "docs/RACE3.md",
+        "examples/race2/results.json",
+        "examples/out/project.json"
+      ],
+      "best_evidence_result": "2D edit shoulder_r +20deg: resample/export/reload scene equal, 23/49 frames changed, eval 8/8; 3D project3d.json reload equal (31 joints, 359 frames), capsule OBJ 320v/320f; BVH roundtrip max diff 0.0; generated scenes reload equal.",
+      "verdict": "PARTIAL",
+      "bound": "Reload/edit proven for JSON/BVH skeleton projects; pixel-identical render-match after reopen and rig/timeline editing in an external tool not measured; capsule OBJ is a proxy, not character art.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-012",
+      "tests": "Error detection & correction",
+      "bar": "planted errors detected with structured rejection; repair local",
+      "best_evidence_files": [
+        "docs/STAGES5-8.md",
+        "docs/RACE6B.md",
+        "examples/stages5_8/results.json",
+        "examples/race6/identity_hand.json"
+      ],
+      "best_evidence_result": "Planted-error suite 18/18 detected, 0 false positives; cross-module faults 10/10 detected at boundary; correction v2 repairs joint-limit and one-frame snap to 8/8, refuses identity invention; hand gate valid 2/2, planted defects fail 6/6.",
+      "verdict": "PASS_BOUNDED",
+      "bound": "Synthetic planted errors and synthetic hand geometry only; real painted-anatomy/identity errors largely not_established (hand detection 5 total/8 images, rendered hands 0/8).",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-013",
+      "tests": "Long-duration consistency",
+      "bar": "identity/continuity bars held over stated duration, full log",
+      "best_evidence_files": [
+        "docs/CONTINUATION.md",
+        "examples/continuation/results.json"
+      ],
+      "best_evidence_result": "10x loop, 900 frames: seam_jump_norm_all_joints 252.52, reported as a real discontinuity not smoothed; idle video 60/60 sampled detected but wrist mean jump 0.142 / max 0.389 normalised.",
+      "verdict": "FAIL",
+      "bound": "Loop seam discontinuity breaks continuity as measured; identity over duration not measured; no stated-duration run with identity+continuity bars and full log passing.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-014",
+      "tests": "Adaptive computation efficiency",
+      "bar": "S_T, S_C, R_Q reported separately vs baseline; no quality drop hidden",
+      "best_evidence_files": [
+        "docs/STAGE3.md",
+        "docs/STAGES5-8.md",
+        "examples/stages5_8/results.json"
+      ],
+      "best_evidence_result": "Fast evaluator median 2.75ms vs baseline 4.07ms (~1.48x) with quality-equivalence on clean+planted; scene-cache hit 0.37ms vs sample+evaluate 28.6ms; screening stride-4 miss disclosed (screening alone misses planted frame, full verification required); frame-hash cache slower (negative kept).",
+      "verdict": "PARTIAL",
+      "bound": "S_T measured locally for evaluator/cache only; S_C (compute reduction) and R_Q (relative quality) not reported as the named separate ratios vs one baseline; timings are this-CPU medians, phone fps unmeasured; no general speedup claim.",
+      "race7_pending": null
+    },
+    {
+      "id": "UAI-015",
+      "tests": "Integrated system",
+      "bar": "Q_integrated > max(Q_individual engines) under chosen evaluation - research target, not assumed",
+      "best_evidence_files": [
+        "docs/STAGES5-8.md",
+        "docs/RACE3.md",
+        "examples/stages5_8/results.json",
+        "examples/race3/results.json"
+      ],
+      "best_evidence_result": "Integrated pipelines run end-to-end (stage-5 contracts 10/10 faults detected; race-3 6 instructions eval 8/8, reload equal, local-edit bit-identical), but no evaluation ever measured Q_integrated against max(Q_individual engines) on a common Q.",
+      "verdict": "NOT_ESTABLISHED",
+      "bound": "Integrated superiority never measured that way, so per protocol this cannot be upgraded. General UAI NOT claimed; every bar does not pass.",
+      "race7_pending": null
+    }
+  ]
+}

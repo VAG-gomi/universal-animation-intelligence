@@ -1,0 +1,3846 @@
+{
+  "part": "race5-A schema extension + blending",
+  "protocol": "docs/RACE5_PROTOCOL.md Part A sections",
+  "protocol_sha256_at_registration": "c14ccd35a9a3c0a7dff87f7e81fc5ea27d024796bde3cd57db1450d371f5b480",
+  "protocol_file_sha256_now": "c14ccd35a9a3c0a7dff87f7e81fc5ea27d024796bde3cd57db1450d371f5b480",
+  "stored_parameters_learned": 320,
+  "blend_learned_parameters": 0,
+  "imported_parameters": 0,
+  "deviations": [],
+  "a1_schema_extension": {
+    "registry": {
+      "dance": {
+        "verb": "dance",
+        "examples_kept": 20,
+        "examples_excluded_unverified": 0,
+        "template_verified_motion_checks": true,
+        "prototype_sha256": "7c9c0527516228bc9d7ba8a7b9bb46d8ba728607960693d9e4e2128d643ff275",
+        "training_seeds": [
+          2000,
+          2019
+        ],
+        "stored_values": 80
+      },
+      "jump": {
+        "verb": "jump",
+        "examples_kept": 20,
+        "examples_excluded_unverified": 0,
+        "template_verified_motion_checks": true,
+        "prototype_sha256": "96d76e5640e2839ddbed45119241370031d382392864be4067d8e307f5ad9733",
+        "training_seeds": [
+          2000,
+          2019
+        ],
+        "stored_values": 80
+      },
+      "clap": {
+        "verb": "clap",
+        "examples_kept": 20,
+        "examples_excluded_unverified": 0,
+        "template_verified_motion_checks": true,
+        "prototype_sha256": "239e2838f99e764d973b2c23dc8c2b97eeea7a876ea06c56c0f3374f47bd448c",
+        "training_seeds": [
+          2000,
+          2019
+        ],
+        "stored_values": 80
+      },
+      "spin": {
+        "verb": "spin",
+        "examples_kept": 20,
+        "examples_excluded_unverified": 0,
+        "template_verified_motion_checks": true,
+        "prototype_sha256": "e139b35818c6f6acd8f8105ae2bae7e2b0a4bc06372c2dac61e92b458374c98f",
+        "training_seeds": [
+          2000,
+          2019
+        ],
+        "stored_values": 80
+      }
+    },
+    "registry_rejected": {},
+    "learned_scenes": {
+      "dance": {
+        "extended_validation_errors": [],
+        "old_validation_errors": [
+          "action must be one of ['wave', 'bow', 'reach', 'idle', 'shy_hide'], got 'dance'"
+        ],
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "reload_scene_equal": true
+      },
+      "jump": {
+        "extended_validation_errors": [],
+        "old_validation_errors": [
+          "action must be one of ['wave', 'bow', 'reach', 'idle', 'shy_hide'], got 'jump'"
+        ],
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "reload_scene_equal": true
+      },
+      "clap": {
+        "extended_validation_errors": [],
+        "old_validation_errors": [
+          "action must be one of ['wave', 'bow', 'reach', 'idle', 'shy_hide'], got 'clap'"
+        ],
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "reload_scene_equal": true
+      },
+      "spin": {
+        "extended_validation_errors": [],
+        "old_validation_errors": [
+          "action must be one of ['wave', 'bow', 'reach', 'idle', 'shy_hide'], got 'spin'"
+        ],
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "reload_scene_equal": true
+      }
+    },
+    "preset_regression": {
+      "wave": {
+        "old_valid": true,
+        "extended_valid": true,
+        "evaluation_passed": 8,
+        "evaluation_total": 8
+      },
+      "bow": {
+        "old_valid": true,
+        "extended_valid": true,
+        "evaluation_passed": 8,
+        "evaluation_total": 8
+      },
+      "reach": {
+        "old_valid": true,
+        "extended_valid": true,
+        "evaluation_passed": 8,
+        "evaluation_total": 8
+      },
+      "idle": {
+        "old_valid": true,
+        "extended_valid": true,
+        "evaluation_passed": 8,
+        "evaluation_total": 8
+      },
+      "shy_hide": {
+        "old_valid": true,
+        "extended_valid": true,
+        "evaluation_passed": 8,
+        "evaluation_total": 8
+      }
+    },
+    "tamper_battery": {
+      "swim_never_trained": {
+        "rejected": true,
+        "errors": [
+          "version 1.0 action must be a preset ['wave', 'bow', 'reach', 'idle', 'shy_hide'], got 'swim'"
+        ]
+      },
+      "arbitrary_verb_fly": {
+        "rejected": true,
+        "errors": [
+          "learned verb not in registry: 'fly'"
+        ]
+      },
+      "learned_at_version_1_0": {
+        "rejected": true,
+        "errors": [
+          "version 1.0 action must be a preset ['wave', 'bow', 'reach', 'idle', 'shy_hide'], got 'dance'",
+          "version 1.0 scene must not carry learned_verb block"
+        ]
+      },
+      "learned_without_provenance": {
+        "rejected": true,
+        "errors": [
+          "version 1.1 scene requires learned_verb block"
+        ]
+      },
+      "wrong_hash": {
+        "rejected": true,
+        "errors": [
+          "learned_verb provenance does not match registry entry for 'dance'"
+        ]
+      },
+      "other_verbs_hash": {
+        "rejected": true,
+        "errors": [
+          "learned_verb provenance does not match registry entry for 'dance'"
+        ]
+      },
+      "extra_provenance_field": {
+        "rejected": true,
+        "errors": [
+          "learned_verb fields must be exactly ['examples_excluded_unverified', 'examples_kept', 'kind', 'prototype_sha256', 'stored_values', 'training_seeds', 'verb'], got ['examples_excluded_unverified', 'examples_kept', 'extra', 'kind', 'prototype_sha256', 'stored_values', 'training_seeds', 'verb']"
+        ]
+      },
+      "missing_provenance_field": {
+        "rejected": true,
+        "errors": [
+          "learned_verb fields must be exactly ['examples_excluded_unverified', 'examples_kept', 'kind', 'prototype_sha256', 'stored_values', 'training_seeds', 'verb'], got ['examples_excluded_unverified', 'examples_kept', 'kind', 'prototype_sha256', 'training_seeds', 'verb']"
+        ]
+      },
+      "preset_at_version_1_1": {
+        "rejected": true,
+        "errors": [
+          "version 1.1 action must be a registered learned verb, got preset 'wave'",
+          "version 1.1 scene requires learned_verb block"
+        ]
+      },
+      "preset_carrying_learned_block": {
+        "rejected": true,
+        "errors": [
+          "version 1.0 scene must not carry learned_verb block"
+        ]
+      },
+      "nonfinite_angle": {
+        "rejected": true,
+        "errors": [
+          "keyframes[1].angles['spine'] must be a finite number"
+        ]
+      }
+    },
+    "race4_regression_classification": {
+      "per_verb": {
+        "dance": {
+          "correct": 20,
+          "held_out": 20
+        },
+        "jump": {
+          "correct": 20,
+          "held_out": 20
+        },
+        "clap": {
+          "correct": 20,
+          "held_out": 20
+        },
+        "spin": {
+          "correct": 20,
+          "held_out": 20
+        }
+      },
+      "correct": 80,
+      "total": 80
+    },
+    "race4_regression_swim_abstention": {
+      "abstained": 20,
+      "examples": 20,
+      "threshold_distance": 120.0,
+      "nearest_distance_min": 142.81252032643772,
+      "nearest_distance_max": 159.0325984272992
+    },
+    "planner_cases": {
+      "she dances": {
+        "action": "dance"
+      },
+      "jumping": {
+        "action": "jump"
+      },
+      "claps": {
+        "action": "clap"
+      },
+      "spin": {
+        "action": "spin"
+      },
+      "she waves": {
+        "action": "wave"
+      },
+      "she swims": {
+        "abstained": true,
+        "error": "unknown verb in instruction: 'she swims'"
+      },
+      "hello": {
+        "abstained": true,
+        "error": "unknown verb in instruction: 'hello'"
+      },
+      "dance wave": {
+        "abstained": true,
+        "error": "mixed learned ['dance'] and preset ['wave'] without while/then structure"
+      }
+    },
+    "bound": "opt-in schema 1.1; old validator still rejects learned verbs; provenance attests origin, not immutability; synthetic templates, not language understanding"
+  },
+  "a2_blending": {
+    "primary_arm": "additive_clamped",
+    "instructions": {
+      "wave while bow": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 128.66666666666669,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 10.0,
+            "spine": 45.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 20.0,
+              "range_ratio": 4.0,
+              "correlation": -0.9463911902795938
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.06666666666666667,
+              "correlation": -0.9463911902795934
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 20.0,
+              "range_ratio": 0.9999999999999998,
+              "correlation": 0.9886893953559601
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.9999999999999998,
+              "correlation": 0.9886893953559601
+            }
+          },
+          "mean_shared_range_ratio": 1.5166666666666666,
+          "mean_shared_correlation": 0.02114910253818325,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.9939018359079743,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "additive_clamped": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 425.51540798611126,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 143.1640625,
+            "spine": 45.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 15.0,
+              "range_ratio": 3.0,
+              "correlation": -0.904240205500313
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 143.1640625,
+              "range_ratio": 0.9544270833333334,
+              "correlation": 0.9997617814468267
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 15.0,
+              "range_ratio": 0.7499999999999999,
+              "correlation": 0.9866746074318026
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 143.1640625,
+              "range_ratio": 14.316406249999998,
+              "correlation": -0.9155809874955063
+            }
+          },
+          "mean_shared_range_ratio": 4.755208333333333,
+          "mean_shared_correlation": 0.04165379897070248,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.9939018359079743,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 212.75770399305563,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 71.58203125,
+            "spine": 45.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 7.5,
+              "range_ratio": 1.5,
+              "correlation": -0.904240205500313
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 71.58203125,
+              "range_ratio": 0.4772135416666667,
+              "correlation": 0.9997617814468267
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 7.5,
+              "range_ratio": 0.37499999999999994,
+              "correlation": 0.9866746074318026
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 71.58203125,
+              "range_ratio": 7.158203124999999,
+              "correlation": -0.9155809874955063
+            }
+          },
+          "mean_shared_range_ratio": 2.3776041666666665,
+          "mean_shared_correlation": 0.04165379897070248,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.9939018359079743,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 45.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 20.0,
+              "range_ratio": 4.0,
+              "correlation": -0.9463911902795938
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 20.0,
+              "range_ratio": 0.9999999999999998,
+              "correlation": 0.9886893953559601
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 150.0,
+              "range_ratio": 14.999999999999998,
+              "correlation": -0.9235478387681033
+            }
+          },
+          "mean_shared_range_ratio": 5.25,
+          "mean_shared_correlation": 0.02968759157706574,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.9939018359079743,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        }
+      },
+      "bow while reaching": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 151.04687500000006,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 90.0,
+            "spine": 10.0,
+            "elbow_r": 0.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "bow:spine": {
+              "solo_range_deg": 45.0,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.2222222222222222,
+              "correlation": 0.9977061955296482
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 5.0,
+              "range_ratio": 0.24999999999999994,
+              "correlation": -0.9977061955296481
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 90.0,
+              "range_ratio": 8.999999999999998,
+              "correlation": -0.9977061955296485
+            },
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 10.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9908475620852792
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 5.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9908475620852792
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 90.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9908475620852796
+            }
+          },
+          "mean_shared_range_ratio": 2.0787037037037033,
+          "mean_shared_correlation": 0.3291394151210316,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 2.4168120263948985e-17,
+          "blend_plan": [
+            {
+              "sequential": "bow",
+              "parallel": [
+                "reach"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "bow",
+                "reach"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "additive_clamped": {
+          "evaluation_passed": 7,
+          "evaluation_total": 8,
+          "evaluation_failures": [
+            "joint_limits_respected"
+          ],
+          "max_velocity_deg_s": 132.31586371527777,
+          "clamp_events_applied": 3,
+          "limit_exceedance_events": 3,
+          "max_exceedance_deg": 5.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 80.0,
+            "spine": 50.00000000000001,
+            "elbow_r": 0.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "bow:spine": {
+              "solo_range_deg": 45.0,
+              "blended_range_deg": 50.00000000000001,
+              "range_ratio": 1.1111111111111112,
+              "correlation": 0.9999999999999998
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 15.514983000578704,
+              "range_ratio": 0.7757491500289351,
+              "correlation": 0.9997913768171288
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 80.0,
+              "range_ratio": 7.999999999999998,
+              "correlation": -0.9970407248713291
+            },
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 50.00000000000001,
+              "range_ratio": 5.000000000000001,
+              "correlation": 0.9834881437562031
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 15.514983000578704,
+              "range_ratio": 3.1029966001157407,
+              "correlation": -0.9803816520704453
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 80.0,
+              "range_ratio": 0.8888888888888888,
+              "correlation": 0.9914973417210752
+            }
+          },
+          "mean_shared_range_ratio": 3.1464576250241127,
+          "mean_shared_correlation": 0.3328924142254388,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 2.4168120263948985e-17,
+          "blend_plan": [
+            {
+              "sequential": "bow",
+              "parallel": [
+                "reach"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "bow",
+                "reach"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 66.15793185763889,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 40.0,
+            "spine": 27.5,
+            "elbow_r": 0.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "bow:spine": {
+              "solo_range_deg": 45.0,
+              "blended_range_deg": 27.5,
+              "range_ratio": 0.6111111111111112,
+              "correlation": 0.9999330058952369
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 7.757491500289352,
+              "range_ratio": 0.38787457501446754,
+              "correlation": 0.9997913768171288
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 40.0,
+              "range_ratio": 3.999999999999999,
+              "correlation": -0.9970407248713291
+            },
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 27.5,
+              "range_ratio": 2.75,
+              "correlation": 0.9850664269533019
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 7.757491500289352,
+              "range_ratio": 1.5514983000578704,
+              "correlation": -0.9803816520704453
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 40.0,
+              "range_ratio": 0.4444444444444444,
+              "correlation": 0.9914973417210752
+            }
+          },
+          "mean_shared_range_ratio": 1.624154738437982,
+          "mean_shared_correlation": 0.33314429574082816,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 2.4168120263948985e-17,
+          "blend_plan": [
+            {
+              "sequential": "bow",
+              "parallel": [
+                "reach"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "bow",
+                "reach"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 151.04687500000006,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 90.0,
+            "spine": 45.0,
+            "elbow_r": 0.0,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "bow:spine": {
+              "solo_range_deg": 45.0,
+              "blended_range_deg": 45.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 20.0,
+              "range_ratio": 0.9999999999999998,
+              "correlation": 1.0
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 90.0,
+              "range_ratio": 8.999999999999998,
+              "correlation": -0.9977061955296485
+            },
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 45.0,
+              "range_ratio": 4.5,
+              "correlation": 0.9834881437562029
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 20.0,
+              "range_ratio": 4.0,
+              "correlation": -0.9834881437562036
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 90.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9908475620852796
+            }
+          },
+          "mean_shared_range_ratio": 3.4166666666666665,
+          "mean_shared_correlation": 0.3321902277592717,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 2.4168120263948985e-17,
+          "blend_plan": [
+            {
+              "sequential": "bow",
+              "parallel": [
+                "reach"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "bow",
+                "reach"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        }
+      },
+      "hide while wave then bow": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 25.000000000000004,
+            "elbow_r": 40.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 5.0,
+              "range_ratio": 0.19999999999999998,
+              "correlation": -0.9472343371523011
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 2.5,
+              "correlation": 0.9472343371523013
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 40.0,
+              "range_ratio": 0.36363636363636365,
+              "correlation": 0.17875609750267488
+            },
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 5.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 40.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9868101284859436
+            }
+          },
+          "mean_shared_range_ratio": 1.0106060606060607,
+          "mean_shared_correlation": 0.5275943709981031,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "shy_hide",
+              "parallel": [
+                "wave"
+              ]
+            },
+            {
+              "sequential": "bow",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "shy_hide",
+                "wave"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "bow"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        },
+        "additive_clamped": {
+          "evaluation_passed": 7,
+          "evaluation_total": 8,
+          "evaluation_failures": [
+            "joint_limits_respected"
+          ],
+          "max_velocity_deg_s": 505.2777777777777,
+          "clamp_events_applied": 5,
+          "limit_exceedance_events": 5,
+          "max_exceedance_deg": 40.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 170.00000000000003,
+            "spine": 25.000000000000004,
+            "elbow_r": 130.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 20.0,
+              "range_ratio": 0.7999999999999999,
+              "correlation": 0.9910597126964154
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 170.00000000000003,
+              "range_ratio": 2.833333333333334,
+              "correlation": 0.9472343371523009
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 130.0,
+              "range_ratio": 1.1818181818181819,
+              "correlation": 0.9660182227179387
+            },
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 20.0,
+              "range_ratio": 4.0,
+              "correlation": -0.9411610083269996
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 170.00000000000003,
+              "range_ratio": 1.1333333333333335,
+              "correlation": 1.0
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 130.0,
+              "range_ratio": 3.25,
+              "correlation": 0.4195317564319908
+            }
+          },
+          "mean_shared_range_ratio": 2.199747474747475,
+          "mean_shared_correlation": 0.5637805034452744,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "shy_hide",
+              "parallel": [
+                "wave"
+              ]
+            },
+            {
+              "sequential": "bow",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "shy_hide",
+                "wave"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "bow"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 305.4783950617284,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 105.00000000000001,
+            "spine": 25.000000000000004,
+            "elbow_r": 65.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.39999999999999997,
+              "correlation": 0.9910597126964154
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 105.00000000000001,
+              "range_ratio": 1.7500000000000002,
+              "correlation": 0.9672287067179938
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 65.0,
+              "range_ratio": 0.5909090909090909,
+              "correlation": 0.9660182227179387
+            },
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 10.0,
+              "range_ratio": 2.0,
+              "correlation": -0.9411610083269996
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 105.00000000000001,
+              "range_ratio": 0.7000000000000001,
+              "correlation": 0.9969879595702109
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 65.0,
+              "range_ratio": 1.625,
+              "correlation": 0.4195317564319908
+            }
+          },
+          "mean_shared_range_ratio": 1.1776515151515152,
+          "mean_shared_correlation": 0.5666108916345917,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "shy_hide",
+              "parallel": [
+                "wave"
+              ]
+            },
+            {
+              "sequential": "bow",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "shy_hide",
+                "wave"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "bow"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 25.000000000000004,
+            "elbow_r": 110.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417459
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 2.5,
+              "correlation": 0.9472343371523013
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417471
+            },
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 5.000000000000001,
+              "correlation": -0.9621544054468004
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 2.75,
+              "correlation": 0.16520915097928093
+            }
+          },
+          "mean_shared_range_ratio": 2.2083333333333335,
+          "mean_shared_correlation": 0.5222692782613791,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "shy_hide",
+              "parallel": [
+                "wave"
+              ]
+            },
+            {
+              "sequential": "bow",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "shy_hide",
+                "wave"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "bow"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        }
+      },
+      "reach while hide": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 274.0805041152262,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 60.0,
+            "spine": 25.000000000000004,
+            "elbow_r": 110.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 2.5000000000000004,
+              "correlation": 0.9420141116358591
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 5.000000000000001,
+              "correlation": -0.9420141116358591
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 60.0,
+              "range_ratio": 0.6666666666666666,
+              "correlation": 0.9420141116358594
+            },
+            "reach:elbow_r": {
+              "solo_range_deg": 0.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": null,
+              "correlation": null
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 60.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            }
+          },
+          "mean_shared_range_ratio": 1.7380952380952384,
+          "mean_shared_correlation": 0.7060020159479798,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "reach",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "reach",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "additive_clamped": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 294.8109567901234,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 35.0,
+            "elbow_r": 110.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 35.0,
+              "range_ratio": 3.5,
+              "correlation": 0.9607836707933495
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 21.740234374999996,
+              "range_ratio": 4.348046875,
+              "correlation": -0.923194275349249
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 1.6666666666666667,
+              "correlation": 0.9764512250211465
+            },
+            "reach:elbow_r": {
+              "solo_range_deg": 0.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": null,
+              "correlation": null
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 35.0,
+              "range_ratio": 1.4,
+              "correlation": 0.9973128930436272
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 21.740234374999996,
+              "range_ratio": 0.8696093749999997,
+              "correlation": 0.9982538659295083
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 2.5,
+              "correlation": 0.9870560335839447
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            }
+          },
+          "mean_shared_range_ratio": 2.1834747023809524,
+          "mean_shared_correlation": 0.7138090590031896,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "reach",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "reach",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 274.0805041152262,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 75.0,
+            "spine": 17.5,
+            "elbow_r": 55.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 17.5,
+              "range_ratio": 1.75,
+              "correlation": 0.9607836707933495
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 10.870117187499998,
+              "range_ratio": 2.1740234375,
+              "correlation": -0.923194275349249
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 75.0,
+              "range_ratio": 0.8333333333333334,
+              "correlation": 0.9764512250211465
+            },
+            "reach:elbow_r": {
+              "solo_range_deg": 0.0,
+              "blended_range_deg": 55.0,
+              "range_ratio": null,
+              "correlation": null
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 17.5,
+              "range_ratio": 0.7,
+              "correlation": 0.9973128930436272
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 10.870117187499998,
+              "range_ratio": 0.43480468749999984,
+              "correlation": 0.9982538659295083
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 75.0,
+              "range_ratio": 1.25,
+              "correlation": 0.9870560335839447
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 55.0,
+              "range_ratio": 0.5,
+              "correlation": 1.0
+            }
+          },
+          "mean_shared_range_ratio": 1.0917373511904762,
+          "mean_shared_correlation": 0.7138090590031896,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "reach",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "reach",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 274.0805041152262,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 90.0,
+            "spine": 25.000000000000004,
+            "elbow_r": 110.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "reach:spine": {
+              "solo_range_deg": 10.0,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 2.5000000000000004,
+              "correlation": 0.9420141116358591
+            },
+            "reach:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 5.000000000000001,
+              "correlation": -0.9420141116358591
+            },
+            "reach:shoulder_r": {
+              "solo_range_deg": 90.0,
+              "blended_range_deg": 90.0,
+              "range_ratio": 1.0,
+              "correlation": 0.985647455666957
+            },
+            "reach:elbow_r": {
+              "solo_range_deg": 0.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": null,
+              "correlation": null
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 90.0,
+              "range_ratio": 1.5,
+              "correlation": 0.9653450620319578
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            }
+          },
+          "mean_shared_range_ratio": 1.8571428571428574,
+          "mean_shared_correlation": 0.7072846453855591,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "reach",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "reach",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "reach": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        }
+      },
+      "wave while wave": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 0.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 0.0
+          },
+          "shared_joint_pairs": {},
+          "mean_shared_range_ratio": null,
+          "mean_shared_correlation": null,
+          "n_shared_pairs": 0,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [
+            {
+              "segment": 0,
+              "duplicates_removed": [
+                "wave"
+              ]
+            }
+          ]
+        },
+        "additive_clamped": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 0.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 0.0
+          },
+          "shared_joint_pairs": {},
+          "mean_shared_range_ratio": null,
+          "mean_shared_correlation": null,
+          "n_shared_pairs": 0,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [
+            {
+              "segment": 0,
+              "duplicates_removed": [
+                "wave"
+              ]
+            }
+          ]
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 0.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 0.0
+          },
+          "shared_joint_pairs": {},
+          "mean_shared_range_ratio": null,
+          "mean_shared_correlation": null,
+          "n_shared_pairs": 0,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [
+            {
+              "segment": 0,
+              "duplicates_removed": [
+                "wave"
+              ]
+            }
+          ]
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 0.0,
+            "elbow_r": 40.0,
+            "shoulder_l": 0.0
+          },
+          "shared_joint_pairs": {},
+          "mean_shared_range_ratio": null,
+          "mean_shared_correlation": null,
+          "n_shared_pairs": 0,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [
+            {
+              "segment": 0,
+              "duplicates_removed": [
+                "wave"
+              ]
+            }
+          ]
+        }
+      },
+      "wave while hide": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 302.7263374485595,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 60.0,
+            "spine": 25.000000000000004,
+            "elbow_r": 110.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 5.000000000000001,
+              "correlation": -0.9621544054468004
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 60.0,
+              "range_ratio": 0.4,
+              "correlation": 0.9621544054468002
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 2.75,
+              "correlation": 0.16520915097928093
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417459
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 60.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417472
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417471
+            }
+          },
+          "mean_shared_range_ratio": 1.8583333333333336,
+          "mean_shared_correlation": 0.5233665052174201,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "additive_clamped": {
+          "evaluation_passed": 7,
+          "evaluation_total": 8,
+          "evaluation_failures": [
+            "joint_limits_respected"
+          ],
+          "max_velocity_deg_s": 505.2777777777777,
+          "clamp_events_applied": 5,
+          "limit_exceedance_events": 5,
+          "max_exceedance_deg": 40.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 170.00000000000003,
+            "spine": 25.000000000000004,
+            "elbow_r": 130.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 20.0,
+              "range_ratio": 4.0,
+              "correlation": -0.9411610083269996
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 170.00000000000003,
+              "range_ratio": 1.1333333333333335,
+              "correlation": 1.0
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 130.0,
+              "range_ratio": 3.25,
+              "correlation": 0.4195317564319908
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 20.0,
+              "range_ratio": 0.7999999999999999,
+              "correlation": 0.9910597126964154
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 170.00000000000003,
+              "range_ratio": 2.833333333333334,
+              "correlation": 0.9472343371523009
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 130.0,
+              "range_ratio": 1.1818181818181819,
+              "correlation": 0.9660182227179387
+            }
+          },
+          "mean_shared_range_ratio": 2.199747474747475,
+          "mean_shared_correlation": 0.5637805034452744,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 305.4783950617284,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 105.00000000000001,
+            "spine": 25.000000000000004,
+            "elbow_r": 65.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 10.0,
+              "range_ratio": 2.0,
+              "correlation": -0.9411610083269996
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 105.00000000000001,
+              "range_ratio": 0.7000000000000001,
+              "correlation": 0.9969879595702109
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 65.0,
+              "range_ratio": 1.625,
+              "correlation": 0.4195317564319908
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.39999999999999997,
+              "correlation": 0.9910597126964154
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 105.00000000000001,
+              "range_ratio": 1.7500000000000002,
+              "correlation": 0.9672287067179938
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 65.0,
+              "range_ratio": 0.5909090909090909,
+              "correlation": 0.9660182227179387
+            }
+          },
+          "mean_shared_range_ratio": 1.1776515151515152,
+          "mean_shared_correlation": 0.5666108916345917,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 25.000000000000004,
+            "elbow_r": 110.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "wave:neck": {
+              "solo_range_deg": 5.0,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 5.000000000000001,
+              "correlation": -0.9621544054468004
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 2.75,
+              "correlation": 0.16520915097928093
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417459
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 2.5,
+              "correlation": 0.9472343371523013
+            },
+            "shy_hide:elbow_r": {
+              "solo_range_deg": 110.0,
+              "blended_range_deg": 110.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417471
+            }
+          },
+          "mean_shared_range_ratio": 2.2083333333333335,
+          "mean_shared_correlation": 0.5222692782613793,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 1.6621507109788363,
+          "blend_plan": [
+            {
+              "sequential": "wave",
+              "parallel": [
+                "shy_hide"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "wave",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        }
+      },
+      "dance while wave": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 445.8333333333334,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.0,
+            "spine": 32.242796130963185,
+            "elbow_r": 40.0,
+            "shoulder_l": 118.9990036499916
+          },
+          "shared_joint_pairs": {
+            "dance:shoulder_r": {
+              "solo_range_deg": 121.87292633451246,
+              "blended_range_deg": 150.0,
+              "range_ratio": 1.2307901722839194,
+              "correlation": 0.7547356039163171
+            },
+            "dance:elbow_r": {
+              "solo_range_deg": 42.16841210642524,
+              "blended_range_deg": 40.0,
+              "range_ratio": 0.9485773355431889,
+              "correlation": 0.8620345386713882
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 150.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 40.0,
+              "range_ratio": 1.0,
+              "correlation": 1.0
+            }
+          },
+          "mean_shared_range_ratio": 1.044841876956777,
+          "mean_shared_correlation": 0.9041925356469264,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "dance",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "dance",
+                "wave"
+              ],
+              "shared_joints": [
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "dance": [
+                  "elbow_l",
+                  "elbow_r",
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "additive_clamped": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 506.74345435212945,
+          "clamp_events_applied": 3,
+          "limit_exceedance_events": 3,
+          "max_exceedance_deg": 101.37980150575862,
+          "signature_ranges_segment0": {
+            "shoulder_r": 170.49312482875385,
+            "spine": 32.242796130963185,
+            "elbow_r": 82.16841210642524,
+            "shoulder_l": 118.9990036499916
+          },
+          "shared_joint_pairs": {
+            "dance:shoulder_r": {
+              "solo_range_deg": 121.87292633451246,
+              "blended_range_deg": 170.49312482875385,
+              "range_ratio": 1.3989417498747048,
+              "correlation": 0.7547399435181525
+            },
+            "dance:elbow_r": {
+              "solo_range_deg": 42.16841210642524,
+              "blended_range_deg": 82.16841210642524,
+              "range_ratio": 1.9485773355431888,
+              "correlation": 0.9707835142441421
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 170.49312482875385,
+              "range_ratio": 1.1366208321916924,
+              "correlation": 0.999999767407094
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 82.16841210642524,
+              "range_ratio": 2.054210302660631,
+              "correlation": 0.9584710204277459
+            }
+          },
+          "mean_shared_range_ratio": 1.6345875550675542,
+          "mean_shared_correlation": 0.9209985613992837,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "dance",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "dance",
+                "wave"
+              ],
+              "shared_joints": [
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "dance": [
+                  "elbow_l",
+                  "elbow_r",
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 353.06937808502903,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 135.93646316725622,
+            "spine": 32.242796130963185,
+            "elbow_r": 41.08420605321262,
+            "shoulder_l": 118.9990036499916
+          },
+          "shared_joint_pairs": {
+            "dance:shoulder_r": {
+              "solo_range_deg": 121.87292633451246,
+              "blended_range_deg": 135.93646316725622,
+              "range_ratio": 1.1153950861419597,
+              "correlation": 0.9117247095130504
+            },
+            "dance:elbow_r": {
+              "solo_range_deg": 42.16841210642524,
+              "blended_range_deg": 41.08420605321262,
+              "range_ratio": 0.9742886677715944,
+              "correlation": 0.9707835142441421
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 135.93646316725622,
+              "range_ratio": 0.9062430877817081,
+              "correlation": 0.9576089789000064
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 41.08420605321262,
+              "range_ratio": 1.0271051513303155,
+              "correlation": 0.9584710204277459
+            }
+          },
+          "mean_shared_range_ratio": 1.0057579982563944,
+          "mean_shared_correlation": 0.9496470557712362,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "dance",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "dance",
+                "wave"
+              ],
+              "shared_joints": [
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "dance": [
+                  "elbow_l",
+                  "elbow_r",
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 447.2990099076849,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 150.49312482875385,
+            "spine": 32.242796130963185,
+            "elbow_r": 60.95038045003687,
+            "shoulder_l": 118.9990036499916
+          },
+          "shared_joint_pairs": {
+            "dance:shoulder_r": {
+              "solo_range_deg": 121.87292633451246,
+              "blended_range_deg": 150.49312482875385,
+              "range_ratio": 1.2348363935701823,
+              "correlation": 0.754740494147053
+            },
+            "dance:elbow_r": {
+              "solo_range_deg": 42.16841210642524,
+              "blended_range_deg": 60.95038045003687,
+              "range_ratio": 1.4454037371909911,
+              "correlation": 0.9438106646765594
+            },
+            "wave:shoulder_r": {
+              "solo_range_deg": 150.0,
+              "blended_range_deg": 150.49312482875385,
+              "range_ratio": 1.003287498858359,
+              "correlation": 0.9999997014339498
+            },
+            "wave:elbow_r": {
+              "solo_range_deg": 40.0,
+              "blended_range_deg": 60.95038045003687,
+              "range_ratio": 1.5237595112509217,
+              "correlation": 0.9809137275213938
+            }
+          },
+          "mean_shared_range_ratio": 1.3018217852176135,
+          "mean_shared_correlation": 0.919866146944739,
+          "n_shared_pairs": 4,
+          "nonshared_mad_deg": 0.0,
+          "blend_plan": [
+            {
+              "sequential": "dance",
+              "parallel": [
+                "wave"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "dance",
+                "wave"
+              ],
+              "shared_joints": [
+                "shoulder_r",
+                "elbow_r"
+              ],
+              "moved_joints_by_action": {
+                "dance": [
+                  "elbow_l",
+                  "elbow_r",
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "wave": [
+                  "elbow_r",
+                  "neck",
+                  "shoulder_r",
+                  "wrist_r"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        }
+      },
+      "clap while bow": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 91.4306640625,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 10.0,
+            "spine": 45.0,
+            "elbow_r": 30.22509798354956,
+            "shoulder_l": 10.0
+          },
+          "shared_joint_pairs": {
+            "clap:neck": {
+              "solo_range_deg": 9.057866666260797,
+              "blended_range_deg": 20.0,
+              "range_ratio": 2.2080254365519663,
+              "correlation": -0.9053090244786922
+            },
+            "clap:shoulder_l": {
+              "solo_range_deg": 98.07426418785569,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.10196354857014851,
+              "correlation": -0.9861644581297639
+            },
+            "clap:shoulder_r": {
+              "solo_range_deg": 96.8729263345125,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.10322801610709001,
+              "correlation": -0.9841146418814071
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 20.0,
+              "range_ratio": 0.9999999999999998,
+              "correlation": 0.9886893953559601
+            },
+            "bow:shoulder_l": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.9999999999999998,
+              "correlation": 0.9886893953559601
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 10.0,
+              "range_ratio": 0.9999999999999998,
+              "correlation": 0.9886893953559601
+            }
+          },
+          "mean_shared_range_ratio": 0.9022028335382007,
+          "mean_shared_correlation": 0.015080010263002838,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 0.9676974748716923,
+          "blend_plan": [
+            {
+              "sequential": "clap",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "clap",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "clap": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "additive_clamped": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 216.490199618488,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 86.8729263345125,
+            "spine": 45.0,
+            "elbow_r": 30.22509798354956,
+            "shoulder_l": 88.07426418785569
+          },
+          "shared_joint_pairs": {
+            "clap:neck": {
+              "solo_range_deg": 9.057866666260797,
+              "blended_range_deg": 13.786647026029417,
+              "range_ratio": 1.5220633659118237,
+              "correlation": -0.7597384271692399
+            },
+            "clap:shoulder_l": {
+              "solo_range_deg": 98.07426418785569,
+              "blended_range_deg": 88.07426418785569,
+              "range_ratio": 0.8980364514298514,
+              "correlation": 0.9993038062282099
+            },
+            "clap:shoulder_r": {
+              "solo_range_deg": 96.8729263345125,
+              "blended_range_deg": 86.8729263345125,
+              "range_ratio": 0.89677198389291,
+              "correlation": 0.9993330055510151
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 13.786647026029417,
+              "range_ratio": 0.6893323513014707,
+              "correlation": 0.953131029430745
+            },
+            "bow:shoulder_l": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 88.07426418785569,
+              "range_ratio": 8.807426418785568,
+              "correlation": -0.9641368751397388
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 86.8729263345125,
+              "range_ratio": 8.687292633451248,
+              "correlation": -0.9609550855778203
+            }
+          },
+          "mean_shared_range_ratio": 3.583487200795479,
+          "mean_shared_correlation": 0.044489575553861814,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 0.9676974748716923,
+          "blend_plan": [
+            {
+              "sequential": "clap",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "clap",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "clap": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 108.245099809244,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 43.43646316725625,
+            "spine": 45.0,
+            "elbow_r": 30.22509798354956,
+            "shoulder_l": 44.037132093927845
+          },
+          "shared_joint_pairs": {
+            "clap:neck": {
+              "solo_range_deg": 9.057866666260797,
+              "blended_range_deg": 6.893323513014709,
+              "range_ratio": 0.7610316829559118,
+              "correlation": -0.7597384271692399
+            },
+            "clap:shoulder_l": {
+              "solo_range_deg": 98.07426418785569,
+              "blended_range_deg": 44.037132093927845,
+              "range_ratio": 0.4490182257149257,
+              "correlation": 0.9993038062282099
+            },
+            "clap:shoulder_r": {
+              "solo_range_deg": 96.8729263345125,
+              "blended_range_deg": 43.43646316725625,
+              "range_ratio": 0.448385991946455,
+              "correlation": 0.9993330055510151
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 6.893323513014709,
+              "range_ratio": 0.3446661756507354,
+              "correlation": 0.953131029430745
+            },
+            "bow:shoulder_l": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 44.037132093927845,
+              "range_ratio": 4.403713209392784,
+              "correlation": -0.9641368751397388
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 43.43646316725625,
+              "range_ratio": 4.343646316725624,
+              "correlation": -0.9609550855778203
+            }
+          },
+          "mean_shared_range_ratio": 1.7917436003977396,
+          "mean_shared_correlation": 0.044489575553861814,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 0.9676974748716923,
+          "blend_plan": [
+            {
+              "sequential": "clap",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "clap",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "clap": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 236.80812496571014,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 96.8729263345125,
+            "spine": 45.0,
+            "elbow_r": 30.22509798354956,
+            "shoulder_l": 98.07426418785569
+          },
+          "shared_joint_pairs": {
+            "clap:neck": {
+              "solo_range_deg": 9.057866666260797,
+              "blended_range_deg": 19.946656463588656,
+              "range_ratio": 2.2021362422883723,
+              "correlation": -0.899987101993234
+            },
+            "clap:shoulder_l": {
+              "solo_range_deg": 98.07426418785569,
+              "blended_range_deg": 98.07426418785569,
+              "range_ratio": 1.0,
+              "correlation": 0.9995094324005561
+            },
+            "clap:shoulder_r": {
+              "solo_range_deg": 96.8729263345125,
+              "blended_range_deg": 96.8729263345125,
+              "range_ratio": 1.0,
+              "correlation": 0.9995805849451377
+            },
+            "bow:neck": {
+              "solo_range_deg": 20.000000000000004,
+              "blended_range_deg": 19.946656463588656,
+              "range_ratio": 0.9973328231794326,
+              "correlation": 0.9884821504513056
+            },
+            "bow:shoulder_l": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 98.07426418785569,
+              "range_ratio": 9.807426418785568,
+              "correlation": -0.9682931836159333
+            },
+            "bow:shoulder_r": {
+              "solo_range_deg": 10.000000000000002,
+              "blended_range_deg": 96.8729263345125,
+              "range_ratio": 9.687292633451248,
+              "correlation": -0.9657269353211856
+            }
+          },
+          "mean_shared_range_ratio": 4.115698019617437,
+          "mean_shared_correlation": 0.02559415781110776,
+          "n_shared_pairs": 6,
+          "nonshared_mad_deg": 0.9676974748716923,
+          "blend_plan": [
+            {
+              "sequential": "clap",
+              "parallel": [
+                "bow"
+              ]
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "clap",
+                "bow"
+              ],
+              "shared_joints": [
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "clap": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r"
+                ],
+                "bow": [
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": []
+        }
+      },
+      "spin while hide then jump": {
+        "ownership": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 581.7447703267102,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 60.30542005042184,
+            "spine": 25.000000000000004,
+            "elbow_r": 110.0,
+            "shoulder_l": 60.0
+          },
+          "shared_joint_pairs": {
+            "spin:spine": {
+              "solo_range_deg": 62.24279613096317,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 0.40165290690666056,
+              "correlation": -0.18802809581639998
+            },
+            "spin:neck": {
+              "solo_range_deg": 18.346323223541866,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.3626708575547273,
+              "correlation": 0.588479096366179
+            },
+            "spin:shoulder_l": {
+              "solo_range_deg": 93.07426418785569,
+              "blended_range_deg": 60.0,
+              "range_ratio": 0.6446465145176918,
+              "correlation": 0.9727633677482977
+            },
+            "spin:shoulder_r": {
+              "solo_range_deg": 91.8729263345125,
+              "blended_range_deg": 60.30542005042184,
+              "range_ratio": 0.6564003396479146,
+              "correlation": 0.9619189285037246
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 0.9916878842818321
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 0.9916632934417459
+            },
+            "shy_hide:shoulder_l": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 60.0,
+              "range_ratio": 1.0,
+              "correlation": 0.9916924717660277
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 60.30542005042184,
+              "range_ratio": 1.0050903341736972,
+              "correlation": 0.9916206930916741
+            }
+          },
+          "mean_shared_range_ratio": 0.8838076191000865,
+          "mean_shared_correlation": 0.7877247049228852,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 2.7726300061115423,
+          "blend_plan": [
+            {
+              "sequential": "spin",
+              "parallel": [
+                "shy_hide"
+              ]
+            },
+            {
+              "sequential": "jump",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "spin",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "spin": [
+                  "hip_l",
+                  "hip_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "jump"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "jump": [
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        },
+        "additive_clamped": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 581.7447703267102,
+          "clamp_events_applied": 2,
+          "limit_exceedance_events": 2,
+          "max_exceedance_deg": 4.125615882654152,
+          "signature_ranges_segment0": {
+            "shoulder_r": 151.6852215561805,
+            "spine": 56.265328396457164,
+            "elbow_r": 110.0,
+            "shoulder_l": 153.07426418785568
+          },
+          "shared_joint_pairs": {
+            "spin:spine": {
+              "solo_range_deg": 62.24279613096317,
+              "blended_range_deg": 56.265328396457164,
+              "range_ratio": 0.9039653083397957,
+              "correlation": 0.841511397794351
+            },
+            "spin:neck": {
+              "solo_range_deg": 18.346323223541866,
+              "blended_range_deg": 40.0,
+              "range_ratio": 2.1802733720875636,
+              "correlation": 0.8210809344109501
+            },
+            "spin:shoulder_l": {
+              "solo_range_deg": 93.07426418785569,
+              "blended_range_deg": 153.07426418785568,
+              "range_ratio": 1.6446465145176916,
+              "correlation": 0.9959317430797681
+            },
+            "spin:shoulder_r": {
+              "solo_range_deg": 91.8729263345125,
+              "blended_range_deg": 151.6852215561805,
+              "range_ratio": 1.6510328734265998,
+              "correlation": 0.9940641265991417
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 56.265328396457164,
+              "range_ratio": 2.2506131358582864,
+              "correlation": 0.308287989284234
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 40.0,
+              "range_ratio": 1.5999999999999999,
+              "correlation": 0.9468096999109753
+            },
+            "shy_hide:shoulder_l": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 153.07426418785568,
+              "range_ratio": 2.551237736464261,
+              "correlation": 0.9782410722682555
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 151.6852215561805,
+              "range_ratio": 2.5280870259363417,
+              "correlation": 0.9743085477772976
+            }
+          },
+          "mean_shared_range_ratio": 1.9137319958288175,
+          "mean_shared_correlation": 0.8575294388906216,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 2.7726300061115423,
+          "blend_plan": [
+            {
+              "sequential": "spin",
+              "parallel": [
+                "shy_hide"
+              ]
+            },
+            {
+              "sequential": "jump",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "spin",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "spin": [
+                  "hip_l",
+                  "hip_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "jump"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "jump": [
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        },
+        "mean": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 581.7447703267102,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 75.99532080330117,
+            "spine": 30.19547213955566,
+            "elbow_r": 110.0,
+            "shoulder_l": 76.53713209392784
+          },
+          "shared_joint_pairs": {
+            "spin:spine": {
+              "solo_range_deg": 62.24279613096317,
+              "blended_range_deg": 30.19547213955566,
+              "range_ratio": 0.4851239664108644,
+              "correlation": 0.8468767925804191
+            },
+            "spin:neck": {
+              "solo_range_deg": 18.346323223541866,
+              "blended_range_deg": 20.981574286939605,
+              "range_ratio": 1.1436391930572882,
+              "correlation": 0.834272979075599
+            },
+            "spin:shoulder_l": {
+              "solo_range_deg": 93.07426418785569,
+              "blended_range_deg": 76.53713209392784,
+              "range_ratio": 0.8223232572588458,
+              "correlation": 0.9959018589919693
+            },
+            "spin:shoulder_r": {
+              "solo_range_deg": 91.8729263345125,
+              "blended_range_deg": 75.99532080330117,
+              "range_ratio": 0.8271786241639847,
+              "correlation": 0.9941039758048698
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 30.19547213955566,
+              "range_ratio": 1.207818885582226,
+              "correlation": 0.3010857000216379
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 20.981574286939605,
+              "range_ratio": 0.8392629714775841,
+              "correlation": 0.9401548172339853
+            },
+            "shy_hide:shoulder_l": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 76.53713209392784,
+              "range_ratio": 1.2756188682321306,
+              "correlation": 0.9782983220482614
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 75.99532080330117,
+              "range_ratio": 1.2665886800550195,
+              "correlation": 0.9742368826156853
+            }
+          },
+          "mean_shared_range_ratio": 0.983444305779743,
+          "mean_shared_correlation": 0.8581164160465534,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 2.7726300061115423,
+          "blend_plan": [
+            {
+              "sequential": "spin",
+              "parallel": [
+                "shy_hide"
+              ]
+            },
+            {
+              "sequential": "jump",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "spin",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "spin": [
+                  "hip_l",
+                  "hip_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "jump"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "jump": [
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        },
+        "max_abs": {
+          "evaluation_passed": 8,
+          "evaluation_total": 8,
+          "evaluation_failures": [],
+          "max_velocity_deg_s": 581.7447703267102,
+          "clamp_events_applied": 0,
+          "limit_exceedance_events": 0,
+          "max_exceedance_deg": 0.0,
+          "signature_ranges_segment0": {
+            "shoulder_r": 91.6852215561805,
+            "spine": 62.24279613096317,
+            "elbow_r": 110.0,
+            "shoulder_l": 93.07426418785569
+          },
+          "shared_joint_pairs": {
+            "spin:spine": {
+              "solo_range_deg": 62.24279613096317,
+              "blended_range_deg": 62.24279613096317,
+              "range_ratio": 1.0,
+              "correlation": 0.8636249766484743
+            },
+            "spin:neck": {
+              "solo_range_deg": 18.346323223541866,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.3626708575547273,
+              "correlation": 0.5925836597082353
+            },
+            "spin:shoulder_l": {
+              "solo_range_deg": 93.07426418785569,
+              "blended_range_deg": 93.07426418785569,
+              "range_ratio": 1.0,
+              "correlation": 0.9999655054289994
+            },
+            "spin:shoulder_r": {
+              "solo_range_deg": 91.8729263345125,
+              "blended_range_deg": 91.6852215561805,
+              "range_ratio": 0.9979569086800548,
+              "correlation": 0.9999849637968519
+            },
+            "shy_hide:spine": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 62.24279613096317,
+              "range_ratio": 2.4897118452385265,
+              "correlation": 0.034691226469128034
+            },
+            "shy_hide:neck": {
+              "solo_range_deg": 25.000000000000004,
+              "blended_range_deg": 25.000000000000004,
+              "range_ratio": 1.0,
+              "correlation": 0.9913202025775949
+            },
+            "shy_hide:shoulder_l": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 93.07426418785569,
+              "range_ratio": 1.5512377364642616,
+              "correlation": 0.9587834763376519
+            },
+            "shy_hide:shoulder_r": {
+              "solo_range_deg": 60.0,
+              "blended_range_deg": 91.6852215561805,
+              "range_ratio": 1.5280870259363415,
+              "correlation": 0.9477931373263357
+            }
+          },
+          "mean_shared_range_ratio": 1.366208046734239,
+          "mean_shared_correlation": 0.7985933935366589,
+          "n_shared_pairs": 8,
+          "nonshared_mad_deg": 2.7726300061115423,
+          "blend_plan": [
+            {
+              "sequential": "spin",
+              "parallel": [
+                "shy_hide"
+              ]
+            },
+            {
+              "sequential": "jump",
+              "parallel": []
+            }
+          ],
+          "shared_joints_by_segment": [
+            {
+              "segment": 0,
+              "actions": [
+                "spin",
+                "shy_hide"
+              ],
+              "shared_joints": [
+                "spine",
+                "neck",
+                "shoulder_l",
+                "shoulder_r"
+              ],
+              "moved_joints_by_action": {
+                "spin": [
+                  "hip_l",
+                  "hip_r",
+                  "neck",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ],
+                "shy_hide": [
+                  "elbow_l",
+                  "elbow_r",
+                  "neck",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            },
+            {
+              "segment": 1,
+              "actions": [
+                "jump"
+              ],
+              "shared_joints": [],
+              "moved_joints_by_action": {
+                "jump": [
+                  "hip_l",
+                  "hip_r",
+                  "knee_l",
+                  "knee_r",
+                  "pelvis",
+                  "shoulder_l",
+                  "shoulder_r",
+                  "spine"
+                ]
+              }
+            }
+          ],
+          "dedup_log": [],
+          "reload_scene_equal": true,
+          "local_edit_outside_bit_identical": true
+        }
+      }
+    },
+    "arm_summary": {
+      "ownership": {
+        "mean_shared_range_ratio_race4_five": 1.5860179172679172,
+        "mean_shared_correlation_race4_five": 0.39597122615132446,
+        "mean_shared_range_ratio_all_nine": 1.3791571665000084,
+        "mean_shared_correlation_all_nine": 0.4767810825819416,
+        "evaluation_8of8_count": 9,
+        "total_clamp_events_applied": 0,
+        "total_limit_exceedance_events": 0
+      },
+      "additive_clamped": {
+        "mean_shared_range_ratio_race4_five": 3.0712220338714684,
+        "mean_shared_correlation_race4_five": 0.41303394391115134,
+        "mean_shared_range_ratio_all_nine": 2.7020552952406502,
+        "mean_shared_correlation_all_nine": 0.5048667318667059,
+        "evaluation_8of8_count": 6,
+        "total_clamp_events_applied": 18,
+        "total_limit_exceedance_events": 18
+      },
+      "mean": {
+        "mean_shared_range_ratio_race4_five": 1.56778694286166,
+        "mean_shared_correlation_race4_five": 0.413804511337328,
+        "mean_shared_range_ratio_all_nine": 1.403718148879004,
+        "mean_shared_correlation_all_nine": 0.5092602480444444,
+        "evaluation_8of8_count": 9,
+        "total_clamp_events_applied": 0,
+        "total_limit_exceedance_events": 0
+      },
+      "max_abs": {
+        "mean_shared_range_ratio_race4_five": 3.1830357142857144,
+        "mean_shared_correlation_race4_five": 0.39785793574581896,
+        "mean_shared_range_ratio_all_nine": 2.715525505255685,
+        "mean_shared_correlation_all_nine": 0.48221933994214505,
+        "evaluation_8of8_count": 9,
+        "total_clamp_events_applied": 0,
+        "total_limit_exceedance_events": 0
+      }
+    },
+    "bound": "angle-signature preservation only; clamp distortion and small-contributor range-ratio inflation are measured costs; compound scenes whose first action is preset carry learned parallel actions in blend_plan metadata, not a top-level provenance block"
+  },
+  "bars": {
+    "a1_learned_8of8_all": true,
+    "a1_old_validator_rejects_all_learned": true,
+    "a1_tamper_all_rejected": true,
+    "a1_preset_regression_all": true,
+    "a1_classification_80of80": true,
+    "a1_swim_abstain_20of20": true,
+    "a1_reload_all_equal": true,
+    "a2_additive_8of8_all_nine": false,
+    "a2_additive_range_ratio_beats_ownership_race4_five": true,
+    "a2_additive_correlation_beats_ownership_race4_five": true,
+    "a2_clamp_expected_wave_hide": true,
+    "a2_clamp_expected_dance_wave": true,
+    "a2_no_exceedance_other_arms": true,
+    "a2_wave_wave_equals_solo_all_arms": true
+  }
+}

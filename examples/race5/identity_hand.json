@@ -1,0 +1,757 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (these images/decoys only)",
+  "protocol": {
+    "file": "docs/RACE5_PROTOCOL_C.md",
+    "sha256": "3548a40482afd2cbf861db0370a250ab7177cd2c2b55d820b179c54666d5171f",
+    "pre_registered_before_scoring": true,
+    "tuning_after_scoring": false
+  },
+  "models": {
+    "pose_landmarker_lite.task": {
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "licence": "Apache-2.0 (MediaPipe framework + Google model card)",
+      "trainable_by_uai": 0,
+      "imported_parameters": "not_claimed"
+    },
+    "hand_landmarker.task": {
+      "bytes": 7819105,
+      "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "licence": "Apache-2.0 (MediaPipe framework + Google model card)",
+      "trainable_by_uai": 0,
+      "imported_parameters": "not_claimed"
+    }
+  },
+  "descriptor": {
+    "weights": {
+      "palette": 0.5,
+      "edge": 0.3,
+      "pose": 0.2
+    },
+    "learned_parameters": 0,
+    "face_geometry": "excluded (2/8 detection prior round); not run here"
+  },
+  "reference": "owner_reference",
+  "images": [
+    {
+      "name": "owner_reference",
+      "kind": "genuine",
+      "path": "user/files/1002039962_0_qw60.jpg",
+      "sha256": "7982abc8e88298985e0734d6a5c0af19973206ab6e9bd463d199c50535eec1a3",
+      "file_bytes": 200177,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 0,
+        "expected_hands": 2,
+        "per_hand": [],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.0,
+        "components": {
+          "palette": 0.0,
+          "edge": 0.0,
+          "pose": 0.0
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "model_sheet_v1",
+      "kind": "genuine",
+      "path": "your_files/uai-model-sheet/model-sheet-v1.webp",
+      "sha256": "9ee67ae1338f78a020745c639278546cf03740c727d60ba259446cd5031bdc02",
+      "file_bytes": 525740,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 1,
+        "expected_hands": 2,
+        "per_hand": [
+          {
+            "verdict": "pass_bounded",
+            "failed": [],
+            "detail": {
+              "handedness": "Left",
+              "in_frame": "21/21",
+              "palm_world": 0.105258,
+              "finger_over_palm": {
+                "thumb": 0.6754,
+                "index": 0.6092,
+                "middle": 0.7442,
+                "ring": 0.7549,
+                "little": 0.574
+              },
+              "worst_phalanx_fraction_factor": 1.8487,
+              "min_interior_angle_deg": 62.41,
+              "min_tip_separation_over_palm": 0.7261
+            }
+          }
+        ],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.289469,
+        "components": {
+          "palette": 0.148987,
+          "edge": 0.220109,
+          "pose": 0.744715
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "avatar_activated",
+      "kind": "genuine",
+      "path": "avatars/avatar-1797025422350540551-1.webp",
+      "sha256": "f34170ba8d2bff3c362fa86aba55fc6ec19da375fdb7d2231055ac2f14867b49",
+      "file_bytes": 1407380,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 0,
+        "expected_hands": 2,
+        "per_hand": [],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.077272,
+        "components": {
+          "palette": 0.081238,
+          "edge": 0.052002,
+          "pose": 0.105261
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_idle",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-idle.webp",
+      "sha256": "249fca350c9d26f56ee60bf2e89649afcaa2b08ac4efdcbd51dd795016cb8691",
+      "file_bytes": 2606744,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "fail",
+        "hands_detected": 1,
+        "expected_hands": 2,
+        "per_hand": [
+          {
+            "verdict": "fail",
+            "failed": [
+              "e_little_over_palm_in_[0.4,1.8]",
+              "f_interior_angles_in_[60,180]"
+            ],
+            "detail": {
+              "handedness": "Left",
+              "in_frame": "21/21",
+              "palm_world": 0.101845,
+              "finger_over_palm": {
+                "thumb": 0.6654,
+                "index": 0.5347,
+                "middle": 0.6743,
+                "ring": 0.6946,
+                "little": 0.392
+              },
+              "worst_phalanx_fraction_factor": 1.5489,
+              "min_interior_angle_deg": 3.37,
+              "min_tip_separation_over_palm": 0.2235
+            }
+          }
+        ],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.255191,
+        "components": {
+          "palette": 0.399292,
+          "edge": 0.048185,
+          "pose": 0.205449
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_working",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-working.webp",
+      "sha256": "0402d38eff681766a69b18a69096123375512f1c6bb446a13bd71fc8943df800",
+      "file_bytes": 2052016,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 1,
+        "expected_hands": 2,
+        "per_hand": [
+          {
+            "verdict": "pass_bounded",
+            "failed": [],
+            "detail": {
+              "handedness": "Right",
+              "in_frame": "21/21",
+              "palm_world": 0.093139,
+              "finger_over_palm": {
+                "thumb": 0.6119,
+                "index": 0.8353,
+                "middle": 0.9574,
+                "ring": 0.9191,
+                "little": 0.6933
+              },
+              "worst_phalanx_fraction_factor": 1.436,
+              "min_interior_angle_deg": 138.66,
+              "min_tip_separation_over_palm": 0.2258
+            }
+          }
+        ],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.353002,
+        "components": {
+          "palette": 0.411499,
+          "edge": 0.116879,
+          "pose": 0.560944
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_making",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-making_something.webp",
+      "sha256": "31ebc03b8100905113cbbd8283a80e982615c2e3c45de03d139b4cf5bbbfe9ba",
+      "file_bytes": 2642788,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 0,
+        "expected_hands": 2,
+        "per_hand": [],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.404588,
+        "components": {
+          "palette": 0.604004,
+          "edge": 0.10384,
+          "pose": 0.357168
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_milestone",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-milestone_level_up.webp",
+      "sha256": "bfb30c3a38b9af5d33e7a69ff05d1251c72a687529f420a0ea7d77788ce1b1ca",
+      "file_bytes": 2658668,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "pass_bounded",
+        "hands_detected": 2,
+        "expected_hands": 2,
+        "per_hand": [
+          {
+            "verdict": "pass_bounded",
+            "failed": [],
+            "detail": {
+              "handedness": "Right",
+              "in_frame": "21/21",
+              "palm_world": 0.090711,
+              "finger_over_palm": {
+                "thumb": 0.7879,
+                "index": 0.659,
+                "middle": 0.9775,
+                "ring": 0.883,
+                "little": 0.726
+              },
+              "worst_phalanx_fraction_factor": 1.6186,
+              "min_interior_angle_deg": 126.42,
+              "min_tip_separation_over_palm": 0.1328
+            }
+          },
+          {
+            "verdict": "pass_bounded",
+            "failed": [],
+            "detail": {
+              "handedness": "Left",
+              "in_frame": "21/21",
+              "palm_world": 0.087114,
+              "finger_over_palm": {
+                "thumb": 0.6495,
+                "index": 0.745,
+                "middle": 0.9246,
+                "ring": 0.8737,
+                "little": 0.7655
+              },
+              "worst_phalanx_fraction_factor": 1.5945,
+              "min_interior_angle_deg": 102.7,
+              "min_tip_separation_over_palm": 0.2919
+            }
+          }
+        ],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.39901,
+        "components": {
+          "palette": 0.571167,
+          "edge": 0.142087,
+          "pose": 0.354002
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "frame_waking",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-waking.webp",
+      "sha256": "cce8fa4f462fea9f4d219658df78f75617caddc7e483af98f80ab2ad401d4051",
+      "file_bytes": 2604816,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 0,
+        "expected_hands": 2,
+        "per_hand": [],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.282815,
+        "components": {
+          "palette": 0.388306,
+          "edge": 0.041925,
+          "pose": 0.380422
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_hue90",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race5/generated/decoy_hue90.png",
+      "sha256": "b42231507930a31731362e6e1e6f0f277928694485713d1236afcc575ca3cab3",
+      "file_bytes": 1334681,
+      "pose_detected": false,
+      "distance_to_reference": {
+        "combined": 0.565203,
+        "components": {
+          "palette": 0.898804,
+          "edge": 0.009202,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "decoy_hue180",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race5/generated/decoy_hue180.png",
+      "sha256": "454a8e622568029f458f78a1a68644072d35a321ddac50e6ef3cf193f4213e13",
+      "file_bytes": 1319505,
+      "pose_detected": false,
+      "distance_to_reference": {
+        "combined": 0.566442,
+        "components": {
+          "palette": 0.903809,
+          "edge": 0.004166,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "decoy_grayscale",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race5/generated/decoy_grayscale.png",
+      "sha256": "b38c715f02ff5fb20338114265d414c29159f47cbe99597f951305f975da8b95",
+      "file_bytes": 886187,
+      "pose_detected": false,
+      "distance_to_reference": {
+        "combined": 0.327263,
+        "components": {
+          "palette": 0.523621,
+          "edge": 0.0,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "decoy_swap_rb",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race5/generated/decoy_swap_rb.png",
+      "sha256": "f58bfba54148a35d5f6ac364f0a76b9651068b0effce9beb94762fcb6687ef84",
+      "file_bytes": 1265579,
+      "pose_detected": false,
+      "distance_to_reference": {
+        "combined": 0.511504,
+        "components": {
+          "palette": 0.814514,
+          "edge": 0.006487,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "decoy_invert",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race5/generated/decoy_invert.png",
+      "sha256": "141335c901905912a0d2287bb0bff8346ba49961c1a80801b9bdb01f350d6b31",
+      "file_bytes": 1265521,
+      "pose_detected": false,
+      "distance_to_reference": {
+        "combined": 0.577835,
+        "components": {
+          "palette": 0.9245,
+          "edge": 6.1e-05,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "inv_flip",
+      "kind": "invariance",
+      "path": "uai/examples/race5/generated/inv_flip.png",
+      "sha256": "a27e9d9e886f9c6a80612f3c859289241a631d9725f950e2fbecc210e79fdb07",
+      "file_bytes": 1254238,
+      "pose_detected": false,
+      "distance_to_reference": {
+        "combined": 0.081547,
+        "components": {
+          "palette": 0.0,
+          "edge": 0.217457,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "inv_brightness110",
+      "kind": "invariance",
+      "path": "uai/examples/race5/generated/inv_brightness110.png",
+      "sha256": "bd556992e6f825e57fca25dfd4d7622a460816da7ceaf4d2d79e5857623c6394",
+      "file_bytes": 1321421,
+      "pose_detected": true,
+      "distance_to_reference": {
+        "combined": 0.039119,
+        "components": {
+          "palette": 0.017822,
+          "edge": 0.00887,
+          "pose": 0.137734
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "inv_blur1",
+      "kind": "invariance",
+      "path": "uai/examples/race5/generated/inv_blur1.png",
+      "sha256": "5b275b0be3234f7882aedc14f60e89996e097ecf309b5492e73430942a189b77",
+      "file_bytes": 1028823,
+      "pose_detected": true,
+      "distance_to_reference": {
+        "combined": 0.065269,
+        "components": {
+          "palette": 0.003601,
+          "edge": 0.002217,
+          "pose": 0.314018
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "control_blank",
+      "kind": "control",
+      "path": "uai/examples/race5/generated/control_blank.png",
+      "sha256": "0896ca37267cc14821f37d1ddecaf752ed8bc993d35072c3c74780907304228e",
+      "file_bytes": 1766,
+      "pose_detected": false,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 0,
+        "expected_hands": 2,
+        "per_hand": [],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.514763,
+        "components": {
+          "palette": 0.523621,
+          "edge": 0.5,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "control_noise",
+      "kind": "control",
+      "path": "uai/examples/race5/generated/control_noise.png",
+      "sha256": "332b4956b4c8cbde9c60514d0b2b799966cdbf75b5ffdb22efc089668d862cee",
+      "file_bytes": 692675,
+      "pose_detected": false,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 0,
+        "expected_hands": 2,
+        "per_hand": [],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.506356,
+        "components": {
+          "palette": 0.742065,
+          "edge": 0.113506,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    },
+    {
+      "name": "decoy_avatar_option_1",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-1.webp",
+      "sha256": "0af8759253ece051acd3fe7732ebd860593177b0ba4ca13c1e67fccaa8e72373",
+      "file_bytes": 2704104,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "fail",
+        "hands_detected": 1,
+        "expected_hands": 2,
+        "per_hand": [
+          {
+            "verdict": "fail",
+            "failed": [
+              "d_phalanx_fraction_factor<=2.0",
+              "f_interior_angles_in_[60,180]"
+            ],
+            "detail": {
+              "handedness": "Right",
+              "in_frame": "21/21",
+              "palm_world": 0.073624,
+              "finger_over_palm": {
+                "thumb": 0.6058,
+                "index": 0.5898,
+                "middle": 0.6656,
+                "ring": 0.7069,
+                "little": 0.5496
+              },
+              "worst_phalanx_fraction_factor": 3.9311,
+              "min_interior_angle_deg": 40.24,
+              "min_tip_separation_over_palm": 0.2407
+            }
+          }
+        ],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.335504,
+        "components": {
+          "palette": 0.37793,
+          "edge": 0.040072,
+          "pose": 0.67259
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_avatar_option_2",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-2.webp",
+      "sha256": "a3575e7012aa4cbc3abaf477774a2b5efe0b4b7ad74f38428ce20adebbf3c368",
+      "file_bytes": 3004518,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 1,
+        "expected_hands": 2,
+        "per_hand": [
+          {
+            "verdict": "pass_bounded",
+            "failed": [],
+            "detail": {
+              "handedness": "Right",
+              "in_frame": "21/21",
+              "palm_world": 0.087139,
+              "finger_over_palm": {
+                "thumb": 0.6141,
+                "index": 0.8016,
+                "middle": 1.1405,
+                "ring": 0.9929,
+                "little": 0.832
+              },
+              "worst_phalanx_fraction_factor": 1.4149,
+              "min_interior_angle_deg": 99.59,
+              "min_tip_separation_over_palm": 0.0773
+            }
+          }
+        ],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.339067,
+        "components": {
+          "palette": 0.502808,
+          "edge": 0.07229,
+          "pose": 0.329882
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_avatar_option_3",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-3.webp",
+      "sha256": "ff753c4f8732df033f41d8e0df68a664a9551d544a067e07f5f7f0e8736ade1a",
+      "file_bytes": 3313242,
+      "pose_detected": true,
+      "hand_gate": {
+        "verdict": "pass_bounded",
+        "hands_detected": 2,
+        "expected_hands": 2,
+        "per_hand": [
+          {
+            "verdict": "pass_bounded",
+            "failed": [],
+            "detail": {
+              "handedness": "Right",
+              "in_frame": "21/21",
+              "palm_world": 0.08876,
+              "finger_over_palm": {
+                "thumb": 0.5832,
+                "index": 0.7985,
+                "middle": 1.1037,
+                "ring": 0.9712,
+                "little": 0.8186
+              },
+              "worst_phalanx_fraction_factor": 1.2955,
+              "min_interior_angle_deg": 111.19,
+              "min_tip_separation_over_palm": 0.0799
+            }
+          },
+          {
+            "verdict": "pass_bounded",
+            "failed": [],
+            "detail": {
+              "handedness": "Left",
+              "in_frame": "21/21",
+              "palm_world": 0.074388,
+              "finger_over_palm": {
+                "thumb": 0.9916,
+                "index": 0.7922,
+                "middle": 1.0993,
+                "ring": 0.9046,
+                "little": 0.8265
+              },
+              "worst_phalanx_fraction_factor": 1.5045,
+              "min_interior_angle_deg": 118.58,
+              "min_tip_separation_over_palm": 0.0482
+            }
+          }
+        ],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.267786,
+        "components": {
+          "palette": 0.387939,
+          "edge": 0.046289,
+          "pose": 0.299647
+        },
+        "missing_components": []
+      }
+    },
+    {
+      "name": "decoy_avatar_option_4",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-4.webp",
+      "sha256": "bd69145e42002760f4338cfafc3edaab82d6216d76683bd40e5329cbcb7fb7cf",
+      "file_bytes": 2333678,
+      "pose_detected": false,
+      "hand_gate": {
+        "verdict": "not_established",
+        "hands_detected": 0,
+        "expected_hands": 2,
+        "per_hand": [],
+        "bound": "bounded plausibility of extracted landmarks; painted finger count not directly verified (landmarker always emits 21 points/hand)"
+      },
+      "distance_to_reference": {
+        "combined": 0.314238,
+        "components": {
+          "palette": 0.476929,
+          "edge": 0.043087,
+          "pose": null
+        },
+        "missing_components": [
+          "pose"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "genuine_queries": 7,
+    "decoys_other_avatar": 4,
+    "decoys_anchor_breaking": 5,
+    "genuine_distance_min_max": [
+      0.077272,
+      0.404588
+    ],
+    "decoy_distance_min_max": [
+      0.267786,
+      0.577835
+    ],
+    "invariance_distance_min_max": [
+      0.039119,
+      0.081547
+    ],
+    "control_distances": [
+      0.514763,
+      0.506356
+    ],
+    "auroc_genuine_vs_all_decoys": 0.7301587301587301,
+    "auroc_genuine_vs_other_avatar": 0.5,
+    "auroc_genuine_vs_anchor_breaking": 0.9142857142857143,
+    "margin_min_decoy_minus_max_genuine": -0.13680199999999998,
+    "descriptor_verdict": "descriptor_does_not_separate_on_this_set",
+    "likeness": "UNKNOWN (owner eye remains identity gate; separation/non-separation is not identity proof)",
+    "hand_gate_genuine": {
+      "pass_bounded": 1,
+      "fail": 1,
+      "not_established": 6
+    },
+    "hands_detected_genuine_total": 5,
+    "hand_gate_controls": {
+      "control_blank": "not_established",
+      "control_noise": "not_established"
+    }
+  },
+  "bounds": [
+    "Likeness UNKNOWN: descriptor separation on 7 genuine vs 9 in-family decoys is not same-girl identity proof; owner eye (6/6 bar, unmet) remains the gate.",
+    "Other-avatar decoy identity UNKNOWN (not the selected avatar by construction; nothing more asserted).",
+    "Anchor-breaking decoys share reference structure; they test colour-anchor sensitivity only.",
+    "Palette/edge descriptors are background- and crop-sensitive; pose proportions are descriptor only.",
+    "Hand gate: landmarker always emits 21 points/hand, so painted finger count is not directly verified (a 6-finger painting could fit); undetected != correct.",
+    "No ground-truth landmarks: landmark accuracy UNKNOWN; anime domain shift vs human training data unmeasured.",
+    "Imported Google models, not UAI-trained; no general/pro/likeness claim."
+  ]
+}

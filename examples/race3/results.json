@@ -1,0 +1,1501 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (exact assets only)",
+  "protocol": {
+    "file": "docs/RACE3_PROTOCOL.md",
+    "sha256": "ef203d0c13f188d8bdbb22e1c5de647f26aa1d9856bd4a5c4952d5bc87772f80",
+    "pre_registered_before_scoring": true,
+    "tuning_after_scoring": false
+  },
+  "model": {
+    "model": "MediaPipe Pose Landmarker Lite (BlazePose GHUM 3D)",
+    "maker": "Google LLC / MediaPipe authors",
+    "licence": "Apache-2.0 (framework + upstream model card)",
+    "source_url": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task",
+    "file_bytes": 5777746,
+    "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+    "sha256_matches_published": true,
+    "parameters": {
+      "trainable_by_uai": 0,
+      "imported": "not_claimed (not calculated from checkpoint)",
+      "total_claimed": null
+    },
+    "scope_limit": "pose landmarks only; not identity recognition/surveillance (model-card out-of-scope uses)"
+  },
+  "predictor_horizons": {
+    "clips": {
+      "02_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05818140403008417,
+            "2": 0.22996498550143238,
+            "4": 0.8851397265067539,
+            "8": 3.0137277397611424,
+            "15": 5.62625944851239
+          },
+          "linear": {
+            "1": 0.006626885680757468,
+            "2": 0.045575486421533556,
+            "4": 0.36670370070655484,
+            "8": 2.8948736742224037,
+            "15": 17.646454247778202
+          },
+          "accel_damped_recursive": {
+            "1": 0.005516282856231347,
+            "2": 0.037828270272718956,
+            "4": 0.32684151627728947,
+            "8": 2.7034181025189663,
+            "15": 17.23470871819349
+          },
+          "ridge_small_recursive": {
+            "1": 0.004902927126176481,
+            "2": 0.02889269264379283,
+            "4": 0.2249063423132191,
+            "8": 1.5475359169083998,
+            "15": 5.608041521823955
+          },
+          "ridge_direct_h": {
+            "1": 0.004907451706205128,
+            "2": 0.029050360207745388,
+            "4": 0.2241569167400593,
+            "8": 1.4361524226407114,
+            "15": 3.860904778098155
+          },
+          "kalman_cv": {
+            "1": 0.3184223579767508,
+            "2": 0.6503623720925789,
+            "4": 1.8801435448451485,
+            "8": 7.382791947461654,
+            "15": 27.08065328323924
+          },
+          "ridge_large_recursive": {
+            "1": 0.027634842750671913,
+            "2": 0.02630625538809936,
+            "4": 0.05282554821273292,
+            "8": 0.08472602698970137,
+            "15": 0.08882864101060084
+          }
+        },
+        "split": 51,
+        "horizons": [
+          1,
+          2,
+          4,
+          8,
+          15
+        ],
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.9185198735387771,
+          0.5613969090485755
+        ],
+        "ridge_direct_params_per_horizon": 2,
+        "ridge_direct_ab": {
+          "1": [
+            0.919826685361148,
+            0.5641237543074984
+          ],
+          "2": [
+            0.869992010486305,
+            1.5461138522465876
+          ],
+          "4": [
+            0.7362826287285251,
+            4.214683370567297
+          ],
+          "8": [
+            0.41595048237320353,
+            9.87219847842991
+          ],
+          "15": [
+            -0.03597465235485584,
+            14.331310313841024
+          ]
+        },
+        "ridge_large_params": 7098
+      },
+      "08_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.09855530273813932,
+            "2": 0.3798698602118356,
+            "4": 1.3851932239256464,
+            "8": 4.171881955480728,
+            "15": 7.698117038428445
+          },
+          "linear": {
+            "1": 0.014225748810243185,
+            "2": 0.09023591156455625,
+            "4": 0.7412115764048702,
+            "8": 5.26812917927181,
+            "15": 35.249180881811135
+          },
+          "accel_damped_recursive": {
+            "1": 0.012893440249896589,
+            "2": 0.07878507949002046,
+            "4": 0.6786204263176737,
+            "8": 5.123714502638765,
+            "15": 34.3953968432849
+          },
+          "ridge_small_recursive": {
+            "1": 0.012712814935351967,
+            "2": 0.06518207085138722,
+            "4": 0.44884115210121006,
+            "8": 2.4198407454344792,
+            "15": 7.9822263705732235
+          },
+          "ridge_direct_h": {
+            "1": 0.012720412244993831,
+            "2": 0.06672337404980205,
+            "4": 0.46668191226310834,
+            "8": 2.579896904719013,
+            "15": 4.593875563654349
+          },
+          "kalman_cv": {
+            "1": 0.5147669155157567,
+            "2": 1.0244234399906849,
+            "4": 2.802182420297303,
+            "8": 10.260521268147356,
+            "15": 46.16103805270363
+          },
+          "ridge_large_recursive": {
+            "1": 0.015018146162688484,
+            "2": 0.024416327762846878,
+            "4": 0.0579028014708855,
+            "8": 0.029572715089687635,
+            "15": 0.013770404222651548
+          }
+        },
+        "split": 42,
+        "horizons": [
+          1,
+          2,
+          4,
+          8,
+          15
+        ],
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.8955017964124626,
+          0.6113236527727491
+        ],
+        "ridge_direct_params_per_horizon": 2,
+        "ridge_direct_ab": {
+          "1": [
+            0.8930999630114514,
+            0.6131209494041919
+          ],
+          "2": [
+            0.8148926044803486,
+            1.6589293156492608
+          ],
+          "4": [
+            0.6251132292478649,
+            4.326082990763249
+          ],
+          "8": [
+            0.29473600380912407,
+            9.761435839409076
+          ],
+          "15": [
+            -0.09520798179664601,
+            14.985180129582805
+          ]
+        },
+        "ridge_large_params": 7098
+      },
+      "16_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.00825951031960225,
+            "2": 0.024822090138905437,
+            "4": 0.07450350978577285,
+            "8": 0.16380907747343854,
+            "15": 0.23174680550594362
+          },
+          "linear": {
+            "1": 0.009317098472346904,
+            "2": 0.03163737725313734,
+            "4": 0.13501979665939237,
+            "8": 0.6685584493575947,
+            "15": 3.3571607333850473
+          },
+          "accel_damped_recursive": {
+            "1": 0.011655986061197556,
+            "2": 0.042036970837607164,
+            "4": 0.18375738358192206,
+            "8": 0.9146732220833225,
+            "15": 4.692764015567311
+          },
+          "ridge_small_recursive": {
+            "1": 0.011866908459731852,
+            "2": 0.038187897319185114,
+            "4": 0.11139565205140786,
+            "8": 0.21391638101080412,
+            "15": 0.3197021670797782
+          },
+          "ridge_direct_h": {
+            "1": 0.011883791056284725,
+            "2": 0.045295747743148,
+            "4": 0.17297456134621522,
+            "8": 0.33767653096116435,
+            "15": 0.929483991408108
+          },
+          "kalman_cv": {
+            "1": 0.04492112261090035,
+            "2": 0.09055305299680215,
+            "4": 0.2436582407267044,
+            "8": 0.7401889068168326,
+            "15": 2.2610134282268306
+          },
+          "ridge_large_recursive": {
+            "1": 0.2881455947569556,
+            "2": 0.7221888016665116,
+            "4": 1.0395632307317433,
+            "8": 2.261117668481634,
+            "15": 9.378362628487173
+          }
+        },
+        "split": 48,
+        "horizons": [
+          1,
+          2,
+          4,
+          8,
+          15
+        ],
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.795124585366943,
+          0.4418485904396271
+        ],
+        "ridge_direct_params_per_horizon": 2,
+        "ridge_direct_ab": {
+          "1": [
+            0.7952580620291526,
+            0.44298447490774984
+          ],
+          "2": [
+            0.7388954427946697,
+            1.1379706257704219
+          ],
+          "4": [
+            0.5396947074115227,
+            2.7017441681811842
+          ],
+          "8": [
+            0.2297452835407834,
+            3.879186081307713
+          ],
+          "15": [
+            -0.06461415682883381,
+            7.717511006346119
+          ]
+        },
+        "ridge_large_params": 7098
+      },
+      "35_01": {
+        "mse_by_method_horizon": {
+          "persistence": {
+            "1": 0.05079992669186455,
+            "2": 0.20109391568070834,
+            "4": 0.7715473623637449,
+            "8": 2.653594979545448,
+            "15": 5.244453182124836
+          },
+          "linear": {
+            "1": 0.005806539716168166,
+            "2": 0.040016552969823004,
+            "4": 0.3311095938824472,
+            "8": 2.3214375318800307,
+            "15": 14.33044323829057
+          },
+          "accel_damped_recursive": {
+            "1": 0.004767932929524953,
+            "2": 0.03330689605970356,
+            "4": 0.29701603595152615,
+            "8": 2.188659775771431,
+            "15": 14.043438969223075
+          },
+          "ridge_small_recursive": {
+            "1": 0.00412644354664687,
+            "2": 0.026938917230782962,
+            "4": 0.21962921527325446,
+            "8": 1.43724353717128,
+            "15": 5.3979373803364625
+          },
+          "ridge_direct_h": {
+            "1": 0.004153256969849021,
+            "2": 0.026501634758296037,
+            "4": 0.2046381466160671,
+            "8": 1.2866857827464202,
+            "15": 3.897706136246952
+          },
+          "kalman_cv": {
+            "1": 0.26841877825105115,
+            "2": 0.5427511399886168,
+            "4": 1.5269000317471746,
+            "8": 5.868145280253524,
+            "15": 22.389227188295212
+          },
+          "ridge_large_recursive": {
+            "1": 0.04697125180958126,
+            "2": 0.04747742526686488,
+            "4": 0.07361627728323022,
+            "8": 0.11726778029839298,
+            "15": 0.15520672612535275
+          }
+        },
+        "split": 54,
+        "horizons": [
+          1,
+          2,
+          4,
+          8,
+          15
+        ],
+        "ridge_small_params": 2,
+        "ridge_small_ab": [
+          0.9012194035761102,
+          0.41552928084901014
+        ],
+        "ridge_direct_params_per_horizon": 2,
+        "ridge_direct_ab": {
+          "1": [
+            0.9058402219764943,
+            0.394170623699653
+          ],
+          "2": [
+            0.8562019876452104,
+            1.01861165019123
+          ],
+          "4": [
+            0.7357670495409308,
+            2.8903220377392214
+          ],
+          "8": [
+            0.4287414488564414,
+            7.128031958775493
+          ],
+          "15": [
+            -0.04184395771503102,
+            11.189432503746051
+          ]
+        },
+        "ridge_large_params": 7098
+      }
+    },
+    "mean_mse_by_method_horizon": {
+      "persistence": {
+        "1": 0.05394903594492258,
+        "2": 0.20893771288322044,
+        "4": 0.7790959556454794,
+        "8": 2.5007534380651895,
+        "15": 4.700144118642903
+      },
+      "linear": {
+        "1": 0.008994068169878931,
+        "2": 0.05186633205226254,
+        "4": 0.3935111669133162,
+        "8": 2.7882497086829594,
+        "15": 17.645809775316238
+      },
+      "accel_damped_recursive": {
+        "1": 0.00870841052421261,
+        "2": 0.047989304165012535,
+        "4": 0.3715588405321028,
+        "8": 2.732616400753121,
+        "15": 17.591577136567196
+      },
+      "ridge_small_recursive": {
+        "1": 0.008402273516976793,
+        "2": 0.03980039451128703,
+        "4": 0.2511930904347729,
+        "8": 1.404634145131241,
+        "15": 4.826976859953355
+      },
+      "ridge_direct_h": {
+        "1": 0.008416227994333177,
+        "2": 0.04189277918974787,
+        "4": 0.2671128842413625,
+        "8": 1.410102910266827,
+        "15": 3.320492617351891
+      },
+      "kalman_cv": {
+        "1": 0.28663229358861475,
+        "2": 0.5770225012671707,
+        "4": 1.6132210594040828,
+        "8": 6.062911850669842,
+        "15": 24.47298298811623
+      },
+      "ridge_large_recursive": {
+        "1": 0.09444245886997432,
+        "2": 0.20509720252108066,
+        "4": 0.305976964424648,
+        "8": 0.623171047714854,
+        "15": 2.409042099961445
+      }
+    },
+    "wins_vs_linear_of_4": {
+      "persistence": {
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "8": 2,
+        "15": 4
+      },
+      "linear": {},
+      "accel_damped_recursive": {
+        "1": 3,
+        "2": 3,
+        "4": 3,
+        "8": 3,
+        "15": 3
+      },
+      "ridge_small_recursive": {
+        "1": 3,
+        "2": 3,
+        "4": 4,
+        "8": 4,
+        "15": 4
+      },
+      "ridge_direct_h": {
+        "1": 3,
+        "2": 3,
+        "4": 3,
+        "8": 4,
+        "15": 4
+      },
+      "kalman_cv": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "15": 1
+      },
+      "ridge_large_recursive": {
+        "1": 0,
+        "2": 2,
+        "4": 3,
+        "8": 3,
+        "15": 3
+      }
+    },
+    "degradation_ratio_h15_over_h1": {
+      "persistence": 87.12192973089185,
+      "linear": 1961.9386291080077,
+      "accel_damped_recursive": 2020.0675068838439,
+      "ridge_small_recursive": 574.48461421786,
+      "ridge_direct_h": 394.534537275802,
+      "kalman_cv": 85.38110860334794,
+      "ridge_large_recursive": 25.508040861982906
+    },
+    "bound": "chronological split, trial01 each subject, action identity unverified; 30fps sampled frames"
+  },
+  "filter_frozen": {
+    "selection_seeds": [
+      11,
+      12,
+      13
+    ],
+    "validation_seed": 14,
+    "selection": {
+      "winner": {
+        "name": "kalman_q0.0001_r0.0001",
+        "family": "kalman",
+        "params": {
+          "q": 0.0001,
+          "r": 0.0001
+        },
+        "selection_mean_rmse": 0.008299666415840443,
+        "selection_mean_jitter": 0.011749940113155154
+      },
+      "per_family_winners": {
+        "ema": {
+          "name": "ema_a0.8",
+          "family": "ema",
+          "params": {
+            "alpha": 0.8
+          },
+          "selection_mean_rmse": 0.008770805035181184,
+          "selection_mean_jitter": 0.014090361034964666
+        },
+        "one_euro": {
+          "name": "one_euro_mc4.0_b0.1",
+          "family": "one_euro",
+          "params": {
+            "mincutoff": 4.0,
+            "beta": 0.1,
+            "dcutoff": 1.0
+          },
+          "selection_mean_rmse": 0.013646009434812124,
+          "selection_mean_jitter": 0.007979877308386603
+        },
+        "kalman": {
+          "name": "kalman_q0.0001_r0.0001",
+          "family": "kalman",
+          "params": {
+            "q": 0.0001,
+            "r": 0.0001
+          },
+          "selection_mean_rmse": 0.008299666415840443,
+          "selection_mean_jitter": 0.011749940113155154
+        }
+      },
+      "raw_selection_mean_rmse": 0.010028673877213633,
+      "n_candidates": 33,
+      "ranking_top5": [
+        {
+          "name": "kalman_q0.0001_r0.0001",
+          "family": "kalman",
+          "params": {
+            "q": 0.0001,
+            "r": 0.0001
+          },
+          "selection_mean_rmse": 0.008299666415840443,
+          "selection_mean_jitter": 0.011749940113155154
+        },
+        {
+          "name": "ema_a0.8",
+          "family": "ema",
+          "params": {
+            "alpha": 0.8
+          },
+          "selection_mean_rmse": 0.008770805035181184,
+          "selection_mean_jitter": 0.014090361034964666
+        },
+        {
+          "name": "kalman_q0.0001_r0.001",
+          "family": "kalman",
+          "params": {
+            "q": 0.0001,
+            "r": 0.001
+          },
+          "selection_mean_rmse": 0.009197738855626195,
+          "selection_mean_jitter": 0.008056257018930845
+        },
+        {
+          "name": "kalman_q1e-05_r0.0001",
+          "family": "kalman",
+          "params": {
+            "q": 1e-05,
+            "r": 0.0001
+          },
+          "selection_mean_rmse": 0.009197738855626197,
+          "selection_mean_jitter": 0.008056257018930842
+        },
+        {
+          "name": "ema_a0.65",
+          "family": "ema",
+          "params": {
+            "alpha": 0.65
+          },
+          "selection_mean_rmse": 0.009929048383747011,
+          "selection_mean_jitter": 0.010635687813029487
+        }
+      ]
+    },
+    "validation_synthetic": {
+      "raw": {
+        "rmse_vs_gt": 0.009727334715769292,
+        "jitter": 0.019183512509971544,
+        "lag_frames_x": 0
+      },
+      "frozen_winner": {
+        "rmse_vs_gt": 0.008162461964782635,
+        "jitter": 0.01136245041381632,
+        "lag_frames_x": 0
+      },
+      "race2_ema_a0.5": {
+        "rmse_vs_gt": 0.014560132141622469,
+        "jitter": 0.007447296556371344,
+        "lag_frames_x": -1
+      },
+      "race2_one_euro": {
+        "rmse_vs_gt": 0.03997857384530817,
+        "jitter": 0.003113626506830922,
+        "lag_frames_x": -3
+      },
+      "race2_kalman": {
+        "rmse_vs_gt": 0.01945657918235037,
+        "jitter": 0.00533103829033843,
+        "lag_frames_x": -1
+      }
+    },
+    "real_video": {
+      "video": "avatar-1797025422350540551-1-attempt-98faed5014ba.mp4",
+      "fps": 24.0,
+      "frames": 120,
+      "detected": 120,
+      "detection_rate": 1.0,
+      "filters": {
+        "raw": {
+          "jitter": 0.049667902101399534,
+          "mean_jump": 0.08423710243061404,
+          "std_mean": 0.1001063241022421
+        },
+        "frozen_winner": {
+          "jitter": 0.03188690030680847,
+          "mean_jump": 0.06392907746892204,
+          "std_mean": 0.0994074122281975
+        }
+      },
+      "ground_truth": "none; jitter reduction is not accuracy"
+    }
+  },
+  "labelling_prep": {
+    "photorealistic_candidate_check": [
+      {
+        "dataset": "BEDLAM",
+        "source": "https://bedlam.is.tuebingen.mpg.de/",
+        "finding": "registration + licence acceptance required, redistribution not permitted, large; not downloaded"
+      },
+      {
+        "dataset": "SURREAL",
+        "source": "https://www.di.ens.fr/willow/research/surreal/",
+        "finding": "6.5M frames, non-commercial copyright notice; not downloaded"
+      },
+      {
+        "dataset": "COCO",
+        "source": "prior race-2/real-motion check",
+        "finding": "annotations CC BY 4.0 but images under separate Flickr terms, large; rejected earlier"
+      }
+    ],
+    "decision": "no small clearly-licensed photorealistic GT sample available without registration/large download; owner-labelled protocol prepared instead",
+    "template_file": "owner_label_template.json",
+    "template_images": 8,
+    "joints_per_image": 13,
+    "upper_body_tier_joints": 7,
+    "burden_points_upper_body": 56,
+    "burden_points_full": 104,
+    "template_validation": {
+      "incomplete_findings": 104,
+      "fail_findings": 0
+    },
+    "scorer_self_test_synthetic_only": {
+      "perfect": {
+        "synthetic_stand": {
+          "scored_joints": 13,
+          "occluded_joints": [],
+          "mpjpe_norm": 0.0,
+          "per_joint_err": {
+            "nose": 0.0,
+            "left_shoulder": 0.0,
+            "right_shoulder": 0.0,
+            "left_elbow": 0.0,
+            "right_elbow": 0.0,
+            "left_wrist": 0.0,
+            "right_wrist": 0.0,
+            "left_hip": 0.0,
+            "right_hip": 0.0,
+            "left_knee": 0.0,
+            "right_knee": 0.0,
+            "left_ankle": 0.0,
+            "right_ankle": 0.0
+          },
+          "mpjpe_over_torso": 0.0,
+          "pck_0.2_torso": 1.0,
+          "pck_0.5_torso": 1.0
+        }
+      },
+      "shifted_0.01": {
+        "synthetic_stand": {
+          "scored_joints": 13,
+          "occluded_joints": [],
+          "mpjpe_norm": 0.010000000000000009,
+          "per_joint_err": {
+            "nose": 0.010000000000000009,
+            "left_shoulder": 0.010000000000000009,
+            "right_shoulder": 0.010000000000000009,
+            "left_elbow": 0.010000000000000009,
+            "right_elbow": 0.010000000000000009,
+            "left_wrist": 0.010000000000000009,
+            "right_wrist": 0.010000000000000009,
+            "left_hip": 0.010000000000000009,
+            "right_hip": 0.010000000000000009,
+            "left_knee": 0.010000000000000009,
+            "right_knee": 0.010000000000000009,
+            "left_ankle": 0.010000000000000009,
+            "right_ankle": 0.010000000000000009
+          },
+          "mpjpe_over_torso": 0.03846153846153849,
+          "pck_0.2_torso": 1.0,
+          "pck_0.5_torso": 1.0
+        }
+      },
+      "inter_rater_self": {
+        "compared_joints": 13,
+        "mean_joint_distance_norm": 0.0
+      }
+    },
+    "owner_labelling_performed": false,
+    "bound": "template/scorer only; owner-image accuracy remains UNKNOWN"
+  },
+  "generative": {
+    "by_action": {
+      "wave": {
+        "candidates": 200,
+        "accepted": 200,
+        "acceptance_rate": 1.0,
+        "mean_pairwise_keyframe_angle_distance_deg": 72.63596450877097,
+        "max_joint_delta_deg_mean": 19.5110356925657,
+        "max_joint_delta_deg_max": 22.371878189380297,
+        "first_accepted_seed": 1000
+      },
+      "wave_control": {
+        "candidates": 200,
+        "accepted": 71,
+        "acceptance_rate": 0.355,
+        "mean_pairwise_keyframe_angle_distance_deg": 767.2244558002028,
+        "max_joint_delta_deg_mean": 31.589439584498418,
+        "max_joint_delta_deg_max": 41.27468141875501,
+        "first_accepted_seed": 1007
+      },
+      "bow": {
+        "candidates": 200,
+        "accepted": 192,
+        "acceptance_rate": 0.96,
+        "mean_pairwise_keyframe_angle_distance_deg": 62.61791132394969,
+        "max_joint_delta_deg_mean": 4.365887497415245,
+        "max_joint_delta_deg_max": 7.85141919410388,
+        "first_accepted_seed": 1000
+      },
+      "bow_control": {
+        "candidates": 200,
+        "accepted": 76,
+        "acceptance_rate": 0.38,
+        "mean_pairwise_keyframe_angle_distance_deg": 694.7097355870368,
+        "max_joint_delta_deg_mean": 32.33230186208962,
+        "max_joint_delta_deg_max": 51.322125040990024,
+        "first_accepted_seed": 1005
+      },
+      "reach": {
+        "candidates": 200,
+        "accepted": 200,
+        "acceptance_rate": 1.0,
+        "mean_pairwise_keyframe_angle_distance_deg": 47.32027875424051,
+        "max_joint_delta_deg_mean": 7.919690533124749,
+        "max_joint_delta_deg_max": 10.470109750002571,
+        "first_accepted_seed": 1000
+      },
+      "reach_control": {
+        "candidates": 200,
+        "accepted": 200,
+        "acceptance_rate": 1.0,
+        "mean_pairwise_keyframe_angle_distance_deg": 611.7449267730268,
+        "max_joint_delta_deg_mean": 19.126459012960527,
+        "max_joint_delta_deg_max": 27.65932268145029,
+        "first_accepted_seed": 1000
+      },
+      "idle": {
+        "candidates": 200,
+        "accepted": 200,
+        "acceptance_rate": 1.0,
+        "mean_pairwise_keyframe_angle_distance_deg": 43.55722257708562,
+        "max_joint_delta_deg_mean": 1.3651122309657426,
+        "max_joint_delta_deg_max": 2.6056040397860016,
+        "first_accepted_seed": 1000
+      },
+      "idle_control": {
+        "candidates": 200,
+        "accepted": 200,
+        "acceptance_rate": 1.0,
+        "mean_pairwise_keyframe_angle_distance_deg": 611.7449267730268,
+        "max_joint_delta_deg_mean": 14.370777604198194,
+        "max_joint_delta_deg_max": 20.781994966686284,
+        "first_accepted_seed": 1000
+      },
+      "shy_hide": {
+        "candidates": 200,
+        "accepted": 200,
+        "acceptance_rate": 1.0,
+        "mean_pairwise_keyframe_angle_distance_deg": 74.7884445205146,
+        "max_joint_delta_deg_mean": 12.378903491803442,
+        "max_joint_delta_deg_max": 15.750402116271587,
+        "first_accepted_seed": 1000
+      },
+      "shy_hide_control": {
+        "candidates": 200,
+        "accepted": 182,
+        "acceptance_rate": 0.91,
+        "mean_pairwise_keyframe_angle_distance_deg": 706.0868491371297,
+        "max_joint_delta_deg_mean": 24.54861339705269,
+        "max_joint_delta_deg_max": 34.65451682809548,
+        "first_accepted_seed": 1000
+      }
+    },
+    "exported_first_accepted": {
+      "wave": {
+        "file": "generated_wave_seed1000.json",
+        "seed": 1000,
+        "reload_scene_equal": true
+      },
+      "bow": {
+        "file": "generated_bow_seed1000.json",
+        "seed": 1000,
+        "reload_scene_equal": true
+      },
+      "reach": {
+        "file": "generated_reach_seed1000.json",
+        "seed": 1000,
+        "reload_scene_equal": true
+      },
+      "idle": {
+        "file": "generated_idle_seed1000.json",
+        "seed": 1000,
+        "reload_scene_equal": true
+      },
+      "shy_hide": {
+        "file": "generated_shy_hide_seed1000.json",
+        "seed": 1000,
+        "reload_scene_equal": true
+      }
+    },
+    "trainable_parameters": 0,
+    "bound": "procedural variation around authored presets; not neural generation, no new-action/likeness claim"
+  },
+  "camera_light": {
+    "camera_by_scene": {
+      "wave": {
+        "wide": {
+          "preset": "wide",
+          "zoom": 0.8,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.15197548589372878,
+          "centre_offset_mean": 0.13643674027943029,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 1.2412670766236366e-16
+        },
+        "medium": {
+          "preset": "medium",
+          "zoom": 1.0,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.23746169670895118,
+          "centre_offset_mean": 0.17054592534928786,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 5.551115123125783e-17
+        },
+        "close_shy": {
+          "preset": "close_shy",
+          "zoom": 1.6,
+          "centre": [
+            3.469446951953614e-17,
+            0.5125
+          ],
+          "subject_bbox_area_fraction_mean": 0.6079019435749151,
+          "centre_offset_mean": 0.8224337667299269,
+          "clipped_joint_frame_fraction": 0.33035714285714285,
+          "inverse_transform_max_error": 1.3877787807814457e-16
+        },
+        "brave_wide": {
+          "preset": "brave_wide",
+          "zoom": 0.9,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.19234397433425046,
+          "centre_offset_mean": 0.15349133281435912,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 1.2412670766236366e-16
+        }
+      },
+      "shy_hide": {
+        "wide": {
+          "preset": "wide",
+          "zoom": 0.8,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.19506800869327826,
+          "centre_offset_mean": 0.0859112969096919,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 1.2412670766236366e-16
+        },
+        "medium": {
+          "preset": "medium",
+          "zoom": 1.0,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.3047937635832472,
+          "centre_offset_mean": 0.10738912113711489,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 5.551115123125783e-17
+        },
+        "close_shy": {
+          "preset": "close_shy",
+          "zoom": 1.6,
+          "centre": [
+            3.469446951953614e-17,
+            0.5125
+          ],
+          "subject_bbox_area_fraction_mean": 0.780272034773113,
+          "centre_offset_mean": 0.8261229942671531,
+          "clipped_joint_frame_fraction": 0.2767857142857143,
+          "inverse_transform_max_error": 2.2247786310271853e-16
+        },
+        "brave_wide": {
+          "preset": "brave_wide",
+          "zoom": 0.9,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.24688294850243026,
+          "centre_offset_mean": 0.09665020902340339,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 1.2412670766236366e-16
+        }
+      }
+    },
+    "light_on_anime_stand_render": {
+      "warm_safe": {
+        "preset": "warm_safe",
+        "gain": [
+          1.08,
+          1.0,
+          0.88
+        ],
+        "intensity": 1.0,
+        "mean_luminance": 227.08061535736078,
+        "luminance_std": 45.50990246084521,
+        "clipped_pixel_fraction": 0.2938550313313802
+      },
+      "cool_fear": {
+        "preset": "cool_fear",
+        "gain": [
+          0.88,
+          0.96,
+          1.12
+        ],
+        "intensity": 0.8,
+        "mean_luminance": 172.064436826416,
+        "luminance_std": 34.70022162404312,
+        "clipped_pixel_fraction": 0.0
+      },
+      "glow_making": {
+        "preset": "glow_making",
+        "gain": [
+          1.05,
+          1.02,
+          0.95
+        ],
+        "intensity": 1.15,
+        "mean_luminance": 241.48054954185676,
+        "luminance_std": 46.2465683393607,
+        "clipped_pixel_fraction": 0.882745107014974
+      },
+      "neutral": {
+        "preset": "neutral",
+        "gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "intensity": 1.0,
+        "mean_luminance": 225.3692029228211,
+        "luminance_std": 45.320752601481864,
+        "clipped_pixel_fraction": 0.0
+      }
+    },
+    "artifact": "camera_close_shy_warm.svg",
+    "bound": "presentation descriptors only; no acting/identity claim"
+  },
+  "style_descriptor": {
+    "pairs": {
+      "anime_stand_to_owner_reference": {
+        "target": "user/files/1002039962_0_qw60.jpg",
+        "target_resized": "512x512",
+        "descriptor_distance_before": 2.5800951490215227,
+        "descriptor_distance_after": 2.491379615537698,
+        "shuffled_control_distance_after": 2.491379615537698,
+        "gradient_correlation_before_after": 0.7574705217913508,
+        "source_mean_saturation": 0.06925507077602185,
+        "target_mean_saturation": 0.22148460439095657,
+        "output_mean_saturation": 0.0530228547425667,
+        "source_edge_density": 0.004974157089026201,
+        "output_edge_density": 0.006353676570024775
+      },
+      "capsule_stand_to_model_sheet": {
+        "target": "your_files/uai-model-sheet/model-sheet-v1.webp",
+        "target_resized": "512x512",
+        "descriptor_distance_before": 1.4654704374425551,
+        "descriptor_distance_after": 1.4453558890926526,
+        "shuffled_control_distance_after": 1.4453558890926526,
+        "gradient_correlation_before_after": 0.9550398119718772,
+        "source_mean_saturation": 0.0834415635787869,
+        "target_mean_saturation": 0.1764896796759309,
+        "output_mean_saturation": 0.02157638027564534,
+        "source_edge_density": 0.004627729033045941,
+        "output_edge_density": 0.006824580730039924
+      },
+      "anime_wave_to_avatar": {
+        "target": "avatars/avatar-1797025422350540551-1.webp",
+        "target_resized": "512x512",
+        "descriptor_distance_before": 1.422692108154297,
+        "descriptor_distance_after": 1.3657302649055938,
+        "shuffled_control_distance_after": 1.3657302649055938,
+        "gradient_correlation_before_after": 0.7688970258957774,
+        "source_mean_saturation": 0.0695028015676566,
+        "target_mean_saturation": 0.16367659813544994,
+        "output_mean_saturation": 0.04927623381675453,
+        "source_edge_density": 0.005188261551100933,
+        "output_edge_density": 0.006487542396117307
+      }
+    },
+    "trainable_parameters": 0,
+    "bound": "per-channel histogram matching (colour statistics) only; not neural style transfer/likeness/identity; GT joints unchanged by construction"
+  },
+  "integrated": {
+    "instructions": [
+      {
+        "instruction": "wave then bow while reaching",
+        "segments": [
+          {
+            "sequential": "wave",
+            "parallel": []
+          },
+          {
+            "sequential": "bow",
+            "parallel": [
+              "reach"
+            ]
+          }
+        ],
+        "actions": [
+          "wave",
+          "bow"
+        ],
+        "unknown_words": [],
+        "capacitor": {
+          "self": "miss_shy_lady",
+          "charge": 4,
+          "stored": 4,
+          "carried_remainder": 0,
+          "delay_ms": 900,
+          "primary_leak": "hand",
+          "expression_cap": 2,
+          "channel_levels": {
+            "gaze": 1,
+            "hand": 2,
+            "breath": 1,
+            "voice": 1,
+            "posture": 1,
+            "blush": 1,
+            "sweat": 1,
+            "timing": 1,
+            "silence": 1,
+            "object": 1
+          },
+          "secondary_cap_respected": true,
+          "release_required": false,
+          "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+        },
+        "camera_preset": "medium",
+        "camera_metrics": {
+          "preset": "medium",
+          "zoom": 1.0,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.21600607202007288,
+          "centre_offset_mean": 0.15109292925705356,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 5.551115123125783e-17
+        },
+        "light_preset": "warm_safe",
+        "frames": 97,
+        "duration_s": 4.0,
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "failed_requirements": [],
+        "export_file": "integrated_0.json",
+        "reload_scene_equal": true,
+        "local_edit": {
+          "segment": 0,
+          "new_action": "idle",
+          "outside_keyframes_bit_identical": true,
+          "outside_keyframes": 4
+        }
+      },
+      {
+        "instruction": "hide then wave then bow",
+        "segments": [
+          {
+            "sequential": "shy_hide",
+            "parallel": []
+          },
+          {
+            "sequential": "wave",
+            "parallel": []
+          },
+          {
+            "sequential": "bow",
+            "parallel": []
+          }
+        ],
+        "actions": [
+          "shy_hide",
+          "wave",
+          "bow"
+        ],
+        "unknown_words": [],
+        "capacitor": {
+          "self": "miss_shy_lady",
+          "charge": 4,
+          "stored": 4,
+          "carried_remainder": 0,
+          "delay_ms": 900,
+          "primary_leak": "hand",
+          "expression_cap": 2,
+          "channel_levels": {
+            "gaze": 1,
+            "hand": 2,
+            "breath": 1,
+            "voice": 1,
+            "posture": 1,
+            "blush": 1,
+            "sweat": 1,
+            "timing": 1,
+            "silence": 1,
+            "object": 1
+          },
+          "secondary_cap_respected": true,
+          "release_required": false,
+          "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+        },
+        "camera_preset": "close_shy",
+        "camera_metrics": {
+          "preset": "close_shy",
+          "zoom": 1.6,
+          "centre": [
+            3.469446951953614e-17,
+            0.5125
+          ],
+          "subject_bbox_area_fraction_mean": 0.6311871989193847,
+          "centre_offset_mean": 0.8351268150752309,
+          "clipped_joint_frame_fraction": 0.30603448275862066,
+          "inverse_transform_max_error": 3.3306690738754696e-16
+        },
+        "light_preset": "warm_safe",
+        "frames": 145,
+        "duration_s": 6.0,
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "failed_requirements": [],
+        "export_file": "integrated_1.json",
+        "reload_scene_equal": true,
+        "local_edit": {
+          "segment": 0,
+          "new_action": "idle",
+          "outside_keyframes_bit_identical": true,
+          "outside_keyframes": 8
+        }
+      },
+      {
+        "instruction": "reach then idle then hide",
+        "segments": [
+          {
+            "sequential": "reach",
+            "parallel": []
+          },
+          {
+            "sequential": "idle",
+            "parallel": []
+          },
+          {
+            "sequential": "shy_hide",
+            "parallel": []
+          }
+        ],
+        "actions": [
+          "reach",
+          "idle",
+          "shy_hide"
+        ],
+        "unknown_words": [],
+        "capacitor": {
+          "self": "miss_shy_lady",
+          "charge": 4,
+          "stored": 4,
+          "carried_remainder": 0,
+          "delay_ms": 900,
+          "primary_leak": "hand",
+          "expression_cap": 2,
+          "channel_levels": {
+            "gaze": 1,
+            "hand": 2,
+            "breath": 1,
+            "voice": 1,
+            "posture": 1,
+            "blush": 1,
+            "sweat": 1,
+            "timing": 1,
+            "silence": 1,
+            "object": 1
+          },
+          "secondary_cap_respected": true,
+          "release_required": false,
+          "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+        },
+        "camera_preset": "close_shy",
+        "camera_metrics": {
+          "preset": "close_shy",
+          "zoom": 1.6,
+          "centre": [
+            3.469446951953614e-17,
+            0.5125
+          ],
+          "subject_bbox_area_fraction_mean": 0.6037957419520411,
+          "centre_offset_mean": 0.8161009300579412,
+          "clipped_joint_frame_fraction": 0.33577586206896554,
+          "inverse_transform_max_error": 2.2247786310271853e-16
+        },
+        "light_preset": "warm_safe",
+        "frames": 145,
+        "duration_s": 6.0,
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "failed_requirements": [],
+        "export_file": "integrated_2.json",
+        "reload_scene_equal": true,
+        "local_edit": {
+          "segment": 0,
+          "new_action": "idle",
+          "outside_keyframes_bit_identical": true,
+          "outside_keyframes": 6
+        }
+      },
+      {
+        "instruction": "bow while waving then reach",
+        "segments": [
+          {
+            "sequential": "bow",
+            "parallel": [
+              "wave"
+            ]
+          },
+          {
+            "sequential": "reach",
+            "parallel": []
+          }
+        ],
+        "actions": [
+          "bow",
+          "reach"
+        ],
+        "unknown_words": [],
+        "capacitor": {
+          "self": "miss_shy_lady",
+          "charge": 4,
+          "stored": 4,
+          "carried_remainder": 0,
+          "delay_ms": 900,
+          "primary_leak": "hand",
+          "expression_cap": 2,
+          "channel_levels": {
+            "gaze": 1,
+            "hand": 2,
+            "breath": 1,
+            "voice": 1,
+            "posture": 1,
+            "blush": 1,
+            "sweat": 1,
+            "timing": 1,
+            "silence": 1,
+            "object": 1
+          },
+          "secondary_cap_respected": true,
+          "release_required": false,
+          "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+        },
+        "camera_preset": "medium",
+        "camera_metrics": {
+          "preset": "medium",
+          "zoom": 1.0,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.22209796719427996,
+          "centre_offset_mean": 0.1622275343556221,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 5.551115123125783e-17
+        },
+        "light_preset": "warm_safe",
+        "frames": 97,
+        "duration_s": 4.0,
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "failed_requirements": [],
+        "export_file": "integrated_3.json",
+        "reload_scene_equal": true,
+        "local_edit": {
+          "segment": 0,
+          "new_action": "idle",
+          "outside_keyframes_bit_identical": true,
+          "outside_keyframes": 3
+        }
+      },
+      {
+        "instruction": "dance then jump",
+        "segments": [
+          {
+            "sequential": "idle",
+            "parallel": []
+          },
+          {
+            "sequential": "idle",
+            "parallel": []
+          }
+        ],
+        "actions": [
+          "idle",
+          "idle"
+        ],
+        "unknown_words": [
+          "dance",
+          "jump"
+        ],
+        "capacitor": {
+          "self": "miss_shy_lady",
+          "charge": 4,
+          "stored": 4,
+          "carried_remainder": 0,
+          "delay_ms": 900,
+          "primary_leak": "hand",
+          "expression_cap": 2,
+          "channel_levels": {
+            "gaze": 1,
+            "hand": 2,
+            "breath": 1,
+            "voice": 1,
+            "posture": 1,
+            "blush": 1,
+            "sweat": 1,
+            "timing": 1,
+            "silence": 1,
+            "object": 1
+          },
+          "secondary_cap_respected": true,
+          "release_required": false,
+          "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+        },
+        "camera_preset": "medium",
+        "camera_metrics": {
+          "preset": "medium",
+          "zoom": 1.0,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.14933826297702885,
+          "centre_offset_mean": 0.07591811692143542,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 2.7755575615628914e-17
+        },
+        "light_preset": "warm_safe",
+        "frames": 97,
+        "duration_s": 4.0,
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "failed_requirements": [],
+        "export_file": "integrated_4.json",
+        "reload_scene_equal": true,
+        "local_edit": {
+          "segment": 0,
+          "new_action": "idle",
+          "outside_keyframes_bit_identical": true,
+          "outside_keyframes": 3
+        }
+      },
+      {
+        "instruction": "stand then reach while hiding",
+        "segments": [
+          {
+            "sequential": "idle",
+            "parallel": []
+          },
+          {
+            "sequential": "reach",
+            "parallel": [
+              "shy_hide"
+            ]
+          }
+        ],
+        "actions": [
+          "idle",
+          "reach"
+        ],
+        "unknown_words": [],
+        "capacitor": {
+          "self": "miss_shy_lady",
+          "charge": 4,
+          "stored": 4,
+          "carried_remainder": 0,
+          "delay_ms": 900,
+          "primary_leak": "hand",
+          "expression_cap": 2,
+          "channel_levels": {
+            "gaze": 1,
+            "hand": 2,
+            "breath": 1,
+            "voice": 1,
+            "posture": 1,
+            "blush": 1,
+            "sweat": 1,
+            "timing": 1,
+            "silence": 1,
+            "object": 1
+          },
+          "secondary_cap_respected": true,
+          "release_required": false,
+          "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+        },
+        "camera_preset": "medium",
+        "camera_metrics": {
+          "preset": "medium",
+          "zoom": 1.0,
+          "centre": [
+            0.0,
+            0.1
+          ],
+          "subject_bbox_area_fraction_mean": 0.2000115437490323,
+          "centre_offset_mean": 0.13485913100377186,
+          "clipped_joint_frame_fraction": 0.0,
+          "inverse_transform_max_error": 5.551115123125783e-17
+        },
+        "light_preset": "warm_safe",
+        "frames": 97,
+        "duration_s": 4.0,
+        "evaluation_passed": 8,
+        "evaluation_total": 8,
+        "failed_requirements": [],
+        "export_file": "integrated_5.json",
+        "reload_scene_equal": true,
+        "local_edit": {
+          "segment": 0,
+          "new_action": "idle",
+          "outside_keyframes_bit_identical": true,
+          "outside_keyframes": 3
+        }
+      }
+    ],
+    "bound": "keyword compound parsing; novel verbs default idle (limitation); parallel segments parsed, sequential segment drives keyframes (stage-3 bound)"
+  },
+  "bounds": [
+    "Synthetic/descriptor results measure exact assets/settings only",
+    "Imported MediaPipe model frozen; identity/likeness not established",
+    "Generative = procedural preset perturbation, style = histogram matching; neither is neural generation/transfer",
+    "No general/pro claim; prior failures stand"
+  ]
+}

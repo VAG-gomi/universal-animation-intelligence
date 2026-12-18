@@ -1,0 +1,265 @@
+{
+ "protocol": "Race26 owner: learned pixels full animation breaking. Diagnose race25 limits (30x30 pooled macroblocks, 15/64 DCT freqs, PCA K80); fix full-detail: 60x60 blocks no pooling, all 64 DCT freqs (invertible == pixel space), phase PCA on full-detail deviation panels, K smallest in sweep (80,160,320,480; 480 amended in after var-frac@320=0.9861<0.99 known, before any K480 result, owner no-limits) with var_frac>=0.99; K=full only as memorization ceiling, not deliverable; seed idle panel2 only, 60 panels, identification as race25; numbers vs copy + boundary/laplacian breaking metrics vs race25 baseline; seen-loop memorized subspace bound, LOCO FAIL stands; no external intelligence, no own-output training, training panels race20 representations of actual loops.",
+ "protocol_sha256": "d56f6ed702129415d9e8fda389318bf03bee2b15f0bb8fef6de1140c4b9f00b7",
+ "external_intelligence_in_loop": false,
+ "own_output_training": false,
+ "raw_trace_overlay_in_replica": false,
+ "seed_only": true,
+ "training_material": "race20 .uai representation panels of actual loops (budget1 lossy, same as race25); sha256 below",
+ "representation_sha256": {
+  "idle": "1728715c24dec5c222f7e629ab1bca5f88e4a2c74a30d536755e732e4d0e3f78",
+  "making_something": "297c9f5ac8daf32d0df6df49e69d5040d2dc8a655999bf0bd5f5892fac78f3a9",
+  "milestone_level_up": "1905b48bb91af42840180a2ef3eaa097287c5faddca2d9cca85c3757285f451b",
+  "waking": "a914b81543279be62b61b26725110af5c2c0d66a97e8e82ecb84ebfac13feeaf",
+  "working": "c33eafcd03d5ecd95cdbc4f05948a2aebdeddbbb8bee4df89742cbcdb763901b"
+ },
+ "diagnosis_race25_breaking": [
+  "30x30 macroblocks: 16px cells, 2x2 DCT blocks pooled (averaged) -> block artifacts, smeared edges",
+  "only DCT u+v<=4 (15/64 freqs): high-freq detail (hair/plaid/blush/line) has no channel to move through -> ghosting/breaking when character moves",
+  "PCA K=80 truncation on top; spacing magnitude 0.659 vs actual 2.193 = motion energy lost"
+ ],
+ "race25_baseline": {
+  "identified_loop": "idle",
+  "identified_phase": 2,
+  "loop_distances": {
+   "idle": 0.8931,
+   "making_something": 2.3372,
+   "milestone_level_up": 1.8287,
+   "waking": 1.8207,
+   "working": 2.6133
+  },
+  "mode": "phase",
+  "deep_vs_actual": {
+   "mae": 11.9364,
+   "mae_per_channel": [
+    12.6828,
+    11.7898,
+    11.3366
+   ],
+   "psnr_db": 19.777,
+   "exact_pixel_frac": 0.02,
+   "pct_diff_le_1": 0.1731,
+   "pct_diff_gt_5": 0.442987,
+   "max_diff": 318,
+   "per_frame_mae_first_mid_last": [
+    3.1452,
+    10.7563,
+    18.2367
+   ],
+   "per_frame_mae_max": 18.2367,
+   "spacing_original_median": 2.1926,
+   "spacing_replica_median": 0.6594,
+   "spacing_abs_error_mean": 1.6867,
+   "spacing_corr": 0.9678
+  },
+  "copy_seed_mae": 12.9212,
+  "shuffled_gen_mae": 16.1202,
+  "breaking_diagnostics": {
+   "boundary_ratio_16px_actual": 1.0762,
+   "boundary_ratio_16px_gen": 1.706,
+   "boundary_ratio_8px_actual": 1.0583,
+   "boundary_ratio_8px_gen": 1.7014,
+   "laplacian_energy_actual": 13.5144,
+   "laplacian_energy_gen": 15.9072,
+   "laplacian_ratio_gen_over_actual": 1.1771
+  }
+ },
+ "full_detail": {
+  "construction": "60x60 blocks, no pooling, all 64 DCT freqs x3 (invertible == pixel space); phase PCA on full-detail deviation panels",
+  "deviation_dim_per_panel": 691200,
+  "n_train_panels": 600,
+  "var_frac_by_K": {
+   "80": 0.8593,
+   "160": 0.9325,
+   "320": 0.9861,
+   "480": 0.9984
+  },
+  "K_criterion": "smallest sweep K with var_frac>=0.99, declared pre-run",
+  "K_main": 480,
+  "identified_loop": "idle",
+  "identified_phase": 2,
+  "bound": "seen-loop memorized phase advance in learned subspace; not novel acting; LOCO FAIL (race25) stands, full detail does not fix transfer",
+  "K_80": {
+   "deep_vs_actual": {
+    "mae": 7.5766,
+    "mae_per_channel": [
+     7.9827,
+     7.4766,
+     7.2704
+    ],
+    "psnr_db": 23.999,
+    "exact_pixel_frac": 0.026,
+    "pct_diff_le_1": 0.1685,
+    "pct_diff_gt_5": 0.395905,
+    "max_diff": 299,
+    "per_frame_mae_first_mid_last": [
+     3.2616,
+     6.1908,
+     9.1692
+    ],
+    "per_frame_mae_max": 10.0112,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 1.1079,
+    "spacing_abs_error_mean": 1.2246,
+    "spacing_corr": 0.9887
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 15.315,
+   "breaking_diagnostics": {
+    "boundary_ratio_16px_actual": 1.0762,
+    "boundary_ratio_16px_gen": 1.0773,
+    "boundary_ratio_8px_actual": 1.0583,
+    "boundary_ratio_8px_gen": 1.0593,
+    "laplacian_energy_actual": 13.5144,
+    "laplacian_energy_gen": 15.0882,
+    "laplacian_ratio_gen_over_actual": 1.1165
+   }
+  },
+  "K_160": {
+   "deep_vs_actual": {
+    "mae": 5.7201,
+    "mae_per_channel": [
+     5.9702,
+     5.6499,
+     5.5403
+    ],
+    "psnr_db": 26.004,
+    "exact_pixel_frac": 0.026,
+    "pct_diff_le_1": 0.213,
+    "pct_diff_gt_5": 0.31142,
+    "max_diff": 293,
+    "per_frame_mae_first_mid_last": [
+     3.2552,
+     4.8975,
+     6.648
+    ],
+    "per_frame_mae_max": 7.4646,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 1.4504,
+    "spacing_abs_error_mean": 0.7439,
+    "spacing_corr": 0.9863
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 14.8299,
+   "breaking_diagnostics": {
+    "boundary_ratio_16px_actual": 1.0762,
+    "boundary_ratio_16px_gen": 1.0801,
+    "boundary_ratio_8px_actual": 1.0583,
+    "boundary_ratio_8px_gen": 1.0584,
+    "laplacian_energy_actual": 13.5144,
+    "laplacian_energy_gen": 15.3174,
+    "laplacian_ratio_gen_over_actual": 1.1334
+   }
+  },
+  "K_320": {
+   "deep_vs_actual": {
+    "mae": 3.1055,
+    "mae_per_channel": [
+     3.2018,
+     3.0657,
+     3.0489
+    ],
+    "psnr_db": 30.339,
+    "exact_pixel_frac": 0.026,
+    "pct_diff_le_1": 0.4037,
+    "pct_diff_gt_5": 0.171788,
+    "max_diff": 232,
+    "per_frame_mae_first_mid_last": [
+     2.8779,
+     2.6775,
+     3.6865
+    ],
+    "per_frame_mae_max": 3.8854,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 1.7922,
+    "spacing_abs_error_mean": 0.3767,
+    "spacing_corr": 0.9956
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 14.0082,
+   "breaking_diagnostics": {
+    "boundary_ratio_16px_actual": 1.0762,
+    "boundary_ratio_16px_gen": 1.0794,
+    "boundary_ratio_8px_actual": 1.0583,
+    "boundary_ratio_8px_gen": 1.0509,
+    "laplacian_energy_actual": 13.5144,
+    "laplacian_energy_gen": 15.4889,
+    "laplacian_ratio_gen_over_actual": 1.1461
+   }
+  },
+  "K_480": {
+   "deep_vs_actual": {
+    "mae": 0.4477,
+    "mae_per_channel": [
+     0.4524,
+     0.4392,
+     0.4515
+    ],
+    "psnr_db": 43.077,
+    "exact_pixel_frac": 0.026,
+    "pct_diff_le_1": 0.8754,
+    "pct_diff_gt_5": 0.014595,
+    "max_diff": 101,
+    "per_frame_mae_first_mid_last": [
+     0.3041,
+     0.6333,
+     0.1205
+    ],
+    "per_frame_mae_max": 0.8851,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 2.241,
+    "spacing_abs_error_mean": 0.0544,
+    "spacing_corr": 0.9993
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 13.1611,
+   "breaking_diagnostics": {
+    "boundary_ratio_16px_actual": 1.0762,
+    "boundary_ratio_16px_gen": 1.0737,
+    "boundary_ratio_8px_actual": 1.0583,
+    "boundary_ratio_8px_gen": 1.0555,
+    "laplacian_energy_actual": 13.5144,
+    "laplacian_energy_gen": 13.4926,
+    "laplacian_ratio_gen_over_actual": 0.9984
+   }
+  },
+  "K_full_ceiling": {
+   "deep_vs_actual": {
+    "mae": 0.0,
+    "mae_per_channel": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "psnr_db": 192.602,
+    "exact_pixel_frac": 0.6628,
+    "pct_diff_le_1": 1.0,
+    "pct_diff_gt_5": 0.0,
+    "max_diff": 0,
+    "per_frame_mae_first_mid_last": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "per_frame_mae_max": 0.0,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 2.1926,
+    "spacing_abs_error_mean": 0.0,
+    "spacing_corr": 1.0
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 13.1123,
+   "breaking_diagnostics": {
+    "boundary_ratio_16px_actual": 1.0762,
+    "boundary_ratio_16px_gen": 1.0762,
+    "boundary_ratio_8px_actual": 1.0583,
+    "boundary_ratio_8px_gen": 1.0583,
+    "laplacian_energy_actual": 13.5144,
+    "laplacian_energy_gen": 13.5144,
+    "laplacian_ratio_gen_over_actual": 1.0
+   },
+   "bound": "MEMORIZATION CEILING ONLY: delta = stored future trajectory; codec memorization, not learning, not the deliverable"
+  }
+ },
+ "runtime_s": 687.5
+}

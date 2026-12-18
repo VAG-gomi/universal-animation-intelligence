@@ -1,0 +1,1192 @@
+{
+ "protocol": "Race22: owner fix race21 + attention algorithm. Learn block-motion + keyframe-delta DCT (30x30 macroblocks, 15 low freqs x3=45ch) from race20 representations of actual loops only; construction adds predicted delta coefficients (expression/area change, no warp/centroids); explicit single-head local spatial-temporal Q/K/V attention 27 tokens/query diagonal projections (not transformer, doubt ranking is not attention) with learned Wv; ablation attention vs no-attention; LOCO h1/4/8/15 panel MAE vs persistence/copy + linear; generate held-out idle 60 panels seed panel2 thought doubt/direction/math/verifier; no external intelligence, no own-output training; bound codec measurement.",
+ "protocol_sha256": "81bf702d5e36e2d0b27375be3f3f4c379ecd9486014d5f72f3c0f178a3e682d3",
+ "owner_verdict": "100% PASS race20; race21 FAIL, owner: fix that",
+ "external_intelligence_in_loop": false,
+ "own_output_training": false,
+ "training_material": "race20 .uai representations of actual loops (delta DCT measured from representation panels), sha256 below",
+ "representation_sha256": {
+  "idle": "1728715c24dec5c222f7e629ab1bca5f88e4a2c74a30d536755e732e4d0e3f78",
+  "making_something": "297c9f5ac8daf32d0df6df49e69d5040d2dc8a655999bf0bd5f5892fac78f3a9",
+  "milestone_level_up": "1905b48bb91af42840180a2ef3eaa097287c5faddca2d9cca85c3757285f451b",
+  "waking": "a914b81543279be62b61b26725110af5c2c0d66a97e8e82ecb84ebfac13feeaf",
+  "working": "c33eafcd03d5ecd95cdbc4f05948a2aebdeddbbb8bee4df89742cbcdb763901b"
+ },
+ "space": {
+  "macroblocks": [
+   30,
+   30
+  ],
+  "freqs": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "channels": 45
+ },
+ "loco": {
+  "idle": {
+   "train_loops": [
+    "making_something",
+    "milestone_level_up",
+    "waking",
+    "working"
+   ],
+   "params": {
+    "ar_weights": 135,
+    "whitening_scales_Wq_Wk": 45,
+    "attention_Wv_diagonal": 45,
+    "gain": 1,
+    "total_learned": 226,
+    "attention": "single-head local spatial-temporal Q/K/V, 27 tokens/query, diagonal projections; not a transformer"
+   },
+   "gain_fitted_train": 0.9939,
+   "attention_beta_mean": -0.0057,
+   "attention_beta_range": [
+    -0.0168,
+    0.0417
+   ],
+   "starts": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+   ],
+   "horizons": {
+    "1": {
+     "attention": 3.9733,
+     "no_attention": 3.9612,
+     "persistence": 3.8036,
+     "linear": 5.6788,
+     "oracle_macro_delta": 3.8429
+    },
+    "4": {
+     "attention": 8.6455,
+     "no_attention": 8.6519,
+     "persistence": 8.6347,
+     "linear": 19.5076,
+     "oracle_macro_delta": 7.3735
+    },
+    "8": {
+     "attention": 12.142,
+     "no_attention": 12.1368,
+     "persistence": 12.1232,
+     "linear": 36.42,
+     "oracle_macro_delta": 9.6375
+    },
+    "15": {
+     "attention": 16.4089,
+     "no_attention": 16.4005,
+     "persistence": 16.3955,
+     "linear": 64.788,
+     "oracle_macro_delta": 11.9372
+    }
+   }
+  },
+  "making_something": {
+   "train_loops": [
+    "idle",
+    "milestone_level_up",
+    "waking",
+    "working"
+   ],
+   "params": {
+    "ar_weights": 135,
+    "whitening_scales_Wq_Wk": 45,
+    "attention_Wv_diagonal": 45,
+    "gain": 1,
+    "total_learned": 226,
+    "attention": "single-head local spatial-temporal Q/K/V, 27 tokens/query, diagonal projections; not a transformer"
+   },
+   "gain_fitted_train": 0.9927,
+   "attention_beta_mean": -0.0069,
+   "attention_beta_range": [
+    -0.0182,
+    0.0411
+   ],
+   "starts": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+   ],
+   "horizons": {
+    "1": {
+     "attention": 3.0556,
+     "no_attention": 3.0538,
+     "persistence": 2.9888,
+     "linear": 4.075,
+     "oracle_macro_delta": 2.8357
+    },
+    "4": {
+     "attention": 7.4125,
+     "no_attention": 7.4242,
+     "persistence": 7.4376,
+     "linear": 14.9189,
+     "oracle_macro_delta": 6.1975
+    },
+    "8": {
+     "attention": 10.4868,
+     "no_attention": 10.4922,
+     "persistence": 10.5005,
+     "linear": 28.6742,
+     "oracle_macro_delta": 8.2057
+    },
+    "15": {
+     "attention": 13.531,
+     "no_attention": 13.5284,
+     "persistence": 13.5329,
+     "linear": 51.4901,
+     "oracle_macro_delta": 10.006
+    }
+   }
+  },
+  "milestone_level_up": {
+   "train_loops": [
+    "idle",
+    "making_something",
+    "waking",
+    "working"
+   ],
+   "params": {
+    "ar_weights": 135,
+    "whitening_scales_Wq_Wk": 45,
+    "attention_Wv_diagonal": 45,
+    "gain": 1,
+    "total_learned": 226,
+    "attention": "single-head local spatial-temporal Q/K/V, 27 tokens/query, diagonal projections; not a transformer"
+   },
+   "gain_fitted_train": 0.9912,
+   "attention_beta_mean": -0.0067,
+   "attention_beta_range": [
+    -0.0267,
+    0.0499
+   ],
+   "starts": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+   ],
+   "horizons": {
+    "1": {
+     "attention": 10.6366,
+     "no_attention": 10.5666,
+     "persistence": 10.2864,
+     "linear": 16.5506,
+     "oracle_macro_delta": 9.4883
+    },
+    "4": {
+     "attention": 20.6336,
+     "no_attention": 20.4104,
+     "persistence": 20.1924,
+     "linear": 54.0519,
+     "oracle_macro_delta": 15.5878
+    },
+    "8": {
+     "attention": 25.5492,
+     "no_attention": 25.3392,
+     "persistence": 25.1071,
+     "linear": 98.3709,
+     "oracle_macro_delta": 17.3282
+    },
+    "15": {
+     "attention": 29.2896,
+     "no_attention": 29.1033,
+     "persistence": 28.9199,
+     "linear": 173.0557,
+     "oracle_macro_delta": 19.0232
+    }
+   }
+  },
+  "waking": {
+   "train_loops": [
+    "idle",
+    "making_something",
+    "milestone_level_up",
+    "working"
+   ],
+   "params": {
+    "ar_weights": 135,
+    "whitening_scales_Wq_Wk": 45,
+    "attention_Wv_diagonal": 45,
+    "gain": 1,
+    "total_learned": 226,
+    "attention": "single-head local spatial-temporal Q/K/V, 27 tokens/query, diagonal projections; not a transformer"
+   },
+   "gain_fitted_train": 1.0058,
+   "attention_beta_mean": -0.0089,
+   "attention_beta_range": [
+    -0.0226,
+    0.0319
+   ],
+   "starts": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+   ],
+   "horizons": {
+    "1": {
+     "attention": 9.3103,
+     "no_attention": 9.2698,
+     "persistence": 8.9214,
+     "linear": 13.8955,
+     "oracle_macro_delta": 8.0554
+    },
+    "4": {
+     "attention": 22.6764,
+     "no_attention": 22.64,
+     "persistence": 22.5368,
+     "linear": 49.1685,
+     "oracle_macro_delta": 13.6587
+    },
+    "8": {
+     "attention": 32.583,
+     "no_attention": 32.5088,
+     "persistence": 32.4007,
+     "linear": 90.4969,
+     "oracle_macro_delta": 17.5509
+    },
+    "15": {
+     "attention": 44.8678,
+     "no_attention": 44.7971,
+     "persistence": 44.7085,
+     "linear": 159.1915,
+     "oracle_macro_delta": 20.076
+    }
+   }
+  },
+  "working": {
+   "train_loops": [
+    "idle",
+    "making_something",
+    "milestone_level_up",
+    "waking"
+   ],
+   "params": {
+    "ar_weights": 135,
+    "whitening_scales_Wq_Wk": 45,
+    "attention_Wv_diagonal": 45,
+    "gain": 1,
+    "total_learned": 226,
+    "attention": "single-head local spatial-temporal Q/K/V, 27 tokens/query, diagonal projections; not a transformer"
+   },
+   "gain_fitted_train": 0.9952,
+   "attention_beta_mean": -0.0075,
+   "attention_beta_range": [
+    -0.0187,
+    0.0414
+   ],
+   "starts": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+   ],
+   "horizons": {
+    "1": {
+     "attention": 1.7007,
+     "no_attention": 1.694,
+     "persistence": 1.5398,
+     "linear": 2.148,
+     "oracle_macro_delta": 1.6444
+    },
+    "4": {
+     "attention": 3.9152,
+     "no_attention": 3.9092,
+     "persistence": 3.8602,
+     "linear": 8.2073,
+     "oracle_macro_delta": 4.1178
+    },
+    "8": {
+     "attention": 5.8665,
+     "no_attention": 5.8618,
+     "persistence": 5.8362,
+     "linear": 16.404,
+     "oracle_macro_delta": 6.1035
+    },
+    "15": {
+     "attention": 7.7668,
+     "no_attention": 7.7636,
+     "persistence": 7.752,
+     "linear": 29.6427,
+     "oracle_macro_delta": 7.751
+    }
+   }
+  }
+ },
+ "generation": {
+  "held_loop": "idle",
+  "panels": 60,
+  "seed": "representation panel 2 (declared) + measured delta context",
+  "train_spacing_median": 3.3266,
+  "attention": {
+   "deep_vs_actual": {
+    "mae": 12.9251,
+    "mae_per_channel": [
+     14.0398,
+     12.7164,
+     12.0191
+    ],
+    "psnr_db": 17.299,
+    "exact_pixel_frac": 0.011,
+    "pct_diff_le_1": 0.4026,
+    "pct_diff_gt_5": 0.32804,
+    "max_diff": 255,
+    "per_frame_mae_first_mid_last": [
+     2.9318,
+     10.4935,
+     25.4979
+    ],
+    "per_frame_mae_max": 25.4979,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 0.0047,
+    "spacing_abs_error_mean": 3.0306,
+    "spacing_corr": -0.2714
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 12.9261,
+   "race21_warp_mae": 28.42,
+   "thought_log": [
+    {
+     "panel": 3,
+     "attention_entropy": 2.783,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.596
+    },
+    {
+     "panel": 4,
+     "attention_entropy": 2.9598,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.1338
+    },
+    {
+     "panel": 5,
+     "attention_entropy": 3.1059,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0958
+    },
+    {
+     "panel": 6,
+     "attention_entropy": 3.1481,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0241
+    },
+    {
+     "panel": 7,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0323
+    },
+    {
+     "panel": 8,
+     "attention_entropy": 3.1568,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0261
+    },
+    {
+     "panel": 9,
+     "attention_entropy": 3.1569,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0212
+    },
+    {
+     "panel": 10,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0218
+    },
+    {
+     "panel": 11,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.02
+    },
+    {
+     "panel": 12,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0186
+    },
+    {
+     "panel": 13,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0175
+    },
+    {
+     "panel": 14,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0163
+    },
+    {
+     "panel": 15,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0153
+    },
+    {
+     "panel": 16,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0143
+    },
+    {
+     "panel": 17,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0134
+    },
+    {
+     "panel": 18,
+     "attention_entropy": 3.157,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0126
+    },
+    {
+     "panel": 19,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0118
+    },
+    {
+     "panel": 20,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0111
+    },
+    {
+     "panel": 21,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0104
+    },
+    {
+     "panel": 22,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0097
+    },
+    {
+     "panel": 23,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0091
+    },
+    {
+     "panel": 24,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0086
+    },
+    {
+     "panel": 25,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0081
+    },
+    {
+     "panel": 26,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0076
+    },
+    {
+     "panel": 27,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0071
+    },
+    {
+     "panel": 28,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0067
+    },
+    {
+     "panel": 29,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0063
+    },
+    {
+     "panel": 30,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.006
+    },
+    {
+     "panel": 31,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0056
+    },
+    {
+     "panel": 32,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0053
+    },
+    {
+     "panel": 33,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.005
+    },
+    {
+     "panel": 34,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0047
+    },
+    {
+     "panel": 35,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0045
+    },
+    {
+     "panel": 36,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0042
+    },
+    {
+     "panel": 37,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.004
+    },
+    {
+     "panel": 38,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0038
+    },
+    {
+     "panel": 39,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0036
+    },
+    {
+     "panel": 40,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0034
+    },
+    {
+     "panel": 41,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0032
+    },
+    {
+     "panel": 42,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0031
+    },
+    {
+     "panel": 43,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0029
+    },
+    {
+     "panel": 44,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0028
+    },
+    {
+     "panel": 45,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0026
+    },
+    {
+     "panel": 46,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0025
+    },
+    {
+     "panel": 47,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0024
+    },
+    {
+     "panel": 48,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0023
+    },
+    {
+     "panel": 49,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0021
+    },
+    {
+     "panel": 50,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.002
+    },
+    {
+     "panel": 51,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0019
+    },
+    {
+     "panel": 52,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0019
+    },
+    {
+     "panel": 53,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0018
+    },
+    {
+     "panel": 54,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0017
+    },
+    {
+     "panel": 55,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0016
+    },
+    {
+     "panel": 56,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0015
+    },
+    {
+     "panel": 57,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0015
+    },
+    {
+     "panel": 58,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0014
+    },
+    {
+     "panel": 59,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0013
+    },
+    {
+     "panel": 60,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0013
+    },
+    {
+     "panel": 61,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0012
+    },
+    {
+     "panel": 62,
+     "attention_entropy": 3.1571,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0012
+    }
+   ]
+  },
+  "no_attention": {
+   "deep_vs_actual": {
+    "mae": 12.9257,
+    "mae_per_channel": [
+     14.0405,
+     12.7172,
+     12.0195
+    ],
+    "psnr_db": 17.298,
+    "exact_pixel_frac": 0.3205,
+    "pct_diff_le_1": 0.4088,
+    "pct_diff_gt_5": 0.327081,
+    "max_diff": 255,
+    "per_frame_mae_first_mid_last": [
+     2.9239,
+     10.4951,
+     25.497
+    ],
+    "per_frame_mae_max": 25.497,
+    "spacing_original_median": 2.1926,
+    "spacing_replica_median": 0.0043,
+    "spacing_abs_error_mean": 3.031,
+    "spacing_corr": -0.269
+   },
+   "copy_seed_mae": 12.9212,
+   "shuffled_gen_mae": 12.9243,
+   "race21_warp_mae": 28.42,
+   "thought_log": [
+    {
+     "panel": 3,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.5711
+    },
+    {
+     "panel": 4,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.1249
+    },
+    {
+     "panel": 5,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.1026
+    },
+    {
+     "panel": 6,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0242
+    },
+    {
+     "panel": 7,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0305
+    },
+    {
+     "panel": 8,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0253
+    },
+    {
+     "panel": 9,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0199
+    },
+    {
+     "panel": 10,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0208
+    },
+    {
+     "panel": 11,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0191
+    },
+    {
+     "panel": 12,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0176
+    },
+    {
+     "panel": 13,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0166
+    },
+    {
+     "panel": 14,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0154
+    },
+    {
+     "panel": 15,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0144
+    },
+    {
+     "panel": 16,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0135
+    },
+    {
+     "panel": 17,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0126
+    },
+    {
+     "panel": 18,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0118
+    },
+    {
+     "panel": 19,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.011
+    },
+    {
+     "panel": 20,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0103
+    },
+    {
+     "panel": 21,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0097
+    },
+    {
+     "panel": 22,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.009
+    },
+    {
+     "panel": 23,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0085
+    },
+    {
+     "panel": 24,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0079
+    },
+    {
+     "panel": 25,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0074
+    },
+    {
+     "panel": 26,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.007
+    },
+    {
+     "panel": 27,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0066
+    },
+    {
+     "panel": 28,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0062
+    },
+    {
+     "panel": 29,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0058
+    },
+    {
+     "panel": 30,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0054
+    },
+    {
+     "panel": 31,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0051
+    },
+    {
+     "panel": 32,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0048
+    },
+    {
+     "panel": 33,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0045
+    },
+    {
+     "panel": 34,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0043
+    },
+    {
+     "panel": 35,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.004
+    },
+    {
+     "panel": 36,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0038
+    },
+    {
+     "panel": 37,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0036
+    },
+    {
+     "panel": 38,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0034
+    },
+    {
+     "panel": 39,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0032
+    },
+    {
+     "panel": 40,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.003
+    },
+    {
+     "panel": 41,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0028
+    },
+    {
+     "panel": 42,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0027
+    },
+    {
+     "panel": 43,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0025
+    },
+    {
+     "panel": 44,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0024
+    },
+    {
+     "panel": 45,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0023
+    },
+    {
+     "panel": 46,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0022
+    },
+    {
+     "panel": 47,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.002
+    },
+    {
+     "panel": 48,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0019
+    },
+    {
+     "panel": 49,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0018
+    },
+    {
+     "panel": 50,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0018
+    },
+    {
+     "panel": 51,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0017
+    },
+    {
+     "panel": 52,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0016
+    },
+    {
+     "panel": 53,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0015
+    },
+    {
+     "panel": 54,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0014
+    },
+    {
+     "panel": 55,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0014
+    },
+    {
+     "panel": 56,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0013
+    },
+    {
+     "panel": 57,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0012
+    },
+    {
+     "panel": 58,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0012
+    },
+    {
+     "panel": 59,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0011
+    },
+    {
+     "panel": 60,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.0011
+    },
+    {
+     "panel": 61,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.001
+    },
+    {
+     "panel": 62,
+     "attention_entropy": null,
+     "thought_damp_gain": 1.0,
+     "verifier_spacing": 0.001
+    }
+   ]
+  }
+ }
+}

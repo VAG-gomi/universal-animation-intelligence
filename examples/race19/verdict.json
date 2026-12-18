@@ -1,0 +1,15 @@
+{
+ "provenance": "placeholder_avatar_idle_NOT_OWNER_GATE",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "UNJUDGED",
+  "motion": "UNJUDGED",
+  "timing": "UNJUDGED",
+  "acting": "UNJUDGED",
+  "secondary": "UNJUDGED",
+  "world": "UNJUDGED",
+  "no_loss": "UNJUDGED"
+ },
+ "notes": "",
+ "learning_unlocked": false
+}

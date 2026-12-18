@@ -1,0 +1,17 @@
+{
+ "provenance": "actual_avatar_waking",
+ "judge": "owner_actual_eyes",
+ "owner_words": "100% pass",
+ "date": "2026-12-17",
+ "fields": {
+  "identity": "PASS",
+  "motion": "PASS",
+  "timing": "PASS",
+  "acting": "PASS",
+  "secondary": "PASS",
+  "world": "PASS",
+  "no_loss": "PASS"
+ },
+ "learning_unlocked": true,
+ "scope": "video learning for actual animation; codec-measurement bound kept"
+}

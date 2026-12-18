@@ -1,0 +1,53 @@
+{
+ "idle": {
+  "max_area_ratio": 1.416,
+  "unique_frac": 1.0,
+  "core_transparent_max": -0.0006,
+  "hair_sway_range": [
+   0.0,
+   0.0028
+  ]
+ },
+ "hears_name": {
+  "max_area_ratio": 1.748,
+  "unique_frac": 0.996,
+  "core_transparent_max": 0.0081,
+  "hair_sway_range": [
+   -0.0163,
+   0.0233
+  ]
+ },
+ "wave": {
+  "max_area_ratio": 1.869,
+  "unique_frac": 1.0,
+  "core_transparent_max": 0.0,
+  "hair_sway_range": [
+   -0.0093,
+   0.0091
+  ]
+ },
+ "bow": {
+  "max_area_ratio": 2.47,
+  "unique_frac": 0.992,
+  "core_transparent_max": 0.0427,
+  "hair_sway_range": [
+   -0.0015,
+   0.0225
+  ]
+ },
+ "_bars": {
+  "B1_max_area_ratio": 2.47,
+  "B2_core_transparent_max": 0.0427,
+  "B3_unique_min": 0.992,
+  "B4_spring_lag_frames": 8,
+  "B4_overshoot": true,
+  "B5_hears_dip_then_rise": true,
+  "B5_bow_max": 40.0,
+  "B5_capacitor_blush_before_mouth": true,
+  "B6_python_warp_render_ms_per_pick": 3474.0,
+  "seam_gap": 0.0,
+  "shared_vertices": 651,
+  "triangles": 1200,
+  "race9_turn_core_bound": 0.072
+ }
+}

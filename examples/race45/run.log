@@ -1,0 +1,156 @@
+trained idle wta [0.80763, 0.7992] 63s
+trained idle wta_intention [0.84583, 0.82634] 122s
+trained idle wta_intention_shuffled [0.82863, 0.83446] 176s
+trained idle wta_aug [0.84485, 0.98499] 229s
+trained idle wta_shuffled_screen [0.89377, 1.01589] 284s
+trained making_something wta [0.82787, 0.82699] 350s
+trained making_something wta_intention [0.83229, 0.8099] 448s
+trained making_something wta_intention_shuffled [0.86038, 0.81916] 531s
+trained making_something wta_aug [0.83946, 1.01706] 608s
+trained making_something wta_shuffled_screen [0.9063, 0.99555] 682s
+trained milestone_level_up wta [0.63416, 0.66104] 738s
+trained milestone_level_up wta_intention [0.67425, 0.65827] 830s
+trained milestone_level_up wta_intention_shuffled [0.66779, 0.66906] 1034s
+trained milestone_level_up wta_aug [0.66957, 0.77635] 1237s
+trained milestone_level_up wta_shuffled_screen [0.71576, 0.78959] 1459s
+trained waking wta [0.67549, 0.62689] 1678s
+trained waking wta_intention [0.676, 0.64106] 1895s
+trained waking wta_intention_shuffled [0.69683, 0.63374] 2128s
+trained waking wta_aug [0.652, 0.77514] 2352s
+trained waking wta_shuffled_screen [0.71584, 0.75679] 2581s
+trained working wta [0.89135, 0.87431] 2800s
+trained working wta_intention [0.89847, 0.89031] 3025s
+trained working wta_intention_shuffled [0.89486, 0.86675] 3272s
+trained working wta_aug [0.92383, 1.08953] 3466s
+trained working wta_shuffled_screen [0.97229, 1.05582] 3577s
+idle wta best 18.017 top 20.7245 dead 0
+idle wta_intention best 18.501 top 19.3502 dead 1
+idle wta_intention_shuffled best 19.3873 top 26.1968 dead 0
+idle wta_aug best 18.4401 top 24.1381 dead 0
+idle wta_shuffled_screen best 20.9956 top 20.9956 dead 0
+making_something wta best 17.0136 top 20.3237 dead 0
+making_something wta_intention best 18.555 top 23.7786 dead 0
+making_something wta_intention_shuffled best 17.7585 top 24.9195 dead 0
+making_something wta_aug best 19.8051 top 20.4901 dead 0
+making_something wta_shuffled_screen best 18.7276 top 21.9076 dead 0
+milestone_level_up wta best 31.4501 top 33.8825 dead 1
+milestone_level_up wta_intention best 30.7735 top 31.7329 dead 0
+milestone_level_up wta_intention_shuffled best 31.3083 top 31.3083 dead 1
+milestone_level_up wta_aug best 30.8902 top 32.1672 dead 0
+milestone_level_up wta_shuffled_screen best 32.3219 top 32.3219 dead 0
+waking wta best 40.9799 top 44.6718 dead 0
+waking wta_intention best 41.6745 top 46.2173 dead 0
+waking wta_intention_shuffled best 42.1269 top 46.1641 dead 0
+waking wta_aug best 42.794 top 42.794 dead 1
+waking wta_shuffled_screen best 42.4313 top 46.6565 dead 0
+working wta best 14.8581 top 17.7543 dead 0
+working wta_intention best 14.5013 top 15.555 dead 0
+working wta_intention_shuffled best 14.1243 top 14.1243 dead 0
+working wta_aug best 12.4662 top 12.5538 dead 0
+working wta_shuffled_screen best 17.7313 top 17.7313 dead 0
+venvs/uai/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+venvs/uai/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{
+ "mean": {
+  "wta": {
+   "best_of_k": {
+    "mae_vs_actual": 24.4637,
+    "spacing_ratio": 0.1262,
+    "spacing_corr": -0.0273,
+    "boundary16_median": 1.0525
+   },
+   "top_head": {
+    "mae_vs_actual": 27.4714,
+    "spacing_ratio": 0.2958,
+    "spacing_corr": -0.1462,
+    "boundary16_median": 1.0359
+   },
+   "dead_heads_mean": 0.2
+  },
+  "wta_intention": {
+   "best_of_k": {
+    "mae_vs_actual": 24.8011,
+    "spacing_ratio": 0.1062,
+    "spacing_corr": -0.0496,
+    "boundary16_median": 1.0721
+   },
+   "top_head": {
+    "mae_vs_actual": 27.3268,
+    "spacing_ratio": 0.1989,
+    "spacing_corr": -0.2537,
+    "boundary16_median": 1.0572
+   },
+   "dead_heads_mean": 0.2
+  },
+  "wta_intention_shuffled": {
+   "best_of_k": {
+    "mae_vs_actual": 24.9411,
+    "spacing_ratio": 0.069,
+    "spacing_corr": -0.1333,
+    "boundary16_median": 1.025
+   },
+   "top_head": {
+    "mae_vs_actual": 28.5426,
+    "spacing_ratio": 0.1673,
+    "spacing_corr": -0.0105,
+    "boundary16_median": 1.0616
+   },
+   "dead_heads_mean": 0.2
+  },
+  "wta_aug": {
+   "best_of_k": {
+    "mae_vs_actual": 24.8791,
+    "spacing_ratio": 0.1537,
+    "spacing_corr": -0.0922,
+    "boundary16_median": 1.048
+   },
+   "top_head": {
+    "mae_vs_actual": 26.4286,
+    "spacing_ratio": 0.2674,
+    "spacing_corr": -0.2345,
+    "boundary16_median": 1.0313
+   },
+   "dead_heads_mean": 0.2
+  },
+  "wta_shuffled_screen": {
+   "best_of_k": {
+    "mae_vs_actual": 26.4415,
+    "spacing_ratio": 0.4701,
+    "spacing_corr": 0.2281,
+    "boundary16_median": 1.0678
+   },
+   "top_head": {
+    "mae_vs_actual": 27.9226,
+    "spacing_ratio": 0.463,
+    "spacing_corr": 0.206,
+    "boundary16_median": 1.0555
+   },
+   "dead_heads_mean": 0.0
+  },
+  "oracle_cum": {
+   "mae_vs_actual": 19.2446,
+   "spacing_ratio": 0.9513,
+   "spacing_corr": 0.7745,
+   "boundary16_median": 1.0578
+  },
+  "copy": {
+   "mae_vs_actual": 22.13,
+   "spacing_ratio": 0.0,
+   "spacing_corr": NaN,
+   "boundary16_median": 1.0992
+  }
+ },
+ "bars": {
+  "B1_wta_best_lt_copy": false,
+  "B2_wta_best_ratio_0.5_1.5": false,
+  "B3_wta_best_corr_gt_0.3": false,
+  "B4_wta_best_lt_race44_control": true,
+  "B5_intention_lt_shuffled": true,
+  "B6_aug_lt_wta": false,
+  "B7_wta_lt_shuffled_screen": true
+ },
+ "step3_pass": false,
+ "kill": true
+}

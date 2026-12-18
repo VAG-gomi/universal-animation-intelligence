@@ -1,0 +1,915 @@
+{
+  "stage5_contracts": {
+    "version": "1.0",
+    "modules": {
+      "anatomy": {
+        "module": "anatomy",
+        "purpose": "countable construction/hand gate before expression",
+        "inputs": {
+          "angles": "dict",
+          "hands": "list",
+          "costume": "dict"
+        },
+        "outputs": {
+          "errors": "list",
+          "error_count": "int",
+          "anatomy_gate": "str",
+          "expression_unlocked": "bool"
+        },
+        "failure_conditions": [
+          "hidden hand",
+          "merged/elongated fingers",
+          "joint outside limits",
+          "costume drift",
+          "not exactly two hands"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "construction": {
+        "module": "construction",
+        "purpose": "scene -> sampled frames (editable project)",
+        "inputs": {
+          "scene": "dict"
+        },
+        "outputs": {
+          "frames": "list",
+          "frame_count": "int"
+        },
+        "failure_conditions": [
+          "invalid scene schema",
+          "non-monotonic keyframes"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "correction": {
+        "module": "correction",
+        "purpose": "bounded local revision; refuses invention",
+        "inputs": {
+          "scene": "dict",
+          "max_iter": "int"
+        },
+        "outputs": {
+          "scene": "dict",
+          "log": "list",
+          "passed": "int",
+          "total": "int"
+        },
+        "failure_conditions": [
+          "identity anchors missing (refuse)",
+          "uncorrectable requirement"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "creative": {
+        "module": "creative",
+        "purpose": "instruction -> compound plan + capacitor plan",
+        "inputs": {
+          "instruction": "str",
+          "self_id": "str",
+          "charge": "int"
+        },
+        "outputs": {
+          "segments": "list",
+          "actions": "list",
+          "capacitor": "dict"
+        },
+        "failure_conditions": [
+          "unknown self_id",
+          "charge outside 0-5",
+          "no action segment"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "evaluation": {
+        "module": "evaluation",
+        "purpose": "structured findings, independent of builder",
+        "inputs": {
+          "scene": "dict",
+          "frames": "list"
+        },
+        "outputs": {
+          "findings": "list",
+          "passed": "int",
+          "total": "int"
+        },
+        "failure_conditions": [
+          "any requirement fail",
+          "evaluator approves own planted error"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "executive": {
+        "module": "executive",
+        "purpose": "routing/cache; screening never a pass claim",
+        "inputs": {
+          "task": "str",
+          "budget": "int"
+        },
+        "outputs": {
+          "modules": "list",
+          "skipped_by_budget": "list"
+        },
+        "failure_conditions": [
+          "unknown task",
+          "coarse pass reported as full pass"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "identity": {
+        "module": "identity",
+        "purpose": "descriptor identity separate from pose",
+        "inputs": {
+          "profile": "dict",
+          "observed": "dict"
+        },
+        "outputs": {
+          "anchor_match": "str",
+          "score": "float",
+          "identity_gate": "str"
+        },
+        "failure_conditions": [
+          "anchor mismatch",
+          "proportion drift >0.02",
+          "costume drift"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "memory": {
+        "module": "memory",
+        "purpose": "controlled provenance-labelled memory",
+        "inputs": {
+          "kind": "str",
+          "content": "str",
+          "label": "str"
+        },
+        "outputs": {
+          "canon_count": "int",
+          "contradictions": "list"
+        },
+        "failure_conditions": [
+          "INFERRED promoted to canon",
+          "contradiction averaged away"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "physics": {
+        "module": "physics",
+        "purpose": "physical vs explicitly stylised behaviour",
+        "inputs": {
+          "gravity": "number",
+          "wind": "number",
+          "stylised_gravity_scale": "number"
+        },
+        "outputs": {
+          "mode": "str",
+          "max_segment_error": "float",
+          "balanced": "bool"
+        },
+        "failure_conditions": [
+          "unbalanced centre of mass",
+          "hair segment error >1e-3",
+          "stylised mode passed off as physical"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      },
+      "temporal": {
+        "module": "temporal",
+        "purpose": "frame-locked timing chart + spacing analysis",
+        "inputs": {
+          "action": "str",
+          "duration_s": "number",
+          "fps": "int"
+        },
+        "outputs": {
+          "total_frames": "int",
+          "beats": "list",
+          "locked_before_drawing": "bool"
+        },
+        "failure_conditions": [
+          "non-positive duration/fps",
+          "snap delta >30deg"
+        ],
+        "update_permission": "none (deterministic; no parameter update)",
+        "version": "1.0"
+      }
+    },
+    "evidence_class": "IMPLEMENTATION"
+  },
+  "stage5_cross_module_failures": {
+    "clean_passed": true,
+    "clean_failed_requirements": [],
+    "faults": {
+      "identity_drift": {
+        "passed": false,
+        "failed_requirements": [
+          "identity_gate"
+        ],
+        "blocked_claims": [
+          "expression_claim"
+        ],
+        "detected": true
+      },
+      "hidden_hand": {
+        "passed": false,
+        "failed_requirements": [
+          "anatomy_gate"
+        ],
+        "blocked_claims": [
+          "expression_claim"
+        ],
+        "detected": true
+      },
+      "merged_fingers": {
+        "passed": false,
+        "failed_requirements": [
+          "anatomy_gate"
+        ],
+        "blocked_claims": [
+          "expression_claim"
+        ],
+        "detected": true
+      },
+      "costume_drift": {
+        "passed": false,
+        "failed_requirements": [
+          "anatomy_gate"
+        ],
+        "blocked_claims": [
+          "expression_claim"
+        ],
+        "detected": true
+      },
+      "joint_limit": {
+        "passed": false,
+        "failed_requirements": [
+          "anatomy_gate",
+          "joint_limits_respected",
+          "motion_continuity"
+        ],
+        "blocked_claims": [
+          "expression_claim"
+        ],
+        "detected": true
+      },
+      "continuity_snap": {
+        "passed": false,
+        "failed_requirements": [
+          "motion_continuity"
+        ],
+        "blocked_claims": [],
+        "detected": true
+      },
+      "unbalanced": {
+        "passed": false,
+        "failed_requirements": [
+          "physics_balance"
+        ],
+        "blocked_claims": [],
+        "detected": true
+      },
+      "memory_contradiction": {
+        "passed": false,
+        "failed_requirements": [
+          "memory_contradiction"
+        ],
+        "blocked_claims": [],
+        "detected": true
+      },
+      "contract_break": {
+        "passed": false,
+        "failed_requirements": [
+          "evaluation_finding_structure"
+        ],
+        "blocked_claims": [],
+        "detected": true
+      },
+      "capacitor_overexpression": {
+        "passed": false,
+        "failed_requirements": [
+          "capacitor_secondary_cap"
+        ],
+        "blocked_claims": [],
+        "detected": true
+      }
+    },
+    "all_faults_detected": true,
+    "evidence_class": "EXPERIMENTAL EVIDENCE (synthetic fault injection)",
+    "bound": "faults are planted in structured payloads, not in images"
+  },
+  "stage6_planted_errors": {
+    "planted": 18,
+    "detected": 18,
+    "missed": 0,
+    "recall": 1.0,
+    "clean_controls": [
+      {
+        "action": "wave",
+        "false_positives": []
+      },
+      {
+        "action": "bow",
+        "false_positives": []
+      },
+      {
+        "action": "reach",
+        "false_positives": []
+      },
+      {
+        "action": "idle",
+        "false_positives": []
+      },
+      {
+        "action": "shy_hide",
+        "false_positives": []
+      }
+    ],
+    "false_positives": 0,
+    "by_category": {
+      "identity": {
+        "planted": 3,
+        "detected": 3
+      },
+      "schema": {
+        "planted": 1,
+        "detected": 1
+      },
+      "anatomy": {
+        "planted": 6,
+        "detected": 6
+      },
+      "temporal": {
+        "planted": 3,
+        "detected": 3
+      },
+      "creative": {
+        "planted": 1,
+        "detected": 1
+      },
+      "physics": {
+        "planted": 1,
+        "detected": 1
+      },
+      "contract": {
+        "planted": 2,
+        "detected": 2
+      },
+      "memory": {
+        "planted": 1,
+        "detected": 1
+      }
+    },
+    "rows": [
+      {
+        "name": "missing_identity_anchors",
+        "category": "identity",
+        "expected": "identity_anchors_present",
+        "detected": true,
+        "failed_requirements": [
+          "identity_anchors_present",
+          "scene_schema_valid"
+        ]
+      },
+      {
+        "name": "unknown_joint",
+        "category": "schema",
+        "expected": "scene_schema_valid",
+        "detected": true,
+        "failed_requirements": [
+          "scene_schema_valid"
+        ]
+      },
+      {
+        "name": "joint_limit_frame",
+        "category": "anatomy",
+        "expected": "joint_limits_respected",
+        "detected": true,
+        "failed_requirements": [
+          "joint_limits_respected",
+          "motion_continuity"
+        ]
+      },
+      {
+        "name": "bone_length_stretch",
+        "category": "anatomy",
+        "expected": "bone_lengths_constant",
+        "detected": true,
+        "failed_requirements": [
+          "bone_lengths_constant"
+        ]
+      },
+      {
+        "name": "continuity_snap_frame",
+        "category": "temporal",
+        "expected": "motion_continuity",
+        "detected": true,
+        "failed_requirements": [
+          "motion_continuity"
+        ]
+      },
+      {
+        "name": "wrist_missing",
+        "category": "anatomy",
+        "expected": "exactly_two_wrist_endpoints",
+        "detected": true,
+        "failed_requirements": [
+          "exactly_two_wrist_endpoints"
+        ]
+      },
+      {
+        "name": "timing_nonmonotonic",
+        "category": "temporal",
+        "expected": "timing_monotonic",
+        "detected": true,
+        "failed_requirements": [
+          "timing_monotonic"
+        ]
+      },
+      {
+        "name": "keyframe_coverage_gap",
+        "category": "temporal",
+        "expected": "keyframe_coverage",
+        "detected": true,
+        "failed_requirements": [
+          "keyframe_coverage"
+        ]
+      },
+      {
+        "name": "identity_anchor_drift",
+        "category": "identity",
+        "expected": "identity_gate",
+        "detected": true,
+        "failed_requirements": [
+          "identity_gate"
+        ]
+      },
+      {
+        "name": "hidden_hand",
+        "category": "anatomy",
+        "expected": "anatomy_gate",
+        "detected": true,
+        "failed_requirements": [
+          "anatomy_gate"
+        ]
+      },
+      {
+        "name": "merged_fingers",
+        "category": "anatomy",
+        "expected": "anatomy_gate",
+        "detected": true,
+        "failed_requirements": [
+          "anatomy_gate"
+        ]
+      },
+      {
+        "name": "elongated_finger",
+        "category": "anatomy",
+        "expected": "anatomy_gate",
+        "detected": true,
+        "failed_requirements": [
+          "anatomy_gate"
+        ]
+      },
+      {
+        "name": "costume_drift",
+        "category": "identity",
+        "expected": "anatomy_gate",
+        "detected": true,
+        "failed_requirements": [
+          "anatomy_gate"
+        ]
+      },
+      {
+        "name": "capacitor_overexpression",
+        "category": "creative",
+        "expected": "capacitor_secondary_cap",
+        "detected": true,
+        "failed_requirements": [
+          "capacitor_secondary_cap"
+        ]
+      },
+      {
+        "name": "physics_unbalanced",
+        "category": "physics",
+        "expected": "physics_balance",
+        "detected": true,
+        "failed_requirements": [
+          "physics_balance"
+        ]
+      },
+      {
+        "name": "contract_missing_field",
+        "category": "contract",
+        "expected": "contract_validation",
+        "detected": true,
+        "failed_requirements": [
+          "contract_validation"
+        ]
+      },
+      {
+        "name": "contract_wrong_type",
+        "category": "contract",
+        "expected": "contract_validation",
+        "detected": true,
+        "failed_requirements": [
+          "contract_validation"
+        ]
+      },
+      {
+        "name": "memory_inferred_not_canon",
+        "category": "memory",
+        "expected": "memory_inferred_blocked",
+        "detected": true,
+        "failed_requirements": [
+          "memory_inferred_blocked"
+        ]
+      }
+    ],
+    "evidence_class": "EXPERIMENTAL EVIDENCE (synthetic planted errors)",
+    "bound": "structured payloads only; image-level error detection not tested or claimed"
+  },
+  "stage6_correction": {
+    "joint_limit_keyframe": {
+      "passed": 8,
+      "total": 8,
+      "repaired": true
+    },
+    "continuity_snap_keyframe": {
+      "detected_before": true,
+      "stage3_corrector_passed": "7/8",
+      "v2_passed": "8/8",
+      "repaired": true,
+      "log": [
+        {
+          "iteration": 0,
+          "failures": [
+            "motion_continuity"
+          ],
+          "actions": [
+            "replace snap keyframe t=0.041666666666666664 with time-weighted neighbour interpolation (shoulder_r)"
+          ]
+        },
+        {
+          "iteration": 1,
+          "failures": []
+        }
+      ]
+    },
+    "identity_missing_refused": {
+      "passed": 6,
+      "total": 8,
+      "refused": true,
+      "still_failing": true
+    },
+    "bone_stretch_regenerated": {
+      "detected_before": true,
+      "pass_after": true
+    },
+    "evidence_class": "EXPERIMENTAL EVIDENCE (synthetic planted errors)",
+    "bound": "structural repair only; no identity/art invention"
+  },
+  "stage7_optimization": {
+    "workload": {
+      "frames": 97,
+      "duration_s": 4.0,
+      "fps": 24
+    },
+    "quality_equivalence": {
+      "clean_failed_match": true,
+      "planted_failed_match": true,
+      "planted_detected_by_both": true
+    },
+    "cache_quality": {
+      "frame_hash_cache_identical": true,
+      "scene_cache_identical": true,
+      "scene_cache_hits": 1,
+      "scene_cache_misses": 1
+    },
+    "screening": {
+      "stride": 4,
+      "screening_alone_failed": [
+        "motion_continuity"
+      ],
+      "screening_alone_misses_planted": true,
+      "full_verification_failed": [
+        "joint_limits_respected",
+        "motion_continuity"
+      ],
+      "law": "screening is triage only; full check before any pass claim"
+    },
+    "benchmarks": {
+      "baseline_evaluate": {
+        "repeats": 10,
+        "median_ms": 4.06479550019867,
+        "min_ms": 3.9448609995815787,
+        "peak_traced_bytes": 6478
+      },
+      "fast_summary": {
+        "repeats": 10,
+        "median_ms": 2.751441999862436,
+        "min_ms": 2.680647000488534,
+        "peak_traced_bytes": 3256,
+        "speedup_vs_baseline_median": 1.477332795095044
+      },
+      "frame_hash_cache_hit": {
+        "repeats": 10,
+        "median_ms": 16.11756950023846,
+        "min_ms": 15.857620000133466,
+        "peak_traced_bytes": 183646,
+        "speedup_vs_baseline_median": 0.25219655483033787
+      },
+      "scene_cache_hit": {
+        "repeats": 10,
+        "median_ms": 0.3692730001603195,
+        "min_ms": 0.3460890002315864,
+        "peak_traced_bytes": 3266,
+        "speedup_vs_sample_plus_evaluate_median": 77.45973165617112
+      },
+      "sample_plus_evaluate": {
+        "repeats": 10,
+        "median_ms": 28.60378750028758,
+        "min_ms": 24.386809999668912,
+        "peak_traced_bytes": 285334
+      },
+      "sample_keyframes": {
+        "repeats": 10,
+        "median_ms": 14.823905999946874,
+        "min_ms": 14.300296999863349,
+        "peak_traced_bytes": 277832
+      }
+    },
+    "evidence_class": "EXPERIMENTAL EVIDENCE (this CPU, synthetic scene)",
+    "bound": "timings are machine- and load-dependent medians; quality equivalence is the claim, speedup is observed locally only; no general or 700x claim"
+  },
+  "stage8_pipeline_generalization": {
+    "cases": 48,
+    "ok": 45,
+    "pass_rate": 0.9375,
+    "by_character": {
+      "proud_precise": {
+        "cases": 14,
+        "ok": 13
+      },
+      "steady_caretaker": {
+        "cases": 13,
+        "ok": 11
+      },
+      "genki": {
+        "cases": 11,
+        "ok": 11
+      },
+      "miss_shy_lady": {
+        "cases": 10,
+        "ok": 10
+      }
+    },
+    "by_style": {
+      "held_shy": {
+        "cases": 10,
+        "ok": 10
+      },
+      "gentle": {
+        "cases": 12,
+        "ok": 12
+      },
+      "stylised_float": {
+        "cases": 15,
+        "ok": 13
+      },
+      "snappy": {
+        "cases": 11,
+        "ok": 10
+      }
+    },
+    "by_context": {
+      "quiet_room": {
+        "cases": 12,
+        "ok": 10
+      },
+      "garden_breeze": {
+        "cases": 12,
+        "ok": 11
+      },
+      "moon_set": {
+        "cases": 13,
+        "ok": 13
+      },
+      "stage": {
+        "cases": 11,
+        "ok": 11
+      }
+    },
+    "by_instruction": {
+      "please wave gently now": {
+        "cases": 6,
+        "ok": 6
+      },
+      "bow then wave": {
+        "cases": 6,
+        "ok": 6
+      },
+      "reach then hide": {
+        "cases": 6,
+        "ok": 6
+      },
+      "wait then bow then wave": {
+        "cases": 6,
+        "ok": 5
+      },
+      "hide then reach then bow": {
+        "cases": 6,
+        "ok": 6
+      },
+      "standing then waving": {
+        "cases": 6,
+        "ok": 6
+      },
+      "bowing then reaching then hiding": {
+        "cases": 6,
+        "ok": 6
+      },
+      "wave while bow": {
+        "cases": 6,
+        "ok": 4
+      }
+    },
+    "failures": [
+      {
+        "character": "proud_precise",
+        "style": "stylised_float",
+        "context": "quiet_room",
+        "instruction": "wave while bow",
+        "fps": 12,
+        "segment_s": 1.5,
+        "charge": 3,
+        "expected_actions": [
+          "wave"
+        ],
+        "got_actions": [
+          "wave"
+        ],
+        "action_ok": true,
+        "pipeline_passed": false,
+        "failed_requirements": [
+          "motion_continuity"
+        ],
+        "ok": false
+      },
+      {
+        "character": "steady_caretaker",
+        "style": "snappy",
+        "context": "quiet_room",
+        "instruction": "wait then bow then wave",
+        "fps": 12,
+        "segment_s": 1.5,
+        "charge": 3,
+        "expected_actions": [
+          "idle",
+          "bow",
+          "wave"
+        ],
+        "got_actions": [
+          "idle",
+          "bow",
+          "wave"
+        ],
+        "action_ok": true,
+        "pipeline_passed": false,
+        "failed_requirements": [
+          "motion_continuity"
+        ],
+        "ok": false
+      },
+      {
+        "character": "steady_caretaker",
+        "style": "stylised_float",
+        "context": "garden_breeze",
+        "instruction": "wave while bow",
+        "fps": 12,
+        "segment_s": 1.5,
+        "charge": 3,
+        "expected_actions": [
+          "wave"
+        ],
+        "got_actions": [
+          "wave"
+        ],
+        "action_ok": true,
+        "pipeline_passed": false,
+        "failed_requirements": [
+          "motion_continuity"
+        ],
+        "ok": false
+      }
+    ],
+    "failure_count": 3,
+    "novel_verb_probes": [
+      {
+        "instruction": "she dances gracefully",
+        "got_actions": [
+          "idle"
+        ],
+        "unknown_words": [
+          "dances",
+          "gracefully"
+        ],
+        "counted_as": "limitation (novel verb not understood), not a pass"
+      },
+      {
+        "instruction": "he jumps over the ribbon",
+        "got_actions": [
+          "idle"
+        ],
+        "unknown_words": [
+          "jumps",
+          "over",
+          "ribbon"
+        ],
+        "counted_as": "limitation (novel verb not understood), not a pass"
+      },
+      {
+        "instruction": "she spins in a circle",
+        "got_actions": [
+          "idle"
+        ],
+        "unknown_words": [
+          "spins",
+          "in",
+          "circle"
+        ],
+        "counted_as": "limitation (novel verb not understood), not a pass"
+      },
+      {
+        "instruction": "he claps twice",
+        "got_actions": [
+          "idle"
+        ],
+        "unknown_words": [
+          "claps",
+          "twice"
+        ],
+        "counted_as": "limitation (novel verb not understood), not a pass"
+      }
+    ],
+    "seed": 20261217,
+    "evidence_class": "EXPERIMENTAL EVIDENCE (unseen synthetic combinations)",
+    "bound": "descriptor/skeleton pipeline only; combinations are new, components are the same; no real-world generalisation claim"
+  },
+  "stage8_motion_generalization": {
+    "training": "synthetic sine/arc seeds 200-215 (Stage 3, unchanged)",
+    "test": "unseen families chirp/damped/circular/piecewise_ramp, seeds 9000-9007",
+    "trainable_parameters": 18,
+    "non_trainable_parameters": 0,
+    "total_parameters": 18,
+    "imported_parameters": 0,
+    "results": {
+      "chirp": {
+        "mean_mse": {
+          "ridge_learned": 0.0009372886792833924,
+          "persistence": 0.013937741105165286,
+          "linear_extrapolation": 0.002455368007776707
+        },
+        "sparse_keyframe_recon_mse_budget8": 0.061142671009334654,
+        "learned_beats_both_baselines": true
+      },
+      "damped": {
+        "mean_mse": {
+          "ridge_learned": 8.19053958141668e-05,
+          "persistence": 0.003568574693787939,
+          "linear_extrapolation": 0.00041847593179295944
+        },
+        "sparse_keyframe_recon_mse_budget8": 0.01862508977706597,
+        "learned_beats_both_baselines": true
+      },
+      "circular": {
+        "mean_mse": {
+          "ridge_learned": 0.012895636062356459,
+          "persistence": 0.0033953826072184398,
+          "linear_extrapolation": 4.883486548791363e-05
+        },
+        "sparse_keyframe_recon_mse_budget8": 0.0025031782303208227,
+        "learned_beats_both_baselines": false
+      },
+      "piecewise_ramp": {
+        "mean_mse": {
+          "ridge_learned": 0.01383281544123299,
+          "persistence": 0.004809560187077395,
+          "linear_extrapolation": 0.00788412037415479
+        },
+        "sparse_keyframe_recon_mse_budget8": 0.004585275207863773,
+        "learned_beats_both_baselines": false
+      }
+    },
+    "evidence_class": "EXPERIMENTAL EVIDENCE (unseen synthetic families)",
+    "bound": "per-family result only; losing families are kept, not tuned on"
+  },
+  "claim_bound": "Synthetic descriptor/skeleton evidence only. UAI general animation intelligence NOT created/claimed; no likeness, painted anatomy, pro animation, or real-data claim. Gated: real datasets/pretrained/paid/large downloads require owner permission (licence/cost)."
+}

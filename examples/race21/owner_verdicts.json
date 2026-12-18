@@ -1,0 +1,87 @@
+{
+ "idle": {
+  "provenance": "actual_avatar_idle",
+  "judge": "owner_actual_eyes",
+  "owner_words": "100% pass",
+  "date": "2026-12-17",
+  "fields": {
+   "identity": "PASS",
+   "motion": "PASS",
+   "timing": "PASS",
+   "acting": "PASS",
+   "secondary": "PASS",
+   "world": "PASS",
+   "no_loss": "PASS"
+  },
+  "learning_unlocked": true,
+  "scope": "video learning for actual animation; codec-measurement bound kept"
+ },
+ "making_something": {
+  "provenance": "actual_avatar_making_something",
+  "judge": "owner_actual_eyes",
+  "owner_words": "100% pass",
+  "date": "2026-12-17",
+  "fields": {
+   "identity": "PASS",
+   "motion": "PASS",
+   "timing": "PASS",
+   "acting": "PASS",
+   "secondary": "PASS",
+   "world": "PASS",
+   "no_loss": "PASS"
+  },
+  "learning_unlocked": true,
+  "scope": "video learning for actual animation; codec-measurement bound kept"
+ },
+ "milestone_level_up": {
+  "provenance": "actual_avatar_milestone_level_up",
+  "judge": "owner_actual_eyes",
+  "owner_words": "100% pass",
+  "date": "2026-12-17",
+  "fields": {
+   "identity": "PASS",
+   "motion": "PASS",
+   "timing": "PASS",
+   "acting": "PASS",
+   "secondary": "PASS",
+   "world": "PASS",
+   "no_loss": "PASS"
+  },
+  "learning_unlocked": true,
+  "scope": "video learning for actual animation; codec-measurement bound kept"
+ },
+ "waking": {
+  "provenance": "actual_avatar_waking",
+  "judge": "owner_actual_eyes",
+  "owner_words": "100% pass",
+  "date": "2026-12-17",
+  "fields": {
+   "identity": "PASS",
+   "motion": "PASS",
+   "timing": "PASS",
+   "acting": "PASS",
+   "secondary": "PASS",
+   "world": "PASS",
+   "no_loss": "PASS"
+  },
+  "learning_unlocked": true,
+  "scope": "video learning for actual animation; codec-measurement bound kept"
+ },
+ "working": {
+  "provenance": "actual_avatar_working",
+  "judge": "owner_actual_eyes",
+  "owner_words": "100% pass",
+  "date": "2026-12-17",
+  "fields": {
+   "identity": "PASS",
+   "motion": "PASS",
+   "timing": "PASS",
+   "acting": "PASS",
+   "secondary": "PASS",
+   "world": "PASS",
+   "no_loss": "PASS"
+  },
+  "learning_unlocked": true,
+  "scope": "video learning for actual animation; codec-measurement bound kept"
+ }
+}

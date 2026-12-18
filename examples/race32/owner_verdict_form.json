@@ -1,0 +1,15 @@
+{
+ "provenance": "race32_loco_idle",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "UNJUDGED",
+  "motion": "UNJUDGED",
+  "timing": "UNJUDGED",
+  "acting": "UNJUDGED",
+  "secondary": "UNJUDGED",
+  "world": "UNJUDGED",
+  "no_loss": "UNJUDGED"
+ },
+ "notes": "owner eyes: LOCO unseen idle, actual|main delta-dynamics identity-constant|best ablation; seed context panels 0-2 only",
+ "learning_unlocked": false
+}

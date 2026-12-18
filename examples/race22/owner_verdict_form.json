@@ -1,0 +1,15 @@
+{
+ "provenance": "race22_generated_idle_prediction",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "UNJUDGED",
+  "motion": "UNJUDGED",
+  "timing": "UNJUDGED",
+  "acting": "UNJUDGED",
+  "secondary": "UNJUDGED",
+  "world": "UNJUDGED",
+  "no_loss": "UNJUDGED"
+ },
+ "notes": "owner eyes judge generated sequence; attention ablation in results.json",
+ "learning_unlocked": false
+}

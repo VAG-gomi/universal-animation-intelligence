@@ -1,0 +1,146 @@
+{
+ "protocol_sha256": "205f6eba68aa63e6f509d741fe5ea8a01d452bf4d4704d8b3975054fc6618a11",
+ "owner_ruling": "identity/anatomy not separate, inside step1+2 observers; keep step6 memory/CORA, step7 long+efficiency",
+ "bars": {
+  "B1_main_pixel_identical": true,
+  "B2_spacing_unchanged": true,
+  "B3_step6_cora_verified_only": true,
+  "B4_step7_long_log": true,
+  "B5_step7_efficiency_separate": true,
+  "B6_observer_only": true,
+  "B7_roadmap_beautiful_way": true
+ },
+ "main_unchanged": {
+  "maxdiff_main": 0,
+  "maxdiff_actual": 0,
+  "spacing_ratio": 0.9573,
+  "spacing_corr": 0.9997,
+  "spacing_ratio_post_encode": 0.9654
+ },
+ "step12_observers_reused_race37": {
+  "spacing_ratio": 0.9573,
+  "identity_dist_main": 0.1385
+ },
+ "step6_cora_observer": {
+  "canon_count": 4,
+  "inferred_or_unverified_or_rejected_in_canon": false,
+  "associated_correction_seqs": [
+   2,
+   3
+  ],
+  "ghost_seq": 2,
+  "heldout_recall_seqs": [
+   2
+  ],
+  "heldout_recall_ok": true,
+  "shuffled_control_recall_empty": true,
+  "contradictions": [
+   {
+    "a": 2,
+    "b": 4,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 2,
+    "b": 6,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "kind": "correction",
+    "resolution": "surface for owner ruling; never average"
+   },
+   {
+    "a": 7,
+    "b": 8,
+    "kind": "episodic",
+    "resolution": "surface for owner ruling; never average"
+   }
+  ],
+  "anchor_strength_after_forget": [
+   1.0
+  ],
+  "applied_to_output": false,
+  "bound": "store/association mechanics only; human-like memory / CORA general intelligence NOT claimed"
+ },
+ "step7_long_efficiency_observer": {
+  "long": {
+   "main_panels_logged": 60,
+   "actual_loops_panels_logged": 600,
+   "loops": {
+    "idle": {
+     "panels": 120,
+     "mean_confidence": 0.8788,
+     "mean_unknown_frac": 0.0739,
+     "mean_spacing": 0.4551
+    },
+    "making_something": {
+     "panels": 120,
+     "mean_confidence": 0.8453,
+     "mean_unknown_frac": 0.0525,
+     "mean_spacing": 0.4287
+    },
+    "milestone_level_up": {
+     "panels": 120,
+     "mean_confidence": 0.7268,
+     "mean_unknown_frac": 0.0109,
+     "mean_spacing": 2.2194
+    },
+    "waking": {
+     "panels": 120,
+     "mean_confidence": 0.8048,
+     "mean_unknown_frac": 0.0256,
+     "mean_spacing": 1.3946
+    },
+    "working": {
+     "panels": 120,
+     "mean_confidence": 0.9427,
+     "mean_unknown_frac": 0.0263,
+     "mean_spacing": 0.2362
+    }
+   },
+   "main_spacing_median": 1.941,
+   "actual_spacing_median": 2.0277,
+   "spacing_ratio": 0.9573,
+   "spacing_corr": 0.9997,
+   "generated_long_duration_verdict": "NOT_ESTABLISHED beyond 60 panels (2.5s); tiling/replay never upgrades it"
+  },
+  "efficiency": {
+   "S_T_time_speedup_240_vs_480_observer": 3.686,
+   "t480_s_per_pass": 0.1617,
+   "t240_s_per_pass": 0.0439,
+   "S_C_compute_pixel_saving": 0.75,
+   "R_Q_quality_retained": {
+    "spacing_ratio": 0.9573,
+    "mae_main_vs_actual_decoded": 1.3685
+   },
+   "phone_fps": "UNKNOWN_no_owner_device_measurement",
+   "cpu_note": "this VM CPU only; no 700x assumed"
+  },
+  "applied_to_output": false
+ },
+ "video_probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "width": 1440,
+    "height": 480,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "60"
+   }
+  ]
+ },
+ "runtime_s": 17.3,
+ "bound": "observers only; seen-loop memorised main; unseen FAIL stands; likeness UNKNOWN; long generated NOT_ESTABLISHED; phone fps UNKNOWN",
+ "owner_verdict": "UNJUDGED"
+}

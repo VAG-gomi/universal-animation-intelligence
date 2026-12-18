@@ -1,0 +1,255 @@
+{
+ "protocol_sha256": "cf145406415ca89993fd90c638563bdc0ce78bc2a15e0de43dfaa5f649ac0ea0",
+ "external_intelligence_in_loop": false,
+ "observers_law": "identity/anatomy inside step1+2 report only, no brake",
+ "folds": {
+  "idle": {
+   "retrieved": {
+    "loop": "milestone_level_up",
+    "start": 35,
+    "cos": 0.0377
+   },
+   "alpha_spacing_budget": 0.27,
+   "seed_spacing": 2.9526,
+   "drive_spacing": 10.9358,
+   "scaled_warp": {
+    "mae_vs_actual": 16.2905,
+    "spacing_ratio": 1.6187,
+    "spacing_corr": -0.8503,
+    "boundary16_median": 1.1088
+   },
+   "unscaled_warp": {
+    "mae_vs_actual": 26.3049,
+    "spacing_ratio": 3.8981,
+    "spacing_corr": -0.8457,
+    "boundary16_median": 0.9909
+   },
+   "sim_envelope_warp": {
+    "mae_vs_actual": 15.2336,
+    "spacing_ratio": 1.2458,
+    "spacing_corr": -0.826,
+    "boundary16_median": 1.1105
+   },
+   "copy": {
+    "mae_vs_actual": 12.9212,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1164
+   },
+   "actual_boundary16": 1.0775
+  },
+  "making_something": {
+   "retrieved": {
+    "loop": "idle",
+    "start": 51,
+    "cos": 0.1086
+   },
+   "alpha_spacing_budget": 0.6597,
+   "seed_spacing": 3.3621,
+   "drive_spacing": 5.0965,
+   "scaled_warp": {
+    "mae_vs_actual": 17.9308,
+    "spacing_ratio": 0.9779,
+    "spacing_corr": 0.6089,
+    "boundary16_median": 1.0198
+   },
+   "unscaled_warp": {
+    "mae_vs_actual": 20.0639,
+    "spacing_ratio": 1.3608,
+    "spacing_corr": 0.5923,
+    "boundary16_median": 1.0326
+   },
+   "sim_envelope_warp": {
+    "mae_vs_actual": 17.1457,
+    "spacing_ratio": 0.8374,
+    "spacing_corr": 0.0525,
+    "boundary16_median": 1.0114
+   },
+   "copy": {
+    "mae_vs_actual": 15.2491,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0969
+   },
+   "actual_boundary16": 1.0699
+  },
+  "milestone_level_up": {
+   "retrieved": {
+    "loop": "waking",
+    "start": 40,
+    "cos": 0.1168
+   },
+   "alpha_spacing_budget": 1.0,
+   "seed_spacing": 16.7513,
+   "drive_spacing": 6.7994,
+   "scaled_warp": {
+    "mae_vs_actual": 30.7216,
+    "spacing_ratio": 0.3098,
+    "spacing_corr": 0.0184,
+    "boundary16_median": 0.9839
+   },
+   "unscaled_warp": {
+    "mae_vs_actual": 30.7216,
+    "spacing_ratio": 0.3098,
+    "spacing_corr": 0.0184,
+    "boundary16_median": 0.9839
+   },
+   "sim_envelope_warp": {
+    "mae_vs_actual": 30.5864,
+    "spacing_ratio": 0.2972,
+    "spacing_corr": -0.0424,
+    "boundary16_median": 0.9938
+   },
+   "copy": {
+    "mae_vs_actual": 30.5933,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1179
+   },
+   "actual_boundary16": 1.052
+  },
+  "waking": {
+   "retrieved": {
+    "loop": "milestone_level_up",
+    "start": 13,
+    "cos": 0.053
+   },
+   "alpha_spacing_budget": 0.2021,
+   "seed_spacing": 2.8478,
+   "drive_spacing": 14.0903,
+   "scaled_warp": {
+    "mae_vs_actual": 44.2475,
+    "spacing_ratio": 0.3129,
+    "spacing_corr": 0.5495,
+    "boundary16_median": 0.9862
+   },
+   "unscaled_warp": {
+    "mae_vs_actual": 47.3538,
+    "spacing_ratio": 0.9729,
+    "spacing_corr": 0.5928,
+    "boundary16_median": 1.0533
+   },
+   "sim_envelope_warp": {
+    "mae_vs_actual": 43.9222,
+    "spacing_ratio": 0.2454,
+    "spacing_corr": 0.5259,
+    "boundary16_median": 0.9961
+   },
+   "copy": {
+    "mae_vs_actual": 43.6443,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.0475
+   },
+   "actual_boundary16": 1.031
+  },
+  "working": {
+   "retrieved": {
+    "loop": "milestone_level_up",
+    "start": 33,
+    "cos": 0.0264
+   },
+   "alpha_spacing_budget": 0.1853,
+   "seed_spacing": 2.2964,
+   "drive_spacing": 12.3949,
+   "scaled_warp": {
+    "mae_vs_actual": 11.2018,
+    "spacing_ratio": 1.5046,
+    "spacing_corr": -0.2265,
+    "boundary16_median": 1.1111
+   },
+   "unscaled_warp": {
+    "mae_vs_actual": 23.7943,
+    "spacing_ratio": 5.1055,
+    "spacing_corr": -0.2079,
+    "boundary16_median": 1.0474
+   },
+   "sim_envelope_warp": {
+    "mae_vs_actual": 10.3924,
+    "spacing_ratio": 1.2216,
+    "spacing_corr": -0.1454,
+    "boundary16_median": 1.1203
+   },
+   "copy": {
+    "mae_vs_actual": 8.2419,
+    "spacing_ratio": 0.0,
+    "spacing_corr": null,
+    "boundary16_median": 1.1171
+   },
+   "actual_boundary16": 1.0765
+  }
+ },
+ "mean": {
+  "scaled_warp": {
+   "mae_vs_actual": 24.0784,
+   "spacing_ratio": 0.9448,
+   "spacing_corr": 0.02,
+   "boundary16_median": 1.042
+  },
+  "unscaled_warp": {
+   "mae_vs_actual": 29.6477,
+   "spacing_ratio": 2.3294,
+   "spacing_corr": 0.03,
+   "boundary16_median": 1.0216
+  },
+  "sim_envelope_warp": {
+   "mae_vs_actual": 23.4561,
+   "spacing_ratio": 0.7695,
+   "spacing_corr": -0.0871,
+   "boundary16_median": 1.0464
+  },
+  "copy": {
+   "mae_vs_actual": 22.13,
+   "spacing_ratio": 0.0,
+   "spacing_corr": null,
+   "boundary16_median": 1.0992
+  }
+ },
+ "step8_Q": {
+  "scaled_warp": -22.1688,
+  "unscaled_warp": -30.2765,
+  "sim_envelope_warp": -22.0042,
+  "copy": -22.13,
+  "integrated_sim_plus_scaled": -22.0042,
+  "max_individual": -22.1688
+ },
+ "bars": {
+  "B1_scaled_mae_lt_copy": false,
+  "B2_spacing_ratio_0.3_1.5": true,
+  "B3_spacing_corr_gt_0.3": false,
+  "B8_integrated_gt_max_individual": true
+ },
+ "step3_pass": false,
+ "step5_creative": {
+  "instruction_example": "she hears her name, shy wave, keep hair/cardigan",
+  "plan": {
+   "preserve": [
+    "hair",
+    "cardigan",
+    "plaid skirt"
+   ],
+   "modify": [
+    "gaze",
+    "hand wave",
+    "blush"
+   ],
+   "avoid": [
+    "trend art",
+    "crossfade",
+    "ghost delta"
+   ]
+  },
+  "capacitor": {
+   "desire": "answer Shariya",
+   "fear": "be seen",
+   "leak": "blush",
+   "release": "small wave"
+  },
+  "unknown_verb_abstain": true,
+  "blind_owner_naming_form": "examples/race39/owner_blind_form.json",
+  "verdict": "UNJUDGED"
+ },
+ "runtime_s": 122.4,
+ "owner_verdict": "UNJUDGED",
+ "likeness": "UNKNOWN owner eyes"
+}

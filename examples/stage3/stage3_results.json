@@ -1,0 +1,406 @@
+{
+  "evidence_status": "Stage 3 modules IMPLEMENTATION + synthetic EXPERIMENTAL EVIDENCE; UAI NOT claimed",
+  "anatomy": {
+    "construction_sheet": {
+      "views": {
+        "front": {
+          "width_scale": 1.0,
+          "shoulder_width": 0.4,
+          "hip_width": 0.24
+        },
+        "three_quarter": {
+          "width_scale": 0.82,
+          "shoulder_width": 0.328,
+          "hip_width": 0.19679999999999997
+        },
+        "side": {
+          "width_scale": 0.45,
+          "shoulder_width": 0.18000000000000002,
+          "hip_width": 0.108
+        },
+        "back": {
+          "width_scale": 1.0,
+          "shoulder_width": 0.4,
+          "hip_width": 0.24
+        },
+        "three_quarter_back": {
+          "width_scale": 0.82,
+          "shoulder_width": 0.328,
+          "hip_width": 0.19679999999999997
+        }
+      },
+      "proportions_head_units": {
+        "head_unit": 1.0,
+        "shoulder_width": 1.6,
+        "hip_width": 0.96,
+        "upper_arm": 1.12,
+        "forearm": 1.04,
+        "hand_length": 0.76,
+        "torso": 2.4,
+        "leg": 3.2
+      },
+      "costume_constancy": {
+        "cardigan_buttons": 3,
+        "cardigan_pockets": 2,
+        "ribbed_cuffs": 2
+      },
+      "non_canon": [
+        "legs",
+        "loafers"
+      ],
+      "hand_presets": [
+        "clutch",
+        "fist",
+        "hair_tuck",
+        "hem_pinch",
+        "offering",
+        "open_palm"
+      ]
+    },
+    "gate_default_pose": {
+      "errors": [],
+      "error_count": 0,
+      "anatomy_gate": "pass",
+      "expression_unlocked": true,
+      "evidence_class": "IMPLEMENTATION",
+      "bound": "structured pose gate; painted-image anatomy not verified"
+    },
+    "gate_hidden_hand": {
+      "errors": [
+        "hand l hidden: does not count"
+      ],
+      "error_count": 1,
+      "anatomy_gate": "fail",
+      "expression_unlocked": false,
+      "evidence_class": "IMPLEMENTATION",
+      "bound": "structured pose gate; painted-image anatomy not verified"
+    }
+  },
+  "motion_representation": {
+    "budget_coefficients": 8,
+    "families": {
+      "linear": {
+        "mean_mse": {
+          "sparse_keyframe": 2.352624548970538e-32,
+          "fourier": 0.1706158489677166,
+          "polynomial": 1.9002702046269936e-16
+        },
+        "winner": "sparse_keyframe"
+      },
+      "sine": {
+        "mean_mse": {
+          "sparse_keyframe": 0.005693223072911482,
+          "fourier": 0.043062544368359386,
+          "polynomial": 0.07621459152674741
+        },
+        "winner": "sparse_keyframe"
+      },
+      "arc": {
+        "mean_mse": {
+          "sparse_keyframe": 3.657817819177727e-05,
+          "fourier": 0.038260931285625216,
+          "polynomial": 7.393276347357141e-05
+        },
+        "winner": "sparse_keyframe"
+      },
+      "hold_step": {
+        "mean_mse": {
+          "sparse_keyframe": 0.006610200005759372,
+          "fourier": 0.018438043982695936,
+          "polynomial": 0.014827612509054653
+        },
+        "winner": "sparse_keyframe"
+      },
+      "negative_control_shuffled_sine": {
+        "fourier_mse_ordered": 0.039655715047534824,
+        "fourier_mse_shuffled": 0.15372863311496515
+      }
+    },
+    "evidence_class": "EXPERIMENTAL EVIDENCE (synthetic only)",
+    "bound": "no real motion data; budget=8 keyframe points(16 scalars) vs 4 complex Fourier coeffs/dim(16 scalars) vs poly deg3(8 scalars); non-periodic ramps disadvantage Fourier"
+  },
+  "motion_predictor_learned": {
+    "model": "ridge autoregression window=4",
+    "trainable_parameters": 18,
+    "non_trainable_parameters": 0,
+    "total_parameters": 18,
+    "imported_parameters": 0,
+    "training_data": "synthetic sine/arc seeds 200-215",
+    "test_data": "synthetic disjoint seeds 300-307, all families",
+    "results": {
+      "linear": {
+        "mean_mse": {
+          "ridge_learned": 0.0015614635192641258,
+          "persistence": 0.001269827220552065,
+          "linear_extrapolation": 2.2617940710951413e-32
+        },
+        "learned_beats_both_baselines": false
+      },
+      "sine": {
+        "mean_mse": {
+          "ridge_learned": 2.7955758831617573e-07,
+          "persistence": 0.0038835232138624835,
+          "linear_extrapolation": 0.00011973341453135732
+        },
+        "learned_beats_both_baselines": true
+      },
+      "arc": {
+        "mean_mse": {
+          "ridge_learned": 2.463357918003541e-07,
+          "persistence": 0.0006632222933027198,
+          "linear_extrapolation": 7.224636274556768e-07
+        },
+        "learned_beats_both_baselines": true
+      },
+      "hold_step": {
+        "mean_mse": {
+          "ridge_learned": 0.014070819158407853,
+          "persistence": 0.006496166625062346,
+          "linear_extrapolation": 0.012992333250124692
+        },
+        "learned_beats_both_baselines": false
+      }
+    },
+    "evidence_class": "EXPERIMENTAL EVIDENCE (synthetic only)",
+    "bound": "learned claim only per-family where beats both baselines; not motion intelligence"
+  },
+  "temporal": {
+    "chart": {
+      "action": "wave",
+      "fps": 24,
+      "duration_s": 2.0,
+      "total_frames": 48,
+      "beats": [
+        {
+          "name": "anticipation",
+          "frame_start": 0,
+          "frame_end": 9,
+          "t_start": 0.0,
+          "t_end": 0.375
+        },
+        {
+          "name": "action",
+          "frame_start": 9,
+          "frame_end": 27,
+          "t_start": 0.375,
+          "t_end": 1.125
+        },
+        {
+          "name": "hold",
+          "frame_start": 27,
+          "frame_end": 41,
+          "t_start": 1.125,
+          "t_end": 1.708333
+        },
+        {
+          "name": "settle",
+          "frame_start": 41,
+          "frame_end": 48,
+          "t_start": 1.708333,
+          "t_end": 2.0
+        }
+      ],
+      "locked_before_drawing": true,
+      "evidence_class": "CONSTRUCTION"
+    },
+    "overlap": [
+      {
+        "a": "wave",
+        "b": "bow",
+        "overlap_s": 0.5
+      }
+    ]
+  },
+  "physics": {
+    "projectile_bounces": 119,
+    "stylised_mode": "stylised",
+    "hair_max_segment_error": 0.0001368780497710831,
+    "squash": {
+      "scale_x": 1.4285714285714286,
+      "scale_y": 0.7,
+      "area": 1.0,
+      "mode": "stylised",
+      "bound": "artistic exaggeration, not physical deformation model"
+    }
+  },
+  "identity": {
+    "same_identity_different_pose": {
+      "anchor_match": "10/10",
+      "score": 1.0,
+      "missing_or_changed": [],
+      "proportion_drift": [],
+      "costume_drift": [],
+      "identity_gate": "pass",
+      "bound": "descriptor consistency; painted likeness owner-eye only"
+    },
+    "different_identity_same_pose": {
+      "anchor_match": "7/10",
+      "score": 0.7,
+      "missing_or_changed": [
+        "hair",
+        "cardigan",
+        "skirt"
+      ],
+      "proportion_drift": [],
+      "costume_drift": [],
+      "identity_gate": "fail",
+      "bound": "descriptor consistency; painted likeness owner-eye only"
+    },
+    "separation_holds": true,
+    "evidence_class": "EXPERIMENTAL EVIDENCE (descriptor synthetic)"
+  },
+  "creative": {
+    "compound": {
+      "instruction": "wave then bow while reaching",
+      "segments": [
+        {
+          "sequential": "wave",
+          "parallel": []
+        },
+        {
+          "sequential": "bow",
+          "parallel": [
+            "reach"
+          ]
+        }
+      ],
+      "actions": [
+        "wave",
+        "bow"
+      ]
+    },
+    "capacitor_shy_charge5": {
+      "self": "miss_shy_lady",
+      "charge": 5,
+      "stored": 4,
+      "carried_remainder": 1,
+      "delay_ms": 900,
+      "primary_leak": "hand",
+      "expression_cap": 2,
+      "channel_levels": {
+        "gaze": 1,
+        "hand": 2,
+        "breath": 1,
+        "voice": 1,
+        "posture": 1,
+        "blush": 1,
+        "sweat": 1,
+        "timing": 1,
+        "silence": 1,
+        "object": 1
+      },
+      "secondary_cap_respected": true,
+      "release_required": true,
+      "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+    },
+    "capacitor_genki_charge5": {
+      "self": "genki",
+      "charge": 5,
+      "stored": 1,
+      "carried_remainder": 4,
+      "delay_ms": 100,
+      "primary_leak": "posture",
+      "expression_cap": 4,
+      "channel_levels": {
+        "gaze": 1,
+        "hand": 1,
+        "breath": 1,
+        "voice": 1,
+        "posture": 4,
+        "blush": 1,
+        "sweat": 1,
+        "timing": 1,
+        "silence": 1,
+        "object": 1
+      },
+      "secondary_cap_respected": true,
+      "release_required": true,
+      "evidence_class": "CONSTRUCTION (R0 owner-passed variables)"
+    }
+  },
+  "correction": {
+    "broken_wave_passed_after": 8,
+    "total": 8,
+    "log": [
+      {
+        "iteration": 0,
+        "failures": [
+          "joint_limits_respected",
+          "motion_continuity"
+        ],
+        "actions": [
+          "clamp joint angles to limits",
+          "insert midpoint keyframes"
+        ]
+      },
+      {
+        "iteration": 1,
+        "failures": []
+      }
+    ]
+  },
+  "memory": {
+    "canon_count": 3,
+    "inferred_in_canon": false,
+    "anchor_strength_after_forget": [
+      1.0
+    ],
+    "heldout_correction_recalled": true,
+    "contradictions": [
+      {
+        "a": 3,
+        "b": 5,
+        "kind": "episodic",
+        "resolution": "surface for owner ruling; never average"
+      }
+    ],
+    "evidence_class": "EXPERIMENTAL EVIDENCE (synthetic store test)",
+    "bound": "store mechanics only; human-like memory not claimed"
+  },
+  "executive": {
+    "route": {
+      "task": "animate_action",
+      "modules": [
+        "creative",
+        "temporal",
+        "motion",
+        "physics",
+        "correction"
+      ],
+      "skipped_by_budget": [],
+      "evidence_class": "CONSTRUCTION"
+    },
+    "selective": {
+      "total_frames": 49,
+      "planted_frame": 25,
+      "rows": [
+        {
+          "stride": 1,
+          "frames_evaluated": 49,
+          "cost_fraction": 1.0,
+          "planted_violation_detected": true
+        },
+        {
+          "stride": 2,
+          "frames_evaluated": 25,
+          "cost_fraction": 0.5102,
+          "planted_violation_detected": false
+        },
+        {
+          "stride": 4,
+          "frames_evaluated": 13,
+          "cost_fraction": 0.2653,
+          "planted_violation_detected": false
+        },
+        {
+          "stride": 8,
+          "frames_evaluated": 7,
+          "cost_fraction": 0.1429,
+          "planted_violation_detected": false
+        }
+      ],
+      "law": "selective evaluation can miss single-frame violations; confidence-based full check required before pass claim",
+      "evidence_class": "EXPERIMENTAL EVIDENCE (synthetic planted violation)"
+    }
+  }
+}

@@ -1,0 +1,448 @@
+{
+ "protocol_sha256": "24c278c5c38b913ec7ceaf6ecabbd004df87356f74ec2e75908d2473f4a45f83",
+ "external_intelligence_in_loop": false,
+ "mediapipe_imported_params_not_claimed": true,
+ "calibration_panel": {
+  "boundary16": {
+   "threshold": 1.139793,
+   "genuine_p95": 1.097022,
+   "broken_p5": 1.182564,
+   "separates": true,
+   "genuine_median": 1.079373,
+   "broken_median": 1.623218
+  },
+  "boundary8": {
+   "threshold": 1.109629,
+   "genuine_p95": 1.073575,
+   "broken_p5": 1.145683,
+   "separates": true,
+   "genuine_median": 1.0595,
+   "broken_median": 1.542674
+  },
+  "local_mean": {
+   "threshold": null,
+   "genuine_p95": 0.034105,
+   "broken_p5": 0.003327,
+   "separates": false,
+   "genuine_median": 0.00816,
+   "broken_median": 0.014479
+  },
+  "local_max": {
+   "threshold": null,
+   "genuine_p95": 0.265704,
+   "broken_p5": 0.012789,
+   "separates": false,
+   "genuine_median": 0.045943,
+   "broken_median": 0.070875
+  },
+  "mae_vs_seed": {
+   "threshold": null,
+   "genuine_p95": 23.905495,
+   "broken_p5": 2.220769,
+   "separates": false,
+   "genuine_median": 10.660166,
+   "broken_median": 8.245734
+  },
+  "changed_frac": {
+   "threshold": null,
+   "genuine_p95": 0.319985,
+   "broken_p5": 0.035481,
+   "separates": false,
+   "genuine_median": 0.187218,
+   "broken_median": 0.237598
+  }
+ },
+ "calibration_sequence": {
+  "frozen_change": {
+   "threshold": null,
+   "genuine_p95": 38.506,
+   "broken_p5": 33.651165,
+   "separates": false,
+   "genuine_median": 38.506,
+   "broken_median": 126.30945
+  }
+ },
+ "calibration_sequences": {
+  "genuine_idle": {
+   "pose_detect_rate": 0.9166666666666666,
+   "hand_detect_rate": 0.8333333333333334,
+   "wrist_range": 0.419963,
+   "mae_vs_seed_late_median": 16.5562,
+   "frozen_change": 38.506
+  },
+  "broken": [
+   {
+    "pose_detect_rate": 0.16666666666666666,
+    "hand_detect_rate": 0.5833333333333334,
+    "wrist_range": 0.026605,
+    "mae_vs_seed_late_median": 8.3921,
+    "frozen_change": 229.2631
+   },
+   {
+    "pose_detect_rate": 1.0,
+    "hand_detect_rate": 1.0,
+    "wrist_range": 0.522829,
+    "mae_vs_seed_late_median": 12.4446,
+    "frozen_change": 23.3558
+   }
+  ]
+ },
+ "test": {
+  "making_something": {
+   "genuine": {
+    "sequence": {
+     "pose_detect_rate": 0.75,
+     "hand_detect_rate": 1.0,
+     "wrist_range": 0.064388,
+     "mae_vs_seed_late_median": 15.725,
+     "frozen_change": 211.3928
+    },
+    "gate": {
+     "accepted": true,
+     "reasons": []
+    },
+    "panel_reject_rate": 0.0667,
+    "panel_reject_reasons_sample": [
+     [
+      "boundary8=1.1140 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary8=1.1174 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary8=1.1355 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ]
+    ]
+   },
+   "synthetic_ghost": {
+    "sequence": {
+     "pose_detect_rate": 0.25,
+     "hand_detect_rate": 0.08333333333333333,
+     "wrist_range": 0.05524,
+     "mae_vs_seed_late_median": 14.4557,
+     "frozen_change": 221.5791
+    },
+    "gate": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.25 < 0.5",
+      "hand anatomy collapse: detect rate 0.08 < 0.3"
+     ]
+    },
+    "panel_reject_rate": 0.0,
+    "panel_reject_reasons_sample": []
+   },
+   "old_descriptor_v2_ghost_dist_mean": 0.0555,
+   "old_gate_0.20_reject_rate": 0.0
+  },
+  "milestone_level_up": {
+   "genuine": {
+    "sequence": {
+     "pose_detect_rate": 0.75,
+     "hand_detect_rate": 0.5833333333333334,
+     "wrist_range": 0.318857,
+     "mae_vs_seed_late_median": 29.7572,
+     "frozen_change": 90.4866
+    },
+    "gate": {
+     "accepted": true,
+     "reasons": []
+    },
+    "panel_reject_rate": 0.3667,
+    "panel_reject_reasons_sample": [
+     [
+      "boundary16=1.1752 > calibrated 1.1398 (genuine p95 1.097022, broken p5 1.182564)",
+      "boundary8=1.1787 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary16=1.1425 > calibrated 1.1398 (genuine p95 1.097022, broken p5 1.182564)",
+      "boundary8=1.1876 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary16=1.1597 > calibrated 1.1398 (genuine p95 1.097022, broken p5 1.182564)",
+      "boundary8=1.1895 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ]
+    ]
+   },
+   "synthetic_ghost": {
+    "sequence": {
+     "pose_detect_rate": 0.16666666666666666,
+     "hand_detect_rate": 0.0,
+     "wrist_range": 0.07138,
+     "mae_vs_seed_late_median": 14.3058,
+     "frozen_change": 175.7899
+    },
+    "gate": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.17 < 0.5",
+      "hand anatomy collapse: detect rate 0.00 < 0.3"
+     ]
+    },
+    "panel_reject_rate": 0.0667,
+    "panel_reject_reasons_sample": [
+     [
+      "boundary16=1.1567 > calibrated 1.1398 (genuine p95 1.097022, broken p5 1.182564)",
+      "boundary8=1.1354 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary8=1.1203 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary8=1.1113 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ]
+    ]
+   },
+   "old_descriptor_v2_ghost_dist_mean": 0.0487,
+   "old_gate_0.20_reject_rate": 0.0
+  },
+  "waking": {
+   "genuine": {
+    "sequence": {
+     "pose_detect_rate": 1.0,
+     "hand_detect_rate": 0.25,
+     "wrist_range": 0.56806,
+     "mae_vs_seed_late_median": 52.4619,
+     "frozen_change": 90.7552
+    },
+    "gate": {
+     "accepted": false,
+     "reasons": [
+      "hand anatomy collapse: detect rate 0.25 < 0.3"
+     ]
+    },
+    "panel_reject_rate": 0.0667,
+    "panel_reject_reasons_sample": [
+     [
+      "boundary8=1.1105 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary8=1.1125 > calibrated 1.1096 (genuine p95 1.073575, broken p5 1.145683)"
+     ],
+     [
+      "boundary16=1.1482 > calibrated 1.1398 (genuine p95 1.097022, broken p5 1.182564)"
+     ]
+    ]
+   },
+   "synthetic_ghost": {
+    "sequence": {
+     "pose_detect_rate": 0.0,
+     "hand_detect_rate": 0.0,
+     "wrist_range": 0.0,
+     "mae_vs_seed_late_median": 12.4106,
+     "frozen_change": 1241.0562
+    },
+    "gate": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.00 < 0.5",
+      "hand anatomy collapse: detect rate 0.00 < 0.3"
+     ]
+    },
+    "panel_reject_rate": 0.0,
+    "panel_reject_reasons_sample": []
+   },
+   "old_descriptor_v2_ghost_dist_mean": 0.0288,
+   "old_gate_0.20_reject_rate": 0.0
+  },
+  "working": {
+   "genuine": {
+    "sequence": {
+     "pose_detect_rate": 0.5833333333333334,
+     "hand_detect_rate": 1.0,
+     "wrist_range": 0.131849,
+     "mae_vs_seed_late_median": 12.1315,
+     "frozen_change": 85.5237
+    },
+    "gate": {
+     "accepted": true,
+     "reasons": []
+    },
+    "panel_reject_rate": 0.0,
+    "panel_reject_reasons_sample": []
+   },
+   "synthetic_ghost": {
+    "sequence": {
+     "pose_detect_rate": 0.08333333333333333,
+     "hand_detect_rate": 0.3333333333333333,
+     "wrist_range": 0.0,
+     "mae_vs_seed_late_median": 16.1384,
+     "frozen_change": 1613.8354
+    },
+    "gate": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.08 < 0.5"
+     ]
+    },
+    "panel_reject_rate": 0.0,
+    "panel_reject_reasons_sample": []
+   },
+   "old_descriptor_v2_ghost_dist_mean": 0.0775,
+   "old_gate_0.20_reject_rate": 0.0
+  }
+ },
+ "warp_idle": {
+  "mae_vs_actual": 25.2042,
+  "spacing_ratio": 1.9052,
+  "spacing_corr": 0.1333,
+  "sequence": {
+   "pose_detect_rate": 0.75,
+   "hand_detect_rate": 1.0,
+   "wrist_range": 0.202436,
+   "mae_vs_seed_late_median": 22.2257,
+   "frozen_change": 104.6233
+  },
+  "gate": {
+   "accepted": true,
+   "reasons": []
+  },
+  "panel_reject_rate": 0.0,
+  "panel_reject_reasons_sample": [],
+  "boundary16_median": 0.9917
+ },
+ "additive_idle_race34": {
+  "mae_vs_actual": 16.7252,
+  "spacing_ratio": 0.3716,
+  "spacing_corr": 0.823,
+  "boundary16_median": 1.6224,
+  "gate": {
+   "accepted": false,
+   "reasons": [
+    "pose anatomy collapse: detect rate 0.17 < 0.5"
+   ]
+  }
+ },
+ "actual_idle_boundary16_median": 1.0794,
+ "copy_mae_idle": 12.9212,
+ "bars": {
+  "B1_genuine_panel_reject_le_0.10": false,
+  "B2_broken_panel_reject_ge_0.90": false,
+  "B3_genuine_sequences_4of4_accepted": false,
+  "B4_broken_sequences_4of4_rejected": true,
+  "B5_old_gate_contrast_nonrejecting": true,
+  "B6_warp_boundary_le_actual_plus_0.05_and_lt_additive": true,
+  "B7_warp_not_rejected_for_ghost_or_boundary": true
+ },
+ "identity_gate_pass": false,
+ "step3_pass": false,
+ "runtime_s": 116.6,
+ "v2": {
+  "amendment_sha256": "1f9cf8b71b4fe457596b3d2b3e06249a59694ee63e0be2b5dcfe9d0e9e3da522",
+  "regression_burned_test": true,
+  "excess_calibration": {
+   "genuine_p95": -0.0217,
+   "broken_p5": 0.0639,
+   "threshold": 0.0211
+  },
+  "test": {
+   "making_something": {
+    "genuine": {
+     "accepted": true,
+     "reasons": [],
+     "median_boundary16_excess": -0.0548,
+     "seed_boundary16": 1.1171
+    },
+    "synthetic_ghost": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.25 < 0.5 (body not present/moving as a body)",
+      "hand anatomy collapse alongside pose: 0.08 < 0.3"
+     ],
+     "median_boundary16_excess": -0.0303,
+     "seed_boundary16": 1.1171
+    }
+   },
+   "milestone_level_up": {
+    "genuine": {
+     "accepted": true,
+     "reasons": [],
+     "median_boundary16_excess": -0.1165,
+     "seed_boundary16": 1.2001
+    },
+    "synthetic_ghost": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.17 < 0.5 (body not present/moving as a body)",
+      "hand anatomy collapse alongside pose: 0.00 < 0.3"
+     ],
+     "median_boundary16_excess": -0.0935,
+     "seed_boundary16": 1.2001
+    }
+   },
+   "waking": {
+    "genuine": {
+     "accepted": true,
+     "reasons": [],
+     "median_boundary16_excess": -0.0315,
+     "seed_boundary16": 1.0884
+    },
+    "synthetic_ghost": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.00 < 0.5 (body not present/moving as a body)",
+      "hand anatomy collapse alongside pose: 0.00 < 0.3"
+     ],
+     "median_boundary16_excess": -0.0296,
+     "seed_boundary16": 1.0884
+    }
+   },
+   "working": {
+    "genuine": {
+     "accepted": true,
+     "reasons": [],
+     "median_boundary16_excess": -0.0534,
+     "seed_boundary16": 1.121
+    },
+    "synthetic_ghost": {
+     "accepted": false,
+     "reasons": [
+      "pose anatomy collapse: detect rate 0.08 < 0.5 (body not present/moving as a body)"
+     ],
+     "median_boundary16_excess": -0.0439,
+     "seed_boundary16": 1.121
+    }
+   }
+  },
+  "race34_broken_full": {
+   "accepted": false,
+   "reasons": [
+    "pose anatomy collapse: detect rate 0.17 < 0.5 (body not present/moving as a body)",
+    "macroblock ghost breaking: median boundary16 excess 0.504 over seed 1.119 > calibrated 0.021",
+    "majority panels boundary-rejected: 1.00 > 0.5"
+   ],
+   "median_boundary16_excess": 0.5037,
+   "seed_boundary16": 1.1187,
+   "panel_boundary_reject_frac": 1.0
+  },
+  "race34_broken_notrace": {
+   "accepted": false,
+   "reasons": [
+    "macroblock ghost breaking: median boundary16 excess 0.509 over seed 1.119 > calibrated 0.021",
+    "majority panels boundary-rejected: 0.98 > 0.5"
+   ],
+   "median_boundary16_excess": 0.5095,
+   "seed_boundary16": 1.1187,
+   "panel_boundary_reject_frac": 0.9833
+  },
+  "warp_idle": {
+   "accepted": true,
+   "reasons": [],
+   "median_boundary16_excess": -0.1024,
+   "seed_boundary16": 1.1187
+  },
+  "genuine_idle": {
+   "accepted": true,
+   "reasons": [],
+   "median_boundary16_excess": -0.0393,
+   "seed_boundary16": 1.1187
+  },
+  "bars_regression": {
+   "B3p_genuine_4of4_accepted": true,
+   "B4p_ghost_4of4_rejected": true,
+   "race34_broken_both_rejected": true,
+   "warp_accepted": true,
+   "genuine_idle_accepted": true
+  }
+ }
+}

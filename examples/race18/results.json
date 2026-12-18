@@ -1,0 +1,267 @@
+{
+ "protocol": "Race18 protocol pre-registered before run: base QDIV=2 full-res; eye measurements quadrant-means+block-std+residual-energy doubt map; residual bank qstep=1; doubt ranks unselected blocks by energy*(1+mismatch); direction worst 10% tranche/iter; mathematics adds residual coefficients; verifier re-measures replica vs stored measurements only; stop score<0.10 or <1% improvement x2 or all blocks or 12 iters; no original in loop; no external intelligence; learning locked owner-eye all-pass.",
+ "protocol_sha256": "b8fbdf5de3329fe490f70cbb6027d5f9737eb054c3c699bb39c25c2011a56a85",
+ "source": "1002040594_0_relx.jpg",
+ "orig_size": [
+  622,
+  981
+ ],
+ "external_intelligence_in_loop": false,
+ "original_accessed_in_loop": false,
+ "v1_bytes": 1448395,
+ "v2_bytes": 1364665,
+ "stop_reason": "verifier score 0.083129 < 0.1",
+ "thought_log": [
+  {
+   "iter": 0,
+   "phase": "eye_replica_before_thought",
+   "verifier": {
+    "score": 0.906806,
+    "quad_mismatch": 0.463752,
+    "std_mismatch": 1.34986
+   },
+   "selected_blocks": 0,
+   "selected_frac": 0.0
+  },
+  {
+   "iter": 1,
+   "doubt_worst_block": [
+    24,
+    17
+   ],
+   "doubt_mean_selected_energy": 67.1124,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 959,
+   "selected_frac": 0.1,
+   "verifier_before": {
+    "score": 0.906806,
+    "quad_mismatch": 0.463752,
+    "std_mismatch": 1.34986
+   },
+   "verifier_after": {
+    "score": 0.700466,
+    "quad_mismatch": 0.405221,
+    "std_mismatch": 0.99571
+   },
+   "rel_improvement": 0.227546
+  },
+  {
+   "iter": 2,
+   "doubt_worst_block": [
+    26,
+    21
+   ],
+   "doubt_mean_selected_energy": 38.0044,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 1918,
+   "selected_frac": 0.1999,
+   "verifier_before": {
+    "score": 0.700466,
+    "quad_mismatch": 0.405221,
+    "std_mismatch": 0.99571
+   },
+   "verifier_after": {
+    "score": 0.556903,
+    "quad_mismatch": 0.352784,
+    "std_mismatch": 0.761022
+   },
+   "rel_improvement": 0.204954
+  },
+  {
+   "iter": 3,
+   "doubt_worst_block": [
+    31,
+    69
+   ],
+   "doubt_mean_selected_energy": 22.3175,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 2877,
+   "selected_frac": 0.2999,
+   "verifier_before": {
+    "score": 0.556903,
+    "quad_mismatch": 0.352784,
+    "std_mismatch": 0.761022
+   },
+   "verifier_after": {
+    "score": 0.444747,
+    "quad_mismatch": 0.305591,
+    "std_mismatch": 0.583904
+   },
+   "rel_improvement": 0.201392
+  },
+  {
+   "iter": 4,
+   "doubt_worst_block": [
+    51,
+    7
+   ],
+   "doubt_mean_selected_energy": 12.5631,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 3836,
+   "selected_frac": 0.3998,
+   "verifier_before": {
+    "score": 0.444747,
+    "quad_mismatch": 0.305591,
+    "std_mismatch": 0.583904
+   },
+   "verifier_after": {
+    "score": 0.355082,
+    "quad_mismatch": 0.263706,
+    "std_mismatch": 0.446457
+   },
+   "rel_improvement": 0.201609
+  },
+  {
+   "iter": 5,
+   "doubt_worst_block": [
+    73,
+    64
+   ],
+   "doubt_mean_selected_energy": 6.1967,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 4795,
+   "selected_frac": 0.4998,
+   "verifier_before": {
+    "score": 0.355082,
+    "quad_mismatch": 0.263706,
+    "std_mismatch": 0.446457
+   },
+   "verifier_after": {
+    "score": 0.287328,
+    "quad_mismatch": 0.226267,
+    "std_mismatch": 0.34839
+   },
+   "rel_improvement": 0.190812
+  },
+  {
+   "iter": 6,
+   "doubt_worst_block": [
+    71,
+    71
+   ],
+   "doubt_mean_selected_energy": 2.8995,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 5754,
+   "selected_frac": 0.5997,
+   "verifier_before": {
+    "score": 0.287328,
+    "quad_mismatch": 0.226267,
+    "std_mismatch": 0.34839
+   },
+   "verifier_after": {
+    "score": 0.226782,
+    "quad_mismatch": 0.190794,
+    "std_mismatch": 0.26277
+   },
+   "rel_improvement": 0.210721
+  },
+  {
+   "iter": 7,
+   "doubt_worst_block": [
+    90,
+    8
+   ],
+   "doubt_mean_selected_energy": 2.0331,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 6713,
+   "selected_frac": 0.6997,
+   "verifier_before": {
+    "score": 0.226782,
+    "quad_mismatch": 0.190794,
+    "std_mismatch": 0.26277
+   },
+   "verifier_after": {
+    "score": 0.172377,
+    "quad_mismatch": 0.156247,
+    "std_mismatch": 0.188506
+   },
+   "rel_improvement": 0.2399
+  },
+  {
+   "iter": 8,
+   "doubt_worst_block": [
+    112,
+    51
+   ],
+   "doubt_mean_selected_energy": 1.6431,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 7672,
+   "selected_frac": 0.7997,
+   "verifier_before": {
+    "score": 0.172377,
+    "quad_mismatch": 0.156247,
+    "std_mismatch": 0.188506
+   },
+   "verifier_after": {
+    "score": 0.124207,
+    "quad_mismatch": 0.123448,
+    "std_mismatch": 0.124965
+   },
+   "rel_improvement": 0.279446
+  },
+  {
+   "iter": 9,
+   "doubt_worst_block": [
+    6,
+    73
+   ],
+   "doubt_mean_selected_energy": 1.3347,
+   "direction_tranche_blocks": 959,
+   "selected_blocks": 8631,
+   "selected_frac": 0.8996,
+   "verifier_before": {
+    "score": 0.124207,
+    "quad_mismatch": 0.123448,
+    "std_mismatch": 0.124965
+   },
+   "verifier_after": {
+    "score": 0.083129,
+    "quad_mismatch": 0.09174,
+    "std_mismatch": 0.074518
+   },
+   "rel_improvement": 0.330722
+  }
+ ],
+ "deep_before_thought": {
+  "mae": 2.4554,
+  "mae_per_channel": [
+   2.4528,
+   2.4335,
+   2.4799
+  ],
+  "psnr_db": 36.183,
+  "exact_pixel_frac": 0.0513,
+  "pct_diff_le_1": 0.5225,
+  "pct_diff_le_2": 0.6957,
+  "pct_diff_gt_5": 0.118728,
+  "pct_diff_gt_10": 0.031374,
+  "max_diff": 64
+ },
+ "deep_after_thought": {
+  "mae": 0.1395,
+  "mae_per_channel": [
+   0.1393,
+   0.1362,
+   0.1431
+  ],
+  "psnr_db": 55.898,
+  "exact_pixel_frac": 0.7353,
+  "pct_diff_le_1": 0.9885,
+  "pct_diff_le_2": 0.9989,
+  "pct_diff_gt_5": 1e-06,
+  "pct_diff_gt_10": 0.0,
+  "max_diff": 6
+ },
+ "npc_reconstruct_matches_loop": true,
+ "npc_refuses_original": true,
+ "audit_no_original_v1": {
+  "stored_original_entries": [],
+  "pass": true
+ },
+ "audit_no_original_v2": {
+  "stored_original_entries": [],
+  "pass": true
+ },
+ "learning": "LOCKED until owner actual eyes PASS all fields",
+ "bound": "Correction uses only detail measured/stored at intake (declared residual bank + eye measurements); thought allocates it doubt-first, invents nothing; codec-like measurement reconstruction, not semantic understanding/drawing."
+}

@@ -1,0 +1,410 @@
+{
+  "evidence_class": "EXPERIMENTAL EVIDENCE (these 16 pairs only)",
+  "protocol": {
+    "file": "docs/RACE7_PROTOCOL.md",
+    "sha256": "8641ec0c20a4ca5588241ed987e45a217a0e10b23dc18823364583b99e3b6e85",
+    "part": "B",
+    "pre_registered_before_scoring": true,
+    "tuning_after_scoring": false
+  },
+  "reference": "owner_reference",
+  "pairs": [
+    {
+      "name": "model_sheet_v1",
+      "kind": "genuine",
+      "path": "your_files/uai-model-sheet/model-sheet-v1.webp",
+      "sha256": "9ee67ae1338f78a020745c639278546cf03740c727d60ba259446cd5031bdc02",
+      "pose_detected": true,
+      "label_genuine": 1,
+      "features": {
+        "masked_palette": 0.283883,
+        "spatial_colour_moments": 0.042147,
+        "edge_orientation_mask": 0.190366,
+        "mask_shape": 0.039534,
+        "pose_proportions": 0.744715,
+        "race5_whole_palette": 0.148987
+      },
+      "loo_score_p_genuine": 0.895172,
+      "loo_predicted_genuine": true
+    },
+    {
+      "name": "avatar_activated",
+      "kind": "genuine",
+      "path": "avatars/avatar-1797025422350540551-1.webp",
+      "sha256": "f34170ba8d2bff3c362fa86aba55fc6ec19da375fdb7d2231055ac2f14867b49",
+      "pose_detected": true,
+      "label_genuine": 1,
+      "features": {
+        "masked_palette": 0.216019,
+        "spatial_colour_moments": 0.064162,
+        "edge_orientation_mask": 0.03955,
+        "mask_shape": 0.038171,
+        "pose_proportions": 0.105261,
+        "race5_whole_palette": 0.081238
+      },
+      "loo_score_p_genuine": 0.712528,
+      "loo_predicted_genuine": true
+    },
+    {
+      "name": "frame_idle",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-idle.webp",
+      "sha256": "249fca350c9d26f56ee60bf2e89649afcaa2b08ac4efdcbd51dd795016cb8691",
+      "pose_detected": true,
+      "label_genuine": 1,
+      "features": {
+        "masked_palette": 0.195582,
+        "spatial_colour_moments": 0.052803,
+        "edge_orientation_mask": 0.041967,
+        "mask_shape": 0.040238,
+        "pose_proportions": 0.205449,
+        "race5_whole_palette": 0.399292
+      },
+      "loo_score_p_genuine": 0.471025,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "frame_working",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-working.webp",
+      "sha256": "0402d38eff681766a69b18a69096123375512f1c6bb446a13bd71fc8943df800",
+      "pose_detected": true,
+      "label_genuine": 1,
+      "features": {
+        "masked_palette": 0.133634,
+        "spatial_colour_moments": 0.095945,
+        "edge_orientation_mask": 0.116306,
+        "mask_shape": 0.10977,
+        "pose_proportions": 0.560944,
+        "race5_whole_palette": 0.411499
+      },
+      "loo_score_p_genuine": 0.923533,
+      "loo_predicted_genuine": true
+    },
+    {
+      "name": "frame_making",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-making_something.webp",
+      "sha256": "31ebc03b8100905113cbbd8283a80e982615c2e3c45de03d139b4cf5bbbfe9ba",
+      "pose_detected": true,
+      "label_genuine": 1,
+      "features": {
+        "masked_palette": 0.288509,
+        "spatial_colour_moments": 0.076433,
+        "edge_orientation_mask": 0.075887,
+        "mask_shape": 0.104222,
+        "pose_proportions": 0.357168,
+        "race5_whole_palette": 0.604004
+      },
+      "loo_score_p_genuine": 0.74317,
+      "loo_predicted_genuine": true
+    },
+    {
+      "name": "frame_milestone",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-milestone_level_up.webp",
+      "sha256": "bfb30c3a38b9af5d33e7a69ff05d1251c72a687529f420a0ea7d77788ce1b1ca",
+      "pose_detected": true,
+      "label_genuine": 1,
+      "features": {
+        "masked_palette": 0.344036,
+        "spatial_colour_moments": 0.074992,
+        "edge_orientation_mask": 0.142682,
+        "mask_shape": 0.039742,
+        "pose_proportions": 0.354002,
+        "race5_whole_palette": 0.571167
+      },
+      "loo_score_p_genuine": 0.744196,
+      "loo_predicted_genuine": true
+    },
+    {
+      "name": "frame_waking",
+      "kind": "genuine",
+      "path": "avatars/.frames/static-1797025422350540551-1-waking.webp",
+      "sha256": "cce8fa4f462fea9f4d219658df78f75617caddc7e483af98f80ab2ad401d4051",
+      "pose_detected": true,
+      "label_genuine": 1,
+      "features": {
+        "masked_palette": 0.196814,
+        "spatial_colour_moments": 0.048477,
+        "edge_orientation_mask": 0.03488,
+        "mask_shape": 0.04069,
+        "pose_proportions": 0.380422,
+        "race5_whole_palette": 0.388306
+      },
+      "loo_score_p_genuine": 0.317416,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "decoy_hue90",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_hue90.png",
+      "sha256": "b42231507930a31731362e6e1e6f0f277928694485713d1236afcc575ca3cab3",
+      "pose_detected": false,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.839341,
+        "spatial_colour_moments": 0.004157,
+        "edge_orientation_mask": 0.01034,
+        "mask_shape": 0.005002,
+        "pose_proportions": null,
+        "race5_whole_palette": 0.898804
+      },
+      "loo_score_p_genuine": 0.036492,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "decoy_hue180",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_hue180.png",
+      "sha256": "454a8e622568029f458f78a1a68644072d35a321ddac50e6ef3cf193f4213e13",
+      "pose_detected": false,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.841065,
+        "spatial_colour_moments": 0.004847,
+        "edge_orientation_mask": 0.002927,
+        "mask_shape": 0.001732,
+        "pose_proportions": null,
+        "race5_whole_palette": 0.903809
+      },
+      "loo_score_p_genuine": 0.028186,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "decoy_grayscale",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_grayscale.png",
+      "sha256": "b38c715f02ff5fb20338114265d414c29159f47cbe99597f951305f975da8b95",
+      "pose_detected": false,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.585057,
+        "spatial_colour_moments": 0.003527,
+        "edge_orientation_mask": 0.006692,
+        "mask_shape": 0.00642,
+        "pose_proportions": null,
+        "race5_whole_palette": 0.523621
+      },
+      "loo_score_p_genuine": 0.102293,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "decoy_swap_rb",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_swap_rb.png",
+      "sha256": "f58bfba54148a35d5f6ac364f0a76b9651068b0effce9beb94762fcb6687ef84",
+      "pose_detected": false,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.700525,
+        "spatial_colour_moments": 0.003639,
+        "edge_orientation_mask": 0.009134,
+        "mask_shape": 0.0,
+        "pose_proportions": null,
+        "race5_whole_palette": 0.814514
+      },
+      "loo_score_p_genuine": 0.040153,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "decoy_invert",
+      "kind": "decoy_anchor_breaking",
+      "path": "uai/examples/race6/generated/decoy_invert.png",
+      "sha256": "141335c901905912a0d2287bb0bff8346ba49961c1a80801b9bdb01f350d6b31",
+      "pose_detected": false,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.877225,
+        "spatial_colour_moments": 0.064869,
+        "edge_orientation_mask": 0.0001,
+        "mask_shape": 0.0,
+        "pose_proportions": null,
+        "race5_whole_palette": 0.9245
+      },
+      "loo_score_p_genuine": 0.037787,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "decoy_avatar_option_1",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-1.webp",
+      "sha256": "0af8759253ece051acd3fe7732ebd860593177b0ba4ca13c1e67fccaa8e72373",
+      "pose_detected": true,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.198077,
+        "spatial_colour_moments": 0.051425,
+        "edge_orientation_mask": 0.033603,
+        "mask_shape": 0.041643,
+        "pose_proportions": 0.67259,
+        "race5_whole_palette": 0.37793
+      },
+      "loo_score_p_genuine": 0.392054,
+      "loo_predicted_genuine": false
+    },
+    {
+      "name": "decoy_avatar_option_2",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-2.webp",
+      "sha256": "a3575e7012aa4cbc3abaf477774a2b5efe0b4b7ad74f38428ce20adebbf3c368",
+      "pose_detected": true,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.168698,
+        "spatial_colour_moments": 0.067724,
+        "edge_orientation_mask": 0.040853,
+        "mask_shape": 0.039885,
+        "pose_proportions": 0.329882,
+        "race5_whole_palette": 0.502808
+      },
+      "loo_score_p_genuine": 0.524817,
+      "loo_predicted_genuine": true
+    },
+    {
+      "name": "decoy_avatar_option_3",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-3.webp",
+      "sha256": "ff753c4f8732df033f41d8e0df68a664a9551d544a067e07f5f7f0e8736ade1a",
+      "pose_detected": true,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.104527,
+        "spatial_colour_moments": 0.059897,
+        "edge_orientation_mask": 0.041736,
+        "mask_shape": 0.042683,
+        "pose_proportions": 0.299647,
+        "race5_whole_palette": 0.387939
+      },
+      "loo_score_p_genuine": 0.646744,
+      "loo_predicted_genuine": true
+    },
+    {
+      "name": "decoy_avatar_option_4",
+      "kind": "decoy_other_avatar",
+      "path": "avatars/avatar-options-1797024823620611362-0-4.webp",
+      "sha256": "bd69145e42002760f4338cfafc3edaab82d6216d76683bd40e5329cbcb7fb7cf",
+      "pose_detected": false,
+      "label_genuine": 0,
+      "features": {
+        "masked_palette": 0.225993,
+        "spatial_colour_moments": 0.062456,
+        "edge_orientation_mask": 0.030816,
+        "mask_shape": 0.041644,
+        "pose_proportions": null,
+        "race5_whole_palette": 0.476929
+      },
+      "loo_score_p_genuine": 0.410533,
+      "loo_predicted_genuine": false
+    }
+  ],
+  "feature_names": [
+    "masked_palette",
+    "spatial_colour_moments",
+    "edge_orientation_mask",
+    "mask_shape",
+    "pose_proportions",
+    "race5_whole_palette"
+  ],
+  "feature_provenance": "race-6 v2 component distances (5) via uai.race6.identity_hand + race-5 whole-image palette distance via uai.race5.identity_hand.palette_hist",
+  "cross_check_vs_published_race5_race6": {
+    "published_values_checked": 90,
+    "missing_pose_agreements": 6,
+    "max_abs_diff_vs_published": 0.0
+  },
+  "model": {
+    "type": "logistic regression on pair features",
+    "l2_lambda": 1.0,
+    "penalty": "(lambda/2)*||w||^2, intercept unpenalised (protocol-silent, fixed before scoring)",
+    "standardisation": "train-fold mean / population std; missing pose imputed to train-fold mean (0 standardised)",
+    "learned_parameters": 7,
+    "full_data_fit_descriptive_only": {
+      "weights_standardised": {
+        "masked_palette": -0.029736,
+        "spatial_colour_moments": 0.183226,
+        "edge_orientation_mask": 1.034141,
+        "mask_shape": 0.699707,
+        "pose_proportions": -0.553247,
+        "race5_whole_palette": -0.645305
+      },
+      "intercept": -0.564734,
+      "feature_mean_all16": {
+        "masked_palette": 0.387437,
+        "spatial_colour_moments": 0.048594,
+        "edge_orientation_mask": 0.051115,
+        "mask_shape": 0.036961,
+        "pose_proportions": 0.401008,
+        "race5_whole_palette": 0.525959
+      },
+      "note": "fit on all 16 for description; the claim rests on LOO only"
+    }
+  },
+  "loo_cv": {
+    "scores": [
+      0.895172,
+      0.712528,
+      0.471025,
+      0.923533,
+      0.74317,
+      0.744196,
+      0.317416,
+      0.036492,
+      0.028186,
+      0.102293,
+      0.040153,
+      0.037787,
+      0.392054,
+      0.524817,
+      0.646744,
+      0.410533
+    ],
+    "auroc_all": 0.9047619047619048,
+    "auroc_other_avatar": 0.7857142857142857,
+    "auroc_anchor_breaking": 1.0,
+    "margin_min_genuine_minus_max_decoy": -0.329328,
+    "accuracy_at_0p5": 0.75,
+    "genuine_score_min_max": [
+      0.317416,
+      0.923533
+    ],
+    "decoy_score_min_max": [
+      0.028186,
+      0.646744
+    ]
+  },
+  "shuffled_label_control": {
+    "seed": 3,
+    "permutations": 200,
+    "auroc_mean": 0.390635,
+    "auroc_95th_percentile": 0.698413,
+    "auroc_max": 0.873016,
+    "auroc_min": 0.0
+  },
+  "baselines_published": {
+    "race5": {
+      "margin": -0.137,
+      "auroc_all": 0.73,
+      "auroc_other_avatar": 0.5,
+      "auroc_anchor_breaking": 0.914
+    },
+    "race6": {
+      "margin": -0.17,
+      "auroc_all": 0.524,
+      "auroc_other_avatar": 0.321,
+      "auroc_anchor_breaking": 0.686
+    }
+  },
+  "claim_bar": {
+    "rule": "LOO AUROC > race-5 0.730 AND > shuffled-label 95th percentile",
+    "learned_metric_helps_on_this_set": true
+  },
+  "likeness": "UNKNOWN (owner eye remains identity gate; separation/non-separation is not identity proof; no biometric identification)",
+  "bounds": [
+    "Tiny set: 7 genuine vs 9 decoy pairs against one reference; LOO CV on 16 pairs has wide uncertainty and the pairs share the reference image (not independent).",
+    "Anchor-breaking decoys are transforms of the reference; other-avatar decoys are 4 in-family options. No claim beyond this set.",
+    "Pose component missing where pose undetected (all 5 anchor-breaking decoys, 1 other-avatar decoy in race-5/6); train-mean imputation recorded, missingness itself is not a feature.",
+    "Learned weights fit these 16 pairs' feature geometry; they are not an identity descriptor for new images until tested on a fresh set under a new protocol.",
+    "Imported Google pose model (Apache-2.0) for the pose component, 0 trainable-by-UAI parameters there; the 7 logistic parameters are the only learned parameters.",
+    "No general/pro/likeness claim."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "format": "uai-single-panel/1.0",
+  "provenance": "owner_provided_photo",
+  "source_sha256": "b3e178a43770c6671b250b51629c68a68ea9d416738bcddf7e69cd623118e8a3",
+  "panel": {
+    "width": 622,
+    "height": 981,
+    "aspect": 0.634,
+    "orientation": "portrait",
+    "floor_band_bottom_fraction": 0.16
+  },
+  "composition": {
+    "subject": "single anime girl full body centered, head near top, feet near bottom above grey floor band",
+    "camera": "front eye-level, full body",
+    "pose": "standing floating, arms slightly out/down palms open fingers spread, legs straight together, feet pointed down"
+  },
+  "character": {
+    "face": "surprised wonder, large sparkling blue eyes looking viewer, small open round mouth, blush",
+    "hair": "very long wavy flowing both sides past waist, gradient icy blue/cyan top to turquoise, purple and pink tips, side bun/braid right, star sparkles in hair",
+    "dress": "mint pale aqua long puff sleeves, lace collar and cuffs, black-blue ribbon bow at neck, fitted waist sash",
+    "skirt": "flared translucent pale blue-white skirt to knees, glowing lace hem",
+    "legs_shoes": "bare legs, white Mary Jane/ballet shoes cross straps"
+  },
+  "world": {
+    "background": "dark navy starry cosmos, many stars sparkles, pink magenta glow behind body, cyan rim light",
+    "floor": "flat matte grey band bottom ~16% height, horizon straight"
+  },
+  "style": "glossy cel anime illustration, luminous rim light, sparkle effects, soft shading",
+  "palette_top": [
+    "#626061",
+    "#626062",
+    "#605e5f",
+    "#646263",
+    "#5f5f5f",
+    "#626063",
+    "#666466",
+    "#666465",
+    "#646264",
+    "#646265",
+    "#605e60",
+    "#615f60"
+  ],
+  "learning": "LOCKED until owner all-pass verdict",
+  "no_original_pixels": true
+}

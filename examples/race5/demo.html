@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><title>UAI Race5 Demo</title>
+<style>body{font-family:system-ui;background:#111;color:#eee;max-width:900px;margin:auto;padding:20px}section{background:#1d1d24;padding:16px;margin:16px 0;border-radius:12px}canvas{background:#222;width:100%}</style>
+<h1>UAI Race5 — integrated demo (bounded, not general/pro)</h1>
+<section><h2>Schema + blending</h2><p>Learned verbs dance/jump/clap/spin now schema 1.1, evaluate 8/8; tamper 11/11 rejected. Additive blending rescues shared-joint signature (wave-while-bow shoulder_r 143.2 vs ownership 10) but primary bar FAILED epsilon joint-limit 6/9 8/8 — kept.</p><canvas id=c width=800 height=220></canvas></section>
+<section><h2>Nonlinear latent</h2><p>4122 trainable/horizon, imported 0. Wins ridge_direct_h only h15 mean within-clip (1.984 vs 2.449); loses other horizons and pooled all. Negative kept.</p></section>
+<section><h2>Identity + painted hand</h2><p>Descriptor margin -0.137, AUROC 0.730, vs other-avatar decoys 0.500 chance — does not separate, likeness UNKNOWN. Hand gate pass_bounded 1/8, fail 1, not_established 6.</p></section>
+<script>let x=document.getElementById('c').getContext('2d');x.strokeStyle='#8cf';x.beginPath();for(let i=0;i<800;i++){let y=110+80*Math.sin(i/60)*Math.sin(i/180);i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke();x.fillStyle='#eee';x.fillText('blended wave+bias illustrative skeleton channel',20,20)</script>

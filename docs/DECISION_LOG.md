@@ -1,0 +1,16 @@
+# Decision Log — UAI
+- D-001 (2026-12-16, owner) Blueprint = north star, not existence claim; organs earn names.
+- D-002 (2026-12-16, owner FAIL) Flat code-painted style rejected; avatar authority, psychology, game-dev frame budget.
+- D-003 (2026-12-16, owner) External skills reference only, never style/authority.
+- D-004 (2026-12-16, owner) Studio cooperation; artist paints, machine animates; retake ≤2.
+- D-005 (2026-12-16, owner verdict) Painted keys+crossfade = beginner VN, not pro.
+- D-006 (2026-12-16, owner FAIL cap) Layered raster parts bounded/killed as pro proof.
+- D-007 (2026-12-16, owner diagnosis) Without human memory + consistent creativity character breaks; memory-first.
+- D-008 (2026-12-17, owner hunch, S0/M0 passed) SOUL subset = ruler/novelist narrator, loses conflicts.
+- D-009 (2026-12-17, owner author seeing) Metric capacitor; dere/self changes everything; dramatic expression rejected.
+- D-010 (2026-12-17, EXPERIMENTAL EVIDENCE) Paper-number tests fail (R2 2/6, R2v2 1/9); numbers behind machine, owner-facing visual.
+- D-011 (2026-12-17, owner FAIL cap) Anatomy first, expression after.
+- D-012 (2026-12-17, owner rulebook) First-to-end rulebook governs; without it UAI degrades to character-app surface. Stage 0 audit before build.
+- D-013 (2026-12-17, owner authorisation) Owner will not interfere; ask only permission where needed (destructive/external-cost/large-download/paid/sensitive). Proceed stages with evidence.
+- D-014 (CONSTRUCTION) Hybrid modular architecture; learned only where beats deterministic baseline; JEPA investigated, not mandatory; shared representation tested.
+- D-015 (CONSTRUCTION) Stage-2 slice is deterministic, zero learned parameters claimed; silhouette render explicitly not final art/likeness.

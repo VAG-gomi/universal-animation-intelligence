@@ -1,0 +1,124 @@
+{
+  "provenance": "owner_photo",
+  "external_intelligence_used": false,
+  "image_generator_used": false,
+  "claude_description_repaint": false,
+  "meta": {
+    "kind": "photo_panel",
+    "source_name": "1002040594_0_relx.jpg",
+    "orig_size": [
+      622,
+      981
+    ],
+    "size": 320,
+    "n_frames": 1
+  },
+  "manifest": {
+    "format": "uai-panel/1",
+    "provenance": "owner_photo_toolonly_no_external_intelligence",
+    "meta": {
+      "kind": "photo_panel",
+      "source_name": "1002040594_0_relx.jpg",
+      "orig_size": [
+        622,
+        981
+      ],
+      "size": 320,
+      "n_frames": 1
+    },
+    "declared_original_stored": false,
+    "declared_detail": "quantized 8x8 DCT int16, QDIV=2 (measurement layer)",
+    "original_hash": "77f5b7955a8845a77cb416699290195228a33bdd6ee24402785f48f44a185fbd",
+    "learning": "LOCKED until owner-eye PASS on all fields",
+    "uai_bytes": 82578
+  },
+  "audit": {
+    "stored_original_entries": [],
+    "pass": true
+  },
+  "npc_original_refusal": "PASS refused: NPC verifier: reconstruction refuses original access",
+  "score": {
+    "mae": 3.5705,
+    "psnr_db": 33.756,
+    "mean_colour_baseline_mae": 53.7799
+  },
+  "shuffled_dct_score": {
+    "mae": 72.0695,
+    "psnr_db": 9.051,
+    "mean_colour_baseline_mae": 53.7799
+  },
+  "st_summary": {
+    "composition": {
+      "fg_frac": 0.9887,
+      "bbox": [
+        0,
+        0,
+        319,
+        319
+      ],
+      "thirds_fg": [
+        0.9842,
+        0.9974,
+        0.9846
+      ]
+    },
+    "mean_rgb": [
+      106.49,
+      103.58,
+      124.02
+    ],
+    "edge_frac": 0.1457,
+    "regions": {
+      "hair": {
+        "centroid_norm": [
+          0.4889,
+          0.289
+        ],
+        "frac": 0.2415
+      },
+      "blush": {
+        "centroid_norm": [
+          0.4601,
+          0.3439
+        ],
+        "frac": 0.0245
+      },
+      "cardigan": {
+        "centroid_norm": [
+          0.4188,
+          0.3446
+        ],
+        "frac": 0.0307
+      },
+      "skirt": {
+        "centroid_norm": [
+          0.4946,
+          0.6988
+        ],
+        "frac": 0.135
+      },
+      "skin": {
+        "centroid_norm": [
+          0.4068,
+          0.2525
+        ],
+        "frac": 0.024
+      }
+    }
+  },
+  "learning": "LOCKED",
+  "verdict": {
+    "provenance": "owner_photo_toolonly",
+    "judge": "owner_actual_eyes",
+    "fields": {
+      "identity": "UNJUDGED",
+      "composition": "UNJUDGED",
+      "colour": "UNJUDGED",
+      "line": "UNJUDGED",
+      "detail": "UNJUDGED",
+      "no_loss": "UNJUDGED"
+    },
+    "notes": "",
+    "learning_unlocked": false
+  }
+}

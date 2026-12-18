@@ -1,0 +1,15 @@
+{
+ "provenance": "owner_photo",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "PASS",
+  "composition": "PASS",
+  "colour": "PASS",
+  "line": "PASS",
+  "detail": "PASS",
+  "no_loss": "PASS"
+ },
+ "notes": "Owner 2026-12-17: 'I will passed but your Reading will help more' then tapped 'Pass all fields, next video panels'. Deep reading MAE 0.1395 after thought, exact 73.53%, max diff 6.",
+ "learning_unlocked": true,
+ "learning_scope": "single panel only; video learning LOCKED"
+}

@@ -1,0 +1,42 @@
+{
+ "provenance": "placeholder_avatar_idle_NOT_OWNER_GATE",
+ "protocol_sha256": "c54ce98b110c5955cd7d6acd15d7a533a05880b070f415948014e8c2f99db6b9",
+ "meta": {
+  "kind": "frames_dir",
+  "fps": 24.0,
+  "n_frames": 120,
+  "size": 240,
+  "source_name": "idle"
+ },
+ "uai_bytes": 934020,
+ "declared_residuals": "2290 sparse quantized blocks (err/4 int8)",
+ "residual_raw_bytes": 1758720,
+ "audit": {
+  "stored_original_frames_beyond_reference": [],
+  "pass": true
+ },
+ "npc_isolated_reconstruct": true,
+ "npc_refuses_original": true,
+ "score": {
+  "mae": 13.1587,
+  "psnr_db": 18.653,
+  "copy_first_mae": 17.921
+ },
+ "shuffled_score": {
+  "mae": 28.1987,
+  "psnr_db": 13.553,
+  "copy_first_mae": 17.921
+ },
+ "bars": {
+  "B1_intake": true,
+  "B2_no_original_frames": true,
+  "B3_npc": true,
+  "B4_beats_copy": true,
+  "B4_shuffled_worse": true,
+  "B5_learning_locked": true,
+  "B6_demo": true,
+  "B7_provenance": true
+ },
+ "owner_gate": "NOT RUN - awaiting owner-provided video + owner actual eyes",
+ "learning": "LOCKED"
+}

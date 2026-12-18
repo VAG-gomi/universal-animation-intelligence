@@ -1,0 +1,15 @@
+{
+ "B1_hands": {
+  "frames": 1380,
+  "bad": 0
+ },
+ "B2_core_transparent_frac": {
+  "idle60": 0.0,
+  "hears_name78": 0.0,
+  "shy_wave90": 0.0,
+  "bow120": 0.0,
+  "walk45": 0.0,
+  "turn72": 0.0718
+ },
+ "B4_idle_unique_sampled": "60/60"
+}

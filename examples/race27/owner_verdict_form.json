@@ -1,0 +1,15 @@
+{
+ "provenance": "race27_double_network_idle",
+ "judge": "owner_actual_eyes",
+ "fields": {
+  "identity": "UNJUDGED",
+  "motion": "UNJUDGED",
+  "timing": "UNJUDGED",
+  "acting": "UNJUDGED",
+  "secondary": "UNJUDGED",
+  "world": "UNJUDGED",
+  "no_loss": "UNJUDGED"
+ },
+ "notes": "owner eyes judge learned replica video; ablation+bars in results.json",
+ "learning_unlocked": false
+}
