@@ -1,5 +1,5 @@
 {
- "note": "included = every blob in repo main at this commit except README.md and EXPORT_MANIFEST.json whose sizes are self-referential (null); counts verified against GitHub tree API. Previous manifest undercounted by 3 (AGENT_HANDOFF.md, requirements.txt, itself) and listed a stale README size; fixed 2026-12-18.",
+ "note": "included = every blob in repo main at this commit except README.md and EXPORT_MANIFEST.json whose sizes are self-referential (null); counts verified against GitHub tree API. Sizes for AGENT_HANDOFF.md/DATA.md/requirements.txt refreshed 2026-12-18 (Q1-Q4 exact, regeneration recipe, precedence fix).",
  "included_count": 602,
  "included": [
   [
@@ -8,11 +8,11 @@
   ],
   [
    "AGENT_HANDOFF.md",
-   2872
+   4496
   ],
   [
    "DATA.md",
-   2822
+   6136
   ],
   [
    "EXPORT_MANIFEST.json",
@@ -1352,7 +1352,7 @@
   ],
   [
    "requirements.txt",
-   64
+   781
   ],
   [
    "src/uai/__init__.py",

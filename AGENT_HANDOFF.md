@@ -4,6 +4,12 @@ Owner: Shariya Kabir (GitHub VAG-gomi). Character: Miss Shy Lady (long black
 hair, beige cardigan, plaid skirt). This repo was published 2026-12-18 so
 another agent can help. Provide evidence, not claims.
 
+Document precedence: this handoff + `README.md` + `DATA.md` (current) >
+latest `docs/STATUS.md` entries and latest race/audit docs > older race
+docs (record of their time; their "next steps" are superseded) > `legacy/`
+(historical only; legacy STATUS/authority-order/next-steps do not govern).
+Unresolved conflict = UNKNOWN, ask the owner. Full statement in README.
+
 ## Goal
 
 Universal Animation Intelligence: watch 2D animation on a screen (forever-2D
@@ -39,8 +45,21 @@ pixels; identity/anatomy are observers inside step1+2, never a freezing gate.
 1. Acting data/target design under forever-2D: what data teaches direction/
    acting modes beyond 5 loops, clean licences only (see
    docs/RESEARCH_LICENSED_2026-12-17.md; Mixamo ML prohibited, NC sets
-   research-only). Owner Q1-Q4 (data source, download permission, own capture,
-   GPU platform) are still his decisions — propose, do not assume.
+   research-only). Owner decisions Q1-Q4 below gate this — propose, do not
+   assume, do not re-ask unprompted.
+
+## Open owner decisions Q1-Q4 (exact, asked 2026-12-17, unanswered)
+
+Silence is not yes; none of these permissions is granted by this repo:
+
+- **Q1 (data path):** commercial-clean licensed data + the owner's own
+  consented acting capture, or research-only non-commercial acting sets?
+- **Q2 (download permission):** may clean licensed subsets (e.g. CMU,
+  100STYLE, ACCAD, AIST++ annotations) be downloaded? None have been.
+- **Q3 (own capture burden):** will the owner capture his own acting later,
+  or should the work carry no capture burden for him?
+- **Q4 (compute platform):** permission/account for long training on a big
+  GPU/TPU browser platform later? None chosen or authorised.
 2. Target/loss formulations that preserve direction modes without hallucinating:
    WTA helped partially; selector (which future) fails unseen.
 3. Independent audit of race44/45 code for leakage/bugs before new architecture.
@@ -54,11 +73,14 @@ pixels; identity/anatomy are observers inside step1+2, never a freezing gate.
 - Do not modify Aigrim upstream; only the fork in third_party/.
 - Dimension law: never squeeze motion below its identified dimension;
   forever-2D screen representation governs current work.
+
 ## Data & legacy (added 2026-12-18)
 
 - `DATA.md` + release `data-v1` asset `uai-avatar-loops-v1.zip`: the 5 exact
   avatar loops (480x480, 24fps, 120 frames), identity reference, race44/45
-  evidence videos. Derived caches/checkpoints are regenerable, not in git.
+  evidence videos. Derived caches/checkpoints are regenerable, not in git;
+  exact recipe (prerequisites, filename mapping, race20 -> race26 ->
+  race40 -> race44/45 command order) is in `DATA.md`.
 - `legacy/`: pre-race spec v0.1, legacy STATUS, M0 memory bible, SOUL S0,
   capacitor logs, model sheet/turnaround, stage1/visual-v6/pro-stageA records.
   Sealed blind-test keys withheld (see legacy/README.md).

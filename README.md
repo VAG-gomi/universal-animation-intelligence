@@ -21,6 +21,47 @@ replication). Unseen-acting generalisation (leave-one-loop-out, LOCO) has
 5. Architecture/blueprint: [`docs/UAI-FULL-DESIGN-ROADMAP.md`](docs/UAI-FULL-DESIGN-ROADMAP.md),
    [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/FULLSTACK.md`](docs/FULLSTACK.md).
 
+## Document precedence (when documents conflict)
+
+Older documents in this repo are evidence history, not current instructions.
+Where they conflict, this order governs (highest first):
+
+1. `AGENT_HANDOFF.md`, this README, and `DATA.md` — current state, owner
+   laws, open decisions, and data recipe (2026-12-18).
+2. The latest entries of `docs/STATUS.md` and the latest race/audit docs
+   (race45, race44, `INTERNET_FIX_MSE_FREEZE.md`) — they supersede earlier
+   races' "next step" sections, which were written before later results.
+3. Older `docs/RACE*.md` protocols/results and architecture docs — valid as
+   the record of what was pre-registered, run, and found at that time; their
+   forward-looking recommendations do not override 1-2.
+4. `legacy/` — pre-race material (spec v0.1, legacy STATUS, memory bible,
+   SOUL S0, capacitor logs). Historical only: its status, authority-order,
+   and next-step statements are superseded where they differ from 1-2 (for
+   example, forever-2D, identity/anatomy as step1+2 observers, and the
+   race31-45 FAIL record postdate it). `legacy/LEGACY-STATUS.md` is NOT the
+   current status; `docs/STATUS.md` is.
+
+If a conflict is not resolved by this order, label it UNKNOWN and ask the
+owner — do not silently pick the more convenient document.
+
+## Open owner decisions Q1-Q4 (exact, unanswered)
+
+Asked 2026-12-17; **none is answered and silence is not yes.** Nothing in
+this repo authorises downloads, owner capture, or a GPU/TPU account. Do not
+re-ask unprompted and do not assume a default:
+
+- **Q1 (data path):** commercial-clean licensed data + the owner's own
+  consented acting capture, or research-only non-commercial acting sets?
+  (Clean core vs NC sets: `docs/RESEARCH_LICENSED_2026-12-17.md`; Mixamo ML
+  training is prohibited either way.)
+- **Q2 (download permission):** may clean licensed subsets (e.g. CMU,
+  100STYLE, ACCAD, AIST++ annotations) be downloaded? No such downloads
+  have been made.
+- **Q3 (own capture burden):** will the owner capture his own acting later,
+  or should the work carry no capture burden for him?
+- **Q4 (compute platform):** permission/account for long training on a big
+  GPU/TPU browser platform later? None is chosen or authorised.
+
 ## Current bottleneck
 
 With 5 avatar loops (idle/working/making_something/milestone_level_up/waking,
@@ -47,16 +88,28 @@ architecture tweaks on the same 5 loops.
 
 ## Run
 
+System prerequisites (not pip-installable): `ffmpeg` + `ffprobe` with
+libx264 (video decode/encode in race19/20 and later races), and Node.js
+(race40's `train.mjs` and the Aigrim fork tests). Observed known-good:
+Python 3.12.3, ffmpeg 8.1.2, Node v24.22.1.
+
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt   # numpy, Pillow; mediapipe only for perception races
+pip install -r requirements.txt
+# requirements.txt: numpy, Pillow, torch (CPU; races42-45), opencv-contrib
+# (race35 block_flow -> race40 flow cache, race15); mediapipe is commented
+# out and needed only for perception/continuation races.
 PYTHONPATH=src python3 -m uai.cli "Miss Shy Lady waves shyly" --out examples/out
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-Note: race scripts expect the avatar loops (release `data-v1`, see `DATA.md`)
-and derived panel caches/checkpoints, which are regenerable and not in git.
-Without that data they fail loudly rather than fabricate results.
+Note: race scripts expect the avatar loops (release `data-v1`) and derived
+panel caches/checkpoints, which are regenerable and not in git. The exact
+regeneration recipe (download, hash check, filename mapping, command order
+race20 -> race26 -> race40 -> race44/45) is in `DATA.md`. Without that data
+they fail loudly rather than fabricate results. A full fresh-clone test-suite
+PASS is NOT established (export check timed out with one error seen); do not
+claim it until run clean in a fresh checkout.
 
 ## What is NOT in this repo (deliberate, listed in EXPORT_MANIFEST.json)
 

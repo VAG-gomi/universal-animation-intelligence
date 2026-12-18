@@ -1,4 +1,15 @@
-numpy
-Pillow
-# Optional, only for perception races:
-# mediapipe
+# UAI Python requirements. Pins are the observed known-good versions
+# (2026-12-18), not claimed minimums. System prerequisites not listed
+# here: ffmpeg + ffprobe with libx264, and Node.js (race40/fork tests).
+# See DATA.md regeneration recipe.
+numpy==2.5.5
+Pillow==13.0.0
+# Races42-45 train with torch (CPU is sufficient; recorded runs were CPU).
+# On Linux, pip's default torch wheel may pull CUDA deps; for a CPU-only
+# install use: pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.13.0
+# race35 block_flow (race40 flow cache), race15, perception/continuation.
+opencv-contrib-python==5.1.0.95
+# Optional, only for perception/continuation races (also needs .task
+# models under data/external/mediapipe/, not redistributed):
+# mediapipe==1.4.0
