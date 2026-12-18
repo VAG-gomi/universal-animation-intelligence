@@ -17,7 +17,8 @@ replication). Unseen-acting generalisation (leave-one-loop-out, LOCO) has
 3. Latest experiments: [`docs/RACE44.md`](docs/RACE44.md),
    [`docs/RACE45.md`](docs/RACE45.md),
    [`docs/INTERNET_FIX_MSE_FREEZE.md`](docs/INTERNET_FIX_MSE_FREEZE.md).
-4. Architecture/blueprint: [`docs/UAI-FULL-DESIGN-ROADMAP.md`](docs/UAI-FULL-DESIGN-ROADMAP.md),
+4. Data: [`DATA.md`](DATA.md) + release `data-v1` (5 avatar loops, reference, evidence videos). Legacy pre-race material: [`legacy/`](legacy/README.md).
+5. Architecture/blueprint: [`docs/UAI-FULL-DESIGN-ROADMAP.md`](docs/UAI-FULL-DESIGN-ROADMAP.md),
    [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/FULLSTACK.md`](docs/FULLSTACK.md).
 
 ## Current bottleneck
@@ -40,7 +41,9 @@ architecture tweaks on the same 5 loops.
 - `docs/` — protocols (pre-registered), results, audits, failures kept.
 - `examples/` — small text results (`results.json`, logs, demos) per race.
 - `third_party/aigrim-uai-fork/` — modified Aigrim fork (MIT, see its LICENSE).
-- `EXPORT_MANIFEST.json` — every included/excluded file in this export.
+- `legacy/` — pre-race spec, memory bible, SOUL S0, capacitor logs, model sheet/turnaround.
+- `DATA.md` — loop data, placement paths, external-dataset licences, bounds.
+- `EXPORT_MANIFEST.json` — every included/excluded file (count verified vs GitHub tree).
 
 ## Run
 
@@ -51,14 +54,14 @@ PYTHONPATH=src python3 -m uai.cli "Miss Shy Lady waves shyly" --out examples/out
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-Note: many race scripts expect the original avatar loop panels / caches /
-checkpoints, which are **not** in this repo (see below). They will fail loudly
-without that data rather than fabricate results.
+Note: race scripts expect the avatar loops (release `data-v1`, see `DATA.md`)
+and derived panel caches/checkpoints, which are regenerable and not in git.
+Without that data they fail loudly rather than fabricate results.
 
 ## What is NOT in this repo (deliberate, listed in EXPORT_MANIFEST.json)
 
 The local workspace is ~1.24 GB. This export contains all source code, docs,
-tests, and small text results (568 files, ~13 MB). Excluded: binary/media/
+tests, small text results, and legacy docs; loop videos are in release `data-v1`. Excluded: binary/media/
 checkpoints/caches (`.npy` panel caches ~512 MB, `.uai` ~231 MB, `.png`,
 `.pt`, `.mp4/.webm`), external datasets under `data/external/` (third-party
 licences; see `docs/RESEARCH_LICENSED_2026-12-17.md`), `__pycache__`, and

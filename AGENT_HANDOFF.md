@@ -54,3 +54,11 @@ pixels; identity/anatomy are observers inside step1+2, never a freezing gate.
 - Do not modify Aigrim upstream; only the fork in third_party/.
 - Dimension law: never squeeze motion below its identified dimension;
   forever-2D screen representation governs current work.
+## Data & legacy (added 2026-12-18)
+
+- `DATA.md` + release `data-v1` asset `uai-avatar-loops-v1.zip`: the 5 exact
+  avatar loops (480x480, 24fps, 120 frames), identity reference, race44/45
+  evidence videos. Derived caches/checkpoints are regenerable, not in git.
+- `legacy/`: pre-race spec v0.1, legacy STATUS, M0 memory bible, SOUL S0,
+  capacitor logs, model sheet/turnaround, stage1/visual-v6/pro-stageA records.
+  Sealed blind-test keys withheld (see legacy/README.md).

@@ -1,0 +1,1 @@
+S0 verifier FAIL (identity 6/6 vs 8 anchors, unclosed patterns, missing drops, unfixed bars) -> retake1 fixes -> PASS bounded. Bounds: blanket drops R-S1/R-S5-04, cave/divine checks non-literal, pre-register anchor tolerances + swap denominator + paradox/foil overlap before S1 scoring.

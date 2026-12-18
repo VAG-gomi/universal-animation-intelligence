@@ -1,12 +1,26 @@
 {
+ "note": "included = every blob in repo main at this commit except README.md and EXPORT_MANIFEST.json whose sizes are self-referential (null); counts verified against GitHub tree API. Previous manifest undercounted by 3 (AGENT_HANDOFF.md, requirements.txt, itself) and listed a stale README size; fixed 2026-12-18.",
+ "included_count": 602,
  "included": [
   [
    ".gitignore",
-   39
+   88
+  ],
+  [
+   "AGENT_HANDOFF.md",
+   2872
+  ],
+  [
+   "DATA.md",
+   2822
+  ],
+  [
+   "EXPORT_MANIFEST.json",
+   null
   ],
   [
    "README.md",
-   3961
+   null
   ],
   [
    "docs/AIGRIM-FORK-PLAN.md",
@@ -1217,6 +1231,130 @@
    23870
   ],
   [
+   "legacy/LEGACY-STATUS.md",
+   36486
+  ],
+  [
+   "legacy/README.md",
+   1284
+  ],
+  [
+   "legacy/capacitor-reboot/R0-CALIBRATION.md",
+   26235
+  ],
+  [
+   "legacy/capacitor-reboot/R1-verifier-log.md",
+   23318
+  ],
+  [
+   "legacy/capacitor-reboot/R2-verifier-log.md",
+   21484
+  ],
+  [
+   "legacy/capacitor-reboot/R2V2-verifier-log.md",
+   25564
+  ],
+  [
+   "legacy/capacitor-reboot/verifier-log.md",
+   28902
+  ],
+  [
+   "legacy/memory-vn/MEMORY-BIBLE.md",
+   37955
+  ],
+  [
+   "legacy/memory-vn/REFERENCE-PACK.md",
+   8162
+  ],
+  [
+   "legacy/memory-vn/verifier-log.md",
+   20508
+  ],
+  [
+   "legacy/model-sheet/model-sheet-v1.webp",
+   525740
+  ],
+  [
+   "legacy/pro-a0/turnaround-v1.webp",
+   455742
+  ],
+  [
+   "legacy/pro-a0/turnaround-v2.webp",
+   518440
+  ],
+  [
+   "legacy/pro-stageA/composite.py",
+   1148
+  ],
+  [
+   "legacy/pro-stageA/composite_v2.py",
+   1332
+  ],
+  [
+   "legacy/pro-stageA/extract_and_composite.py",
+   4567
+  ],
+  [
+   "legacy/pro-stageA/extract_v2.py",
+   3368
+  ],
+  [
+   "legacy/pro-stageA/pivot-overlap-map-v2.md",
+   4532
+  ],
+  [
+   "legacy/pro-stageA/pivot-overlap-map.md",
+   5487
+  ],
+  [
+   "legacy/soul-animation/S0-TRANSLATION-TABLE.md",
+   9597
+  ],
+  [
+   "legacy/soul-animation/S1-verifier-log.md",
+   19196
+  ],
+  [
+   "legacy/soul-animation/verifier-log.md",
+   287
+  ],
+  [
+   "legacy/stage1/storyboard-timing.md",
+   26841
+  ],
+  [
+   "legacy/stage1/verifier-log.md",
+   19165
+  ],
+  [
+   "legacy/uai-memory-visual-novel-card-v7.md",
+   1112
+  ],
+  [
+   "legacy/uai-spec-v0.1.md",
+   18775
+  ],
+  [
+   "legacy/uai-studio-cooperation-card-v10.md",
+   5281
+  ],
+  [
+   "legacy/visual-v6/decision-log.md",
+   12079
+  ],
+  [
+   "legacy/visual-v6/verifier-log-attempt2.md",
+   19100
+  ],
+  [
+   "legacy/visual-v6/verifier-log.md",
+   15647
+  ],
+  [
+   "requirements.txt",
+   64
+  ],
+  [
    "src/uai/__init__.py",
    785
   ],
@@ -2272,6 +2410,18 @@
    "third_party/aigrim-uai-fork/wasm/Cargo.toml",
    147
   ]
+ ],
+ "release_assets": [
+  {
+   "tag": "data-v1",
+   "asset": "uai-avatar-loops-v1.zip",
+   "sha256": "37fe15c863b59b502c2267d73bf6bb1856d052861a4c621b55e11d76caf7daa4",
+   "contents": "5 avatar loops 480x480 24fps 120f, avatar/static/model-sheet reference, race44/45 evidence videos, SHA256SUMS.txt"
+  }
+ ],
+ "withheld": [
+  "sealed blind-test keys/matching sheets (capacitor R1/R2, SOUL S1) - publishing burns reuse; outcomes in legacy verifier logs",
+  "pro-stageA layer PNGs/source sheets ~38MB - regenerable, scripts+maps in legacy/pro-stageA"
  ],
  "excluded": [
   [
