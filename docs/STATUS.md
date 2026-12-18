@@ -809,3 +809,8 @@ shuffled_screen 26.44 B7 PASS; dead heads 0.2/6. B1-B3/B6
 FAIL, step3 FAIL stands, KILL criterion triggered: modes
 not in 4-loop data, acting data Q1-Q4 unlock, stop
 architecture tweaks. RACE45.md.
+
+## Audit fix 2026-12-18 (creator polymath directive)
+Shuffled-intention control made pure: shuffled at generation too, not true
+held vector. INTENT is user-supplied direction, not discovered understanding.
+Core test_uai 22 PASS fresh clone; race44/45 need torch to run.

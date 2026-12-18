@@ -25,8 +25,9 @@ def intent_vec(arm, loop, train_loops):
     if arm == "wta_intention_shuffled" and loop in train_loops:
         i = train_loops.index(loop)
         return np.array(INTENT[train_loops[(i + 1) % len(train_loops)]], np.float32)
-    if arm == "wta_intention_shuffled":  # generation: true held vector
-        return np.array(INTENT[loop], np.float32)
+    if arm == "wta_intention_shuffled":  # pure control: shuffled at generation too
+        loops = list(INTENT)
+        return np.array(INTENT[loops[(loops.index(loop) + 1) % len(loops)]], np.float32)
     return np.zeros(4, np.float32)
 
 def add_intent(X9, vec):
