@@ -1,6 +1,6 @@
 {
- "note": "included = every blob in repo main at this commit except README.md and EXPORT_MANIFEST.json whose sizes are self-referential (null); counts verified against GitHub tree API. Sizes for AGENT_HANDOFF.md/DATA.md/requirements.txt refreshed 2026-12-18 (Q1-Q4 exact, regeneration recipe, precedence fix).",
- "included_count": 602,
+ "note": "included = every blob in repo main at this commit except README.md and EXPORT_MANIFEST.json whose sizes are self-referential (null); counts verified against GitHub tree API. 2026-12-18 component-notes addition: HELP_WANTED.md, COMPONENT_NOTES.md and NOTES.md in every component directory (59 new files; each states what the component does, what it should be doing, where stuck, and help needed; 'please help them').",
+ "included_count": 661,
  "included": [
   [
    ".gitignore",
@@ -8,7 +8,11 @@
   ],
   [
    "AGENT_HANDOFF.md",
-   4496
+   4728
+  ],
+  [
+   "COMPONENT_NOTES.md",
+   19718
   ],
   [
    "DATA.md",
@@ -17,6 +21,10 @@
   [
    "EXPORT_MANIFEST.json",
    null
+  ],
+  [
+   "HELP_WANTED.md",
+   4133
   ],
   [
    "README.md",
@@ -69,6 +77,10 @@
   [
    "docs/KNOWN_LIMITATIONS.md",
    5651
+  ],
+  [
+   "docs/NOTES.md",
+   1703
   ],
   [
    "docs/OWNER_LABELLING.md",
@@ -501,6 +513,10 @@
   [
    "docs/UPPER_BODY_PROTOCOL.md",
    1279
+  ],
+  [
+   "examples/NOTES.md",
+   1730
   ],
   [
    "examples/continuation/results.json",
@@ -1235,6 +1251,10 @@
    36486
   ],
   [
+   "legacy/NOTES.md",
+   1686
+  ],
+  [
    "legacy/README.md",
    1284
   ],
@@ -1355,6 +1375,14 @@
    781
   ],
   [
+   "src/NOTES.md",
+   1528
+  ],
+  [
+   "src/uai/NOTES.md",
+   2003
+  ],
+  [
    "src/uai/__init__.py",
    785
   ],
@@ -1365,6 +1393,10 @@
   [
    "src/uai/cli.py",
    3258
+  ],
+  [
+   "src/uai/continuation/NOTES.md",
+   1497
   ],
   [
    "src/uai/continuation/__init__.py",
@@ -1385,6 +1417,10 @@
   [
    "src/uai/evaluate.py",
    9941
+  ],
+  [
+   "src/uai/fullstack/NOTES.md",
+   1879
   ],
   [
    "src/uai/fullstack/__init__.py",
@@ -1411,6 +1447,10 @@
    7289
   ],
   [
+   "src/uai/perception/NOTES.md",
+   1560
+  ],
+  [
    "src/uai/perception/__init__.py",
    483
   ],
@@ -1435,6 +1475,10 @@
    3013
   ],
   [
+   "src/uai/race10/NOTES.md",
+   1427
+  ],
+  [
    "src/uai/race10/__init__.py",
    0
   ],
@@ -1447,6 +1491,10 @@
    4751
   ],
   [
+   "src/uai/race11/NOTES.md",
+   1493
+  ],
+  [
    "src/uai/race11/__init__.py",
    0
   ],
@@ -1457,6 +1505,10 @@
   [
    "src/uai/race11/run.py",
    5002
+  ],
+  [
+   "src/uai/race12/NOTES.md",
+   1448
   ],
   [
    "src/uai/race12/__init__.py",
@@ -1475,6 +1527,10 @@
    5759
   ],
   [
+   "src/uai/race13/NOTES.md",
+   1366
+  ],
+  [
    "src/uai/race13/__init__.py",
    0
   ],
@@ -1485,6 +1541,10 @@
   [
    "src/uai/race13/simulator.py",
    8399
+  ],
+  [
+   "src/uai/race14/NOTES.md",
+   1472
   ],
   [
    "src/uai/race14/__init__.py",
@@ -1511,12 +1571,20 @@
    28731
   ],
   [
+   "src/uai/race15/NOTES.md",
+   1375
+  ],
+  [
    "src/uai/race15/__init__.py",
    0
   ],
   [
    "src/uai/race15/run.py",
    20967
+  ],
+  [
+   "src/uai/race16/NOTES.md",
+   1437
   ],
   [
    "src/uai/race16/__init__.py",
@@ -1529,6 +1597,10 @@
   [
    "src/uai/race16/run_placeholder.py",
    2879
+  ],
+  [
+   "src/uai/race17/NOTES.md",
+   1434
   ],
   [
    "src/uai/race17/__init__.py",
@@ -1547,6 +1619,10 @@
    3723
   ],
   [
+   "src/uai/race18/NOTES.md",
+   1420
+  ],
+  [
    "src/uai/race18/__init__.py",
    0
   ],
@@ -1559,6 +1635,10 @@
    11859
   ],
   [
+   "src/uai/race19/NOTES.md",
+   1331
+  ],
+  [
    "src/uai/race19/__init__.py",
    0
   ],
@@ -1569,6 +1649,10 @@
   [
    "src/uai/race19/video.py",
    20020
+  ],
+  [
+   "src/uai/race2/NOTES.md",
+   1421
   ],
   [
    "src/uai/race2/__init__.py",
@@ -1587,6 +1671,10 @@
    10259
   ],
   [
+   "src/uai/race20/NOTES.md",
+   1452
+  ],
+  [
    "src/uai/race20/__init__.py",
    0
   ],
@@ -1597,6 +1685,10 @@
   [
    "src/uai/race20/run_all.py",
    9001
+  ],
+  [
+   "src/uai/race21/NOTES.md",
+   1320
   ],
   [
    "src/uai/race21/__init__.py",
@@ -1611,6 +1703,10 @@
    6737
   ],
   [
+   "src/uai/race22/NOTES.md",
+   1376
+  ],
+  [
    "src/uai/race22/__init__.py",
    0
   ],
@@ -1623,6 +1719,10 @@
    7546
   ],
   [
+   "src/uai/race23/NOTES.md",
+   1356
+  ],
+  [
    "src/uai/race23/__init__.py",
    0
   ],
@@ -1633,6 +1733,10 @@
   [
    "src/uai/race23/trace.py",
    11089
+  ],
+  [
+   "src/uai/race24/NOTES.md",
+   1392
   ],
   [
    "src/uai/race24/__init__.py",
@@ -1651,6 +1755,10 @@
    13721
   ],
   [
+   "src/uai/race25/NOTES.md",
+   1370
+  ],
+  [
    "src/uai/race25/__init__.py",
    0
   ],
@@ -1663,6 +1771,10 @@
    5677
   ],
   [
+   "src/uai/race26/NOTES.md",
+   1363
+  ],
+  [
    "src/uai/race26/__init__.py",
    0
   ],
@@ -1673,6 +1785,10 @@
   [
    "src/uai/race26/run.py",
    8628
+  ],
+  [
+   "src/uai/race27/NOTES.md",
+   1385
   ],
   [
    "src/uai/race27/__init__.py",
@@ -1691,6 +1807,10 @@
    8673
   ],
   [
+   "src/uai/race28/NOTES.md",
+   1346
+  ],
+  [
    "src/uai/race28/__init__.py",
    0
   ],
@@ -1703,12 +1823,20 @@
    7882
   ],
   [
+   "src/uai/race29/NOTES.md",
+   1377
+  ],
+  [
    "src/uai/race29/__init__.py",
    0
   ],
   [
    "src/uai/race29/run.py",
    12143
+  ],
+  [
+   "src/uai/race3/NOTES.md",
+   1426
   ],
   [
    "src/uai/race3/__init__.py",
@@ -1723,6 +1851,10 @@
    17806
   ],
   [
+   "src/uai/race30/NOTES.md",
+   1395
+  ],
+  [
    "src/uai/race30/__init__.py",
    0
   ],
@@ -1733,6 +1865,10 @@
   [
    "src/uai/race30/run.py",
    4492
+  ],
+  [
+   "src/uai/race31/NOTES.md",
+   1420
   ],
   [
    "src/uai/race31/__init__.py",
@@ -1747,6 +1883,10 @@
    6720
   ],
   [
+   "src/uai/race32/NOTES.md",
+   1380
+  ],
+  [
    "src/uai/race32/__init__.py",
    0
   ],
@@ -1757,6 +1897,10 @@
   [
    "src/uai/race32/run.py",
    8135
+  ],
+  [
+   "src/uai/race33/NOTES.md",
+   1430
   ],
   [
    "src/uai/race33/__init__.py",
@@ -1771,6 +1915,10 @@
    7085
   ],
   [
+   "src/uai/race34/NOTES.md",
+   1458
+  ],
+  [
    "src/uai/race34/__init__.py",
    0
   ],
@@ -1781,6 +1929,10 @@
   [
    "src/uai/race34/run.py",
    9134
+  ],
+  [
+   "src/uai/race35/NOTES.md",
+   1393
   ],
   [
    "src/uai/race35/__init__.py",
@@ -1803,6 +1955,10 @@
    4415
   ],
   [
+   "src/uai/race36/NOTES.md",
+   1362
+  ],
+  [
    "src/uai/race36/__init__.py",
    0
   ],
@@ -1811,12 +1967,20 @@
    8066
   ],
   [
+   "src/uai/race37/NOTES.md",
+   1353
+  ],
+  [
    "src/uai/race37/__init__.py",
    0
   ],
   [
    "src/uai/race37/run.py",
    16372
+  ],
+  [
+   "src/uai/race38/NOTES.md",
+   1415
   ],
   [
    "src/uai/race38/__init__.py",
@@ -1831,12 +1995,20 @@
    10302
   ],
   [
+   "src/uai/race39/NOTES.md",
+   1443
+  ],
+  [
    "src/uai/race39/__init__.py",
    0
   ],
   [
    "src/uai/race39/run.py",
    5736
+  ],
+  [
+   "src/uai/race4/NOTES.md",
+   1367
   ],
   [
    "src/uai/race4/__init__.py",
@@ -1851,12 +2023,20 @@
    17069
   ],
   [
+   "src/uai/race40/NOTES.md",
+   1437
+  ],
+  [
    "src/uai/race40/run.py",
    6079
   ],
   [
    "src/uai/race40/train.mjs",
    1542
+  ],
+  [
+   "src/uai/race41/NOTES.md",
+   1487
   ],
   [
    "src/uai/race41/__init__.py",
@@ -1871,12 +2051,20 @@
    10395
   ],
   [
+   "src/uai/race42/NOTES.md",
+   1428
+  ],
+  [
    "src/uai/race42/__init__.py",
    0
   ],
   [
    "src/uai/race42/run.py",
    21504
+  ],
+  [
+   "src/uai/race43/NOTES.md",
+   1412
   ],
   [
    "src/uai/race43/__init__.py",
@@ -1887,6 +2075,10 @@
    11011
   ],
   [
+   "src/uai/race44/NOTES.md",
+   1473
+  ],
+  [
    "src/uai/race44/__init__.py",
    0
   ],
@@ -1895,12 +2087,20 @@
    11904
   ],
   [
+   "src/uai/race45/NOTES.md",
+   1538
+  ],
+  [
    "src/uai/race45/__init__.py",
    0
   ],
   [
    "src/uai/race45/run.py",
    16112
+  ],
+  [
+   "src/uai/race5/NOTES.md",
+   1476
   ],
   [
    "src/uai/race5/__init__.py",
@@ -1919,6 +2119,10 @@
    30491
   ],
   [
+   "src/uai/race6/NOTES.md",
+   1524
+  ],
+  [
    "src/uai/race6/__init__.py",
    22
   ],
@@ -1933,6 +2137,10 @@
   [
    "src/uai/race6/jepa.py",
    26900
+  ],
+  [
+   "src/uai/race7/NOTES.md",
+   1438
   ],
   [
    "src/uai/race7/__init__.py",
@@ -1951,6 +2159,10 @@
    16794
   ],
   [
+   "src/uai/race8/NOTES.md",
+   1446
+  ],
+  [
    "src/uai/race8/__init__.py",
    0
   ],
@@ -1967,6 +2179,10 @@
    7789
   ],
   [
+   "src/uai/race9/NOTES.md",
+   1414
+  ],
+  [
    "src/uai/race9/__init__.py",
    0
   ],
@@ -1977,6 +2193,10 @@
   [
    "src/uai/race9/rig.py",
    3583
+  ],
+  [
+   "src/uai/real_motion/NOTES.md",
+   1676
   ],
   [
    "src/uai/real_motion/__init__.py",
@@ -1993,6 +2213,10 @@
   [
    "src/uai/render.py",
    4747
+  ],
+  [
+   "src/uai/stage3/NOTES.md",
+   1736
   ],
   [
    "src/uai/stage3/__init__.py",
@@ -2039,6 +2263,10 @@
    3053
   ],
   [
+   "src/uai/stages5_8/NOTES.md",
+   1639
+  ],
+  [
    "src/uai/stages5_8/__init__.py",
    354
   ],
@@ -2065,6 +2293,10 @@
   [
    "src/uai/stages5_8/run_experiments.py",
    2302
+  ],
+  [
+   "tests/NOTES.md",
+   1641
   ],
   [
    "tests/test_continuation.py",
@@ -2285,6 +2517,10 @@
   [
    "tests/test_uai.py",
    10904
+  ],
+  [
+   "third_party/NOTES.md",
+   1728
   ],
   [
    "third_party/aigrim-uai-fork/.github/ISSUE_TEMPLATE/bug.md",

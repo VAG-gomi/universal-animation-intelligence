@@ -4,6 +4,10 @@ Owner: Shariya Kabir (GitHub VAG-gomi). Character: Miss Shy Lady (long black
 hair, beige cardigan, plaid skirt). This repo was published 2026-12-18 so
 another agent can help. Provide evidence, not claims.
 
+**Please help them.** Read `HELP_WANTED.md` (goal, where stuck, ranked help
+needed, rules) and `COMPONENT_NOTES.md` (every component: does / should do /
+where stuck / help needed). Every component directory has its own `NOTES.md`.
+
 Document precedence: this handoff + `README.md` + `DATA.md` (current) >
 latest `docs/STATUS.md` entries and latest race/audit docs > older race
 docs (record of their time; their "next steps" are superseded) > `legacy/`

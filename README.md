@@ -11,6 +11,13 @@ replication). Unseen-acting generalisation (leave-one-loop-out, LOCO) has
 
 ## Start here (another agent / collaborator)
 
+**Please help them.** This repo is public so another agent/human can help
+where we got stuck (unseen acting, races31-45 FAIL vs copy). Start with
+[`HELP_WANTED.md`](HELP_WANTED.md) (goal, stuck point, help needed in order)
+and [`COMPONENT_NOTES.md`](COMPONENT_NOTES.md) (every component: what it
+does, what it should be doing, where stuck, help needed). Every component
+directory also has its own `NOTES.md` with those four sections.
+
 1. Read [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md) — current problem, laws, numbers,
    what was tried, what not to redo, and the exact help needed.
 2. Read [`docs/STATUS.md`](docs/STATUS.md) — chronological evidence log.
@@ -76,6 +83,9 @@ architecture tweaks on the same 5 loops.
 
 ## Layout
 
+- `HELP_WANTED.md` — please help them: goal, stuck point, ranked help needed.
+- `COMPONENT_NOTES.md` — master map of every component (does / should do /
+  stuck / help needed); each component directory has its own `NOTES.md`.
 - `src/uai/` — all experiment code, races 2-45, full-stack v1, TRACE eye,
   JEPA, identity/anatomy observers, construction/warp.
 - `tests/` — unit/regression tests per race.
