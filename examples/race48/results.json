@@ -1,0 +1,152 @@
+{
+ "protocol_sha256": "58228e4b2e0ba760ea8bbce588e93cb56d3b4067c5b1cf689da826b6c2975aec",
+ "exam": "A goal-conditioned; goal keyframe rig state given (declared); race47 phase dropped, DMP canonical progress only; anatomy UNKNOWN",
+ "external_intelligence_in_loop": false,
+ "folds": {
+  "idle": {
+   "warp_mae": {
+    "dmp_goal": 17.188,
+    "dmp_shuffled_goal": 18.0912,
+    "dmp_no_forcing": 17.0223,
+    "linear_goal": 16.3962,
+    "copy": 16.6054,
+    "oracle_rig": 14.3558
+   },
+   "rig_state_rmse": {
+    "dmp_goal": 2.9813,
+    "dmp_shuffled_goal": 3.2573,
+    "dmp_no_forcing": 2.8393,
+    "linear_goal": 2.3922,
+    "oracle_rig": 0.0
+   },
+   "dmp_goal_spacing_ratio": 0.2633,
+   "dmp_goal_spacing_corr": -0.4196,
+   "joint_violation_frac": 0.0,
+   "goal_error_mean_abs": 0.1386
+  },
+  "making_something": {
+   "warp_mae": {
+    "dmp_goal": 14.2099,
+    "dmp_shuffled_goal": 15.2658,
+    "dmp_no_forcing": 13.9008,
+    "linear_goal": 13.4912,
+    "copy": 14.1682,
+    "oracle_rig": 12.9977
+   },
+   "rig_state_rmse": {
+    "dmp_goal": 2.2133,
+    "dmp_shuffled_goal": 2.8775,
+    "dmp_no_forcing": 1.9139,
+    "linear_goal": 1.8457,
+    "oracle_rig": 0.0
+   },
+   "dmp_goal_spacing_ratio": 0.1906,
+   "dmp_goal_spacing_corr": -0.0616,
+   "joint_violation_frac": 0.0,
+   "goal_error_mean_abs": 0.1036
+  },
+  "milestone_level_up": {
+   "warp_mae": {
+    "dmp_goal": 30.5952,
+    "dmp_shuffled_goal": 31.3003,
+    "dmp_no_forcing": 30.2922,
+    "linear_goal": 30.2023,
+    "copy": 31.3774,
+    "oracle_rig": 27.5351
+   },
+   "rig_state_rmse": {
+    "dmp_goal": 7.5367,
+    "dmp_shuffled_goal": 8.5586,
+    "dmp_no_forcing": 7.4055,
+    "linear_goal": 3.8927,
+    "oracle_rig": 0.0
+   },
+   "dmp_goal_spacing_ratio": 0.2292,
+   "dmp_goal_spacing_corr": 0.4463,
+   "joint_violation_frac": 0.0,
+   "goal_error_mean_abs": 0.5675
+  },
+  "waking": {
+   "warp_mae": {
+    "dmp_goal": 42.4884,
+    "dmp_shuffled_goal": 43.9953,
+    "dmp_no_forcing": 41.761,
+    "linear_goal": 42.4964,
+    "copy": 44.6337,
+    "oracle_rig": 39.3246
+   },
+   "rig_state_rmse": {
+    "dmp_goal": 4.4602,
+    "dmp_shuffled_goal": 5.5989,
+    "dmp_no_forcing": 3.9844,
+    "linear_goal": 3.6458,
+    "oracle_rig": 0.0
+   },
+   "dmp_goal_spacing_ratio": 0.3347,
+   "dmp_goal_spacing_corr": 0.029,
+   "joint_violation_frac": 0.0,
+   "goal_error_mean_abs": 0.328
+  },
+  "working": {
+   "warp_mae": {
+    "dmp_goal": 9.5572,
+    "dmp_shuffled_goal": 12.8861,
+    "dmp_no_forcing": 8.8448,
+    "linear_goal": 8.4002,
+    "copy": 9.2571,
+    "oracle_rig": 6.6609
+   },
+   "rig_state_rmse": {
+    "dmp_goal": 1.6354,
+    "dmp_shuffled_goal": 3.1926,
+    "dmp_no_forcing": 1.2409,
+    "linear_goal": 1.1583,
+    "oracle_rig": 0.0
+   },
+   "dmp_goal_spacing_ratio": 0.3777,
+   "dmp_goal_spacing_corr": 0.0514,
+   "joint_violation_frac": 0.0,
+   "goal_error_mean_abs": 0.0864
+  }
+ },
+ "mean": {
+  "warp_mae": {
+   "dmp_goal": 22.8077,
+   "dmp_shuffled_goal": 24.3077,
+   "dmp_no_forcing": 22.3642,
+   "linear_goal": 22.1973,
+   "copy": 23.2084,
+   "oracle_rig": 20.1748
+  },
+  "rig_state_rmse": {
+   "dmp_goal": 3.7654,
+   "dmp_shuffled_goal": 4.697,
+   "dmp_no_forcing": 3.4768,
+   "linear_goal": 2.5869,
+   "oracle_rig": 0.0
+  },
+  "dmp_goal_spacing_ratio": 0.2791,
+  "dmp_goal_spacing_corr": 0.0091,
+  "joint_violation_frac": 0.0,
+  "goal_error_mean_abs": 0.2448
+ },
+ "bars": {
+  "B1_dmp_goal_lt_copy": true,
+  "B2_dmp_goal_lt_shuffled_goal": true,
+  "B3_dmp_goal_lt_no_forcing": false,
+  "B4_dmp_goal_lt_linear_goal": false,
+  "B5_spacing_ratio_in_0.5_1.5": false,
+  "B6_joint_violations_lt_0.05": true
+ },
+ "dmp_examA_pass": false,
+ "step3_free_unseen_pass": false,
+ "likeness": "UNKNOWN - owner eyes",
+ "idle_video_metrics": {
+  "mae_vs_actual": 16.4702,
+  "spacing_ratio": 0.7394,
+  "spacing_corr": -0.4228,
+  "boundary16_median": 1.1113
+ },
+ "runtime_s": 64.3,
+ "owner_verdict": "UNJUDGED"
+}

@@ -810,7 +810,81 @@ FAIL, step3 FAIL stands, KILL criterion triggered: modes
 not in 4-loop data, acting data Q1-Q4 unlock, stop
 architecture tweaks. RACE45.md.
 
-## Audit fix 2026-12-18 (creator polymath directive)
-Shuffled-intention control made pure: shuffled at generation too, not true
-held vector. INTENT is user-supplied direction, not discovered understanding.
-Core test_uai 22 PASS fresh clone; race44/45 need torch to run.
+## Race46 snapshot-trace TinyTunes methods (2026-12-18)
+Owner idea: frames as snapshots, many shots trace, introduce
+TinyTunes methods. Dense 8-snapshot windows, per-panel raw
+displacement (no K4 chunk/smoothing/interpolation), ministries
+(holding/hitting/peakiness/bed), story broadcast, reconstruction
+gate, missing=UNKNOWN mask; arms trace/raw/shuffled-time,
+protocol 2f0ae099 pre-registered, LOCO. ALL bars B1-B7 FAIL,
+step3 FAIL stands, kill triggered: trace MAE 26.84 ratio .252
+corr +.216 gate .361; raw 26.09/.366/-.178; shuffled-time
+26.29/.389/-.103; copy 22.13, race44 25.93, race45 WTA 24.46.
+Timing/spacing rhythm improves (corr positive, shuffling
+destroys it) but MAE worse, ministries hurt vs raw, direction
+still hallucinated from 4 loops. Acting data Q1-Q4 remains
+unlock. RACE46.md.
+
+## Race47 rig + phase observability (2026-12-18)
+Domain sequence step 1 after race46. Protocol e94c9bef
+pre-registered. K=12 unsupervised screen parts (anatomy
+UNKNOWN), similarity per part, phase from spacing, LOCO.
+Rig PASS: flow resid 3.0277 vs global 4.7715/shuffled 4.3398,
+warp MAE 20.1572 vs copy 23.2084/oracle 18.6444 (all anchors),
+joint violations 0. Phase FAIL B6: phase-bin RMSE 0.8299 =
+shuffled 0.8297 (beats persistence 1.1393 by shrinkage only).
+Observability PASS false, step3 FAIL unchanged, oracle-state
+reconstruction declared. Kill: redefine/drop phase before
+DMP; rig state earns DMP test. RACE47.md.
+
+## Race48 DMP goal test in rig space (2026-12-18)
+Domain step 2. Protocol 58228e4b pre-registered. Race47
+phase DROPPED (B6 FAIL); only DMP canonical progress
+s=exp(-3u) declared goal clock. Exam A goal keyframe given.
+Warp MAE: dmp_goal 22.8077 < copy 23.2084 < shuffled_goal
+24.3077 (B1/B2 PASS, goal direction real), but no_forcing
+22.3642 and linear_goal 22.1973 beat DMP (B3/B4 FAIL,
+forcing decoration), spacing ratio 0.2791 corr 0.0091
+(B5 FAIL, spring settles then still), violations 0 (B6
+PASS). Exam A PASS false; kill B1/B2 not triggered, linear
+goal honest mechanism; step3 free unseen FAIL unchanged,
+likeness UNKNOWN. Video 60f verified. RACE48.md.
+
+## Race49 biomechanics+Laban+spacing grammar goal rig (2026-12-18)
+Domain step 3. Protocol 76c9c5cf pre-registered. Exam A goal
+keyframe given; base linear_goal, only progress u(t) differs;
+spacing-grammar curve retrieved whole by Laban intention 1-NN
+(seed+goal features only), biomechanics observer only.
+Warp MAE grammar 22.1237 < linear 22.1973 < mean_grammar
+22.2174 < shuffled_grammar 22.2260 < copy 23.2084 (B1-B4
+PASS, retrieval>averaging>wrong intention, margin ~0.3%),
+but spacing ratio 0.0807 all progress arms (B5 FAIL) and
+spacing corr 0.0457 < linear 0.1425 (B6 FAIL); violations 0,
+goal error 0 (B7 PASS). Exam A PASS false, kill not triggered.
+Biomech observer finding: actual COM path 37.8246 vs straight
+goal path 4.2308, jerk 0.8628 vs 0.0183 — acting is excursion-
+and-return, progress timing alone cannot create movement
+amount; B5 unreachable by timing, kept FAIL not redefined.
+Step3 free unseen FAIL unchanged, likeness UNKNOWN. Video
+60f verified. Next: motion-graph Exam B / whole-path retrieval;
+acting data Q1-Q4 unanswered. RACE49.md.
+
+## Race50 motion graph whole-path Laban Exam B (2026-12-18)
+Domain step 4. Protocol e78b5c43 pre-registered. Exam B:
+seed + 10-number Laban intention descriptor only (held-path
+director proxy declared), no goal/held future in generation;
+motion graph composes 4 real rig excursion chunks, replay
+forbidden, warp seed pixels. ALL bars B1-B7 PASS, Exam B
+mechanism PASS, kill not triggered: spacing ratio graph
+0.6754 (race49 0.0807), COM path ratio 0.7864, intention
+dist 1.0233 < shuffled 1.9851 < mean_path 2.0100 (whole_nn
+0.9356 better adherence but replay novelty 0), seam ratio
+0.8836, distinct segs 3.35, violations 0, return 0.7722.
+Bounds kept: warp MAE diagnostic 25.0271 loses copy 23.2084
+(not a bar; amount/quality restored, held direction not
+predicted), spacing corr -0.027, milestone fold weak
+(ratio 0.3499, intention 1.872 — library sparsity), owner
+Exam B verdict UNJUDGED, likeness UNKNOWN, step3 free
+unseen FAIL unchanged. Video 60f verified. Next: owner-
+chosen Exam B moment / MPC-grammar over graph primitives;
+acting data Q1-Q4 unanswered. RACE50.md.

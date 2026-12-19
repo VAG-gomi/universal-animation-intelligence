@@ -1,0 +1,109 @@
+idle {"grammar_goal": 16.3172, "linear_goal": 16.3962, "mean_grammar": 16.476, "shuffled_grammar": 16.4878, "copy": 16.6054, "oracle_rig": 14.3558} sp_ratio 0.0848 sp_corr {'grammar_goal': 0.1856, 'linear_goal': -0.0426, 'mean_grammar': -0.283, 'shuffled_grammar': -0.0558, 'oracle_rig': 0.9678}
+making_something {"grammar_goal": 13.4558, "linear_goal": 13.4912, "mean_grammar": 13.4996, "shuffled_grammar": 13.5104, "copy": 14.1682, "oracle_rig": 12.9977} sp_ratio 0.0575 sp_corr {'grammar_goal': -0.0613, 'linear_goal': 0.1118, 'mean_grammar': -0.0352, 'shuffled_grammar': 0.0073, 'oracle_rig': 0.9704}
+milestone_level_up {"grammar_goal": 30.1253, "linear_goal": 30.2023, "mean_grammar": 30.2158, "shuffled_grammar": 30.2448, "copy": 31.3774, "oracle_rig": 27.5351} sp_ratio 0.0509 sp_corr {'grammar_goal': 0.0868, 'linear_goal': 0.6143, 'mean_grammar': -0.1645, 'shuffled_grammar': -0.2336, 'oracle_rig': 0.9686}
+waking {"grammar_goal": 42.5285, "linear_goal": 42.4964, "mean_grammar": 42.4793, "shuffled_grammar": 42.4512, "copy": 44.6337, "oracle_rig": 39.3246} sp_ratio 0.0892 sp_corr {'grammar_goal': -0.0976, 'linear_goal': -0.0021, 'mean_grammar': 0.011, 'shuffled_grammar': -0.0388, 'oracle_rig': 0.9835}
+working {"grammar_goal": 8.1918, "linear_goal": 8.4002, "mean_grammar": 8.4162, "shuffled_grammar": 8.4358, "copy": 9.2571, "oracle_rig": 6.6609} sp_ratio 0.1213 sp_corr {'grammar_goal': 0.115, 'linear_goal': 0.0312, 'mean_grammar': -0.0451, 'shuffled_grammar': -0.0567, 'oracle_rig': 0.9722}
+{
+ "mean": {
+  "warp_mae": {
+   "grammar_goal": 22.1237,
+   "linear_goal": 22.1973,
+   "mean_grammar": 22.2174,
+   "shuffled_grammar": 22.226,
+   "copy": 23.2084,
+   "oracle_rig": 20.1748
+  },
+  "rig_state_rmse": {
+   "grammar_goal": 2.5718,
+   "linear_goal": 2.5869,
+   "mean_grammar": 2.5924,
+   "shuffled_grammar": 2.5975,
+   "oracle_rig": 0.0
+  },
+  "spacing_ratio": {
+   "grammar_goal": 0.0807,
+   "linear_goal": 0.0807,
+   "mean_grammar": 0.0807,
+   "shuffled_grammar": 0.0807,
+   "oracle_rig": 0.8614
+  },
+  "spacing_corr": {
+   "grammar_goal": 0.0457,
+   "linear_goal": 0.1425,
+   "mean_grammar": -0.1034,
+   "shuffled_grammar": -0.0755,
+   "oracle_rig": 0.9725
+  },
+  "nn_dist": 2.9043,
+  "farthest_dist": 7.821,
+  "goal_error_mean_abs": 0.0,
+  "biomech": {
+   "grammar_goal": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.183,
+    "momentum_change": 1.3889,
+    "jerk_cost": 0.0183,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 1.0
+   },
+   "linear_goal": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.0705,
+    "momentum_change": 0.0,
+    "jerk_cost": 0.0,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": null
+   },
+   "mean_grammar": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.0888,
+    "momentum_change": 0.3222,
+    "jerk_cost": 0.0043,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 1.0
+   },
+   "shuffled_grammar": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.173,
+    "momentum_change": 1.2294,
+    "jerk_cost": 0.0142,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 1.0
+   },
+   "oracle_rig": {
+    "com_path": 37.8246,
+    "com_peak_speed": 2.6284,
+    "momentum_change": 46.4549,
+    "jerk_cost": 0.8628,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 0.7137
+   }
+  },
+  "biomech_actual": {
+   "com_path": 37.8246,
+   "com_peak_speed": 2.6284,
+   "momentum_change": 46.4549,
+   "jerk_cost": 0.8628,
+   "joint_violation_frac": 0.0,
+   "secondary_lag": 0.0,
+   "secondary_lag_corr": 0.7137
+  }
+ },
+ "bars": {
+  "B1_grammar_lt_linear": true,
+  "B2_grammar_lt_shuffled": true,
+  "B3_grammar_lt_mean": true,
+  "B4_grammar_lt_copy": true,
+  "B5_spacing_ratio_in_0.5_1.5": false,
+  "B6_spacing_corr_gt_linear": false,
+  "B7_violations_lt_0.05_goal_reached": true
+ },
+ "grammar_examA_pass": false,
+ "kill_triggered": false,
+ "runtime_s": 70.5
+}

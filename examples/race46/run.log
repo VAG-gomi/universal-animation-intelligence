@@ -1,0 +1,76 @@
+trained idle snapshot_trace [1.46157, 1.36177] 78s
+trained idle snapshot_raw [1.45484, 1.37978] 141s
+trained idle snapshot_shuffled_time [1.45062, 1.3756] 194s
+trained making_something snapshot_trace [1.47083, 1.37602] 251s
+trained idle snapshot_trace [0.0, 0.0] 14s
+trained idle snapshot_raw [0.0, 0.0] 14s
+trained idle snapshot_shuffled_time [0.0, 0.0] 14s
+trained making_something snapshot_trace [0.0, 0.0] 14s
+trained making_something snapshot_raw [1.45916, 1.38737] 79s
+trained making_something snapshot_shuffled_time [1.45752, 1.38139] 143s
+trained milestone_level_up snapshot_trace [1.08079, 0.99128] 202s
+trained milestone_level_up snapshot_raw [1.07119, 1.00245] 258s
+trained milestone_level_up snapshot_shuffled_time [1.07335, 0.9952] 311s
+trained waking snapshot_trace [1.2343, 1.11659] 359s
+trained waking snapshot_raw [1.2275, 1.14971] 410s
+trained waking snapshot_shuffled_time [1.22499, 1.12471] 467s
+trained working snapshot_trace [1.5204, 1.42216] 532s
+trained working snapshot_raw [1.52843, 1.44646] 587s
+trained working snapshot_shuffled_time [1.51374, 1.42573] 652s
+idle {"snapshot_trace": 21.8202, "snapshot_raw": 19.0642, "snapshot_shuffled_time": 20.9404, "copy": 12.9212}
+making_something {"snapshot_trace": 17.8367, "snapshot_raw": 22.0434, "snapshot_shuffled_time": 17.2096, "copy": 15.2491}
+milestone_level_up {"snapshot_trace": 31.581, "snapshot_raw": 31.2082, "snapshot_shuffled_time": 33.4812, "copy": 30.5933}
+waking {"snapshot_trace": 47.545, "snapshot_raw": 45.1166, "snapshot_shuffled_time": 45.4492, "copy": 43.6443}
+working {"snapshot_trace": 15.4284, "snapshot_raw": 13.0013, "snapshot_shuffled_time": 14.3894, "copy": 8.2419}
+~/workspace/venvs/uai/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/workspace/venvs/uai/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{
+ "mean": {
+  "snapshot_trace": {
+   "mae_vs_actual": 26.8423,
+   "spacing_ratio": 0.2521,
+   "spacing_corr": 0.2164,
+   "boundary16_median": 1.0359,
+   "story_gate_err": 0.361
+  },
+  "snapshot_raw": {
+   "mae_vs_actual": 26.0867,
+   "spacing_ratio": 0.3657,
+   "spacing_corr": -0.1782,
+   "boundary16_median": 1.0622,
+   "story_gate_err": 0.2922
+  },
+  "snapshot_shuffled_time": {
+   "mae_vs_actual": 26.294,
+   "spacing_ratio": 0.3892,
+   "spacing_corr": -0.1034,
+   "boundary16_median": 1.0495,
+   "story_gate_err": 0.3616
+  },
+  "oracle_cum": {
+   "mae_vs_actual": 19.2446,
+   "spacing_ratio": 0.9513,
+   "spacing_corr": 0.7745,
+   "boundary16_median": 1.0578
+  },
+  "copy": {
+   "mae_vs_actual": 22.13,
+   "spacing_ratio": 0.0,
+   "spacing_corr": NaN,
+   "boundary16_median": 1.0992
+  }
+ },
+ "bars": {
+  "B1_trace_mae_lt_copy": false,
+  "B2_trace_ratio_0.5_1.5": false,
+  "B3_trace_corr_gt_0.3": false,
+  "B4_trace_lt_race45_wta": false,
+  "B5_trace_lt_raw": false,
+  "B6_trace_lt_shuffled_time": false,
+  "B7_raw_lt_race44_control": false
+ },
+ "step3_pass": false,
+ "kill": true
+}

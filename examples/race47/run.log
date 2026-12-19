@@ -1,0 +1,36 @@
+idle {"flow_resid_rmse_px": {"rig": 2.5159, "global": 4.084, "shuffled": 3.7365}, "warp_mae": {"rig": 14.3558, "oracle": 13.0134, "copy": 16.6054}, "phase_pred_rmse": {"phase": 0.6603, "persistence": 0.9152, "shuffled_phase": 0.6607}, "joint_violation_frac": 0.0, "unknown_parts_mean": 0.0, "fg_cells_mean": 139.5}
+making_something {"flow_resid_rmse_px": {"rig": 2.2917, "global": 4.0805, "shuffled": 3.6091}, "warp_mae": {"rig": 12.995, "oracle": 12.0534, "copy": 14.1682}, "phase_pred_rmse": {"phase": 0.6578, "persistence": 0.9665, "shuffled_phase": 0.6575}, "joint_violation_frac": 0.0, "unknown_parts_mean": 0.25, "fg_cells_mean": 97.2}
+milestone_level_up {"flow_resid_rmse_px": {"rig": 4.318, "global": 6.7484, "shuffled": 6.1292}, "warp_mae": {"rig": 27.5054, "oracle": 25.536, "copy": 31.3774}, "phase_pred_rmse": {"phase": 1.5143, "persistence": 1.9756, "shuffled_phase": 1.5128}, "joint_violation_frac": 0.0, "unknown_parts_mean": 1.0, "fg_cells_mean": 139.5}
+waking {"flow_resid_rmse_px": {"rig": 4.3853, "global": 6.6298, "shuffled": 6.1022}, "warp_mae": {"rig": 39.3246, "oracle": 36.9704, "copy": 44.6337}, "phase_pred_rmse": {"phase": 0.9858, "persistence": 1.3291, "shuffled_phase": 0.985}, "joint_violation_frac": 0.0, "unknown_parts_mean": 0.0, "fg_cells_mean": 156.8}
+working {"flow_resid_rmse_px": {"rig": 1.6277, "global": 2.315, "shuffled": 2.1219}, "warp_mae": {"rig": 6.6051, "oracle": 5.6488, "copy": 9.2571}, "phase_pred_rmse": {"phase": 0.3312, "persistence": 0.5103, "shuffled_phase": 0.3325}, "joint_violation_frac": 0.0, "unknown_parts_mean": 1.0, "fg_cells_mean": 137.8}
+{
+ "mean": {
+  "flow_resid_rmse_px": {
+   "rig": 3.0277,
+   "global": 4.7715,
+   "shuffled": 4.3398
+  },
+  "warp_mae": {
+   "rig": 20.1572,
+   "oracle": 18.6444,
+   "copy": 23.2084
+  },
+  "phase_pred_rmse": {
+   "phase": 0.8299,
+   "persistence": 1.1393,
+   "shuffled_phase": 0.8297
+  },
+  "joint_violation_frac": 0.0
+ },
+ "bars": {
+  "B1_rig_resid_lt_0.7_global": true,
+  "B2_rig_resid_lt_shuffled": true,
+  "B3_rig_warp_lt_copy": true,
+  "B4_rig_warp_lt_1.25_oracle": true,
+  "B5_phase_lt_persistence": true,
+  "B6_phase_lt_shuffled_phase": false,
+  "B7_joint_violations_lt_0.05": true
+ },
+ "observability_pass": false,
+ "runtime_s": 35.9
+}

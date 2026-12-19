@@ -1,0 +1,598 @@
+{
+ "protocol_sha256": "76c9c5cfd272a3ff2ddb217d10e4a2daec96623a18dd4101ac8d693fbd6e40ea",
+ "exam": "A goal-conditioned; goal keyframe rig state given (declared); spacing-grammar progress retrieved by Laban intention 1-NN; biomechanics observer only; anatomy UNKNOWN",
+ "external_intelligence_in_loop": false,
+ "folds": {
+  "idle": {
+   "warp_mae": {
+    "grammar_goal": 16.3172,
+    "linear_goal": 16.3962,
+    "mean_grammar": 16.476,
+    "shuffled_grammar": 16.4878,
+    "copy": 16.6054,
+    "oracle_rig": 14.3558
+   },
+   "rig_state_rmse": {
+    "grammar_goal": 2.3723,
+    "linear_goal": 2.3922,
+    "mean_grammar": 2.4124,
+    "shuffled_grammar": 2.4109,
+    "oracle_rig": 0.0
+   },
+   "spacing_ratio": {
+    "grammar_goal": 0.0848,
+    "linear_goal": 0.0848,
+    "mean_grammar": 0.0848,
+    "shuffled_grammar": 0.0848,
+    "oracle_rig": 0.8559
+   },
+   "spacing_corr": {
+    "grammar_goal": 0.1856,
+    "linear_goal": -0.0426,
+    "mean_grammar": -0.283,
+    "shuffled_grammar": -0.0558,
+    "oracle_rig": 0.9678
+   },
+   "biomech": {
+    "grammar_goal": {
+     "com_path": 3.5832,
+     "com_peak_speed": 0.1195,
+     "momentum_change": 1.4218,
+     "jerk_cost": 0.0185,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "linear_goal": {
+     "com_path": 3.5832,
+     "com_peak_speed": 0.0597,
+     "momentum_change": 0.0,
+     "jerk_cost": 0.0,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": null
+    },
+    "mean_grammar": {
+     "com_path": 3.5832,
+     "com_peak_speed": 0.0818,
+     "momentum_change": 0.2787,
+     "jerk_cost": 0.0035,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "shuffled_grammar": {
+     "com_path": 3.5832,
+     "com_peak_speed": 0.1604,
+     "momentum_change": 0.924,
+     "jerk_cost": 0.0094,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "oracle_rig": {
+     "com_path": 28.0303,
+     "com_peak_speed": 1.4865,
+     "momentum_change": 35.5963,
+     "jerk_cost": 0.6686,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.75,
+     "secondary_lag_corr": 0.7014
+    }
+   },
+   "biomech_actual": {
+    "com_path": 28.0303,
+    "com_peak_speed": 1.4865,
+    "momentum_change": 35.5963,
+    "jerk_cost": 0.6686,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.75,
+    "secondary_lag_corr": 0.7014
+   },
+   "nn_dist": 2.1118,
+   "farthest_dist": 7.3766,
+   "retrieved": [
+    "working@45",
+    "working@45",
+    "making_something@15",
+    "working@30"
+   ],
+   "goal_error_mean_abs": 0.0
+  },
+  "making_something": {
+   "warp_mae": {
+    "grammar_goal": 13.4558,
+    "linear_goal": 13.4912,
+    "mean_grammar": 13.4996,
+    "shuffled_grammar": 13.5104,
+    "copy": 14.1682,
+    "oracle_rig": 12.9977
+   },
+   "rig_state_rmse": {
+    "grammar_goal": 1.8935,
+    "linear_goal": 1.8457,
+    "mean_grammar": 1.8412,
+    "shuffled_grammar": 1.8382,
+    "oracle_rig": 0.0
+   },
+   "spacing_ratio": {
+    "grammar_goal": 0.0575,
+    "linear_goal": 0.0575,
+    "mean_grammar": 0.0575,
+    "shuffled_grammar": 0.0575,
+    "oracle_rig": 0.9047
+   },
+   "spacing_corr": {
+    "grammar_goal": -0.0613,
+    "linear_goal": 0.1118,
+    "mean_grammar": -0.0352,
+    "shuffled_grammar": 0.0073,
+    "oracle_rig": 0.9704
+   },
+   "biomech": {
+    "grammar_goal": {
+     "com_path": 2.1546,
+     "com_peak_speed": 0.0736,
+     "momentum_change": 0.6151,
+     "jerk_cost": 0.0092,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "linear_goal": {
+     "com_path": 2.1546,
+     "com_peak_speed": 0.0359,
+     "momentum_change": 0.0,
+     "jerk_cost": 0.0,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": null
+    },
+    "mean_grammar": {
+     "com_path": 2.1546,
+     "com_peak_speed": 0.0458,
+     "momentum_change": 0.1669,
+     "jerk_cost": 0.0022,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "shuffled_grammar": {
+     "com_path": 2.1546,
+     "com_peak_speed": 0.0962,
+     "momentum_change": 0.63,
+     "jerk_cost": 0.0076,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "oracle_rig": {
+     "com_path": 29.2456,
+     "com_peak_speed": 1.3031,
+     "momentum_change": 41.8129,
+     "jerk_cost": 0.7609,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 0.6216
+    }
+   },
+   "biomech_actual": {
+    "com_path": 29.2456,
+    "com_peak_speed": 1.3031,
+    "momentum_change": 41.8129,
+    "jerk_cost": 0.7609,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 0.6216
+   },
+   "nn_dist": 1.8332,
+   "farthest_dist": 7.2034,
+   "retrieved": [
+    "idle@15",
+    "idle@30",
+    "idle@15",
+    "idle@45"
+   ],
+   "goal_error_mean_abs": 0.0
+  },
+  "milestone_level_up": {
+   "warp_mae": {
+    "grammar_goal": 30.1253,
+    "linear_goal": 30.2023,
+    "mean_grammar": 30.2158,
+    "shuffled_grammar": 30.2448,
+    "copy": 31.3774,
+    "oracle_rig": 27.5351
+   },
+   "rig_state_rmse": {
+    "grammar_goal": 3.8338,
+    "linear_goal": 3.8927,
+    "mean_grammar": 3.9092,
+    "shuffled_grammar": 3.9388,
+    "oracle_rig": 0.0
+   },
+   "spacing_ratio": {
+    "grammar_goal": 0.0509,
+    "linear_goal": 0.0509,
+    "mean_grammar": 0.0509,
+    "shuffled_grammar": 0.0509,
+    "oracle_rig": 0.804
+   },
+   "spacing_corr": {
+    "grammar_goal": 0.0868,
+    "linear_goal": 0.6143,
+    "mean_grammar": -0.1645,
+    "shuffled_grammar": -0.2336,
+    "oracle_rig": 0.9686
+   },
+   "biomech": {
+    "grammar_goal": {
+     "com_path": 6.5869,
+     "com_peak_speed": 0.3165,
+     "momentum_change": 2.1414,
+     "jerk_cost": 0.028,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "linear_goal": {
+     "com_path": 6.5869,
+     "com_peak_speed": 0.1098,
+     "momentum_change": 0.0,
+     "jerk_cost": 0.0,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": null
+    },
+    "mean_grammar": {
+     "com_path": 6.5869,
+     "com_peak_speed": 0.1348,
+     "momentum_change": 0.4856,
+     "jerk_cost": 0.0062,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "shuffled_grammar": {
+     "com_path": 6.5869,
+     "com_peak_speed": 0.207,
+     "momentum_change": 1.9051,
+     "jerk_cost": 0.0246,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "oracle_rig": {
+     "com_path": 76.8903,
+     "com_peak_speed": 6.1517,
+     "momentum_change": 86.7014,
+     "jerk_cost": 1.527,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": -0.5,
+     "secondary_lag_corr": 0.668
+    }
+   },
+   "biomech_actual": {
+    "com_path": 76.8903,
+    "com_peak_speed": 6.1517,
+    "momentum_change": 86.7014,
+    "jerk_cost": 1.527,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": -0.5,
+    "secondary_lag_corr": 0.668
+   },
+   "nn_dist": 4.8736,
+   "farthest_dist": 9.121,
+   "retrieved": [
+    "waking@30",
+    "waking@30",
+    "waking@30",
+    "waking@30"
+   ],
+   "goal_error_mean_abs": 0.0
+  },
+  "waking": {
+   "warp_mae": {
+    "grammar_goal": 42.5285,
+    "linear_goal": 42.4964,
+    "mean_grammar": 42.4793,
+    "shuffled_grammar": 42.4512,
+    "copy": 44.6337,
+    "oracle_rig": 39.3246
+   },
+   "rig_state_rmse": {
+    "grammar_goal": 3.642,
+    "linear_goal": 3.6458,
+    "mean_grammar": 3.641,
+    "shuffled_grammar": 3.6399,
+    "oracle_rig": 0.0
+   },
+   "spacing_ratio": {
+    "grammar_goal": 0.0892,
+    "linear_goal": 0.0892,
+    "mean_grammar": 0.0892,
+    "shuffled_grammar": 0.0892,
+    "oracle_rig": 0.8027
+   },
+   "spacing_corr": {
+    "grammar_goal": -0.0976,
+    "linear_goal": -0.0021,
+    "mean_grammar": 0.011,
+    "shuffled_grammar": -0.0388,
+    "oracle_rig": 0.9835
+   },
+   "biomech": {
+    "grammar_goal": {
+     "com_path": 5.5561,
+     "com_peak_speed": 0.2986,
+     "momentum_change": 1.5527,
+     "jerk_cost": 0.0231,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "linear_goal": {
+     "com_path": 5.5561,
+     "com_peak_speed": 0.0926,
+     "momentum_change": 0.0,
+     "jerk_cost": 0.0,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": null
+    },
+    "mean_grammar": {
+     "com_path": 5.5561,
+     "com_peak_speed": 0.1072,
+     "momentum_change": 0.4308,
+     "jerk_cost": 0.0071,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "shuffled_grammar": {
+     "com_path": 5.5561,
+     "com_peak_speed": 0.2502,
+     "momentum_change": 1.6892,
+     "jerk_cost": 0.0206,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "oracle_rig": {
+     "com_path": 40.9085,
+     "com_peak_speed": 3.4259,
+     "momentum_change": 50.0852,
+     "jerk_cost": 1.0178,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": -0.25,
+     "secondary_lag_corr": 0.8627
+    }
+   },
+   "biomech_actual": {
+    "com_path": 40.9085,
+    "com_peak_speed": 3.4259,
+    "momentum_change": 50.0852,
+    "jerk_cost": 1.0178,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": -0.25,
+    "secondary_lag_corr": 0.8627
+   },
+   "nn_dist": 3.9742,
+   "farthest_dist": 7.9299,
+   "retrieved": [
+    "milestone_level_up@30",
+    "milestone_level_up@30",
+    "idle@30",
+    "milestone_level_up@45"
+   ],
+   "goal_error_mean_abs": 0.0
+  },
+  "working": {
+   "warp_mae": {
+    "grammar_goal": 8.1918,
+    "linear_goal": 8.4002,
+    "mean_grammar": 8.4162,
+    "shuffled_grammar": 8.4358,
+    "copy": 9.2571,
+    "oracle_rig": 6.6609
+   },
+   "rig_state_rmse": {
+    "grammar_goal": 1.1175,
+    "linear_goal": 1.1583,
+    "mean_grammar": 1.1584,
+    "shuffled_grammar": 1.1599,
+    "oracle_rig": 0.0
+   },
+   "spacing_ratio": {
+    "grammar_goal": 0.1213,
+    "linear_goal": 0.1213,
+    "mean_grammar": 0.1213,
+    "shuffled_grammar": 0.1213,
+    "oracle_rig": 0.9396
+   },
+   "spacing_corr": {
+    "grammar_goal": 0.115,
+    "linear_goal": 0.0312,
+    "mean_grammar": -0.0451,
+    "shuffled_grammar": -0.0567,
+    "oracle_rig": 0.9722
+   },
+   "biomech": {
+    "grammar_goal": {
+     "com_path": 3.2734,
+     "com_peak_speed": 0.1068,
+     "momentum_change": 1.2134,
+     "jerk_cost": 0.0129,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "linear_goal": {
+     "com_path": 3.2734,
+     "com_peak_speed": 0.0546,
+     "momentum_change": 0.0,
+     "jerk_cost": 0.0,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": null
+    },
+    "mean_grammar": {
+     "com_path": 3.2734,
+     "com_peak_speed": 0.0745,
+     "momentum_change": 0.2491,
+     "jerk_cost": 0.0024,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "shuffled_grammar": {
+     "com_path": 3.2734,
+     "com_peak_speed": 0.1511,
+     "momentum_change": 0.9986,
+     "jerk_cost": 0.0087,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 1.0
+    },
+    "oracle_rig": {
+     "com_path": 14.0484,
+     "com_peak_speed": 0.7748,
+     "momentum_change": 18.0785,
+     "jerk_cost": 0.3396,
+     "joint_violation_frac": 0.0,
+     "secondary_lag": 0.0,
+     "secondary_lag_corr": 0.7147
+    }
+   },
+   "biomech_actual": {
+    "com_path": 14.0484,
+    "com_peak_speed": 0.7748,
+    "momentum_change": 18.0785,
+    "jerk_cost": 0.3396,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 0.7147
+   },
+   "nn_dist": 1.7287,
+   "farthest_dist": 7.4741,
+   "retrieved": [
+    "making_something@45",
+    "making_something@45",
+    "making_something@45",
+    "idle@15"
+   ],
+   "goal_error_mean_abs": 0.0
+  }
+ },
+ "mean": {
+  "warp_mae": {
+   "grammar_goal": 22.1237,
+   "linear_goal": 22.1973,
+   "mean_grammar": 22.2174,
+   "shuffled_grammar": 22.226,
+   "copy": 23.2084,
+   "oracle_rig": 20.1748
+  },
+  "rig_state_rmse": {
+   "grammar_goal": 2.5718,
+   "linear_goal": 2.5869,
+   "mean_grammar": 2.5924,
+   "shuffled_grammar": 2.5975,
+   "oracle_rig": 0.0
+  },
+  "spacing_ratio": {
+   "grammar_goal": 0.0807,
+   "linear_goal": 0.0807,
+   "mean_grammar": 0.0807,
+   "shuffled_grammar": 0.0807,
+   "oracle_rig": 0.8614
+  },
+  "spacing_corr": {
+   "grammar_goal": 0.0457,
+   "linear_goal": 0.1425,
+   "mean_grammar": -0.1034,
+   "shuffled_grammar": -0.0755,
+   "oracle_rig": 0.9725
+  },
+  "nn_dist": 2.9043,
+  "farthest_dist": 7.821,
+  "goal_error_mean_abs": 0.0,
+  "biomech": {
+   "grammar_goal": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.183,
+    "momentum_change": 1.3889,
+    "jerk_cost": 0.0183,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 1.0
+   },
+   "linear_goal": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.0705,
+    "momentum_change": 0.0,
+    "jerk_cost": 0.0,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": null
+   },
+   "mean_grammar": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.0888,
+    "momentum_change": 0.3222,
+    "jerk_cost": 0.0043,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 1.0
+   },
+   "shuffled_grammar": {
+    "com_path": 4.2308,
+    "com_peak_speed": 0.173,
+    "momentum_change": 1.2294,
+    "jerk_cost": 0.0142,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 1.0
+   },
+   "oracle_rig": {
+    "com_path": 37.8246,
+    "com_peak_speed": 2.6284,
+    "momentum_change": 46.4549,
+    "jerk_cost": 0.8628,
+    "joint_violation_frac": 0.0,
+    "secondary_lag": 0.0,
+    "secondary_lag_corr": 0.7137
+   }
+  },
+  "biomech_actual": {
+   "com_path": 37.8246,
+   "com_peak_speed": 2.6284,
+   "momentum_change": 46.4549,
+   "jerk_cost": 0.8628,
+   "joint_violation_frac": 0.0,
+   "secondary_lag": 0.0,
+   "secondary_lag_corr": 0.7137
+  }
+ },
+ "bars": {
+  "B1_grammar_lt_linear": true,
+  "B2_grammar_lt_shuffled": true,
+  "B3_grammar_lt_mean": true,
+  "B4_grammar_lt_copy": true,
+  "B5_spacing_ratio_in_0.5_1.5": false,
+  "B6_spacing_corr_gt_linear": false,
+  "B7_violations_lt_0.05_goal_reached": true
+ },
+ "grammar_examA_pass": false,
+ "kill_triggered": false,
+ "step3_free_unseen_pass": false,
+ "likeness": "UNKNOWN - owner eyes",
+ "idle_video_metrics": {
+  "mae_vs_actual": 14.5516,
+  "spacing_ratio": 0.3892,
+  "spacing_corr": 0.204,
+  "boundary16_median": 1.1143
+ },
+ "runtime_s": 70.5,
+ "owner_verdict": "UNJUDGED"
+}
