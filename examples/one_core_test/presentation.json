@@ -1,0 +1,45 @@
+{
+ "prompts": [
+  {
+   "prompt": "simple dance",
+   "video": "prompt1_ABCD.mp4",
+   "letters": [
+    "A top-left",
+    "B top-right",
+    "C bottom-left",
+    "D bottom-right"
+   ]
+  },
+  {
+   "prompt": "jump",
+   "video": "prompt2_ABCD.mp4",
+   "letters": [
+    "A top-left",
+    "B top-right",
+    "C bottom-left",
+    "D bottom-right"
+   ]
+  },
+  {
+   "prompt": "saying hello",
+   "video": "prompt3_ABCD.mp4",
+   "letters": [
+    "A top-left",
+    "B top-right",
+    "C bottom-left",
+    "D bottom-right"
+   ]
+  },
+  {
+   "prompt": "bow",
+   "video": "prompt4_ABCD.mp4",
+   "letters": [
+    "A top-left",
+    "B top-right",
+    "C bottom-left",
+    "D bottom-right"
+   ]
+  }
+ ],
+ "instruction": "For each prompt rank A-D best-to-worst for matches-my-prompt; flag melt yes/no and likeness-break yes/no per letter."
+}

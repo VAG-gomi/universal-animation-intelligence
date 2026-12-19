@@ -1,0 +1,40 @@
+PRIMARY pooled/perclip median|log r-log c|
+idle n 118 median r 1.1084 q25/75 1.047 1.178 best 1.0 {'1.0': 0.103, '1.25': 0.1318, '4/3': 0.1866, 'sqrt2': 0.2444, '1.5': 0.3033, 'pi/2': 0.3486, 'phi': 0.3783, 'sqrt3': 0.4464, '2.0': 0.5902}
+making_something n 118 median r 1.0782 q25/75 1.034 1.135 best 1.0 {'1.0': 0.0753, '1.25': 0.1481, '4/3': 0.2124, 'sqrt2': 0.2713, '1.5': 0.3302, 'pi/2': 0.3763, 'phi': 0.406, 'sqrt3': 0.4741, '2.0': 0.6179}
+milestone_level_up n 118 median r 1.1387 q25/75 1.063 1.355 best 1.0 {'1.0': 0.1299, '1.25': 0.1402, '4/3': 0.1765, 'sqrt2': 0.227, '1.5': 0.283, 'pi/2': 0.3291, 'phi': 0.3582, 'sqrt3': 0.4262, '2.0': 0.5649}
+waking n 118 median r 1.0944 q25/75 1.041 1.233 best 1.0 {'1.0': 0.0902, '1.25': 0.1507, '4/3': 0.2095, 'sqrt2': 0.2612, '1.5': 0.3201, 'pi/2': 0.3663, 'phi': 0.3926, 'sqrt3': 0.4607, '2.0': 0.6045}
+working n 118 median r 1.2181 q25/75 1.093 1.504 best 1.25 {'1.0': 0.1973, '1.25': 0.1515, '4/3': 0.1837, 'sqrt2': 0.2199, '1.5': 0.2644, 'pi/2': 0.295, 'phi': 0.3148, 'sqrt3': 0.3657, '2.0': 0.503}
+POOLED n 590 median r 1.1183045059838725 mean 1.2534092282618994
+{'1.0': 0.1118, '1.25': 0.146, '4/3': 0.1946, 'sqrt2': 0.2458, '1.5': 0.3022, 'pi/2': 0.3458, 'phi': 0.373, 'sqrt3': 0.4408, '2.0': 0.5825}
+phi wins clips 0
+density 1.25 0.1153 adjavg 0.0966 excess 0.0186
+density 4/3 0.0814 adjavg 0.0555 excess 0.0258
+density sqrt2 0.0729 adjavg 0.0326 excess 0.0403
+density 1.5 0.0508 adjavg 0.028 excess 0.0229
+density pi/2 0.0373 adjavg 0.0237 excess 0.0136
+density phi 0.0288 adjavg 0.0186 excess 0.0102
+density sqrt3 0.022 adjavg 0.0123 excess 0.0097
+density 2.0 0.0119 adjavg 0.0076 excess 0.0042
+shuffled phi score median 0.3453122586337003 5th pct (better) 0.32646955847585446 observed 0.3730491348095837 frac shuffled <= obs 0.992
+idle keys [8, 23, 37, 45, 55, 69, 79, 87, 95, 107, 115] intervals [15, 14, 8, 10, 14, 10, 8, 8, 12, 8] beats [45, 74] holds n 24
+making_something keys [6, 18, 26, 35, 50, 58, 68, 77, 87, 100, 109, 118] intervals [12, 8, 9, 15, 8, 10, 9, 10, 13, 9, 9] beats [2, 38, 53, 87, 103] holds n 0
+milestone_level_up keys [3, 11, 25, 34, 43, 51, 61, 76, 88, 102, 110, 118] intervals [8, 14, 9, 9, 8, 10, 15, 12, 14, 8, 8] beats [16, 33, 48, 63, 106] holds n 25
+waking keys [6, 18, 30, 38, 48, 60, 69, 77, 86, 96, 104, 112] intervals [12, 12, 8, 10, 12, 9, 8, 9, 10, 8, 8] beats [15, 69, 99] holds n 24
+working keys [7, 19, 29, 38, 46, 54, 62, 70, 82, 95, 103, 112] intervals [12, 10, 9, 8, 8, 8, 8, 12, 13, 8, 9] beats [5, 17, 30, 54, 65, 81, 94, 109] holds n 1
+key intervals median 9.0 succ ratio median 1.25 phi score 0.2580682737453937 best const 1.25
+breakdown frac n 54 median 0.5 mean 0.503596866096866 dist sorted [0.1, 0.12, 0.12, 0.2, 0.23, 0.25, 0.25, 0.25, 0.3, 0.33, 0.36, 0.38, 0.38, 0.38, 0.38, 0.38, 0.4, 0.4, 0.42, 0.44, 0.44, 0.44, 0.47, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.54, 0.56, 0.56, 0.58, 0.58, 0.58, 0.62, 0.62, 0.62, 0.62, 0.62, 0.67, 0.67, 0.67, 0.7, 0.75, 0.78, 0.78, 0.79, 0.83, 0.86, 0.88, 0.9]
+ frac medianabs to 0.333 0.1667
+ frac medianabs to 0.382 0.1538
+ frac medianabs to 0.5 0.125
+ frac medianabs to 0.618 0.1637
+ frac medianabs to 0.667 0.1667
+hold runs [('idle', 3, 2), ('idle', 6, 4), ('idle', 11, 3), ('idle', 21, 15), ('milestone_level_up', 76, 25), ('waking', 0, 6), ('waking', 51, 15), ('waking', 90, 3), ('working', 102, 1)]
+hold durations Counter({3: 2, 15: 2, 2: 1, 4: 1, 25: 1, 6: 1, 1: 1})
+beat intervals [29, 36, 15, 34, 16, 17, 15, 15, 43, 54, 30, 12, 13, 24, 11, 16, 13, 15] median 16.0
+anticipation proxy n 43 peak/min median 3.11 rise dur median 7
+ant by clip Counter({'working': 23, 'milestone_level_up': 7, 'idle': 6, 'waking': 6, 'making_something': 1})
+idle spacing median 0.53 p10 0.096 p90 0.767 max 0.871 hold frac 0.202
+making_something spacing median 0.401 p10 0.299 p90 0.652 max 0.759 hold frac 0.0
+milestone_level_up spacing median 2.421 p10 0.156 p90 3.897 max 4.406 hold frac 0.21
+waking spacing median 1.553 p10 0.239 p90 2.729 max 3.148 hold frac 0.202
+working spacing median 0.228 p10 0.13 p90 0.338 max 0.478 hold frac 0.008

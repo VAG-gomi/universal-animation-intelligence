@@ -1,0 +1,81 @@
+{
+ "protocol_sha256": "9faad6ea602d8a9e13060c68e1328517b7989aff91b3b07664983ceb75a81f0d",
+ "claim_ceiling": "Exam B goal-conditioned retrieval + warp endpoint control only; not acting/purpose/newborn learning; step3 FAIL stands",
+ "summary": {
+  "true": {
+   "correct_rate": 0.85,
+   "median_err_px": 5.0873,
+   "mean_err_px": 6.2691,
+   "abstain": 12,
+   "n": 80
+  },
+  "shuffled_goal": {
+   "correct_rate": 0.0,
+   "median_err_px": 18.9939,
+   "mean_err_px": 17.9442,
+   "abstain": 12,
+   "n": 80
+  },
+  "shuffled_parts": {
+   "correct_rate": 0.725,
+   "median_err_px": 10.6157,
+   "mean_err_px": 9.9283,
+   "abstain": 12,
+   "n": 80
+  },
+  "copy": {
+   "correct_rate": 0.0,
+   "median_err_px": 12.0,
+   "mean_err_px": 12.0,
+   "abstain": 0,
+   "n": 80
+  }
+ },
+ "per_fold_true_correct": {
+  "idle": 0.875,
+  "making_something": 1.0,
+  "milestone_level_up": 1.0,
+  "waking": 0.625,
+  "working": 0.75
+ },
+ "coverage_oracle_frac": 0.925,
+ "lead_fg_share_mean": 0.1647,
+ "other_part_motion_mean_px": 8.2841,
+ "measurer_noise": {
+  "copy_px": [
+   0.0,
+   -0.0
+  ],
+  "synthetic_up12_px": [
+   -0.0,
+   -11.968
+  ]
+ },
+ "bars": {
+  "B1_true_correct_ge_0.75": true,
+  "B2_true_median_err_lt_6px": true,
+  "B3_shuffled_goal_correct_le_0.35": true,
+  "B4_true_gt_shuffled_plus_0.20": true,
+  "B5_part_shuffle_worse": true,
+  "B6_dance_jump_abstain_contract": true
+ },
+ "pass": true,
+ "abstain_probes_contract_test": {
+  "dance": true,
+  "jump": true
+ },
+ "warp_reports_idle_up": {
+  "true": {
+   "identity_gate_applied": false,
+   "warp_mae_vs_seed": 17.624788284301758,
+   "max_disp_px": 20.901430619126856
+  },
+  "shuffled_goal": "abstain"
+ },
+ "ledger_entries": 80,
+ "owner_verdict": "UNJUDGED - blind goal-ID owed",
+ "likeness": "UNKNOWN",
+ "anatomy": "UNKNOWN",
+ "step3_unseen_pass": false,
+ "runtime_s": 58.3
+}

@@ -888,3 +888,55 @@ Exam B verdict UNJUDGED, likeness UNKNOWN, step3 free
 unseen FAIL unchanged. Video 60f verified. Next: owner-
 chosen Exam B moment / MPC-grammar over graph primitives;
 acting data Q1-Q4 unanswered. RACE50.md.
+
+## Race51 fear-body + camera clock + anti-freeze loss (2026-12-19)
+Owner hypothesis round: fear mechanism exists but body-part
+response mapping wrong/missing; no acting-time mechanism
+(camera clock hold/snap/spacing); golden ratio falsified in
+5 loops (median spacing ratio 1.118, phi best 0/5, shuffling
+closer to phi; GOLDEN_RATIO.md). Neuron audit: attachment
+correct races44-46, absent races47-50 (classical), fullstack
+disconnected/report-only (NEURON_ATTACHMENT_AUDIT_RACE44-50_
+FULLSTACK.md). UAI vs living being listing:
+UAI_VS_LIVING_BEING.md. Race51 protocol 70b5549e
+pre-registered; fear vector -> per-part FiLM + camera-clock
+gate + direction/magnitude anti-freeze loss, GRU attached to
+warp, LOCO, pure shuffled control, 5 loops only. FAIL kept:
+MAE main 29.05, MSE control 24.00, shuffled 29.61, copy
+23.21, oracle 20.17; spacing ratio main 0.56 vs MSE 0.13
+(loss unfreezes her; MSE wins MAE by near-freezing, rewarded-
+laziness diagnosis confirmed); direction cosine main 0.021
+vs shuffled 0.008, near chance — moves bravely, mostly wrong
+direction. Bars B3/B4/B6/B8 PASS, B1/B2/B5/B7 FAIL, kill not
+triggered. Step3 free unseen FAIL unchanged, likeness
+UNKNOWN, owner eye verdict UNJUDGED. RACE51.md.
+
+## Organ-feedback loop redo (2026-12-19)
+Owner correction: feedback source is v1 full-stack organs, not
+invented proxy judge (owner label prior loop: third panel melted).
+Protocol ORGAN_FEEDBACK_PROTOCOL.md b2131e17 pre-registered, team
+verifier + reviewer. Causal organ feedback (executive cap, TRACE/S_t
+spacing, evaluator training-reference subset, JEPA LOCO trust, CORA
+verified melt rule damping; identity boundary scoring-only,
+efficiency cap-only) -> damped correction cap2. FAIL kept pass=false:
+organ warp 25.335 vs initial 24.490 vs copy 23.208, spacing
+0.126->0.192 no melt/overshoot, corr 0.150, cos 0.0025 <
+shuffled-section p95 0.00262 and amount-matched 0.0026 (kill:
+per-section organ sense not established, equals generic gain).
+B5/B6/B7/B8 PASS, B0-B4 FAIL. JEPA trust inert 1.0 all folds.
+Runtime 177.3s. Step3 unseen FAIL, likeness UNKNOWN, owner eye
+UNJUDGED. ORGAN_FEEDBACK.md.
+
+## Update 2026-12-19: race51 onward + newborn core synced
+
+Please help them. After race50, owner hypothesis round + team mechanism:
+- race51 fear-body + camera clock + anti-freeze direction loss: FAIL kept; spacing 0.56 vs MSE 0.13 (rewarded-laziness confirmed), direction near chance, MAE 29.05 vs copy 23.21.
+- Audits: neuron attachment correct races44-46, absent 47-50, fullstack disconnected; golden ratio falsified (median spacing 1.118, phi best 0/5); UAI vs living being listing (replicate vs perform inversion).
+- race52 Aigrim consolidation-by-weight-space learning category: FAIL kept, taskvec best learned arm beats shuffled, freeze still wins.
+- Owner models as organs: MAF mechanism/artifact, LHE curiosity/ledger, CFHM contagion/fragility (fear-to-body timing AUROC real in race53, edges decoration); race53 organs integration FAIL kept, kill triggered.
+- Pre-unseen learning layer, feedback loop (owner: third panel melted), organ-feedback and organ-vector fixes: all FAIL kept; amount moves, direction does not; saturation fixed in organ-vector.
+- Redesign one core (compose real excursion chunks under intention) + one-concept audit: missing concept is PURPOSE — what a movement is for; word never became target body state (dance/jump/hello/bow: nothing happened, owner eye).
+- Newborn hybrid design from zero + Rattle contracts design (requires/ensures; toolchain not adopted: 32 GiB bootstrap vs VM 6 GiB, research preview holes).
+- Newborn core built from zero (`src/uai/newborn/`): first lesson reach-the-mark PASS bounded/provisional — true goal 0.85 correct, shuffled-goal 0.00, median err 5.09px; claim ceiling goal-conditioned retrieval+warp endpoint sign control only, not purpose understood/agency/acting; owner blind goal-ID + eye verdict UNJUDGED, likeness UNKNOWN, step3 unseen FAIL stands, Q1-Q4 unanswered, no licence chosen.
+Excluded from this sync: sealed blind key, one-core runner (contains anonymisation seed) and its metrics, videos/png/checkpoints/caches/pycache.
+Next help: owner blind goal-ID for newborn lesson, purpose packet confirmation in plain English, acting data under Q1-Q4, Exam B owner-chosen moment. Do not add organs before purpose passes.

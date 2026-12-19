@@ -1,0 +1,143 @@
+idle {'pooled': 0.6563, 'soup': 0.8868, 'taskvec': 0.5371, 'shuffled_soup': 0.9093, 'persistence': 0.573, 'zero': 0.4057}
+making_something {'pooled': 0.7391, 'soup': 0.949, 'taskvec': 0.5913, 'shuffled_soup': 0.9582, 'persistence': 0.6843, 'zero': 0.4527}
+milestone_level_up {'pooled': 1.8322, 'soup': 1.8532, 'taskvec': 1.581, 'shuffled_soup': 1.8591, 'persistence': 1.9707, 'zero': 1.4779}
+waking {'pooled': 0.9592, 'soup': 1.0667, 'taskvec': 0.7556, 'shuffled_soup': 1.0957, 'persistence': 0.8849, 'zero': 0.6378}
+working {'pooled': 0.4468, 'soup': 0.6905, 'taskvec': 0.368, 'shuffled_soup': 0.7123, 'persistence': 0.3666, 'zero': 0.2296}
+/home/hatch/workspace/venvs/uai/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/hatch/workspace/venvs/uai/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+{
+ "mean": {
+  "pooled": {
+   "mae": 0.926719243770421,
+   "cos": 0.043874817121825185
+  },
+  "soup": {
+   "mae": 1.0892413803270995,
+   "cos": 0.01245863874193243
+  },
+  "taskvec": {
+   "mae": 0.7666003963706782,
+   "cos": 0.020014446846671804
+  },
+  "shuffled_soup": {
+   "mae": 1.1069173817448479,
+   "cos": 0.00827260674614824
+  },
+  "persistence": {
+   "mae": 0.8959025310345,
+   "cos": 0.12879427918752426
+  },
+  "zero": {
+   "mae": 0.6407422815584015,
+   "cos": 0.0
+  }
+ },
+ "bars": {
+  "B1_soup_lt_shuffled": true,
+  "B2_soup_within_110_pooled": false,
+  "B3_soup_cos_gt_shuffled": true,
+  "B4_taskvec_lt_shuffled": true,
+  "B5_soup_beats_persistence": false
+ },
+ "pass": false,
+ "melting": {
+  "fold_frac": {
+   "mean": 0.0,
+   "corr_with_oracle_warp_mae": NaN
+  },
+  "expand_frac": {
+   "mean": 0.0,
+   "corr_with_oracle_warp_mae": NaN
+  },
+  "compress_frac": {
+   "mean": 0.00042527554109376465,
+   "corr_with_oracle_warp_mae": 0.5261102281153085
+  },
+  "oracle_warp_mae_mean": 20.174816489219666,
+  "rows": [
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.9103475660267055,
+    "det_p95": 1.0773973195781865,
+    "oracle_warp_mae": 11.560955047607422,
+    "loop": "idle",
+    "anchor": 0
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.8621816366129794,
+    "det_p95": 1.1094745304850548,
+    "oracle_warp_mae": 13.903853416442871,
+    "loop": "idle",
+    "anchor": 15
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.8554146426881555,
+    "det_p95": 1.1422366431244584,
+    "oracle_warp_mae": 16.800188064575195,
+    "loop": "idle",
+    "anchor": 30
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.8401034737668497,
+    "det_p95": 1.1205282310397429,
+    "oracle_warp_mae": 15.158123016357422,
+    "loop": "idle",
+    "anchor": 45
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.8126407623122889,
+    "det_p95": 1.166507803756262,
+    "oracle_warp_mae": 13.944202423095703,
+    "loop": "making_something",
+    "anchor": 0
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.8404912679896164,
+    "det_p95": 1.1641177179201647,
+    "oracle_warp_mae": 13.179277420043945,
+    "loop": "making_something",
+    "anchor": 15
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.8012096372258075,
+    "det_p95": 1.1575616923218806,
+    "oracle_warp_mae": 13.439494132995605,
+    "loop": "making_something",
+    "anchor": 30
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0,
+    "det_p5": 0.8696698894919733,
+    "det_p95": 1.1264442080172723,
+    "oracle_warp_mae": 11.428009033203125,
+    "loop": "making_something",
+    "anchor": 45
+   },
+   {
+    "fold_frac": 0.0,
+    "expand_frac": 0.0,
+    "compress_frac": 0.0007

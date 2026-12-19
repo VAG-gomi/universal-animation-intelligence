@@ -1,0 +1,36 @@
+idle {"warp_mae": {"main": 24.9026, "mse_control": 17.338, "shuffled_pure": 23.4067, "copy": 16.6054, "oracle_rig": 14.3002}, "spacing_ratio": {"main": 0.6038, "mse_control": 0.0655, "shuffled_pure": 0.4465}, "spacing_corr": {"main": 0.3648, "mse_control": -0.3015, "shuffled_pure": 0.261}, "direction_cosine": {"main": 0.0229, "mse_control": -0.0039, "shuffled_pure": 0.0049}, "gate_spacing_corr": {"main": 0.2665, "shuffled_pure": -0.337}, "gate_hold_quartile": 0.875, "gate_snap_quartile": 0.9681}
+making_something {"warp_mae": {"main": 18.2189, "mse_control": 14.1345, "shuffled_pure": 19.9521, "copy": 14.1682, "oracle_rig": 13.1653}, "spacing_ratio": {"main": 0.412, "mse_control": 0.045, "shuffled_pure": 0.5075}, "spacing_corr": {"main": -0.0353, "mse_control": -0.0637, "shuffled_pure": 0.0058}, "direction_cosine": {"main": 0.0122, "mse_control": 0.0023, "shuffled_pure": 0.0389}, "gate_spacing_corr": {"main": -0.0457, "shuffled_pure": 0.0502}, "gate_hold_quartile": 0.7887, "gate_snap_quartile": 0.8022}
+milestone_level_up {"warp_mae": {"main": 36.7503, "mse_control": 31.8635, "shuffled_pure": 35.2806, "copy": 31.3774, "oracle_rig": 27.4109}, "spacing_ratio": {"main": 0.4701, "mse_control": 0.1518, "shuffled_pure": 0.3876}, "spacing_corr": {"main": -0.0472, "mse_control": 0.2313, "shuffled_pure": -0.4153}, "direction_cosine": {"main": -0.0129, "mse_control": -0.006, "shuffled_pure": 0.0001}, "gate_spacing_corr": {"main": 0.0987, "shuffled_pure": -0.0828}, "gate_hold_quartile": 1.3483, "gate_snap_quartile": 1.3666}
+waking {"warp_mae": {"main": 47.4711, "mse_control": 45.677, "shuffled_pure": 47.0251, "copy": 44.6337, "oracle_rig": 39.415}, "spacing_ratio": {"main": 0.5857, "mse_control": 0.2392, "shuffled_pure": 0.4899}, "spacing_corr": {"main": -0.0924, "mse_control": -0.0049, "shuffled_pure": 0.0974}, "direction_cosine": {"main": 0.0389, "mse_control": -0.0305, "shuffled_pure": 0.036}, "gate_spacing_corr": {"main": -0.0306, "shuffled_pure": 0.1971}, "gate_hold_quartile": 1.1285, "gate_snap_quartile": 1.0867}
+working {"warp_mae": {"main": 17.8907, "mse_control": 10.9925, "shuffled_pure": 22.3848, "copy": 9.2571, "oracle_rig": 6.5782}, "spacing_ratio": {"main": 0.7275, "mse_control": 0.147, "shuffled_pure": 1.574}, "spacing_corr": {"main": 0.0064, "mse_control": 0.0532, "shuffled_pure": -0.124}, "direction_cosine": {"main": 0.0449, "mse_control": -0.0077, "shuffled_pure": -0.0385}, "gate_spacing_corr": {"main": 0.1261, "shuffled_pure": -0.083}, "gate_hold_quartile": 0.6428, "gate_snap_quartile": 0.6617}
+{
+ "warp_mae": {
+  "main": 29.0467,
+  "mse_control": 24.0011,
+  "shuffled_pure": 29.6099,
+  "copy": 23.2084,
+  "oracle_rig": 20.1739
+ },
+ "spacing_ratio": {
+  "main": 0.5598,
+  "mse_control": 0.1297,
+  "shuffled_pure": 0.6811
+ },
+ "spacing_corr": {
+  "main": 0.0393,
+  "mse_control": -0.0171,
+  "shuffled_pure": -0.035
+ },
+ "direction_cosine": {
+  "main": 0.0212,
+  "mse_control": -0.0092,
+  "shuffled_pure": 0.0083
+ },
+ "gate_spacing_corr": {
+  "main": 0.083,
+  "shuffled_pure": -0.0511
+ },
+ "gate_hold_quartile": 0.9567,
+ "gate_snap_quartile": 0.9771
+}
+bars {'B1_main_mae_lt_copy': False, 'B2_main_mae_lt_mse': False, 'B3_main_mae_lt_shuffled': True, 'B4_spacing_ratio_0.5_1.5': True, 'B5_spacing_corr_gt_0.3': False, 'B6_direction_pos_and_gt_shuffled': True, 'B7_gate_corr_gt_0.2_and_gt_shuffled': False, 'B8_snap_gate_gt_hold_gate': True} PASS False kill False runtime 288.1

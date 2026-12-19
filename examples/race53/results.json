@@ -1,0 +1,336 @@
+{
+ "protocol_sha256": "555c45285cae4221acd0cc4bd08b65c6ab2120fe79fbb6cb493063cd88690d1e",
+ "folds": {
+  "idle": {
+   "ledger": {
+    "committed_mae_interval": [
+     0.4002,
+     0.8004
+    ],
+    "sigma_train": 0.5717
+   },
+   "integrated": {
+    "mae": 0.4367,
+    "cos": 0.028
+   },
+   "no_cfhm": {
+    "mae": 0.4722,
+    "cos": 0.028
+   },
+   "maf_mech": {
+    "mae": 0.4678,
+    "cos": 0.0319
+   },
+   "shuffled_psi": {
+    "mae": 0.4367,
+    "cos": 0.028
+   },
+   "shuffled_edges": {
+    "mae": 0.4367,
+    "cos": 0.0284
+   },
+   "taskvec": {
+    "mae": 0.5371,
+    "cos": 0.0228
+   },
+   "persistence": {
+    "mae": 0.573,
+    "cos": 0.1341
+   },
+   "freeze": {
+    "mae": 0.4057,
+    "cos": 0.0
+   },
+   "cfhm_auroc": 0.8057,
+   "cfhm_shuffled_auroc": 0.8032,
+   "lhe": {
+    "disagreement": [
+     0.1727,
+     0.2031,
+     0.2384,
+     0.2618
+    ],
+    "chosen_anchor": 3,
+    "eig_gain": 0.0238,
+    "random_gain": 0.0238,
+    "ledger_covered": true
+   },
+   "rollout_spacing_ratio": 0.1184
+  },
+  "making_something": {
+   "ledger": {
+    "committed_mae_interval": [
+     0.3942,
+     0.7885
+    ],
+    "sigma_train": 0.5632
+   },
+   "integrated": {
+    "mae": 0.489,
+    "cos": 0.0077
+   },
+   "no_cfhm": {
+    "mae": 0.5275,
+    "cos": 0.0077
+   },
+   "maf_mech": {
+    "mae": 0.5247,
+    "cos": 0.013
+   },
+   "shuffled_psi": {
+    "mae": 0.489,
+    "cos": 0.0077
+   },
+   "shuffled_edges": {
+    "mae": 0.4888,
+    "cos": 0.0063
+   },
+   "taskvec": {
+    "mae": 0.5913,
+    "cos": -0.0099
+   },
+   "persistence": {
+    "mae": 0.6843,
+    "cos": 0.0642
+   },
+   "freeze": {
+    "mae": 0.4527,
+    "cos": 0.0
+   },
+   "cfhm_auroc": 0.7865,
+   "cfhm_shuffled_auroc": 0.7904,
+   "lhe": {
+    "disagreement": [
+     0.2583,
+     0.2581,
+     0.2331,
+     0.2269
+    ],
+    "chosen_anchor": 0,
+    "eig_gain": 0.0292,
+    "random_gain": 0.0216,
+    "ledger_covered": true
+   },
+   "rollout_spacing_ratio": 0.0803
+  },
+  "milestone_level_up": {
+   "ledger": {
+    "committed_mae_interval": [
+     0.408,
+     0.8159
+    ],
+    "sigma_train": 0.5828
+   },
+   "integrated": {
+    "mae": 1.5808,
+    "cos": 0.0375
+   },
+   "no_cfhm": {
+    "mae": 1.5659,
+    "cos": 0.0375
+   },
+   "maf_mech": {
+    "mae": 1.6394,
+    "cos": 0.0281
+   },
+   "shuffled_psi": {
+    "mae": 1.5808,
+    "cos": 0.0375
+   },
+   "shuffled_edges": {
+    "mae": 1.5794,
+    "cos": 0.0369
+   },
+   "taskvec": {
+    "mae": 1.581,
+    "cos": 0.0174
+   },
+   "persistence": {
+    "mae": 1.9707,
+    "cos": 0.1768
+   },
+   "freeze": {
+    "mae": 1.4779,
+    "cos": 0.0
+   },
+   "cfhm_auroc": 0.7867,
+   "cfhm_shuffled_auroc": 0.7856,
+   "lhe": {
+    "disagreement": [
+     1.0699,
+     0.8753,
+     0.6663,
+     0.5264
+    ],
+    "chosen_anchor": 0,
+    "eig_gain": 0.0112,
+    "random_gain": 0.0077,
+    "ledger_covered": false
+   },
+   "rollout_spacing_ratio": 0.0593
+  },
+  "waking": {
+   "ledger": {
+    "committed_mae_interval": [
+     0.389,
+     0.778
+    ],
+    "sigma_train": 0.5557
+   },
+   "integrated": {
+    "mae": 0.6924,
+    "cos": 0.0232
+   },
+   "no_cfhm": {
+    "mae": 0.7133,
+    "cos": 0.0232
+   },
+   "maf_mech": {
+    "mae": 0.7489,
+    "cos": 0.0229
+   },
+   "shuffled_psi": {
+    "mae": 0.6924,
+    "cos": 0.0232
+   },
+   "shuffled_edges": {
+    "mae": 0.6925,
+    "cos": 0.0227
+   },
+   "taskvec": {
+    "mae": 0.7556,
+    "cos": 0.011
+   },
+   "persistence": {
+    "mae": 0.8849,
+    "cos": 0.1069
+   },
+   "freeze": {
+    "mae": 0.6378,
+    "cos": 0.0
+   },
+   "cfhm_auroc": 0.7744,
+   "cfhm_shuffled_auroc": 0.7688,
+   "lhe": {
+    "disagreement": [
+     0.3771,
+     0.4045,
+     0.3338,
+     0.3166
+    ],
+    "chosen_anchor": 1,
+    "eig_gain": 0.0117,
+    "random_gain": 0.0157,
+    "ledger_covered": true
+   },
+   "rollout_spacing_ratio": 0.0702
+  },
+  "working": {
+   "ledger": {
+    "committed_mae_interval": [
+     0.4159,
+     0.8318
+    ],
+    "sigma_train": 0.5942
+   },
+   "integrated": {
+    "mae": 0.2613,
+    "cos": 0.0732
+   },
+   "no_cfhm": {
+    "mae": 0.3038,
+    "cos": 0.0732
+   },
+   "maf_mech": {
+    "mae": 0.3094,
+    "cos": 0.0648
+   },
+   "shuffled_psi": {
+    "mae": 0.2613,
+    "cos": 0.0732
+   },
+   "shuffled_edges": {
+    "mae": 0.2616,
+    "cos": 0.0725
+   },
+   "taskvec": {
+    "mae": 0.368,
+    "cos": 0.0588
+   },
+   "persistence": {
+    "mae": 0.3666,
+    "cos": 0.1619
+   },
+   "freeze": {
+    "mae": 0.2296,
+    "cos": 0.0
+   },
+   "cfhm_auroc": 0.4381,
+   "cfhm_shuffled_auroc": 0.4278,
+   "lhe": {
+    "disagreement": [
+     0.1981,
+     0.1502,
+     0.1251,
+     0.1135
+    ],
+    "chosen_anchor": 0,
+    "eig_gain": 0.0609,
+    "random_gain": 0.0266,
+    "ledger_covered": false
+   },
+   "rollout_spacing_ratio": 0.1263
+  }
+ },
+ "mean": {
+  "integrated": {
+   "mae": 0.692,
+   "cos": 0.0339
+  },
+  "no_cfhm": {
+   "mae": 0.7165,
+   "cos": 0.0339
+  },
+  "maf_mech": {
+   "mae": 0.738,
+   "cos": 0.0321
+  },
+  "shuffled_psi": {
+   "mae": 0.692,
+   "cos": 0.0339
+  },
+  "shuffled_edges": {
+   "mae": 0.6918,
+   "cos": 0.0334
+  },
+  "taskvec": {
+   "mae": 0.7666,
+   "cos": 0.02
+  },
+  "persistence": {
+   "mae": 0.8959,
+   "cos": 0.1288
+  },
+  "freeze": {
+   "mae": 0.6407,
+   "cos": 0.0
+  }
+ },
+ "cfhm_auroc": 0.7183,
+ "cfhm_shuffled_auroc": 0.7152,
+ "ledger_coverage": 0.6,
+ "eig_gain": 0.0273,
+ "random_gain": 0.0191,
+ "spacing_ratio": 0.0909,
+ "bars": {
+  "B1_integrated_lt_shuffled_psi": false,
+  "B2_integrated_lt_shuffled_edges": false,
+  "B3_integrated_lt_persistence": true,
+  "B4_cfhm_auroc": true,
+  "B5_ledger_coverage": true,
+  "B6_eig_gt_random": true,
+  "B7_spacing_0.5_1.5": false
+ },
+ "pass": false,
+ "runtime_s": 29.7
+}
