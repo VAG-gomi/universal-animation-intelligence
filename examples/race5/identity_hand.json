@@ -36,7 +36,7 @@
     {
       "name": "owner_reference",
       "kind": "genuine",
-      "path": "user/files/1002039962_0_qw60.jpg",
+      "path": "~/workspace/user/files/1002039962_0_qw60.jpg",
       "sha256": "7982abc8e88298985e0734d6a5c0af19973206ab6e9bd463d199c50535eec1a3",
       "file_bytes": 200177,
       "pose_detected": true,
@@ -60,7 +60,7 @@
     {
       "name": "model_sheet_v1",
       "kind": "genuine",
-      "path": "your_files/uai-model-sheet/model-sheet-v1.webp",
+      "path": "~/workspace/your_files/uai-model-sheet/model-sheet-v1.webp",
       "sha256": "9ee67ae1338f78a020745c639278546cf03740c727d60ba259446cd5031bdc02",
       "file_bytes": 525740,
       "pose_detected": true,
@@ -104,7 +104,7 @@
     {
       "name": "avatar_activated",
       "kind": "genuine",
-      "path": "avatars/avatar-1797025422350540551-1.webp",
+      "path": "~/workspace/avatars/avatar-1797025422350540551-1.webp",
       "sha256": "f34170ba8d2bff3c362fa86aba55fc6ec19da375fdb7d2231055ac2f14867b49",
       "file_bytes": 1407380,
       "pose_detected": true,
@@ -128,7 +128,7 @@
     {
       "name": "frame_idle",
       "kind": "genuine",
-      "path": "avatars/.frames/static-1797025422350540551-1-idle.webp",
+      "path": "~/workspace/avatars/.frames/static-1797025422350540551-1-idle.webp",
       "sha256": "249fca350c9d26f56ee60bf2e89649afcaa2b08ac4efdcbd51dd795016cb8691",
       "file_bytes": 2606744,
       "pose_detected": true,
@@ -175,7 +175,7 @@
     {
       "name": "frame_working",
       "kind": "genuine",
-      "path": "avatars/.frames/static-1797025422350540551-1-working.webp",
+      "path": "~/workspace/avatars/.frames/static-1797025422350540551-1-working.webp",
       "sha256": "0402d38eff681766a69b18a69096123375512f1c6bb446a13bd71fc8943df800",
       "file_bytes": 2052016,
       "pose_detected": true,
@@ -219,7 +219,7 @@
     {
       "name": "frame_making",
       "kind": "genuine",
-      "path": "avatars/.frames/static-1797025422350540551-1-making_something.webp",
+      "path": "~/workspace/avatars/.frames/static-1797025422350540551-1-making_something.webp",
       "sha256": "31ebc03b8100905113cbbd8283a80e982615c2e3c45de03d139b4cf5bbbfe9ba",
       "file_bytes": 2642788,
       "pose_detected": true,
@@ -243,7 +243,7 @@
     {
       "name": "frame_milestone",
       "kind": "genuine",
-      "path": "avatars/.frames/static-1797025422350540551-1-milestone_level_up.webp",
+      "path": "~/workspace/avatars/.frames/static-1797025422350540551-1-milestone_level_up.webp",
       "sha256": "bfb30c3a38b9af5d33e7a69ff05d1251c72a687529f420a0ea7d77788ce1b1ca",
       "file_bytes": 2658668,
       "pose_detected": true,
@@ -306,7 +306,7 @@
     {
       "name": "frame_waking",
       "kind": "genuine",
-      "path": "avatars/.frames/static-1797025422350540551-1-waking.webp",
+      "path": "~/workspace/avatars/.frames/static-1797025422350540551-1-waking.webp",
       "sha256": "cce8fa4f462fea9f4d219658df78f75617caddc7e483af98f80ab2ad401d4051",
       "file_bytes": 2604816,
       "pose_detected": true,
@@ -330,7 +330,7 @@
     {
       "name": "decoy_hue90",
       "kind": "decoy_anchor_breaking",
-      "path": "uai/examples/race5/generated/decoy_hue90.png",
+      "path": "~/workspace/uai/examples/race5/generated/decoy_hue90.png",
       "sha256": "b42231507930a31731362e6e1e6f0f277928694485713d1236afcc575ca3cab3",
       "file_bytes": 1334681,
       "pose_detected": false,
@@ -349,7 +349,7 @@
     {
       "name": "decoy_hue180",
       "kind": "decoy_anchor_breaking",
-      "path": "uai/examples/race5/generated/decoy_hue180.png",
+      "path": "~/workspace/uai/examples/race5/generated/decoy_hue180.png",
       "sha256": "454a8e622568029f458f78a1a68644072d35a321ddac50e6ef3cf193f4213e13",
       "file_bytes": 1319505,
       "pose_detected": false,
@@ -368,7 +368,7 @@
     {
       "name": "decoy_grayscale",
       "kind": "decoy_anchor_breaking",
-      "path": "uai/examples/race5/generated/decoy_grayscale.png",
+      "path": "~/workspace/uai/examples/race5/generated/decoy_grayscale.png",
       "sha256": "b38c715f02ff5fb20338114265d414c29159f47cbe99597f951305f975da8b95",
       "file_bytes": 886187,
       "pose_detected": false,
@@ -387,7 +387,7 @@
     {
       "name": "decoy_swap_rb",
       "kind": "decoy_anchor_breaking",
-      "path": "uai/examples/race5/generated/decoy_swap_rb.png",
+      "path": "~/workspace/uai/examples/race5/generated/decoy_swap_rb.png",
       "sha256": "f58bfba54148a35d5f6ac364f0a76b9651068b0effce9beb94762fcb6687ef84",
       "file_bytes": 1265579,
       "pose_detected": false,
@@ -406,7 +406,7 @@
     {
       "name": "decoy_invert",
       "kind": "decoy_anchor_breaking",
-      "path": "uai/examples/race5/generated/decoy_invert.png",
+      "path": "~/workspace/uai/examples/race5/generated/decoy_invert.png",
       "sha256": "141335c901905912a0d2287bb0bff8346ba49961c1a80801b9bdb01f350d6b31",
       "file_bytes": 1265521,
       "pose_detected": false,
@@ -425,7 +425,7 @@
     {
       "name": "inv_flip",
       "kind": "invariance",
-      "path": "uai/examples/race5/generated/inv_flip.png",
+      "path": "~/workspace/uai/examples/race5/generated/inv_flip.png",
       "sha256": "a27e9d9e886f9c6a80612f3c859289241a631d9725f950e2fbecc210e79fdb07",
       "file_bytes": 1254238,
       "pose_detected": false,
@@ -444,7 +444,7 @@
     {
       "name": "inv_brightness110",
       "kind": "invariance",
-      "path": "uai/examples/race5/generated/inv_brightness110.png",
+      "path": "~/workspace/uai/examples/race5/generated/inv_brightness110.png",
       "sha256": "bd556992e6f825e57fca25dfd4d7622a460816da7ceaf4d2d79e5857623c6394",
       "file_bytes": 1321421,
       "pose_detected": true,
@@ -461,7 +461,7 @@
     {
       "name": "inv_blur1",
       "kind": "invariance",
-      "path": "uai/examples/race5/generated/inv_blur1.png",
+      "path": "~/workspace/uai/examples/race5/generated/inv_blur1.png",
       "sha256": "5b275b0be3234f7882aedc14f60e89996e097ecf309b5492e73430942a189b77",
       "file_bytes": 1028823,
       "pose_detected": true,
@@ -478,7 +478,7 @@
     {
       "name": "control_blank",
       "kind": "control",
-      "path": "uai/examples/race5/generated/control_blank.png",
+      "path": "~/workspace/uai/examples/race5/generated/control_blank.png",
       "sha256": "0896ca37267cc14821f37d1ddecaf752ed8bc993d35072c3c74780907304228e",
       "file_bytes": 1766,
       "pose_detected": false,
@@ -504,7 +504,7 @@
     {
       "name": "control_noise",
       "kind": "control",
-      "path": "uai/examples/race5/generated/control_noise.png",
+      "path": "~/workspace/uai/examples/race5/generated/control_noise.png",
       "sha256": "332b4956b4c8cbde9c60514d0b2b799966cdbf75b5ffdb22efc089668d862cee",
       "file_bytes": 692675,
       "pose_detected": false,
@@ -530,7 +530,7 @@
     {
       "name": "decoy_avatar_option_1",
       "kind": "decoy_other_avatar",
-      "path": "avatars/avatar-options-1797024823620611362-0-1.webp",
+      "path": "~/workspace/avatars/avatar-options-1797024823620611362-0-1.webp",
       "sha256": "0af8759253ece051acd3fe7732ebd860593177b0ba4ca13c1e67fccaa8e72373",
       "file_bytes": 2704104,
       "pose_detected": true,
@@ -577,7 +577,7 @@
     {
       "name": "decoy_avatar_option_2",
       "kind": "decoy_other_avatar",
-      "path": "avatars/avatar-options-1797024823620611362-0-2.webp",
+      "path": "~/workspace/avatars/avatar-options-1797024823620611362-0-2.webp",
       "sha256": "a3575e7012aa4cbc3abaf477774a2b5efe0b4b7ad74f38428ce20adebbf3c368",
       "file_bytes": 3004518,
       "pose_detected": true,
@@ -621,7 +621,7 @@
     {
       "name": "decoy_avatar_option_3",
       "kind": "decoy_other_avatar",
-      "path": "avatars/avatar-options-1797024823620611362-0-3.webp",
+      "path": "~/workspace/avatars/avatar-options-1797024823620611362-0-3.webp",
       "sha256": "ff753c4f8732df033f41d8e0df68a664a9551d544a067e07f5f7f0e8736ade1a",
       "file_bytes": 3313242,
       "pose_detected": true,
@@ -684,7 +684,7 @@
     {
       "name": "decoy_avatar_option_4",
       "kind": "decoy_other_avatar",
-      "path": "avatars/avatar-options-1797024823620611362-0-4.webp",
+      "path": "~/workspace/avatars/avatar-options-1797024823620611362-0-4.webp",
       "sha256": "bd69145e42002760f4338cfafc3edaab82d6216d76683bd40e5329cbcb7fb7cf",
       "file_bytes": 2333678,
       "pose_detected": false,

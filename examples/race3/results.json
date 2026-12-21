@@ -1012,7 +1012,7 @@
   "style_descriptor": {
     "pairs": {
       "anime_stand_to_owner_reference": {
-        "target": "user/files/1002039962_0_qw60.jpg",
+        "target": "~/workspace/user/files/1002039962_0_qw60.jpg",
         "target_resized": "512x512",
         "descriptor_distance_before": 2.5800951490215227,
         "descriptor_distance_after": 2.491379615537698,
@@ -1025,7 +1025,7 @@
         "output_edge_density": 0.006353676570024775
       },
       "capsule_stand_to_model_sheet": {
-        "target": "your_files/uai-model-sheet/model-sheet-v1.webp",
+        "target": "~/workspace/your_files/uai-model-sheet/model-sheet-v1.webp",
         "target_resized": "512x512",
         "descriptor_distance_before": 1.4654704374425551,
         "descriptor_distance_after": 1.4453558890926526,
@@ -1038,7 +1038,7 @@
         "output_edge_density": 0.006824580730039924
       },
       "anime_wave_to_avatar": {
-        "target": "avatars/avatar-1797025422350540551-1.webp",
+        "target": "~/workspace/avatars/avatar-1797025422350540551-1.webp",
         "target_resized": "512x512",
         "descriptor_distance_before": 1.422692108154297,
         "descriptor_distance_after": 1.3657302649055938,

@@ -2,9 +2,9 @@ import subprocess, numpy as np, json
 def load(p,w):
     raw=subprocess.check_output(['ffmpeg','-v','error','-i',p,'-f','rawvideo','-pix_fmt','rgb24','-'])
     return np.frombuffer(raw,np.uint8).reshape(-1,480,w,3).astype(np.int16)
-v2=load('uai/examples/race27/actual_vs_learned_helper_K480_idle.mp4',960)
+v2=load('~/workspace/uai/examples/race27/actual_vs_learned_helper_K480_idle.mp4',960)
 act,help_=v2[:,:,:480],v2[:,:,480:]
-v1=load('uai/examples/race27/actual_vs_main_vs_helper_idle.mp4',1440)
+v1=load('~/workspace/uai/examples/race27/actual_vs_main_vs_helper_idle.mp4',1440)
 act1,main320,help320=v1[:,:,:480],v1[:,:,480:960],v1[:,:,960:]
 def stats(a,b,name):
     d=np.abs(a-b); per=d.mean(axis=(1,2,3))
@@ -28,4 +28,4 @@ def stats(a,b,name):
     return out
 res=[stats(act,help_,'video2_main+helperK480_vs_actual_mp4'),stats(act1,main320,'video1_mainK320_vs_actual_mp4'),stats(act1,help320,'video1_main+helperK320_vs_actual_mp4')]
 print(json.dumps(res,indent=1))
-json.dump(res,open('uai/examples/race27/deep_read_video2.json','w'),indent=1)
+json.dump(res,open('~/workspace/uai/examples/race27/deep_read_video2.json','w'),indent=1)
