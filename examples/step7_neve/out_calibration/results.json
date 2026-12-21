@@ -1,0 +1,362 @@
+{
+ "mode": "calibration",
+ "verdict": "PARTIAL-mechanical",
+ "claim_cap": "generic Neve CC0, not her; likeness UNKNOWN; owner eye UNJUDGED; not acting; solar 1/5 UNKNOWN unchanged",
+ "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+ "scorer": {
+  "scorer_version": "1.0.0",
+  "verdict": "PARTIAL-mechanical",
+  "cells_total": 21,
+  "cells_pass": 21,
+  "cells_fail": 0,
+  "failed_cells": [],
+  "clean_false_alarms": 0,
+  "downgrades": [
+   "D5 sessions not distinct / independence not shown",
+   "plan is labelled stand-in, not Step5 executive artifact (protocol 0.2)"
+  ],
+  "per_cell": [
+   {
+    "word": "hello",
+    "fault": "freeze",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "hello",
+    "fault": "shallow",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "hello",
+    "fault": "foot-skate",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "hello",
+    "fault": "wrong-word",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "hello",
+    "fault": "shuffled",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "hello",
+    "fault": "clean",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "walk",
+    "fault": "freeze",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "walk",
+    "fault": "shallow",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "walk",
+    "fault": "foot-skate",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "walk",
+    "fault": "wrong-word",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "walk",
+    "fault": "shuffled",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "walk",
+    "fault": "clean",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "bow",
+    "fault": "freeze",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "bow",
+    "fault": "shallow",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "bow",
+    "fault": "foot-skate",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "bow",
+    "fault": "wrong-word",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "bow",
+    "fault": "shuffled",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "bow",
+    "fault": "clean",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "dance",
+    "fault": "abstain-word",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "sit",
+    "fault": "abstain-word",
+    "verdict": "PASS",
+    "reasons": []
+   },
+   {
+    "word": "clap",
+    "fault": "abstain-word",
+    "verdict": "PASS",
+    "reasons": []
+   }
+  ]
+ },
+ "scorer_fixtures": [
+  {
+   "fault": "clean",
+   "detected": null,
+   "expected": "PASS",
+   "got": "PASS",
+   "ok": true
+  },
+  {
+   "fault": "clean",
+   "detected": "freeze",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "fault": "freeze",
+   "detected": "freeze",
+   "expected": "PASS",
+   "got": "PASS",
+   "ok": true
+  },
+  {
+   "fault": "freeze",
+   "detected": null,
+   "expected": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "fault": "shallow",
+   "detected": "shallow",
+   "expected": "PASS",
+   "got": "PASS",
+   "ok": true
+  },
+  {
+   "fault": "shallow",
+   "detected": "shallow",
+   "expected": "FAIL",
+   "got": "FAIL",
+   "ok": true
+  },
+  {
+   "fault": "wrong-word",
+   "detected": "wrong-word",
+   "expected": "PASS",
+   "got": "PASS",
+   "ok": true
+  },
+  {
+   "fault": "abstain-word",
+   "detected": null,
+   "expected": "PASS",
+   "got": "PASS",
+   "ok": true
+  }
+ ],
+ "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+ "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+ "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+ "vrm_path": "~/workspace/uai/examples/open_source_character/downloads/neve/Neve-Broadside-1833.vrm",
+ "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+ "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+ "blend_path": "~/workspace/uai/examples/open_source_character/out/open_source_character.blend",
+ "blend_sha256_at_start": "07541ad8dd813b0ff726a9ef458a717b69936f00dea493c665079fad93b56666",
+ "geometry_unchanged": true,
+ "blender_geometry_hashes": [
+  "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+ ],
+ "vertex_count": 5915,
+ "face_count": 9101,
+ "neutral_hand_z_measured_m": 0.91485,
+ "plan_sha256": {
+  "hello": "eb654a60e682e27225018ddfd226acb5d702aa463bb0f091913404ca1220a4e4",
+  "walk": "814584bcafa0ab92d29d7820907746ba173662d6aa64e6920b0a9e4f62e55eb7",
+  "bow": "0742c1aeb44d880211b61b0d844fdace502a9aa9016dd1d57d5f66a0ba7d0b98"
+ },
+ "per_cell": {
+  "hello_freeze": {
+   "detected": "freeze",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "hello_shallow": {
+   "detected": "shallow",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "hello_foot-skate": {
+   "detected": "foot-skate",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "hello_wrong-word": {
+   "detected": "wrong-word",
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "hello_shuffled": {
+   "detected": "shuffled",
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "hello_clean": {
+   "detected": null,
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 0
+  },
+  "walk_freeze": {
+   "detected": "freeze",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "walk_shallow": {
+   "detected": "shallow",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "walk_foot-skate": {
+   "detected": "foot-skate",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "walk_wrong-word": {
+   "detected": "wrong-word",
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "walk_shuffled": {
+   "detected": "shuffled",
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "walk_clean": {
+   "detected": null,
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 0
+  },
+  "bow_freeze": {
+   "detected": "freeze",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "bow_shallow": {
+   "detected": "shallow",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "bow_foot-skate": {
+   "detected": "foot-skate",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1
+  },
+  "bow_wrong-word": {
+   "detected": "wrong-word",
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "bow_shuffled": {
+   "detected": "shuffled",
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "bow_clean": {
+   "detected": null,
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 0
+  },
+  "dance_abstain-word": {
+   "detected": null,
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "sit_abstain-word": {
+   "detected": null,
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  },
+  "clap_abstain-word": {
+   "detected": null,
+   "post_pass": null,
+   "abstained": true,
+   "rounds": 0
+  }
+ },
+ "deviations": [
+  "D5: builder/verifier sessions not distinct (verifier session id unknown); fault params/seeds builder-chosen, not verifier-withheld",
+  "plan is labelled stand-in (no Step5 artifact bytes); caps PARTIAL per protocol 0.2",
+  "novel abstain words builder-chosen (registry rule tested, not verifier-sealed)",
+  "walk skate = residual vs declared stance travel under in-place root-stationary plan (protocol planted-stationary wording adapted; recorded in plan)",
+  "shuffled repair abstains per protocol 4.2 (order underdetermined); no reorder attempted",
+  "geometry hash measured per Blender batch (clean/faulted/repair), not re-measured per cell; track repair has no geometry access",
+  "left-sketch attestation uses examples/design_sketch/settei_sketch.webp sha; permanent-left file identity not named in protocol"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "method": "code-authored sculpt cage lofts, not human hand-sculpt, not reel rings/SDF",
+  "sources": {
+    "../design_sketch/settei_sketch.webp": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+    "../design_sketch/frames/working_01.png": "7f81de2292ec8302f1547df9ad3e1da4720106dd2ee5bb6fed9930c4e8a18f9e",
+    "../design_sketch/frames/working_02.png": "9081e94c1724b56a30818cec1a1dd0b7b82c461b1acb29e76c92267eb433a984",
+    "../design_sketch/frames/working_03.png": "09f8082beeda12baef6f092249746a65f98462869b8662d5d8df4fa98aac5a1d",
+    "../design_sketch/frames/working_04.png": "cf0f0c63c478a71fa4b508f8e025edc34cd58a4137449a5297d1d5ca2c7b4dd0",
+    "../design_sketch/frames/working_05.png": "bdfc60fb682e5042a6fcdb58a4e06e0cc8b364ba12e81b10ce0aff6d03987c13"
+  },
+  "anchors": {
+    "hair": "S T W",
+    "bangs": "S T W",
+    "locks": "S T W",
+    "face": "S T W",
+    "cardigan": "S W",
+    "skirt": "S",
+    "legs_shoes": "INVENTED",
+    "props": "absent state only"
+  },
+  "measurements_H": {
+    "hair_cheek_width": 0.94,
+    "bangs_depth": 0.55,
+    "lock_width": 0.2,
+    "cardigan_width": 2.02,
+    "v_depth": 0.56,
+    "skirt_width": 1.37
+  }
+}

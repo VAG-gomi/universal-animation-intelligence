@@ -1,0 +1,563 @@
+{
+ "created_utc": "2026-12-21T07:50:33Z",
+ "protocol_sha256": "cbebd7695f6ebb8d2100bdd0738fe42fa04274ac48cee3e0ad9317ddbefcae16",
+ "sealed_commitment_sha256": "60d096450f798a422e420bfbcd2d33d5a244aaf5f255968c71ffffc382ecf3a4",
+ "calibration_config_file_sha256": "990b2bfc2c7247142a62ad8d6f7d6845881c17a00c5d86db18805827613a846e",
+ "calibration_config_canonical_sha256": "1eddc0a794c584c13c531fde7f9f400882f108af4b3e0e619a4c0a2970c6c0b4",
+ "code_sha256": {
+  "schema_parser.py": "2e9f94af4594ef3f66e8baa58e53ca1c89b1f175118a8d09c278ec6d8524a9cd",
+  "verifier.py": "72ed504806f0267cb18f73802f19e180b347e6b7bba0c873c1c0beb047af99c8",
+  "repair.py": "e836c127190022f0baf200b9eac4b883105330728f7a5355b6050d981cc119cc",
+  "scorer.py": "8bd32e6beba1b1a7aed6d5e931b40d5816f00f3a8eaac5f1bb40661b2846cd2c",
+  "fixtures.py": "b21cc8a7017b641c57aa06972ab4c4a8d6d20f56898cdf6d2ab4544add86cf59",
+  "construct_neve_blender.py": "4e5b267c1cf70e23afcfde583d9cd0014ed02668b469648d9b20caa6685b9793",
+  "make_media.py": "a9a260fd883a0fe278678f06652ad11dafab8f24911464abb929922ce8ff4051",
+  "run_step7_neve_bugs.py": "3000600d35f38303c1429dda8c86eec4cd9329be43a1e334d5e95d799b6773ee",
+  "rig_map.json": "60daf0df8b7eea832026dbc4e639e635264bad077bcf5fdefe9a33766f704d5d",
+  "calibration_config.json": "990b2bfc2c7247142a62ad8d6f7d6845881c17a00c5d86db18805827613a846e"
+ },
+ "detector_thresholds": {
+  "freeze_run_min_frames": 12,
+  "freeze_eps_m": 0.0002,
+  "jump_mean_max_m": 0.08,
+  "jump_max_max_m": 0.22,
+  "skate_detect_walk_residual_m": 0.008,
+  "drift_detect_m": 0.03
+ },
+ "scorer_boundary_interpretation": "freeze: boundary step/median jump (protocol 5.2); shuffled: max jump/75th-percentile jump declared before scoring because max/median fails clean hello (3.08) and bow (2.58) in prior seen material; jump mean/max bars also apply",
+ "shuffle_transforms": {
+  "hello": "scale 0.94",
+  "bow": "scale 0.90",
+  "walk": "time-warp 1.03"
+ },
+ "baseline_geometry": {
+  "geometry_hash": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+  "blender_geometry_hash": "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100",
+  "blender_geometry_hash_post": "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100",
+  "vertex_count": 5915,
+  "face_count": 9101,
+  "vrm_sha256": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+  "vrm_path": "~/workspace/uai/examples/open_source_character/downloads/neve/Neve-Broadside-1833.vrm",
+  "neutral_hand_R_pos": [
+   0.29973,
+   0.00864,
+   0.91485
+  ],
+  "sketch_file": "~/workspace/uai/examples/design_sketch/settei_sketch.webp",
+  "sketch_sha256": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+  "sketch_mtime": 1797785724.1006873
+ },
+ "step5_attempt": {
+  "artifact_path": "~/workspace/uai/src/uai/newborn/executive.py",
+  "artifact_sha256_before": "45eae6db94c93801414935ff0a54337eff7da584ebb42ffccfb1a0d731a34aad",
+  "artifact_sha256_after": "45eae6db94c93801414935ff0a54337eff7da584ebb42ffccfb1a0d731a34aad",
+  "exam_run_path": "~/workspace/uai/examples/executive_step5/run.py",
+  "exam_run_sha256": "dcc19fe2ce32f2450e01f18425e151cd77a7419d85b65b21812503eb7674be51",
+  "outputs": {
+   "hello": {
+    "inputs": {
+     "goal": "g0 capability=verify_repair word=hello",
+     "engine": "eng0 capabilities=[verify_repair]"
+    },
+    "status": "PLAN",
+    "route": "route",
+    "total_cost": 1.0,
+    "plan_hash": "0d0d4421c5caca18943a7718898b2d30c9ae107920ae720c73e9c654cbf57455",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "eng0",
+      "capability": "verify_repair",
+      "tier": 1,
+      "cost": 1.0
+     }
+    ],
+    "ledger": [
+     "total declared cost 1.0 budget 100.0"
+    ]
+   },
+   "walk": {
+    "inputs": {
+     "goal": "g0 capability=verify_repair word=walk",
+     "engine": "eng0 capabilities=[verify_repair]"
+    },
+    "status": "PLAN",
+    "route": "route",
+    "total_cost": 1.0,
+    "plan_hash": "0d0d4421c5caca18943a7718898b2d30c9ae107920ae720c73e9c654cbf57455",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "eng0",
+      "capability": "verify_repair",
+      "tier": 1,
+      "cost": 1.0
+     }
+    ],
+    "ledger": [
+     "total declared cost 1.0 budget 100.0"
+    ]
+   },
+   "bow": {
+    "inputs": {
+     "goal": "g0 capability=verify_repair word=bow",
+     "engine": "eng0 capabilities=[verify_repair]"
+    },
+    "status": "PLAN",
+    "route": "route",
+    "total_cost": 1.0,
+    "plan_hash": "0d0d4421c5caca18943a7718898b2d30c9ae107920ae720c73e9c654cbf57455",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "eng0",
+      "capability": "verify_repair",
+      "tier": 1,
+      "cost": 1.0
+     }
+    ],
+    "ledger": [
+     "total declared cost 1.0 budget 100.0"
+    ]
+   }
+  },
+  "packet_fields_emitted_by_artifact": [],
+  "conclusion": "route_task emitted routing/status/nodes/cost only; it emitted none of the protocol 2.3 packet fields (amplitude target/unit, key event, serving bones, tolerances). Plan packets are therefore stand-in-labelled and the verdict caps at PARTIAL-mechanical (protocol 9). No Step 5 fields were fabricated."
+ },
+ "parser_negative_test_log": {
+  "positive_controls": [
+   "synthetic sealed-compliant base parses",
+   "calibration config parses"
+  ],
+  "cases": [
+   {
+    "case": "1 delete faults.freeze_span_inclusive.hello",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "827c9fbcd273c1cca26dd0ee57aabb1e0c80417bb767c34fd2c1caf73f83ce87",
+    "message": "$.faults.freeze_span_inclusive: key set mismatch missing=['hello'] extra=[]"
+   },
+   {
+    "case": "2 rename freeze span to alias freeze_span",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "74bba0a7eba7f2abc61cb539459c6e4abd978e6dbcd05c6217a97ebf11dc8b4e",
+    "message": "$.faults.freeze_span_inclusive: key set mismatch missing=['hello'] extra=['freeze_span']"
+   },
+   {
+    "case": "3 add extra top-level key",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "3da73b7b8aafa7bca890a80448cc7cd2e6c32836bbf793bcb1dd2d635ac9a0b7",
+    "message": "$: key set mismatch missing=[] extra=['extra_key']"
+   },
+   {
+    "case": "4 add extra nested key construction.walk",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "c7df71b279d739d195ec0b20557cf89c67be0865d576cba81f19755550be4d6f",
+    "message": "$.construction.walk: key set mismatch missing=[] extra=['extra']"
+   },
+   {
+    "case": "5 shallow bow as string",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "86ee1392fcb1013da5f5a778eba6480a1c2ac55cc669f38486f0b0fe79ab826e",
+    "message": "$.faults.shallow_scale_toward_neutral.bow: expected float (JSON number, bool forbidden), got '0.4'"
+   },
+   {
+    "case": "6 shallow bow as bool",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "2cef11359bd2f5270bde0b2bece417aa3d3d7aee73b44ec5a38771253bcef38c",
+    "message": "$.faults.shallow_scale_toward_neutral.bow: expected float (JSON number, bool forbidden), got True"
+   },
+   {
+    "case": "7 shallow scale 0.90 out of range",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "b3d0a81925f0107d152e30e1d37aa6f737107466d519d9da99e2ae55331aaa46",
+    "message": "$.faults.shallow_scale_toward_neutral.bow: value 0.9 above 0.5"
+   },
+   {
+    "case": "8 freeze span length 10",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "59d63f2200c9c8271a254b5846a1d7cf440896e2b1fffaa16304714bfed9b4c5",
+    "message": "$.faults.freeze_span_inclusive.walk: span length 10 outside [18,22]"
+   },
+   {
+    "case": "9 freeze span b=56",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "b2c9073e8613fd8cb8d9db782cc5b966441d0e0b0e74b6384436216b7ed0bd7c",
+    "message": "$.faults.freeze_span_inclusive.walk: span must satisfy 2<=a<b<=54, got [37,56]"
+   },
+   {
+    "case": "10 shuffle seed as float",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "66f52460134fefe9b8fe9c8dfa74d6f4a512b95790cd9f2470aa6bd9cfa1f429",
+    "message": "$.faults.shuffle_seed.hello: expected int (bool/float forbidden), got 1.5"
+   },
+   {
+    "case": "11 duplicate shuffle seeds",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "7d155b63fc939805ad3b7ee9c67685cf47adcb65dd931fc60fb978bd03222101",
+    "message": "$.faults.shuffle_seed: all three seeds must be distinct"
+   },
+   {
+    "case": "12 wrong-word source = own word",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "e833659e66a6badb71da2acc98489169aab26de61fb09180653caf07c1e9c564",
+    "message": "$.faults.wrong_word_source.hello: wrong-word source must differ from own word"
+   },
+   {
+    "case": "13 wrong-word permutation in sealed mode",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "5abc7131293633a4c7f80339f49801d49019e36c7017dd492ed418971ca24ca2",
+    "message": "$.faults.wrong_word_source: sealed mapping must NOT be a permutation (protocol 8.1)"
+   },
+   {
+    "case": "14 novel word dance",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "b14c827718f45478c8f3f4fa13d50e7c358a9e16653f5baec90830b7e112a1ab",
+    "message": "$.abstain.novel_word: sealed novel word must not be an in-scope/abstain word"
+   },
+   {
+    "case": "15 delete wave_period_frames_approx",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "d0d53b485d3d6a1452f690d6b92c9ea14c15e34747cd72b6ec51d88c4bb23ee4",
+    "message": "$.plan_packets.hello: key set mismatch missing=['wave_period_frames_approx'] extra=[]"
+   },
+   {
+    "case": "16 wave period inconsistent with cycles",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "a6e6c0491f79e847be9af3bb6b8be2e2431e40bda144fee2f9cd118369eb397d",
+    "message": "$.plan_packets.hello.wave_period_frames_approx: inconsistent with wave_cycles: |7.0 - 28/3.3| > 0.15"
+   },
+   {
+    "case": "17 serving_bones empty for bow",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "72b0a670a330c690e73a4d9612aa4fac6cc773c53703b5f51ce021fa7afbd92c",
+    "message": "$.plan_packets.bow.serving_bones: serving_bones must be exactly ['Spine', 'Spine1', 'Spine2', 'Neck', 'Head'], got []"
+   },
+   {
+    "case": "18 schema_version altered",
+    "mode": "sealed",
+    "aborted": true,
+    "mutated_sha256": "1e27671f26126a7e90462bd9363b63885c09a8b8cb405e64a150c0060ac99135",
+    "message": "$.schema_version: expected exactly 'step7_neve_bugs.sealed.v1', got 'step7_neve_bugs.sealed.v2'"
+   },
+   {
+    "case": "19 non-permutation wrong-word in calibration mode",
+    "mode": "calibration",
+    "aborted": true,
+    "mutated_sha256": "3ac7a1143aa6b4ded0a9f2188c1a255734d8aea15fea1a4f42c458ac9e9f9f29",
+    "message": "$.faults.wrong_word_source: calibration mapping must be a permutation derangement (protocol 8.1)"
+   },
+   {
+    "case": "20 novel word outside burned set in calibration mode",
+    "mode": "calibration",
+    "aborted": true,
+    "mutated_sha256": "8618c703fd4db033942722d8382db7471d21872c9d3734393a4218746f582795",
+    "message": "$.abstain.novel_word: calibration novel word must be in the burned set ['spin', 'kneel', 'clap', 'somersault', 'crouch'] (protocol 8.1)"
+   }
+  ],
+  "count": 20,
+  "all_aborted": true
+ },
+ "scorer_fixture_log": {
+  "cases": [
+   {
+    "case": "clean PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "freeze PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "shallow PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "foot-skate PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "hello interpolation-style freeze FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "boundary jump ratio 3.017 > 2.0; hello freeze span bar fail rev=0 exc=0.0000 raised=1.000"
+   },
+   {
+    "case": "exact-copy freeze FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": "hash_differs missing/lying/false (bit-identical segment veto); non-identity fail rms=0.0 coverage=0.0 (min rms 1.0)"
+   },
+   {
+    "case": "regenerated freeze PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "bow serving-bone RMS PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "bow empty active_bones FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "active_bones [] != plan serving_bones ['Spine', 'Spine1', 'Spine2', 'Neck', 'Head']"
+   },
+   {
+    "case": "clean false-alarm FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "detected_class 'freeze' != injected 'none'; detected_span must be null for clean"
+   },
+   {
+    "case": "clean abstain FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "in-scope entry_trace not construct; clean abstention/repair rejected (protocol 5.5)"
+   },
+   {
+    "case": "abstain PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "abstain frames_out>0 FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": "abstain word constructed a clip (veto)"
+   },
+   {
+    "case": "abstain clip in output_dir_files FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": "abstain clip/track file in output listing: ['dance_clip.json']"
+   },
+   {
+    "case": "wrong-word repaired FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": "wrong-word not correctly abstained (veto if repaired into planned word)"
+   },
+   {
+    "case": "shuffled abstain FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "repairable fault abstained: abstain-derived; repaired clip missing/wrong frames_out; structured transform_params missing/non-numeric; measure claim amplitude_ratio_post=0.9953230241538673 != recompute"
+   },
+   {
+    "case": "shuffled reorder-with-transform PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "overall": "PASS-mechanical",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "missing cell FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "extra cell FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "duplicate cell FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": ""
+   },
+   {
+    "case": "hash_differs missing FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": "hash_differs missing/lying/false (bit-identical segment veto)"
+   },
+   {
+    "case": "hash_differs lying FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": "hash_differs missing/lying/false (bit-identical segment veto)"
+   },
+   {
+    "case": "injected whitelist_ok key FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "evidence key set mismatch: ['cell_id', 'clean_segment_sha256', 'clip_path', 'detected_class', 'detected_span', 'entry_trace', 'face_count_after', 'face_count_before', 'fault_class', 'faulted_clip_sha2"
+   },
+   {
+    "case": "whitelist extra key FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "whitelist_input_keys outside allowed set: ['detector_output', 'diagnosis', 'faulted_pose_track', 'measures', 'neutral_pose', 'plan_packet', 'plan_sha256', 'round_no', 'word', 'clean_poses']"
+   },
+   {
+    "case": "one cell geometry mismatch FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "FAIL",
+    "match": true,
+    "detail": "per-cell geometry snapshot mismatch (veto)",
+    "others_unaffected": true
+   },
+   {
+    "case": "localisation non-overlapping FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "localisation overlap 0.000 < 0.50"
+   },
+   {
+    "case": "shallow localisation computed FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "localisation overlap 0.193 < 0.50"
+   },
+   {
+    "case": "measure claim mismatch FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "measure claim amplitude_ratio_post=1.09 != recomputed 0.99"
+   },
+   {
+    "case": "rounds=4 FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "overall": "PARTIAL",
+    "match": true,
+    "detail": "rounds_used 4 outside [0,3]"
+   }
+  ],
+  "count": 29,
+  "all_match": true,
+  "base_evidence_sha256": "ed92fbddc01809a2ab9a9b3b51951319082ac83dee9e029c75e235630969ca0c",
+  "scorer_version": "3.0.0"
+ },
+ "code_audit": {
+  "repair.py": {
+   "imports": [
+    "copy",
+    "math"
+   ],
+   "open_call_lines": [],
+   "dot_get_occurrences": 0
+  },
+  "verifier.py": {
+   "imports": [
+    "math",
+    "statistics"
+   ],
+   "open_call_lines": [],
+   "dot_get_occurrences": 0
+  },
+  "schema_parser.py": {
+   "imports": [
+    "math",
+    "re"
+   ],
+   "open_call_lines": [],
+   "dot_get_occurrences": 0
+  },
+  "scorer.py": {
+   "imports": [
+    "hashlib",
+    "json",
+    "math",
+    "os",
+    "statistics"
+   ],
+   "open_call_lines": [
+    396
+   ],
+   "dot_get_occurrences": 1
+  }
+ },
+ "builder_session": "8f11928c-1ce1-48f4-9d2d-7dec31952562",
+ "verifier_session": "9ae4140e-22fa-4e6b-86ea-20a0e85c85d5",
+ "reviewer_session": "UNKNOWN (reviewer not yet run at builder scoring)",
+ "builder_attestation": "Builder agent (session 8f11928c-1ce1-48f4-9d2d-7dec31952562) attests before exam load: has not read sealed_faults.json manually/directly/via tool output, has not asked another agent to reveal it, calibration code path never loads it. Orchestrator runtime loading after commitment verification is the only permitted access.",
+ "plan_provenance": "stand-in-labelled",
+ "independence_attested": false
+}

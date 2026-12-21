@@ -1,0 +1,25 @@
+{
+  "verts": 4925,
+  "tris": 8880,
+  "bones": 21,
+  "weight_sum_min": 1.0,
+  "weight_sum_max": 1.0,
+  "verts_multi_bone_frac": 0.22071065989847716,
+  "max_weight_frac_rigid": 0.7679187817258883,
+  "bbox": [
+    0.7328493805949519,
+    1.68,
+    0.38294999999999996
+  ],
+  "hair_lowest_y": 0.0,
+  "hello_hand_path_m": 3.2693855679561996,
+  "walk_shoe_path_m": 3.613690065652026,
+  "bow_head_path_m": 0.7130580377147661,
+  "freeze_hello_path_m": 0.0,
+  "hello_edge_stretch_p99": 1.0092747436094391,
+  "hello_edge_stretch_max": 1.0505128418070937,
+  "walk_edge_stretch_p99": 1.0195486280136614,
+  "walk_edge_stretch_max": 1.2221221370702822,
+  "bow_edge_stretch_p99": 1.0379516569802245,
+  "bow_edge_stretch_max": 1.3235563697370476
+}

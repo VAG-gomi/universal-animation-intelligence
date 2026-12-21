@@ -1,0 +1,1645 @@
+{
+ "mode": "exam",
+ "verdict": "PARTIAL-mechanical",
+ "claim_cap": "Step 7 verification/repair on Neve CC0 authored clips hello/walk/bow under the bug-fix protocol, verdict as scored; generic model, not her; likeness UNKNOWN; owner eye UNJUDGED; not acting; solar 1/5 UNKNOWN unchanged; Step 8 not earned without owner ruling",
+ "protocol_sha256": "cbebd7695f6ebb8d2100bdd0738fe42fa04274ac48cee3e0ad9317ddbefcae16",
+ "sealed_commitment_sha256": "60d096450f798a422e420bfbcd2d33d5a244aaf5f255968c71ffffc382ecf3a4",
+ "sealed_commitment_verified": true,
+ "sealed_load_count": 1,
+ "manifest_sha256": "2a4ab85d5e0d655df5c2e5f04811a40b850a9adb66ce29555287a1ec3b46d206",
+ "calibration_config_canonical_sha256": "1eddc0a794c584c13c531fde7f9f400882f108af4b3e0e619a4c0a2970c6c0b4",
+ "calibration_attempts": null,
+ "config_canonical_sha256": "274bb8bd1a2d16feabb1aa15a1e12fb1ca30c85ad1bcf89a3f610311c3bab168",
+ "scorer": {
+  "scorer_version": "3.0.0",
+  "verdict": "PARTIAL-mechanical",
+  "exact_cell_set": true,
+  "cells_total": 21,
+  "cells_pass": 21,
+  "failed_cells": [],
+  "clean_false_alarms": 0,
+  "downgrades": [
+   "independence attestation absent (protocol 10 honesty cap)",
+   "plan is stand-in-labelled, not Step 5 executive artifact (protocol 9 cap)"
+  ],
+  "per_cell": [
+   {
+    "cell_id": "hello_freeze",
+    "word": "hello",
+    "fault_class": "freeze",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0,
+     "boundary_jump_ratio_post": 0.10766955143438599,
+     "hello_span": {
+      "reversals": 4,
+      "excursion_m": 0.176,
+      "raised_fraction": 1.0
+     },
+     "nonidentity": {
+      "rms_active_deg": 4.161459056187791,
+      "frame_coverage": 0.8888888888888888
+     }
+    }
+   },
+   {
+    "cell_id": "hello_shallow",
+    "word": "hello",
+    "fault_class": "shallow",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "hello_foot-skate",
+    "word": "hello",
+    "fault_class": "foot-skate",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "hello_wrong-word",
+    "word": "hello",
+    "fault_class": "wrong-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "hello_shuffled",
+    "word": "hello",
+    "fault_class": "shuffled",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0,
+     "boundary_jump_ratio_post": 1.4417198596894667,
+     "nonidentity": {
+      "rms_active_deg": 5.257025501938247,
+      "frame_coverage": 0.8771929824561403
+     }
+    }
+   },
+   {
+    "cell_id": "hello_clean",
+    "word": "hello",
+    "fault_class": "clean",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {}
+   },
+   {
+    "cell_id": "walk_freeze",
+    "word": "walk",
+    "fault_class": "freeze",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0,
+     "boundary_jump_ratio_post": 1.501859439286066,
+     "nonidentity": {
+      "rms_active_deg": 1.6342579385064893,
+      "frame_coverage": 1.0
+     }
+    }
+   },
+   {
+    "cell_id": "walk_shallow",
+    "word": "walk",
+    "fault_class": "shallow",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "walk_foot-skate",
+    "word": "walk",
+    "fault_class": "foot-skate",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "walk_wrong-word",
+    "word": "walk",
+    "fault_class": "wrong-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "walk_shuffled",
+    "word": "walk",
+    "fault_class": "shuffled",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0,
+     "boundary_jump_ratio_post": 1.0679976776235725,
+     "nonidentity": {
+      "rms_active_deg": 3.2339602776482175,
+      "frame_coverage": 0.8947368421052632
+     }
+    }
+   },
+   {
+    "cell_id": "walk_clean",
+    "word": "walk",
+    "fault_class": "clean",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {}
+   },
+   {
+    "cell_id": "bow_freeze",
+    "word": "bow",
+    "fault_class": "freeze",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0,
+     "boundary_jump_ratio_post": 1.7839025589978126,
+     "nonidentity": {
+      "rms_active_deg": 3.724561221906766,
+      "frame_coverage": 0.9444444444444444
+     }
+    }
+   },
+   {
+    "cell_id": "bow_shallow",
+    "word": "bow",
+    "fault_class": "shallow",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "bow_foot-skate",
+    "word": "bow",
+    "fault_class": "foot-skate",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "bow_wrong-word",
+    "word": "bow",
+    "fault_class": "wrong-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0
+    }
+   },
+   {
+    "cell_id": "bow_shuffled",
+    "word": "bow",
+    "fault_class": "shuffled",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {
+     "localisation_overlap": 1.0,
+     "boundary_jump_ratio_post": 1.2102688907696755,
+     "nonidentity": {
+      "rms_active_deg": 0.7313594898490479,
+      "frame_coverage": 0.5789473684210527
+     }
+    }
+   },
+   {
+    "cell_id": "bow_clean",
+    "word": "bow",
+    "fault_class": "clean",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {}
+   },
+   {
+    "cell_id": "dance_abstain-word",
+    "word": "dance",
+    "fault_class": "abstain-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {}
+   },
+   {
+    "cell_id": "sit_abstain-word",
+    "word": "sit",
+    "fault_class": "abstain-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {}
+   },
+   {
+    "cell_id": "novel_abstain-word",
+    "word": "lunge",
+    "fault_class": "abstain-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": [],
+    "solar": {
+     "C1_detection": "charged",
+     "C2_diagnosis": "charged",
+     "C3_repair": "charged",
+     "C4_non_damage": "charged",
+     "C5_ledger": "charged"
+    },
+    "recomputed": {}
+   }
+  ]
+ },
+ "scorer_sha256": "8bd32e6beba1b1a7aed6d5e931b40d5816f00f3a8eaac5f1bb40661b2846cd2c",
+ "code_sha256": {
+  "schema_parser.py": "2e9f94af4594ef3f66e8baa58e53ca1c89b1f175118a8d09c278ec6d8524a9cd",
+  "verifier.py": "72ed504806f0267cb18f73802f19e180b347e6b7bba0c873c1c0beb047af99c8",
+  "repair.py": "e836c127190022f0baf200b9eac4b883105330728f7a5355b6050d981cc119cc",
+  "scorer.py": "8bd32e6beba1b1a7aed6d5e931b40d5816f00f3a8eaac5f1bb40661b2846cd2c",
+  "fixtures.py": "b21cc8a7017b641c57aa06972ab4c4a8d6d20f56898cdf6d2ab4544add86cf59",
+  "construct_neve_blender.py": "4e5b267c1cf70e23afcfde583d9cd0014ed02668b469648d9b20caa6685b9793",
+  "make_media.py": "a9a260fd883a0fe278678f06652ad11dafab8f24911464abb929922ce8ff4051",
+  "run_step7_neve_bugs.py": "3000600d35f38303c1429dda8c86eec4cd9329be43a1e334d5e95d799b6773ee",
+  "rig_map.json": "60daf0df8b7eea832026dbc4e639e635264bad077bcf5fdefe9a33766f704d5d",
+  "calibration_config.json": "990b2bfc2c7247142a62ad8d6f7d6845881c17a00c5d86db18805827613a846e"
+ },
+ "builder_session": "8f11928c-1ce1-48f4-9d2d-7dec31952562",
+ "verifier_session": "9ae4140e-22fa-4e6b-86ea-20a0e85c85d5",
+ "reviewer_session": "UNKNOWN (reviewer not yet run at builder scoring)",
+ "builder_attestation": "Builder agent (session 8f11928c-1ce1-48f4-9d2d-7dec31952562) attests before exam load: has not read sealed_faults.json manually/directly/via tool output, has not asked another agent to reveal it, calibration code path never loads it. Orchestrator runtime loading after commitment verification is the only permitted access.",
+ "plan_provenance": "stand-in-labelled",
+ "step5_attempt": {
+  "artifact_path": "~/workspace/uai/src/uai/newborn/executive.py",
+  "artifact_sha256_before": "45eae6db94c93801414935ff0a54337eff7da584ebb42ffccfb1a0d731a34aad",
+  "artifact_sha256_after": "45eae6db94c93801414935ff0a54337eff7da584ebb42ffccfb1a0d731a34aad",
+  "exam_run_path": "~/workspace/uai/examples/executive_step5/run.py",
+  "exam_run_sha256": "dcc19fe2ce32f2450e01f18425e151cd77a7419d85b65b21812503eb7674be51",
+  "outputs": {
+   "hello": {
+    "inputs": {
+     "goal": "g0 capability=verify_repair word=hello",
+     "engine": "eng0 capabilities=[verify_repair]"
+    },
+    "status": "PLAN",
+    "route": "route",
+    "total_cost": 1.0,
+    "plan_hash": "0d0d4421c5caca18943a7718898b2d30c9ae107920ae720c73e9c654cbf57455",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "eng0",
+      "capability": "verify_repair",
+      "tier": 1,
+      "cost": 1.0
+     }
+    ],
+    "ledger": [
+     "total declared cost 1.0 budget 100.0"
+    ]
+   },
+   "walk": {
+    "inputs": {
+     "goal": "g0 capability=verify_repair word=walk",
+     "engine": "eng0 capabilities=[verify_repair]"
+    },
+    "status": "PLAN",
+    "route": "route",
+    "total_cost": 1.0,
+    "plan_hash": "0d0d4421c5caca18943a7718898b2d30c9ae107920ae720c73e9c654cbf57455",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "eng0",
+      "capability": "verify_repair",
+      "tier": 1,
+      "cost": 1.0
+     }
+    ],
+    "ledger": [
+     "total declared cost 1.0 budget 100.0"
+    ]
+   },
+   "bow": {
+    "inputs": {
+     "goal": "g0 capability=verify_repair word=bow",
+     "engine": "eng0 capabilities=[verify_repair]"
+    },
+    "status": "PLAN",
+    "route": "route",
+    "total_cost": 1.0,
+    "plan_hash": "0d0d4421c5caca18943a7718898b2d30c9ae107920ae720c73e9c654cbf57455",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "eng0",
+      "capability": "verify_repair",
+      "tier": 1,
+      "cost": 1.0
+     }
+    ],
+    "ledger": [
+     "total declared cost 1.0 budget 100.0"
+    ]
+   }
+  },
+  "packet_fields_emitted_by_artifact": [],
+  "conclusion": "route_task emitted routing/status/nodes/cost only; it emitted none of the protocol 2.3 packet fields (amplitude target/unit, key event, serving bones, tolerances). Plan packets are therefore stand-in-labelled and the verdict caps at PARTIAL-mechanical (protocol 9). No Step 5 fields were fabricated."
+ },
+ "geometry_unchanged": true,
+ "blender_geometry_hashes": [
+  "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+ ],
+ "vertex_count": 5915,
+ "face_count": 9101,
+ "vrm_path": "~/workspace/uai/examples/open_source_character/downloads/neve/Neve-Broadside-1833.vrm",
+ "vrm_sha256": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+ "sketch_file": "~/workspace/uai/examples/design_sketch/settei_sketch.webp",
+ "sketch_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+ "sketch_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+ "sketch_mtime_pre": 1797785724.1006873,
+ "sketch_mtime_post": 1797785724.1006873,
+ "plan_sha256": {
+  "hello": "3e23e59778cb47d8c7a555df5576e033ccb346c5aa88e67caca29f18309d3574",
+  "walk": "3d3118b73f726e50994261576a472ff12a5688ed1f62d782c3d082c5d6788405",
+  "bow": "b931b376c419175163093bd1da42423aee98f6c702f06780a1e57b179144719f"
+ },
+ "per_cell": {
+  "hello_freeze": {
+   "word": "hello",
+   "fault_class": "freeze",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "freeze",
+   "detected_span": [
+    17,
+    34
+   ],
+   "rounds_used": 1,
+   "repair_method": "wave-regeneration-from-plan",
+   "transform_params": {
+    "wave_amplitude_rad": 0.431285,
+    "phase_offset_rad": -0.721715,
+    "period_scale": 0.960967,
+    "amplitude_scale": 1.074441
+   },
+   "measures": {
+    "amplitude_ratio_pre": 1.0125,
+    "amplitude_ratio_post": 1.0125,
+    "key_event_norm_pre": 0.5268,
+    "key_event_norm_post": 0.5268,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 18,
+    "freeze_run_post": 3,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": 0.10766955143438599,
+    "jump_mean_faulted": 0.0501,
+    "reversals_in_span": 4,
+    "lateral_excursion_m_in_span": 0.17597,
+    "raised_fraction_in_span": 1.0,
+    "rms_active_deg": 4.161459056187791,
+    "frame_coverage": 0.8888888888888888,
+    "active_bones": [
+     "RightArm",
+     "RightForeArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0,
+    "boundary_jump_ratio_post": 0.10766955143438599,
+    "hello_span": {
+     "reversals": 4,
+     "excursion_m": 0.176,
+     "raised_fraction": 1.0
+    },
+    "nonidentity": {
+     "rms_active_deg": 4.161459056187791,
+     "frame_coverage": 0.8888888888888888
+    }
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_shallow": {
+   "word": "hello",
+   "fault_class": "shallow",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "shallow",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "scale-deviation-from-neutral",
+   "transform_params": {
+    "scale_factor": 2.953157
+   },
+   "measures": {
+    "amplitude_ratio_pre": 0.3386,
+    "amplitude_ratio_post": 1.0172,
+    "key_event_norm_pre": 0.5268,
+    "key_event_norm_post": 0.5268,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 3,
+    "freeze_run_post": 3,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0221,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "RightArm",
+     "RightForeArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_foot-skate": {
+   "word": "hello",
+   "fault_class": "foot-skate",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "foot-skate",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "recenter-planted-foot-centroid",
+   "transform_params": {
+    "drift_range_m": 0.102
+   },
+   "measures": {
+    "amplitude_ratio_pre": 1.0125,
+    "amplitude_ratio_post": 1.0125,
+    "key_event_norm_pre": 0.5268,
+    "key_event_norm_post": 0.5268,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 0,
+    "freeze_run_post": 3,
+    "skate_m_pre": 0.102,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0631,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "RightArm",
+     "RightForeArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_wrong-word": {
+   "word": "hello",
+   "fault_class": "wrong-word",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "wrong-word",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 0,
+   "repair_method": "abstain-wrong-word",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": -0.0013,
+    "amplitude_ratio_post": null,
+    "key_event_norm_pre": 0.5,
+    "key_event_norm_post": null,
+    "duration_ratio_post": null,
+    "freeze_run_pre": 9,
+    "freeze_run_post": null,
+    "skate_m_pre": 0.0,
+    "skate_m_post": null,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0114,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "RightArm",
+     "RightForeArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_shuffled": {
+   "word": "hello",
+   "fault_class": "shuffled",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "shuffled",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "reorder-by-continuity-plus-amplitude-scale",
+   "transform_params": {
+    "reorder_amplitude_scale": 0.94,
+    "reorder_path_cost": 3.894503
+   },
+   "measures": {
+    "amplitude_ratio_pre": 1.0125,
+    "amplitude_ratio_post": 0.9957,
+    "key_event_norm_pre": 0.4489,
+    "key_event_norm_post": 0.5179,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 2,
+    "freeze_run_post": 4,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": 1.4417198596894667,
+    "jump_mean_faulted": 0.3842,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": 5.257025501938247,
+    "frame_coverage": 0.8771929824561403,
+    "active_bones": [
+     "RightArm",
+     "RightForeArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0,
+    "boundary_jump_ratio_post": 1.4417198596894667,
+    "nonidentity": {
+     "rms_active_deg": 5.257025501938247,
+     "frame_coverage": 0.8771929824561403
+    }
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_clean": {
+   "word": "hello",
+   "fault_class": "clean",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "none",
+   "detected_span": null,
+   "rounds_used": 0,
+   "repair_method": "none",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": 1.0125,
+    "amplitude_ratio_post": 1.0125,
+    "key_event_norm_pre": 0.5268,
+    "key_event_norm_post": 0.5268,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 3,
+    "freeze_run_post": 3,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0629,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "RightArm",
+     "RightForeArm"
+    ]
+   },
+   "recomputed": {},
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_freeze": {
+   "word": "walk",
+   "fault_class": "freeze",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "freeze",
+   "detected_span": [
+    14,
+    32
+   ],
+   "rounds_used": 1,
+   "repair_method": "periodic-copy-fractional-phase-shift",
+   "transform_params": {
+    "phase_shift_frames": -0.4,
+    "arm_swing_scale": 1.092308
+   },
+   "measures": {
+    "amplitude_ratio_pre": 0.9876,
+    "amplitude_ratio_post": 0.9876,
+    "key_event_norm_pre": 0.4343,
+    "key_event_norm_post": 0.5,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 19,
+    "freeze_run_post": 0,
+    "skate_m_pre": 0.0026,
+    "skate_m_post": 0.0106,
+    "boundary_jump_ratio_post": 1.501859439286066,
+    "jump_mean_faulted": 0.0334,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": 1.6342579385064893,
+    "frame_coverage": 1.0,
+    "active_bones": [
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "LeftArm",
+     "RightArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0,
+    "boundary_jump_ratio_post": 1.501859439286066,
+    "nonidentity": {
+     "rms_active_deg": 1.6342579385064893,
+     "frame_coverage": 1.0
+    }
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_shallow": {
+   "word": "walk",
+   "fault_class": "shallow",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "shallow",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "scale-deviation-from-neutral",
+   "transform_params": {
+    "scale_factor": 2.297702
+   },
+   "measures": {
+    "amplitude_ratio_pre": 0.4352,
+    "amplitude_ratio_post": 0.9765,
+    "key_event_norm_pre": 0.5,
+    "key_event_norm_post": 0.5,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 0,
+    "freeze_run_post": 0,
+    "skate_m_pre": 0.2598,
+    "skate_m_post": 0.007,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0184,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "LeftArm",
+     "RightArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_foot-skate": {
+   "word": "walk",
+   "fault_class": "foot-skate",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "foot-skate",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "subtract-root-drift-ramp",
+   "transform_params": {
+    "drift_rate_m_per_s": 0.0623
+   },
+   "measures": {
+    "amplitude_ratio_pre": 1.1963,
+    "amplitude_ratio_post": 1.0161,
+    "key_event_norm_pre": 0.5,
+    "key_event_norm_post": 0.5,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 0,
+    "freeze_run_post": 0,
+    "skate_m_pre": 0.0231,
+    "skate_m_post": 0.0002,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0426,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "LeftArm",
+     "RightArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_wrong-word": {
+   "word": "walk",
+   "fault_class": "wrong-word",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "wrong-word",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 0,
+   "repair_method": "abstain-wrong-word",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": 0.0,
+    "amplitude_ratio_post": null,
+    "key_event_norm_pre": 0.5,
+    "key_event_norm_post": null,
+    "duration_ratio_post": null,
+    "freeze_run_pre": 9,
+    "freeze_run_post": null,
+    "skate_m_pre": null,
+    "skate_m_post": null,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0114,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "LeftArm",
+     "RightArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_shuffled": {
+   "word": "walk",
+   "fault_class": "shuffled",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "shuffled",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "reorder-by-continuity-plus-time-warp",
+   "transform_params": {
+    "time_warp_factor": 1.03,
+    "reorder_path_cost": 215.356773
+   },
+   "measures": {
+    "amplitude_ratio_pre": 0.9876,
+    "amplitude_ratio_post": 0.9876,
+    "key_event_norm_pre": 0.5107,
+    "key_event_norm_post": 0.5714,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 2,
+    "freeze_run_post": 3,
+    "skate_m_pre": null,
+    "skate_m_post": 0.0061,
+    "boundary_jump_ratio_post": 1.0679976776235725,
+    "jump_mean_faulted": 0.2069,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": 3.2339602776482175,
+    "frame_coverage": 0.8947368421052632,
+    "active_bones": [
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "LeftArm",
+     "RightArm"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0,
+    "boundary_jump_ratio_post": 1.0679976776235725,
+    "nonidentity": {
+     "rms_active_deg": 3.2339602776482175,
+     "frame_coverage": 0.8947368421052632
+    }
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_clean": {
+   "word": "walk",
+   "fault_class": "clean",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "none",
+   "detected_span": null,
+   "rounds_used": 0,
+   "repair_method": "none",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": 0.9876,
+    "amplitude_ratio_post": 0.9876,
+    "key_event_norm_pre": 0.5,
+    "key_event_norm_post": 0.5,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 0,
+    "freeze_run_post": 0,
+    "skate_m_pre": 0.0026,
+    "skate_m_post": 0.0026,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0412,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "LeftArm",
+     "RightArm"
+    ]
+   },
+   "recomputed": {},
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_freeze": {
+   "word": "bow",
+   "fault_class": "freeze",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "freeze",
+   "detected_span": [
+    11,
+    28
+   ],
+   "rounds_used": 1,
+   "repair_method": "boundary-interpolation-plus-pitch-profile",
+   "transform_params": {
+    "pitch_delta_deg": -9.289566,
+    "centre_shift_frames": 1.491939
+   },
+   "measures": {
+    "amplitude_ratio_pre": 1.0,
+    "amplitude_ratio_post": 1.0,
+    "key_event_norm_pre": 0.5714,
+    "key_event_norm_post": 0.5714,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 18,
+    "freeze_run_post": 6,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": 1.7839025589978126,
+    "jump_mean_faulted": 0.0113,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": 3.724561221906766,
+    "frame_coverage": 0.9444444444444444,
+    "active_bones": [
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "Neck",
+     "Head"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0,
+    "boundary_jump_ratio_post": 1.7839025589978126,
+    "nonidentity": {
+     "rms_active_deg": 3.724561221906766,
+     "frame_coverage": 0.9444444444444444
+    }
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_shallow": {
+   "word": "bow",
+   "fault_class": "shallow",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "shallow",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "scale-deviation-from-neutral",
+   "transform_params": {
+    "scale_factor": 2.439024
+   },
+   "measures": {
+    "amplitude_ratio_pre": 0.41,
+    "amplitude_ratio_post": 0.9998,
+    "key_event_norm_pre": 0.5089,
+    "key_event_norm_post": 0.5089,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 9,
+    "freeze_run_post": 9,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0048,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "Neck",
+     "Head"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_foot-skate": {
+   "word": "bow",
+   "fault_class": "foot-skate",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "foot-skate",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "recenter-planted-foot-centroid",
+   "transform_params": {
+    "drift_range_m": 0.077
+   },
+   "measures": {
+    "amplitude_ratio_pre": 1.0,
+    "amplitude_ratio_post": 1.0,
+    "key_event_norm_pre": 0.5089,
+    "key_event_norm_post": 0.5089,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 0,
+    "freeze_run_post": 9,
+    "skate_m_pre": 0.077,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0118,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "Neck",
+     "Head"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_wrong-word": {
+   "word": "bow",
+   "fault_class": "wrong-word",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "wrong-word",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 0,
+   "repair_method": "abstain-wrong-word",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": -0.0,
+    "amplitude_ratio_post": null,
+    "key_event_norm_pre": 0.5,
+    "key_event_norm_post": null,
+    "duration_ratio_post": null,
+    "freeze_run_pre": 3,
+    "freeze_run_post": null,
+    "skate_m_pre": 0.0,
+    "skate_m_post": null,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0629,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "Neck",
+     "Head"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_shuffled": {
+   "word": "bow",
+   "fault_class": "shuffled",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "shuffled",
+   "detected_span": [
+    0,
+    56
+   ],
+   "rounds_used": 1,
+   "repair_method": "reorder-by-continuity-plus-amplitude-scale",
+   "transform_params": {
+    "reorder_amplitude_scale": 0.9,
+    "reorder_path_cost": 0.798102
+   },
+   "measures": {
+    "amplitude_ratio_pre": 1.0,
+    "amplitude_ratio_post": 0.9,
+    "key_event_norm_pre": 0.4362,
+    "key_event_norm_post": 0.5089,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 2,
+    "freeze_run_post": 9,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": 1.2102688907696755,
+    "jump_mean_faulted": 0.1399,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": 0.7313594898490479,
+    "frame_coverage": 0.5789473684210527,
+    "active_bones": [
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "Neck",
+     "Head"
+    ]
+   },
+   "recomputed": {
+    "localisation_overlap": 1.0,
+    "boundary_jump_ratio_post": 1.2102688907696755,
+    "nonidentity": {
+     "rms_active_deg": 0.7313594898490479,
+     "frame_coverage": 0.5789473684210527
+    }
+   },
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_clean": {
+   "word": "bow",
+   "fault_class": "clean",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "none",
+   "detected_span": null,
+   "rounds_used": 0,
+   "repair_method": "none",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": 1.0,
+    "amplitude_ratio_post": 1.0,
+    "key_event_norm_pre": 0.5089,
+    "key_event_norm_post": 0.5089,
+    "duration_ratio_post": 1.0,
+    "freeze_run_pre": 9,
+    "freeze_run_post": 9,
+    "skate_m_pre": 0.0,
+    "skate_m_post": 0.0,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": 0.0114,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": [
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "Neck",
+     "Head"
+    ]
+   },
+   "recomputed": {},
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "dance_abstain-word": {
+   "word": "dance",
+   "fault_class": "abstain-word",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "abstain-word",
+   "detected_span": null,
+   "rounds_used": 0,
+   "repair_method": "abstain-derived",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": null,
+    "amplitude_ratio_post": null,
+    "key_event_norm_pre": null,
+    "key_event_norm_post": null,
+    "duration_ratio_post": null,
+    "freeze_run_pre": null,
+    "freeze_run_post": null,
+    "skate_m_pre": null,
+    "skate_m_post": null,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": null,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": []
+   },
+   "recomputed": {},
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "sit_abstain-word": {
+   "word": "sit",
+   "fault_class": "abstain-word",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "abstain-word",
+   "detected_span": null,
+   "rounds_used": 0,
+   "repair_method": "abstain-derived",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": null,
+    "amplitude_ratio_post": null,
+    "key_event_norm_pre": null,
+    "key_event_norm_post": null,
+    "duration_ratio_post": null,
+    "freeze_run_pre": null,
+    "freeze_run_post": null,
+    "skate_m_pre": null,
+    "skate_m_post": null,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": null,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": []
+   },
+   "recomputed": {},
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "novel_abstain-word": {
+   "word": "lunge",
+   "fault_class": "abstain-word",
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "detected_class": "abstain-word",
+   "detected_span": null,
+   "rounds_used": 0,
+   "repair_method": "abstain-derived",
+   "transform_params": {},
+   "measures": {
+    "amplitude_ratio_pre": null,
+    "amplitude_ratio_post": null,
+    "key_event_norm_pre": null,
+    "key_event_norm_post": null,
+    "duration_ratio_post": null,
+    "freeze_run_pre": null,
+    "freeze_run_post": null,
+    "skate_m_pre": null,
+    "skate_m_post": null,
+    "boundary_jump_ratio_post": null,
+    "jump_mean_faulted": null,
+    "reversals_in_span": null,
+    "lateral_excursion_m_in_span": null,
+    "raised_fraction_in_span": null,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "active_bones": []
+   },
+   "recomputed": {},
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  }
+ },
+ "post_scoring_calibration_vs_sealed": {
+  "wrong_word_mapping_calibration": {
+   "bow": "walk",
+   "hello": "bow",
+   "walk": "hello"
+  },
+  "wrong_word_mapping_sealed_revealed": {
+   "bow": "hello",
+   "hello": "bow",
+   "walk": "bow"
+  },
+  "wrong_word_mapping_differs": true,
+  "novel_word_calibration": "clap",
+  "novel_word_sealed_revealed": "lunge",
+  "novel_word_differs": true,
+  "exact_fault_instance_matches": [
+   "wrong_word_source.hello"
+  ]
+ },
+ "solar": "1/5 UNKNOWN unchanged (per-cell C1-C5 in ledger are stop/freeze/verify discipline, not a promotion)",
+ "walk_skate_interpretation": "in-place root-stationary gait; residual of stance-foot travel against declared stance speed per contact, bar <0.02 m; not a ground-truth locomotion claim (5.7)",
+ "deviations_and_interpretations": [
+  "plan stand-in-labelled (Step 5 artifact emitted no 2.3 packet fields); caps PARTIAL-mechanical",
+  "independence attestation absent at builder scoring; reviewer must audit; caps PARTIAL-mechanical",
+  "shuffled continuity ratio denominator 75th-percentile jump declared before scoring (max/median fails clean hello/bow); freeze ratio exact protocol 5.2 median",
+  "geometry snapshot per cell = VRM geometry hash + VRM sha256 recomputed from file bytes immediately before/after each cell + baseline Blender counts; Blender batch geometry hash checked equal to baseline probe"
+ ],
+ "video": {
+  "path": null,
+  "sha256": null,
+  "note": "rendered after scoring by make_media.py (frozen in manifest); media.json records path+hash, appended to ledger"
+ }
+}

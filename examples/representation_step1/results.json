@@ -1,0 +1,28 @@
+{
+ "protocol_sha256": "64b5c92a0f7e217e3cb89f0be00cd0b0f5c39f9afa5fba1d9574ba809900dbcf",
+ "n": 16,
+ "max_float_err": 0.0,
+ "controls_detected": {
+  "shuffle": 16,
+  "reversal": 16,
+  "permute": 16,
+  "xy_swap": 16,
+  "time_scale": 16,
+  "purpose_swap": 16
+ },
+ "bars": {
+  "B1_roundtrip_exact": true,
+  "B2_coords_timing_preserved": true,
+  "B3_cross_format_equivalent": true,
+  "B4_controls_detected_all_types": true,
+  "B5_unknown_slots_abstain": true,
+  "B6_choose_chunk_parity": true,
+  "B7_identity_never_gates": true
+ },
+ "pass": true,
+ "claim_ceiling": "notebook integrity + format equivalence on frozen synthetic set only; independent video extraction NOT established; not understanding/world/acting; step3 FAIL",
+ "owner_verdict": "UNJUDGED",
+ "likeness": "UNKNOWN",
+ "anatomy": "UNKNOWN",
+ "runtime_s": 0.28
+}

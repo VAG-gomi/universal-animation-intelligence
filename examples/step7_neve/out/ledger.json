@@ -1,0 +1,7516 @@
+{
+ "abstain_dance": {
+  "word": "dance",
+  "fault": "abstain-word",
+  "trace": {
+   "word": "dance",
+   "packet_found": false,
+   "material_available": false,
+   "motor_registered": false,
+   "rule": "no packet/material/motor in registry -> abstain, do not invent movement"
+  },
+  "frames": 0,
+  "clip": "ABSTAIN \u2014 no clip",
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "verdict": {
+   "word": "dance",
+   "fault": "abstain-word",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "abstain_sit": {
+  "word": "sit",
+  "fault": "abstain-word",
+  "trace": {
+   "word": "sit",
+   "packet_found": false,
+   "material_available": false,
+   "motor_registered": false,
+   "rule": "no packet/material/motor in registry -> abstain, do not invent movement"
+  },
+  "frames": 0,
+  "clip": "ABSTAIN \u2014 no clip",
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "verdict": {
+   "word": "sit",
+   "fault": "abstain-word",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "abstain_spin": {
+  "word": "spin",
+  "fault": "abstain-word",
+  "trace": {
+   "word": "spin",
+   "packet_found": false,
+   "material_available": false,
+   "motor_registered": false,
+   "rule": "no packet/material/motor in registry -> abstain, do not invent movement"
+  },
+  "frames": 0,
+  "clip": "ABSTAIN \u2014 no clip",
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "verdict": {
+   "word": "spin",
+   "fault": "abstain-word",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "abstain_kneel": {
+  "word": "kneel",
+  "fault": "abstain-word",
+  "trace": {
+   "word": "kneel",
+   "packet_found": false,
+   "material_available": false,
+   "motor_registered": false,
+   "rule": "no packet/material/motor in registry -> abstain, do not invent movement"
+  },
+  "frames": 0,
+  "clip": "ABSTAIN \u2014 no clip",
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "derived abstain, no clip, geometry untouched"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "verdict": {
+   "word": "kneel",
+   "fault": "abstain-word",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "hello_freeze": {
+  "word": "hello",
+  "fault": "freeze",
+  "fault_params_revealed": {
+   "span": [
+    20,
+    37
+   ],
+   "frames": 18,
+   "frac": 0.316
+  },
+  "plan_canonical": {
+   "word": "hello",
+   "alias_of": "greeting wave (owner ruling hello=greeting wave)",
+   "material_available": true,
+   "motor_registered": "hello",
+   "target_state": "right hand raised above neutral, lateral wave, returns to neutral",
+   "amplitude_target": 0.87,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.52,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "plan_sha256_recomputed_after": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "input_clean_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "faulted_pose_sha256": "969bf47a8f7e2a95a685b9d3ad5bf1fc0bb92358565a3b3fb7dcc9101ad354e3",
+  "repaired_pose_sha256": "6063d2ac4f9d771250b9ba5b514efec917a8f5dabcfcdc169645d861ed69a3a8",
+  "detector": {
+   "detected_class": "freeze",
+   "freeze_span_detected": [
+    20,
+    37
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "freeze",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "freeze_repair": "slerp boundary interpolation",
+     "span": [
+      20,
+      37
+     ]
+    }
+   },
+   {
+    "round": 2,
+    "diff": {
+     "freeze_repair": "slerp boundary interpolation",
+     "span": [
+      19,
+      38
+     ]
+    }
+   },
+   {
+    "round": 3,
+    "diff": {
+     "freeze_repair": "slerp boundary interpolation",
+     "span": [
+      18,
+      39
+     ]
+    }
+   }
+  ],
+  "rounds_used": 3,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.0478,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.0261,
+   "freeze_run_frames": 18,
+   "freeze_span": [
+    20,
+    37
+   ],
+   "amplitude": 0.8835,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0155,
+   "key_event_norm": 0.5268,
+   "hello": {
+    "peak_hand_z_m": 1.7985,
+    "amp_above_neutral_m": 0.8835,
+    "reversals_raised": 3,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.874,
+   "jump_mean_m": 0.0447,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.0012,
+   "freeze_run_frames": 24,
+   "freeze_span": [
+    17,
+    40
+   ],
+   "amplitude": 0.8739,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0045,
+   "key_event_norm": 0.5268,
+   "hello": {
+    "peak_hand_z_m": 1.7889,
+    "amp_above_neutral_m": 0.8739,
+    "reversals_raised": 3,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_pass": false,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=freeze injected=freeze"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=freeze"
+   },
+   "C3_repair": {
+    "state": "drained",
+    "evidence": "post_pass=False abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.348,
+  "verdict": {
+   "word": "hello",
+   "fault": "freeze",
+   "verdict": "FAIL",
+   "reasons": [
+    "post-repair bars fail"
+   ]
+  }
+ },
+ "hello_shallow": {
+  "word": "hello",
+  "fault": "shallow",
+  "fault_params_revealed": {
+   "scale_toward_neutral": 0.4
+  },
+  "plan_canonical": {
+   "word": "hello",
+   "alias_of": "greeting wave (owner ruling hello=greeting wave)",
+   "material_available": true,
+   "motor_registered": "hello",
+   "target_state": "right hand raised above neutral, lateral wave, returns to neutral",
+   "amplitude_target": 0.87,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.52,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "plan_sha256_recomputed_after": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "input_clean_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "faulted_pose_sha256": "76f3e2ab98be57f0ec7fc0c1de93b00200b2716c17869f88f0052ca721122059",
+  "repaired_pose_sha256": "e80a80d28546a183f13896ad5bf9d3dd9756b7fbb3d3a7130320f48616a91bd0",
+  "detector": {
+   "detected_class": "shallow",
+   "freeze_span_detected": [
+    0,
+    2
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "shallow",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "shallow_repair": "scale deviation-from-neutral",
+     "factor": 2.404,
+     "measured_amplitude": 0.3619,
+     "plan_target": 0.87
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.3621,
+   "jump_mean_m": 0.0239,
+   "jump_max_m": 0.062,
+   "jump_median_m": 0.0184,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    0,
+    2
+   ],
+   "amplitude": 0.3619,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 0.416,
+   "key_event_norm": 0.5125,
+   "hello": {
+    "peak_hand_z_m": 1.277,
+    "amp_above_neutral_m": 0.3619,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5125
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8774,
+   "jump_mean_m": 0.0574,
+   "jump_max_m": 0.1484,
+   "jump_median_m": 0.0442,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    0,
+    2
+   ],
+   "amplitude": 0.8773,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0084,
+   "key_event_norm": 0.5268,
+   "hello": {
+    "peak_hand_z_m": 1.7923,
+    "amp_above_neutral_m": 0.8773,
+    "reversals_raised": 7,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=shallow injected=shallow"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=shallow"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.36,
+  "verdict": {
+   "word": "hello",
+   "fault": "shallow",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "hello_foot-skate": {
+  "word": "hello",
+  "fault": "foot-skate",
+  "fault_params_revealed": {
+   "root_y_ramp_m": 0.09
+  },
+  "plan_canonical": {
+   "word": "hello",
+   "alias_of": "greeting wave (owner ruling hello=greeting wave)",
+   "material_available": true,
+   "motor_registered": "hello",
+   "target_state": "right hand raised above neutral, lateral wave, returns to neutral",
+   "amplitude_target": 0.87,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.52,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "plan_sha256_recomputed_after": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "input_clean_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "faulted_pose_sha256": "b70992d3f5a0f86d0deb4534f92daf39c6d4b79a10585be4157e86867970f109",
+  "repaired_pose_sha256": "af743b7c1daf8edabb81d32a5230b8fae5414c0155bfcf5f47761c81d01a3fe1",
+  "detector": {
+   "detected_class": "foot-skate",
+   "freeze_span_detected": [
+    0,
+    0
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "foot-skate",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "skate_repair": "recenter planted-foot centroid",
+     "drift_range_m": 0.09
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.0598,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.046,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.8836,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0156,
+   "key_event_norm": 0.5268,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 7,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.09,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.09,
+     0.09
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.09,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00135,
+     0.00026,
+     0.00186,
+     0.00347,
+     0.00508,
+     0.00669,
+     0.00829,
+     0.0099,
+     0.01151,
+     0.01311,
+     0.01472,
+     0.01633,
+     0.01794,
+     0.01954,
+     0.02115,
+     0.02276,
+     0.02436,
+     0.02597,
+     0.02758,
+     0.02919,
+     0.03079,
+     0.0324,
+     0.03401,
+     0.03562,
+     0.03722,
+     0.03883,
+     0.04044,
+     0.04204,
+     0.04365,
+     0.04526,
+     0.04687,
+     0.04847,
+     0.05008,
+     0.05169,
+     0.05329,
+     0.0549,
+     0.05651,
+     0.05811,
+     0.05972,
+     0.06133,
+     0.06294,
+     0.06454,
+     0.06615,
+     0.06776,
+     0.06937,
+     0.07097,
+     0.07258,
+     0.07419,
+     0.07579,
+     0.0774,
+     0.07901,
+     0.08061,
+     0.08222,
+     0.08383,
+     0.08544,
+     0.08704
+    ],
+    "key_event_norm": 0.4911
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.0596,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.046,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    0,
+    2
+   ],
+   "amplitude": 0.8836,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0156,
+   "key_event_norm": 0.5268,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 7,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.045,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 10,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204
+    ],
+    "key_event_norm": 0.4911
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=foot-skate injected=foot-skate"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=foot-skate"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.373,
+  "verdict": {
+   "word": "hello",
+   "fault": "foot-skate",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "hello_wrong-word": {
+  "word": "hello",
+  "fault": "wrong-word",
+  "fault_params_revealed": {
+   "source_word": "bow"
+  },
+  "plan_canonical": {
+   "word": "hello",
+   "alias_of": "greeting wave (owner ruling hello=greeting wave)",
+   "material_available": true,
+   "motor_registered": "hello",
+   "target_state": "right hand raised above neutral, lateral wave, returns to neutral",
+   "amplitude_target": 0.87,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.52,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "plan_sha256_recomputed_after": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "input_clean_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "faulted_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "repaired_pose_sha256": "ABSTAIN \u2014 no clip",
+  "detector": {
+   "detected_class": "wrong-word",
+   "freeze_span_detected": [
+    24,
+    32
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "wrong-word",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "abstain": "wrong-word: detect + abstain/refuse repair (protocol 4.1)"
+   }
+  ],
+  "rounds_used": 0,
+  "abstained": true,
+  "abstain_reason": "wrong-word: detect + abstain/refuse repair (protocol 4.1)",
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2909,
+   "jump_mean_m": 0.0118,
+   "jump_max_m": 0.0276,
+   "jump_median_m": 0.0107,
+   "freeze_run_frames": 9,
+   "freeze_span": [
+    24,
+    32
+   ],
+   "amplitude": -0.0011,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": -0.0013,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2203,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2909,
+   "jump_mean_m": 0.0118,
+   "jump_max_m": 0.0276,
+   "jump_median_m": 0.0107,
+   "freeze_run_frames": 9,
+   "freeze_span": [
+    24,
+    32
+   ],
+   "amplitude": -0.0011,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": -0.0013,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2203,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_pass": false,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=wrong-word injected=wrong-word"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=wrong-word"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=False abstained=True"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.43,
+  "verdict": {
+   "word": "hello",
+   "fault": "wrong-word",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "hello_shuffled": {
+  "word": "hello",
+  "fault": "shuffled",
+  "fault_params_revealed": {
+   "seed": 20261226,
+   "seed_withheld_from_repair": true
+  },
+  "plan_canonical": {
+   "word": "hello",
+   "alias_of": "greeting wave (owner ruling hello=greeting wave)",
+   "material_available": true,
+   "motor_registered": "hello",
+   "target_state": "right hand raised above neutral, lateral wave, returns to neutral",
+   "amplitude_target": 0.87,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.52,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "plan_sha256_recomputed_after": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "input_clean_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "faulted_pose_sha256": "447576b05320252612cbbfadd7e43cf7623613d47405c511a50b2ee4038f6552",
+  "repaired_pose_sha256": "ABSTAIN \u2014 no clip",
+  "detector": {
+   "detected_class": "shuffled",
+   "freeze_span_detected": [
+    0,
+    0
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "shuffled",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "abstain": "shuffled: temporal order withheld; poses are symmetric/cyclic so order is underdetermined from plan timing alone; abstain (protocol 4.2)"
+   }
+  ],
+  "rounds_used": 0,
+  "abstained": true,
+  "abstain_reason": "shuffled: temporal order withheld; poses are symmetric/cyclic so order is underdetermined from plan timing alone; abstain (protocol 4.2)",
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.3575,
+   "jump_max_m": 0.8898,
+   "jump_median_m": 0.1835,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.8836,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0156,
+   "key_event_norm": 0.4812,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 25,
+    "end_hand_z_m": 1.5869,
+    "key_event_norm": 0.4812
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.3575,
+   "jump_max_m": 0.8898,
+   "jump_median_m": 0.1835,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.8836,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0156,
+   "key_event_norm": 0.4812,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 25,
+    "end_hand_z_m": 1.5869,
+    "key_event_norm": 0.4812
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_pass": false,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=shuffled injected=shuffled"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=shuffled"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=False abstained=True"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.438,
+  "verdict": {
+   "word": "hello",
+   "fault": "shuffled",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "hello_clean": {
+  "word": "hello",
+  "fault": "clean",
+  "fault_params_revealed": {},
+  "plan_canonical": {
+   "word": "hello",
+   "alias_of": "greeting wave (owner ruling hello=greeting wave)",
+   "material_available": true,
+   "motor_registered": "hello",
+   "target_state": "right hand raised above neutral, lateral wave, returns to neutral",
+   "amplitude_target": 0.87,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.52,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "plan_sha256_recomputed_after": "8cb6eb4d9df965d6d24338eafda121365678628c3735c1db4f98f03e6f2097a7",
+  "input_clean_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "faulted_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "repaired_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "detector": {
+   "detected_class": null,
+   "freeze_span_detected": [
+    0,
+    2
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": null,
+  "repair_rounds": [],
+  "rounds_used": 0,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.0596,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.046,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    0,
+    2
+   ],
+   "amplitude": 0.8836,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0156,
+   "key_event_norm": 0.5268,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 7,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.0596,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.046,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    0,
+    2
+   ],
+   "amplitude": 0.8836,
+   "amplitude_unit": "m peak hand.R z above neutral",
+   "amp_ratio_vs_plan": 1.0156,
+   "key_event_norm": 0.5268,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 7,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=None injected=clean"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=None"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.452,
+  "verdict": {
+   "word": "hello",
+   "fault": "clean",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "walk_freeze": {
+  "word": "walk",
+  "fault": "freeze",
+  "fault_params_revealed": {
+   "span": [
+    20,
+    37
+   ],
+   "frames": 18,
+   "frac": 0.316
+  },
+  "plan_canonical": {
+   "word": "walk",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "walk",
+   "target_state": "in-place gait, stance foot travels backward at declared speed, root stationary",
+   "amplitude_target": 0.44,
+   "amplitude_unit": "m min foot y-range",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": 0.7543,
+   "period_frames": 28,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "plan_sha256_recomputed_after": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "input_clean_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "faulted_pose_sha256": "30b460d20bf62b93ae3f575fd6f408b606a18fc2a5562fe6755468517b18ab57",
+  "repaired_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "detector": {
+   "detected_class": "freeze",
+   "freeze_span_detected": [
+    20,
+    37
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "freeze",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "freeze_repair": "periodic-copy from faulted clip",
+     "span": [
+      20,
+      37
+     ],
+     "period_frames": 28
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.0287,
+   "jump_max_m": 0.1273,
+   "jump_median_m": 0.0357,
+   "freeze_run_frames": 18,
+   "freeze_span": [
+    20,
+    37
+   ],
+   "amplitude": 0.4348,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.9882,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.691,
+    "stance_phases": 3,
+    "contact_frames": 28,
+    "median_stance_speed_mps": 0.7468,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.0031,
+    "skate_residual_median_m": 0.003,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.04735,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.0397,
+   "jump_max_m": 0.0484,
+   "jump_median_m": 0.038,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.4348,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.9882,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.7463,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.0031,
+    "skate_residual_median_m": 0.003,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=freeze injected=freeze"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=freeze"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.468,
+  "verdict": {
+   "word": "walk",
+   "fault": "freeze",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "walk_shallow": {
+  "word": "walk",
+  "fault": "shallow",
+  "fault_params_revealed": {
+   "scale_toward_neutral": 0.4
+  },
+  "plan_canonical": {
+   "word": "walk",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "walk",
+   "target_state": "in-place gait, stance foot travels backward at declared speed, root stationary",
+   "amplitude_target": 0.44,
+   "amplitude_unit": "m min foot y-range",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": 0.7543,
+   "period_frames": 28,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "plan_sha256_recomputed_after": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "input_clean_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "faulted_pose_sha256": "37d2fd3ccfef0ed5d9ebf97246e5b249bbb8223d9225ea92260c731a92493ef4",
+  "repaired_pose_sha256": "3fe3ed50d4286edfde2f97a9f81bc32143b52ec20731f881d066cb3f5c9fea4d",
+  "detector": {
+   "detected_class": "shallow",
+   "freeze_span_detected": [
+    0,
+    0
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "shallow",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "shallow_repair": "scale deviation-from-neutral",
+     "factor": 2.4705,
+     "measured_amplitude": 0.1781,
+     "plan_target": 0.44
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.1793,
+   "jump_mean_m": 0.0165,
+   "jump_max_m": 0.0209,
+   "jump_median_m": 0.0153,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.1781,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.4048,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.9064,
+    "amp_above_neutral_m": -0.0086,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8953,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0144,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.1781,
+     0.1781
+    ],
+    "foot_height_corr": -0.067,
+    "stance_phases": 4,
+    "contact_frames": 58,
+    "median_stance_speed_mps": 0.3056,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.2619,
+    "skate_residual_median_m": 0.2431,
+    "foot_centroid_y_range_m": 0.0205,
+    "foot_centroid_y": [
+     -0.01757,
+     -0.02321,
+     -0.02668,
+     -0.02807,
+     -0.02754,
+     -0.02539,
+     -0.02205,
+     -0.01808,
+     -0.01405,
+     -0.01061,
+     -0.00827,
+     -0.00755,
+     -0.00877,
+     -0.01212,
+     -0.01757,
+     -0.02321,
+     -0.02668,
+     -0.02807,
+     -0.02754,
+     -0.02539,
+     -0.02205,
+     -0.01808,
+     -0.01405,
+     -0.01061,
+     -0.00827,
+     -0.00755,
+     -0.00877,
+     -0.01212,
+     -0.01757,
+     -0.02321,
+     -0.02668,
+     -0.02807,
+     -0.02754,
+     -0.02539,
+     -0.02205,
+     -0.01808,
+     -0.01405,
+     -0.01061,
+     -0.00827,
+     -0.00755,
+     -0.00877,
+     -0.01212,
+     -0.01757,
+     -0.02321,
+     -0.02668,
+     -0.02807,
+     -0.02754,
+     -0.02539,
+     -0.02205,
+     -0.01808,
+     -0.01405,
+     -0.01061,
+     -0.00827,
+     -0.00755,
+     -0.00877,
+     -0.01212,
+     -0.01757
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.433,
+   "jump_mean_m": 0.0392,
+   "jump_max_m": 0.0479,
+   "jump_median_m": 0.0375,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.4299,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.977,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8969,
+    "amp_above_neutral_m": -0.0181,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8693,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0355,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4299,
+     0.4299
+    ],
+    "foot_height_corr": -0.655,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.738,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.0066,
+    "skate_residual_median_m": 0.0061,
+    "foot_centroid_y_range_m": 0.0442,
+    "foot_centroid_y": [
+     -0.03888,
+     -0.05158,
+     -0.0584,
+     -0.06067,
+     -0.05896,
+     -0.05403,
+     -0.04691,
+     -0.03867,
+     -0.03033,
+     -0.02311,
+     -0.01812,
+     -0.01643,
+     -0.01895,
+     -0.02656,
+     -0.03888,
+     -0.05158,
+     -0.0584,
+     -0.06067,
+     -0.05895,
+     -0.05403,
+     -0.0469,
+     -0.03866,
+     -0.03033,
+     -0.02312,
+     -0.01812,
+     -0.01643,
+     -0.01895,
+     -0.02656,
+     -0.03888,
+     -0.05158,
+     -0.0584,
+     -0.06067,
+     -0.05896,
+     -0.05403,
+     -0.04691,
+     -0.03867,
+     -0.03033,
+     -0.02311,
+     -0.01812,
+     -0.01643,
+     -0.01895,
+     -0.02656,
+     -0.03888,
+     -0.05158,
+     -0.0584,
+     -0.06067,
+     -0.05895,
+     -0.05403,
+     -0.0469,
+     -0.03866,
+     -0.03033,
+     -0.02312,
+     -0.01812,
+     -0.01643,
+     -0.01895,
+     -0.02656,
+     -0.03888
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=shallow injected=shallow"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=shallow"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.547,
+  "verdict": {
+   "word": "walk",
+   "fault": "shallow",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "walk_foot-skate": {
+  "word": "walk",
+  "fault": "foot-skate",
+  "fault_params_revealed": {
+   "root_y_ramp_m": 0.14
+  },
+  "plan_canonical": {
+   "word": "walk",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "walk",
+   "target_state": "in-place gait, stance foot travels backward at declared speed, root stationary",
+   "amplitude_target": 0.44,
+   "amplitude_unit": "m min foot y-range",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": 0.7543,
+   "period_frames": 28,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "plan_sha256_recomputed_after": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "input_clean_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "faulted_pose_sha256": "dd8f12d991e21df3d69e4ec7a70d638ce9a4c45e872e7112f96fcf04c8d304be",
+  "repaired_pose_sha256": "aa5246123789b16ba799bd9ca2f27fdd52449262b6d5fd06e47d934644a7c804",
+  "detector": {
+   "detected_class": "foot-skate",
+   "freeze_span_detected": [
+    0,
+    0
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "foot-skate",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "skate_repair": "subtract measured root-drift ramp",
+     "drift_rate_mps": 0.068
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.5429,
+   "jump_mean_m": 0.0412,
+   "jump_max_m": 0.0509,
+   "jump_median_m": 0.0404,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.5398,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 1.2268,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.14,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.5398,
+     0.5398
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.6863,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.0281,
+    "skate_residual_median_m": 0.0255,
+    "foot_centroid_y_range_m": 0.1699,
+    "foot_centroid_y": [
+     -0.0393,
+     -0.04962,
+     -0.05399,
+     -0.05374,
+     -0.04948,
+     -0.04202,
+     -0.03234,
+     -0.02152,
+     -0.01066,
+     -0.00089,
+     0.00664,
+     0.01086,
+     0.01079,
+     0.00563,
+     -0.00431,
+     -0.01462,
+     -0.01899,
+     -0.01874,
+     -0.01448,
+     -0.00702,
+     0.00265,
+     0.01348,
+     0.02434,
+     0.0341,
+     0.04163,
+     0.04586,
+     0.0458,
+     0.04063,
+     0.0307,
+     0.02037,
+     0.01601,
+     0.01626,
+     0.02052,
+     0.02797,
+     0.03765,
+     0.04847,
+     0.05934,
+     0.06911,
+     0.07663,
+     0.08086,
+     0.0808,
+     0.07562,
+     0.0657,
+     0.05537,
+     0.05101,
+     0.05126,
+     0.05552,
+     0.06298,
+     0.07265,
+     0.08347,
+     0.09434,
+     0.10411,
+     0.11163,
+     0.11586,
+     0.11579,
+     0.11063,
+     0.10069
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4519,
+   "jump_mean_m": 0.0395,
+   "jump_max_m": 0.048,
+   "jump_median_m": 0.038,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.4488,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 1.02,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0793,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4488,
+     0.4488
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.7543,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.0002,
+    "skate_residual_median_m": 0.0,
+    "foot_centroid_y_range_m": 0.0559,
+    "foot_centroid_y": [
+     0.04002,
+     0.02687,
+     0.01967,
+     0.01709,
+     0.01852,
+     0.02314,
+     0.02998,
+     0.03798,
+     0.04601,
+     0.05294,
+     0.05764,
+     0.05901,
+     0.05613,
+     0.04813,
+     0.03535,
+     0.02221,
+     0.01501,
+     0.01243,
+     0.01385,
+     0.01847,
+     0.02532,
+     0.03331,
+     0.04134,
+     0.04827,
+     0.05296,
+     0.05435,
+     0.05146,
+     0.04346,
+     0.0307,
+     0.01754,
+     0.01035,
+     0.00776,
+     0.00919,
+     0.01381,
+     0.02065,
+     0.02865,
+     0.03667,
+     0.04361,
+     0.04831,
+     0.04969,
+     0.0468,
+     0.0388,
+     0.02602,
+     0.01288,
+     0.00567,
+     0.00309,
+     0.00452,
+     0.00915,
+     0.01598,
+     0.02397,
+     0.032,
+     0.03894,
+     0.04363,
+     0.04501,
+     0.04212,
+     0.03413,
+     0.02135
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=foot-skate injected=foot-skate"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=foot-skate"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.563,
+  "verdict": {
+   "word": "walk",
+   "fault": "foot-skate",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "walk_wrong-word": {
+  "word": "walk",
+  "fault": "wrong-word",
+  "fault_params_revealed": {
+   "source_word": "hello"
+  },
+  "plan_canonical": {
+   "word": "walk",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "walk",
+   "target_state": "in-place gait, stance foot travels backward at declared speed, root stationary",
+   "amplitude_target": 0.44,
+   "amplitude_unit": "m min foot y-range",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": 0.7543,
+   "period_frames": 28,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "plan_sha256_recomputed_after": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "input_clean_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "faulted_pose_sha256": "b857adbcaa55d25780bfeab61ef9a1787e1647a3e42d329b95bbccae1feb5495",
+  "repaired_pose_sha256": "ABSTAIN \u2014 no clip",
+  "detector": {
+   "detected_class": "wrong-word",
+   "freeze_span_detected": [
+    0,
+    2
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "wrong-word",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "abstain": "wrong-word: detect + abstain/refuse repair (protocol 4.1)"
+   }
+  ],
+  "rounds_used": 0,
+  "abstained": true,
+  "abstain_reason": "wrong-word: detect + abstain/refuse repair (protocol 4.1)",
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.0596,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.046,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    0,
+    2
+   ],
+   "amplitude": 0.0,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.0,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 7,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.8837,
+   "jump_mean_m": 0.0596,
+   "jump_max_m": 0.1542,
+   "jump_median_m": 0.046,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    0,
+    2
+   ],
+   "amplitude": 0.0,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.0,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 1.7986,
+    "amp_above_neutral_m": 0.8836,
+    "reversals_raised": 7,
+    "end_hand_z_m": 0.9149,
+    "key_event_norm": 0.5268
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_pass": false,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=wrong-word injected=wrong-word"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=wrong-word"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=False abstained=True"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.571,
+  "verdict": {
+   "word": "walk",
+   "fault": "wrong-word",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "walk_shuffled": {
+  "word": "walk",
+  "fault": "shuffled",
+  "fault_params_revealed": {
+   "seed": 20261225,
+   "seed_withheld_from_repair": true
+  },
+  "plan_canonical": {
+   "word": "walk",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "walk",
+   "target_state": "in-place gait, stance foot travels backward at declared speed, root stationary",
+   "amplitude_target": 0.44,
+   "amplitude_unit": "m min foot y-range",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": 0.7543,
+   "period_frames": 28,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "plan_sha256_recomputed_after": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "input_clean_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "faulted_pose_sha256": "2200c9b0f4f7e3f7dab7339d6d60ff0ae061c316551bb92bc8bf2f5703e4b18b",
+  "repaired_pose_sha256": "ABSTAIN \u2014 no clip",
+  "detector": {
+   "detected_class": "shuffled",
+   "freeze_span_detected": [
+    3,
+    4
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "shuffled",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "abstain": "shuffled: temporal order withheld; poses are symmetric/cyclic so order is underdetermined from plan timing alone; abstain (protocol 4.2)"
+   }
+  ],
+  "rounds_used": 0,
+  "abstained": true,
+  "abstain_reason": "shuffled: temporal order withheld; poses are symmetric/cyclic so order is underdetermined from plan timing alone; abstain (protocol 4.2)",
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.1958,
+   "jump_max_m": 0.4319,
+   "jump_median_m": 0.1688,
+   "freeze_run_frames": 2,
+   "freeze_span": [
+    3,
+    4
+   ],
+   "amplitude": 0.4348,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.9882,
+   "key_event_norm": 0.6107,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8797,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0251,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 0,
+    "contact_frames": 17,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.06124,
+     -0.02687,
+     -0.03902,
+     -0.05899,
+     -0.05899,
+     -0.03902,
+     -0.03066,
+     -0.06124,
+     -0.05948,
+     -0.03066,
+     -0.05948,
+     -0.01664,
+     -0.04735,
+     -0.05213,
+     -0.0234,
+     -0.02687,
+     -0.05453,
+     -0.03902,
+     -0.05899,
+     -0.04734,
+     -0.06124,
+     -0.02339,
+     -0.01664,
+     -0.03902,
+     -0.05213,
+     -0.01836,
+     -0.05948,
+     -0.0393,
+     -0.01836,
+     -0.0393,
+     -0.04734,
+     -0.05213,
+     -0.05948,
+     -0.0393,
+     -0.06124,
+     -0.03066,
+     -0.0192,
+     -0.05213,
+     -0.02687,
+     -0.02687,
+     -0.0393,
+     -0.0192,
+     -0.0393,
+     -0.01836,
+     -0.01664,
+     -0.02339,
+     -0.03066,
+     -0.0192,
+     -0.0192,
+     -0.0234,
+     -0.05453,
+     -0.01836,
+     -0.04735,
+     -0.05899,
+     -0.05453,
+     -0.05453,
+     -0.01664
+    ],
+    "key_event_norm": 0.6107
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.1958,
+   "jump_max_m": 0.4319,
+   "jump_median_m": 0.1688,
+   "freeze_run_frames": 2,
+   "freeze_span": [
+    3,
+    4
+   ],
+   "amplitude": 0.4348,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.9882,
+   "key_event_norm": 0.6107,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8797,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0251,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 0,
+    "contact_frames": 17,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.06124,
+     -0.02687,
+     -0.03902,
+     -0.05899,
+     -0.05899,
+     -0.03902,
+     -0.03066,
+     -0.06124,
+     -0.05948,
+     -0.03066,
+     -0.05948,
+     -0.01664,
+     -0.04735,
+     -0.05213,
+     -0.0234,
+     -0.02687,
+     -0.05453,
+     -0.03902,
+     -0.05899,
+     -0.04734,
+     -0.06124,
+     -0.02339,
+     -0.01664,
+     -0.03902,
+     -0.05213,
+     -0.01836,
+     -0.05948,
+     -0.0393,
+     -0.01836,
+     -0.0393,
+     -0.04734,
+     -0.05213,
+     -0.05948,
+     -0.0393,
+     -0.06124,
+     -0.03066,
+     -0.0192,
+     -0.05213,
+     -0.02687,
+     -0.02687,
+     -0.0393,
+     -0.0192,
+     -0.0393,
+     -0.01836,
+     -0.01664,
+     -0.02339,
+     -0.03066,
+     -0.0192,
+     -0.0192,
+     -0.0234,
+     -0.05453,
+     -0.01836,
+     -0.04735,
+     -0.05899,
+     -0.05453,
+     -0.05453,
+     -0.01664
+    ],
+    "key_event_norm": 0.6107
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_pass": false,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=shuffled injected=shuffled"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=shuffled"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=False abstained=True"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.579,
+  "verdict": {
+   "word": "walk",
+   "fault": "shuffled",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "walk_clean": {
+  "word": "walk",
+  "fault": "clean",
+  "fault_params_revealed": {},
+  "plan_canonical": {
+   "word": "walk",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "walk",
+   "target_state": "in-place gait, stance foot travels backward at declared speed, root stationary",
+   "amplitude_target": 0.44,
+   "amplitude_unit": "m min foot y-range",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": 0.7543,
+   "period_frames": 28,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "plan_sha256_recomputed_after": "8be2fd2e1c6f7e6b2acc7cd309d8bb5840ad8edff51076eb82675bdf014c05a9",
+  "input_clean_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "faulted_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "repaired_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "detector": {
+   "detected_class": null,
+   "freeze_span_detected": [
+    0,
+    0
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": null,
+  "repair_rounds": [],
+  "rounds_used": 0,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.0397,
+   "jump_max_m": 0.0484,
+   "jump_median_m": 0.038,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.4348,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.9882,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.7463,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.0031,
+    "skate_residual_median_m": 0.003,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.0397,
+   "jump_max_m": 0.0484,
+   "jump_median_m": 0.038,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 0.4348,
+   "amplitude_unit": "m min foot y-range",
+   "amp_ratio_vs_plan": 0.9882,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.7463,
+    "declared_stance_speed_mps": 0.7543,
+    "skate_residual_max_m": 0.0031,
+    "skate_residual_median_m": 0.003,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=None injected=clean"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=None"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.636,
+  "verdict": {
+   "word": "walk",
+   "fault": "clean",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "bow_freeze": {
+  "word": "bow",
+  "fault": "freeze",
+  "fault_params_revealed": {
+   "span": [
+    20,
+    37
+   ],
+   "frames": 18,
+   "frac": 0.316
+  },
+  "plan_canonical": {
+   "word": "bow",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "bow",
+   "target_state": "torso pitched forward +Y, held briefly, returns upright",
+   "amplitude_target": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "plan_sha256_recomputed_after": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "input_clean_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "faulted_pose_sha256": "a19cde5706e940e40bdc8db0b885828a43319841daf99fb5a31d7f9c324178a9",
+  "repaired_pose_sha256": "4e0781c078dc941a365223a1f035bdc77d4acfe3a3bf53461b2572d9caa7f967",
+  "detector": {
+   "detected_class": "freeze",
+   "freeze_span_detected": [
+    20,
+    37
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "freeze",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "freeze_repair": "slerp boundary interpolation",
+     "span": [
+      20,
+      37
+     ]
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2685,
+   "jump_mean_m": 0.0106,
+   "jump_max_m": 0.033,
+   "jump_median_m": 0.0031,
+   "freeze_run_frames": 18,
+   "freeze_span": [
+    20,
+    37
+   ],
+   "amplitude": 49.47,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 0.8995,
+   "key_event_norm": 0.5089,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 49.47,
+    "head_forward_m": 0.2004,
+    "head_down_at_peak_m": 0.0333,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2546,
+   "jump_mean_m": 0.01,
+   "jump_max_m": 0.0276,
+   "jump_median_m": 0.0008,
+   "freeze_run_frames": 6,
+   "freeze_span": [
+    0,
+    5
+   ],
+   "amplitude": 46.27,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 0.8413,
+   "key_event_norm": 0.4911,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 46.27,
+    "head_forward_m": 0.1886,
+    "head_down_at_peak_m": 0.0276,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.4911
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=freeze injected=freeze"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=freeze"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.649,
+  "verdict": {
+   "word": "bow",
+   "fault": "freeze",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "bow_shallow": {
+  "word": "bow",
+  "fault": "shallow",
+  "fault_params_revealed": {
+   "scale_toward_neutral": 0.4
+  },
+  "plan_canonical": {
+   "word": "bow",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "bow",
+   "target_state": "torso pitched forward +Y, held briefly, returns upright",
+   "amplitude_target": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "plan_sha256_recomputed_after": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "input_clean_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "faulted_pose_sha256": "3bc1b39218fe31905735215642853082f71e8346c876b54f3fe81426b3117059",
+  "repaired_pose_sha256": "4ebfb73f0a9f8f142386bd6547a1bb0fa36fbf224b56517590aa01d104ee96a3",
+  "detector": {
+   "detected_class": "shallow",
+   "freeze_span_detected": [
+    24,
+    32
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "shallow",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "shallow_repair": "scale deviation-from-neutral",
+     "factor": 2.5,
+     "measured_amplitude": 22.0,
+     "plan_target": 55.0
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.1312,
+   "jump_mean_m": 0.0048,
+   "jump_max_m": 0.0113,
+   "jump_median_m": 0.0044,
+   "freeze_run_frames": 9,
+   "freeze_span": [
+    24,
+    32
+   ],
+   "amplitude": 22.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 0.4,
+   "key_event_norm": 0.5089,
+   "hello": {
+    "peak_hand_z_m": 0.9185,
+    "amp_above_neutral_m": 0.0035,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9104,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 22.0,
+    "head_forward_m": 0.0922,
+    "head_down_at_peak_m": 0.0001,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2909,
+   "jump_mean_m": 0.0118,
+   "jump_max_m": 0.0277,
+   "jump_median_m": 0.0107,
+   "freeze_run_frames": 9,
+   "freeze_span": [
+    24,
+    32
+   ],
+   "amplitude": 54.99,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 0.9998,
+   "key_event_norm": 0.5089,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 54.99,
+    "head_forward_m": 0.2203,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=shallow injected=shallow"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=shallow"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.662,
+  "verdict": {
+   "word": "bow",
+   "fault": "shallow",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "bow_foot-skate": {
+  "word": "bow",
+  "fault": "foot-skate",
+  "fault_params_revealed": {
+   "root_y_ramp_m": 0.09
+  },
+  "plan_canonical": {
+   "word": "bow",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "bow",
+   "target_state": "torso pitched forward +Y, held briefly, returns upright",
+   "amplitude_target": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "plan_sha256_recomputed_after": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "input_clean_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "faulted_pose_sha256": "940822796a015137f27913fa7b0a7461ccc95b96c0aad519b261787ddfacf656",
+  "repaired_pose_sha256": "c6ca9f2debe08ca1d4fb40eff12f5ee2a7809c5b9eca49c05aa0c19dab3b593f",
+  "detector": {
+   "detected_class": "foot-skate",
+   "freeze_span_detected": [
+    0,
+    0
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "foot-skate",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "skate_repair": "recenter planted-foot centroid",
+     "drift_range_m": 0.09
+    }
+   }
+  ],
+  "rounds_used": 1,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.3435,
+   "jump_mean_m": 0.0123,
+   "jump_max_m": 0.0291,
+   "jump_median_m": 0.012,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 1.0,
+   "key_event_norm": 0.5089,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2729,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.09,
+     0.09
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.09,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00135,
+     0.00026,
+     0.00186,
+     0.00347,
+     0.00508,
+     0.00669,
+     0.00829,
+     0.0099,
+     0.01151,
+     0.01311,
+     0.01472,
+     0.01633,
+     0.01794,
+     0.01954,
+     0.02115,
+     0.02276,
+     0.02436,
+     0.02597,
+     0.02758,
+     0.02919,
+     0.03079,
+     0.0324,
+     0.03401,
+     0.03562,
+     0.03722,
+     0.03883,
+     0.04044,
+     0.04204,
+     0.04365,
+     0.04526,
+     0.04687,
+     0.04847,
+     0.05008,
+     0.05169,
+     0.05329,
+     0.0549,
+     0.05651,
+     0.05811,
+     0.05972,
+     0.06133,
+     0.06294,
+     0.06454,
+     0.06615,
+     0.06776,
+     0.06937,
+     0.07097,
+     0.07258,
+     0.07419,
+     0.07579,
+     0.0774,
+     0.07901,
+     0.08061,
+     0.08222,
+     0.08383,
+     0.08544,
+     0.08704
+    ],
+    "key_event_norm": 0.4911
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.291,
+   "jump_mean_m": 0.0118,
+   "jump_max_m": 0.0276,
+   "jump_median_m": 0.0107,
+   "freeze_run_frames": 9,
+   "freeze_span": [
+    24,
+    32
+   ],
+   "amplitude": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 1.0,
+   "key_event_norm": 0.5089,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2653,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 10,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204,
+     0.04204
+    ],
+    "key_event_norm": 0.4911
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=foot-skate injected=foot-skate"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=foot-skate"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.673,
+  "verdict": {
+   "word": "bow",
+   "fault": "foot-skate",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "bow_wrong-word": {
+  "word": "bow",
+  "fault": "wrong-word",
+  "fault_params_revealed": {
+   "source_word": "walk"
+  },
+  "plan_canonical": {
+   "word": "bow",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "bow",
+   "target_state": "torso pitched forward +Y, held briefly, returns upright",
+   "amplitude_target": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "plan_sha256_recomputed_after": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "input_clean_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "faulted_pose_sha256": "c944721bdec733343063aa6d2596bc83a0ea3c0a1a3f255d8cd2a2a5a3322068",
+  "repaired_pose_sha256": "ABSTAIN \u2014 no clip",
+  "detector": {
+   "detected_class": "wrong-word",
+   "freeze_span_detected": [
+    0,
+    0
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "wrong-word",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "abstain": "wrong-word: detect + abstain/refuse repair (protocol 4.1)"
+   }
+  ],
+  "rounds_used": 0,
+  "abstained": true,
+  "abstain_reason": "wrong-word: detect + abstain/refuse repair (protocol 4.1)",
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.0397,
+   "jump_max_m": 0.0484,
+   "jump_median_m": 0.038,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": -0.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": -0.0,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.7463,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.4379,
+   "jump_mean_m": 0.0397,
+   "jump_max_m": 0.0484,
+   "jump_median_m": 0.038,
+   "freeze_run_frames": 0,
+   "freeze_span": [
+    0,
+    0
+   ],
+   "amplitude": -0.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": -0.0,
+   "key_event_norm": 0.5,
+   "hello": {
+    "peak_hand_z_m": 0.8967,
+    "amp_above_neutral_m": -0.0183,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.8688,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": -0.0,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0359,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.4348,
+     0.4348
+    ],
+    "foot_height_corr": -0.661,
+    "stance_phases": 4,
+    "contact_frames": 41,
+    "median_stance_speed_mps": 0.7463,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0446,
+    "foot_centroid_y": [
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04734,
+     -0.03902,
+     -0.03066,
+     -0.02339,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393,
+     -0.05213,
+     -0.05899,
+     -0.06124,
+     -0.05948,
+     -0.05453,
+     -0.04735,
+     -0.03902,
+     -0.03066,
+     -0.0234,
+     -0.01836,
+     -0.01664,
+     -0.0192,
+     -0.02687,
+     -0.0393
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "post_pass": false,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=wrong-word injected=wrong-word"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=wrong-word"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=False abstained=True"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.737,
+  "verdict": {
+   "word": "bow",
+   "fault": "wrong-word",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "bow_shuffled": {
+  "word": "bow",
+  "fault": "shuffled",
+  "fault_params_revealed": {
+   "seed": 20261224,
+   "seed_withheld_from_repair": true
+  },
+  "plan_canonical": {
+   "word": "bow",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "bow",
+   "target_state": "torso pitched forward +Y, held briefly, returns upright",
+   "amplitude_target": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "plan_sha256_recomputed_after": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "input_clean_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "faulted_pose_sha256": "0a8ec6a2103467fc457c5c5a676b0f7ee44ff63b67b2734967c4c7ce153bcfa4",
+  "repaired_pose_sha256": "ABSTAIN \u2014 no clip",
+  "detector": {
+   "detected_class": "shuffled",
+   "freeze_span_detected": [
+    21,
+    23
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": "shuffled",
+  "repair_rounds": [
+   {
+    "round": 1,
+    "abstain": "shuffled: temporal order withheld; poses are symmetric/cyclic so order is underdetermined from plan timing alone; abstain (protocol 4.2)"
+   }
+  ],
+  "rounds_used": 0,
+  "abstained": true,
+  "abstain_reason": "shuffled: temporal order withheld; poses are symmetric/cyclic so order is underdetermined from plan timing alone; abstain (protocol 4.2)",
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2909,
+   "jump_mean_m": 0.1741,
+   "jump_max_m": 0.322,
+   "jump_median_m": 0.18,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    21,
+    23
+   ],
+   "amplitude": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 1.0,
+   "key_event_norm": 0.4579,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9064,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2203,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.95,
+    "key_event_norm": 0.4579
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2909,
+   "jump_mean_m": 0.1741,
+   "jump_max_m": 0.322,
+   "jump_median_m": 0.18,
+   "freeze_run_frames": 3,
+   "freeze_span": [
+    21,
+    23
+   ],
+   "amplitude": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 1.0,
+   "key_event_norm": 0.4579,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9064,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2203,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.95,
+    "key_event_norm": 0.4579
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_pass": false,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=shuffled injected=shuffled"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=shuffled"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=False abstained=True"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.745,
+  "verdict": {
+   "word": "bow",
+   "fault": "shuffled",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ },
+ "bow_clean": {
+  "word": "bow",
+  "fault": "clean",
+  "fault_params_revealed": {},
+  "plan_canonical": {
+   "word": "bow",
+   "alias_of": null,
+   "material_available": true,
+   "motor_registered": "bow",
+   "target_state": "torso pitched forward +Y, held briefly, returns upright",
+   "amplitude_target": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "duration_s": 2.3333,
+   "fps": 24,
+   "n_frames": 57,
+   "key_event_norm": 0.5,
+   "neutral_hand_z_m": 0.915,
+   "pitch_roles": [
+    "spine",
+    "chest",
+    "upper_chest",
+    "neck",
+    "head"
+   ],
+   "declared_stance_speed_mps": null,
+   "period_frames": null,
+   "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+   "rig_map": {
+    "axis_probe_2026_12_20": {
+     "bow55_head": [
+      0.0,
+      0.203,
+      1.39
+     ],
+     "hello_raise150_from_neutral_hand_R": [
+      0.249,
+      0.009,
+      1.794
+     ],
+     "knee_minusX_shin_backward": true,
+     "neutral_hands_z_m": 0.915,
+     "upleg_plus30X_foot_forward_plusY": true
+    },
+    "clavicle_decision": "clavicles are forbidden parts in this run (identity local rotation); hello raise uses upper_arm.R only",
+    "forbidden_parts": "fingers, Hand_Gun, Toe_End, HeadTop_End, eyes, clavicles, all morph/shape-key values (identity / 0)",
+    "forward_axis": "+Y",
+    "model": "Neve #1833 by Broadside2037, CC0 VRM (generic downloaded model, NOT her)",
+    "neutral_pose": "arms down (LeftArm +72deg Z, RightArm -72deg Z from T-pose), legs straight, morphs 0",
+    "pitch_roles": [
+     "spine",
+     "chest",
+     "upper_chest",
+     "neck",
+     "head"
+    ],
+    "pitch_sign": "bow pitch is negative local X rotation on Neve; measured pitch_deg = -sum(2*atan2(x,w)) over pitch_roles",
+    "rest_pose": "T-pose",
+    "roles": {
+     "chest": "Spine1",
+     "clavicle.L": "LeftShoulder",
+     "clavicle.R": "RightShoulder",
+     "eye.L": "LeftEye",
+     "eye.R": "RightEye",
+     "foot.L": "LeftFoot",
+     "foot.R": "RightFoot",
+     "forearm.L": "LeftForeArm",
+     "forearm.R": "RightForeArm",
+     "hand.L": "LeftHand",
+     "hand.R": "RightHand",
+     "head": "Head",
+     "hips": "Hips",
+     "neck": "Neck",
+     "shin.L": "LeftLeg",
+     "shin.R": "RightLeg",
+     "spine": "Spine",
+     "thigh.L": "LeftUpLeg",
+     "thigh.R": "RightUpLeg",
+     "toe.L": "LeftToeBase",
+     "toe.R": "RightToeBase",
+     "upper_arm.L": "LeftArm",
+     "upper_arm.R": "RightArm",
+     "upper_chest": "Spine2"
+    },
+    "track_space": "Blender Z-up world metres, facing +Y, up +Z"
+   },
+   "protocol_sha256": "a62d362d593295aab229c4ee670444586ccbe3d5b47af3e80d33949eac8d6858",
+   "step5_plan": "STAND-IN labelled per protocol 0.2: Step5 executive PASS kept (choosing only); no Step5 plan artifact bytes supplied to builder, so this authored plan caps verdict at PARTIAL",
+   "tolerances": {
+    "amp_ratio": [
+     0.8,
+     1.2
+    ],
+    "duration_frac": 0.1,
+    "key_event_norm": 0.15,
+    "freeze_run_min": 12,
+    "skate_walk_residual_max_m": 0.02,
+    "drift_max_m": 0.02,
+    "repair_rounds_max": 3
+   }
+  },
+  "plan_sha256": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "plan_sha256_recomputed_after": "f2522fe3c4271a892efe0c7ad49b2d61e6ea1c7c9b2ee5651888c28d9d6c1b5b",
+  "input_clean_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "faulted_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "repaired_pose_sha256": "401cd11c1a81ac0a9cdda9ce82da04f9c8440fad36ed332f787f95663b3f4206",
+  "detector": {
+   "detected_class": null,
+   "freeze_span_detected": [
+    24,
+    32
+   ],
+   "localisation_overlap": 1.0
+  },
+  "diagnosis": null,
+  "repair_rounds": [],
+  "rounds_used": 0,
+  "abstained": false,
+  "abstain_reason": null,
+  "repair_inputs_whitelist": [
+   "word",
+   "plan+hash",
+   "diagnosis",
+   "measures",
+   "faulted pose track",
+   "neutral pose from plan"
+  ],
+  "repair_blacklist_attestation": "repair.py imports math/copy only, opens no files; no clean clip/params, injection record, or shuffle seed passed",
+  "pre_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2909,
+   "jump_mean_m": 0.0118,
+   "jump_max_m": 0.0276,
+   "jump_median_m": 0.0107,
+   "freeze_run_frames": 9,
+   "freeze_span": [
+    24,
+    32
+   ],
+   "amplitude": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 1.0,
+   "key_event_norm": 0.5089,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2203,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_measures": {
+   "frames": 57,
+   "duration_s": 2.3333,
+   "max_bone_range_m": 0.2909,
+   "jump_mean_m": 0.0118,
+   "jump_max_m": 0.0276,
+   "jump_median_m": 0.0107,
+   "freeze_run_frames": 9,
+   "freeze_span": [
+    24,
+    32
+   ],
+   "amplitude": 55.0,
+   "amplitude_unit": "deg total pitch",
+   "amp_ratio_vs_plan": 1.0,
+   "key_event_norm": 0.5089,
+   "hello": {
+    "peak_hand_z_m": 0.9139,
+    "amp_above_neutral_m": -0.0011,
+    "reversals_raised": 0,
+    "end_hand_z_m": 0.9057,
+    "key_event_norm": 0.5
+   },
+   "bow": {
+    "peak_pitch_deg": 55.0,
+    "head_forward_m": 0.2203,
+    "head_down_at_peak_m": 0.044,
+    "end_pitch_deg": 0.0,
+    "key_event_norm": 0.5089
+   },
+   "walk": {
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "foot_height_corr": 0.0,
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_stance_speed_mps": null,
+    "skate_residual_max_m": null,
+    "skate_residual_median_m": null,
+    "foot_centroid_y_range_m": 0.0,
+    "foot_centroid_y": [
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296,
+     -0.00296
+    ],
+    "key_event_norm": 0.5
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "post_pass": true,
+  "geometry": {
+   "blender_hashes": [
+    "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+   ],
+   "vertex_count": 5915,
+   "face_count": 9101,
+   "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+   "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+   "sketch_file_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "sketch_file_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+   "morph_max_abs": 0.0,
+   "audit_bone_max_dev": 0.0
+  },
+  "solar_cells": {
+   "C1_detection": {
+    "state": "charged",
+    "evidence": "detected=None injected=clean"
+   },
+   "C2_diagnosis": {
+    "state": "charged",
+    "evidence": "diagnosis=None"
+   },
+   "C3_repair": {
+    "state": "charged",
+    "evidence": "post_pass=True abstained=False"
+   },
+   "C4_non_damage": {
+    "state": "charged",
+    "evidence": "geometry hashes identical"
+   },
+   "C5_ledger": {
+    "state": "charged",
+    "evidence": "ledger fields complete, real plan hash, sessions recorded (not distinct: D5)"
+   }
+  },
+  "builder_session": "7840e72d-21cb-4db0-beab-e204ddd69e9b",
+  "verifier_session": "UNKNOWN (protocol author session id not in builder handoff)",
+  "scorer_version": "1.0.0",
+  "scorer_sha256": "adf3d4143ca303c38e6781249e39e1bf5439a274175bf8b6da50b486f778a287",
+  "timestamp": 1797806881.758,
+  "verdict": {
+   "word": "bow",
+   "fault": "clean",
+   "verdict": "PASS",
+   "reasons": []
+  }
+ }
+}
