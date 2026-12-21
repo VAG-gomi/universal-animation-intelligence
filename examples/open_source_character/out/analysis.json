@@ -1,0 +1,134 @@
+{
+ "scores": {
+  "hello": {
+   "hand_max_z": 1.8,
+   "above_shoulder_1.35": true,
+   "reversals": 9,
+   "pass": true
+  },
+  "walk": {
+   "foot_corr": -0.983,
+   "foot_y_range_L": 0.893,
+   "bob_m": 0.0194,
+   "pass": true
+  },
+  "bow": {
+   "head_forward_m": 0.259,
+   "head_drop_m": 0.07,
+   "hold_s": 1.12,
+   "pass": true
+  }
+ },
+ "controls": {
+  "hello": {
+   "shuffled": {
+    "hand_max_z": 1.8,
+    "above_shoulder_1.35": true,
+    "reversals": 34,
+    "pass": true
+   },
+   "freeze": {
+    "hand_max_z": 1.433,
+    "above_shoulder_1.35": false,
+    "reversals": 0,
+    "pass": false
+   }
+  },
+  "walk": {
+   "shuffled": {
+    "foot_corr": -0.983,
+    "foot_y_range_L": 0.893,
+    "bob_m": 0.0194,
+    "pass": true
+   },
+   "freeze": {
+    "foot_corr": 0.0,
+    "foot_y_range_L": 0.0,
+    "bob_m": 0,
+    "pass": false
+   }
+  },
+  "bow": {
+   "shuffled": {
+    "head_forward_m": 0.247,
+    "head_drop_m": 0.071,
+    "hold_s": 1.12,
+    "pass": true
+   },
+   "freeze": {
+    "head_forward_m": 0.0,
+    "head_drop_m": 0.0,
+    "hold_s": 0.0,
+    "pass": false
+   }
+  },
+  "wrong_word": {
+   "walk_as_bow": {
+    "head_forward_m": 0.0,
+    "head_drop_m": 0.019,
+    "hold_s": 0.0,
+    "pass": false
+   },
+   "bow_as_walk": {
+    "foot_corr": 0.0,
+    "foot_y_range_L": 0.0,
+    "bob_m": 0,
+    "pass": false
+   },
+   "hello_as_walk": {
+    "foot_corr": 0.0,
+    "foot_y_range_L": 0.0,
+    "bob_m": 0,
+    "pass": false
+   }
+  }
+ },
+ "bends": {
+  "elbow120": {
+   "p95": 1.0,
+   "max": 2.107
+  },
+  "knee120": {
+   "p95": 1.0,
+   "max": 1.538
+  },
+  "shoulder_overhead": {
+   "p95": 1.0,
+   "max": 3.272
+  },
+  "hip90": {
+   "p95": 1.0,
+   "max": 6.984
+  },
+  "neck_turn60": {
+   "p95": 1.009,
+   "max": 1.435
+  },
+  "wrist60": {
+   "p95": 1.0,
+   "max": 1.588
+  },
+  "ankle40": {
+   "p95": 1.0,
+   "max": 1.4
+  },
+  "spine40": {
+   "p95": 1.0,
+   "max": 1.368
+  },
+  "forearm_twist90": {
+   "p95": 1.0,
+   "max": 1.769
+  }
+ },
+ "abstain": {
+  "dance_frames": 0,
+  "sit_frames": 0,
+  "unknown_frames": 0
+ },
+ "actions": [
+  "bow",
+  "hello",
+  "walk"
+ ]
+}

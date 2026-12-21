@@ -1,0 +1,21 @@
+{
+ "source": "workspace/user/files/anime_cardigan_character_rigged_0_7yz3.glb",
+ "sha256": "be66c5cfcbf54eb3f1956f5c86e778c44bcfc3875054cb6b4093f7aaf75049db",
+ "size_bytes": 3538480,
+ "gltf_version": "2.0",
+ "generator": "Sketch-to-GLB procedural character build",
+ "meshes": 1, "primitives": 7, "vertices": 25170, "triangles": 48976,
+ "materials": ["Skin","Hair","Cardigan","Plaid","Shoe","Eye","Detail"],
+ "textures": "7 embedded PNG 512x512",
+ "bones_17": ["hips","spine","chest","neck","head","upper_arm.L","lower_arm.L","hand.L","upper_arm.R","lower_arm.R","hand.R","upper_leg.L","lower_leg.L","foot.L","upper_leg.R","lower_leg.R","foot.R"],
+ "animations_in_file": 0,
+ "weights": {"sum_min":1.0,"sum_max":1.0,"unweighted":0,"rigid_gt_0.99_frac":0.9847,"multi_bone_gt_0.01_frac":0.0153,"median_max_weight":1.0},
+ "bbox_upright_m": {"x":[-0.566,0.566],"y_depth":[-0.168,0.168],"z_height":[0.016,1.713]},
+ "deviation_axis": "File stores Z-up inside glTF (spec Y-up): Blender/other glTF viewers lay her along -Y. Test rotated armature -90deg X upright; no mesh edit.",
+ "clips_authored_in_test": {"hello":{"frames":58,"duration_s":2.42,"hand_z_rest_max_end":[1.055,1.7465,1.055],"hand_x_reversals":9},
+  "walk":{"frames":58,"duration_s":2.42,"cycles":2,"foot_y_corr":-0.95,"hand_vs_same_foot_y_corr":-0.946,"root_bob_m":0.0175,"foot_y_range_m":0.585},
+  "bow":{"frames":58,"duration_s":2.42,"pitch_deg_spine_chest_neck_head":[16,20,8,6],"head_z_rest_min_end":[1.515,1.4467,1.515],"head_forward_y":-0.2367,"hold_t":[0.35,0.60]}},
+ "dance_sit_clips": 0,
+ "render_note": "Stills Eevee textured+untextured; clip frames Workbench FLAT/TEXTURE (Eevee ~7s/frame too slow), declared deviation.",
+ "owner_eye": "UNJUDGED", "likeness": "UNKNOWN", "acting": "not claimed"
+}

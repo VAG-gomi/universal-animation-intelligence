@@ -1,0 +1,98 @@
+{
+  "freeze_hash": "498b6702635dffabcafee7e3399d4392ae26b5890865eef6dea086cc10e1965a",
+  "seed": 80863077491549,
+  "n": 240,
+  "family_ok": {
+    "1": [
+      40,
+      40
+    ],
+    "2": [
+      40,
+      40
+    ],
+    "3": [
+      40,
+      40
+    ],
+    "4": [
+      40,
+      40
+    ],
+    "5": [
+      40,
+      40
+    ],
+    "6": [
+      40,
+      40
+    ]
+  },
+  "true_ok": 240,
+  "true_rate": 1.0,
+  "controls_ok": {
+    "wrong_route": 16,
+    "fixed_pipeline": 38,
+    "always_max": 240,
+    "always_min": 74
+  },
+  "control_rates": {
+    "wrong_route": 0.06666666666666667,
+    "fixed_pipeline": 0.15833333333333333,
+    "always_max": 1.0,
+    "always_min": 0.30833333333333335
+  },
+  "median_cost": 5.0,
+  "control_median_cost": {
+    "wrong_route": 5.0,
+    "fixed_pipeline": 5.0,
+    "always_max": 10.0,
+    "always_min": 2.5
+  },
+  "easy_median": 1.0,
+  "hard_median": 6.0,
+  "locality_unaffected": 40,
+  "locality_median_ratio": 0.2,
+  "c6_priority_shuffled": [
+    0,
+    34
+  ],
+  "invariance": [
+    120,
+    120
+  ],
+  "newborn_checks": {
+    "local_plan": true,
+    "visual_swap_same_route": true,
+    "unknown_abstain": true,
+    "physics_abstain": true,
+    "camera_abstain": true,
+    "practise_schedule": true,
+    "no_chunk_abstain": true,
+    "hash_mismatch_abstain": true,
+    "magnitude_abstain": true
+  },
+  "failures": [],
+  "capacity": "deterministic rules: priority 5 classes, forbidden 4 caps, tier rule 1, routing cheapest-capable; no learned params, no task lookup",
+  "c4_hard": [
+    0,
+    20,
+    20
+  ],
+  "bars": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "C1_wrong_route": true,
+    "C2_fixed": true,
+    "C3_always_max": true,
+    "C4_always_min_hard": true,
+    "C6_priority": true,
+    "invariance": true,
+    "newborn": true
+  },
+  "pass": true
+}

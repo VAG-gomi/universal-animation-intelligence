@@ -1,0 +1,859 @@
+{
+ "verdict": "FAIL",
+ "tau": {
+  "bow-arrive": 0.0869,
+  "bow-return": 0.0374,
+  "wave-while-walking": -9.0,
+  "walk-gait": 0.3605,
+  "crouch": 0.249,
+  "raise-right-arm": -0.149,
+  "jump": 0.0526
+ },
+ "library": 1478,
+ "dev": 134,
+ "trials": {
+  "bow-arrive": {
+   "word": "bow-arrive",
+   "answered": false,
+   "abstain_reasons": [
+    "qualitative gate fail"
+   ],
+   "best_idx": 1067,
+   "best_label": "D2_Wait",
+   "score": 0.4508,
+   "rival_score": 0.4249,
+   "tau": 0.0869,
+   "selector_feats": {
+    "head_vy_early": -0.0374,
+    "chest_vy_early": -0.0119,
+    "ank_sp_early": 0.0062,
+    "wrist_sp_early": 0.0298,
+    "ankle_phase_early": -0.9914,
+    "wrist_zc_early": 2.0,
+    "wrist_h_early": -0.2809,
+    "head_y_early": -0.0228,
+    "knee_rel_early": -0.2896,
+    "rw_vy_early": -0.0233,
+    "rwh_early": -0.2809,
+    "ank_vy_early": 0.0055
+   },
+   "expected": "abstain",
+   "semantic": "WRONG",
+   "semantic_pass": true,
+   "endcheck_pass": false,
+   "endcheck_rows": [
+    {
+     "feature": "head_y_disp",
+     "op": "<=",
+     "threshold": -0.1,
+     "value": -0.2789,
+     "passed": true
+    },
+    {
+     "feature": "chest_y_disp",
+     "op": "<=",
+     "threshold": -0.03,
+     "value": -0.0891,
+     "passed": true
+    },
+    {
+     "feature": "head_horiz_disp",
+     "op": ">=",
+     "threshold": 0.04,
+     "value": -0.0226,
+     "passed": false
+    },
+    {
+     "feature": "ankle_exc",
+     "op": "<=",
+     "threshold": 0.35,
+     "value": 0.06,
+     "passed": true
+    },
+    {
+     "feature": "head_y_end",
+     "op": "<=",
+     "threshold": 0.3,
+     "value": -0.1445,
+     "passed": true
+    }
+   ],
+   "prevalence": 0.0061,
+   "shuffled_word": "walk-gait",
+   "shuffled": {
+    "word": "walk-gait",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 986,
+    "best_label": "C14_RunTurnRight90",
+    "score": 0.751,
+    "rival_score": 0.7057,
+    "tau": 0.3605,
+    "selector_feats": {
+     "head_vy_early": -0.0003,
+     "chest_vy_early": 0.0003,
+     "ank_sp_early": 0.0325,
+     "wrist_sp_early": 0.0289,
+     "ankle_phase_early": 0.9508,
+     "wrist_zc_early": 1.0,
+     "wrist_h_early": -0.2715,
+     "head_y_early": 0.4052,
+     "knee_rel_early": -0.2979,
+     "rw_vy_early": 0.0068,
+     "rwh_early": -0.2715,
+     "ank_vy_early": 0.0073
+    }
+   },
+   "wrong_word": "bow-return",
+   "wrong": {
+    "word": "bow-return",
+    "answered": false,
+    "abstain_reasons": [
+     "qualitative gate fail"
+    ],
+    "best_idx": 670,
+    "best_label": "A10_LieToCrouch",
+    "score": 0.4933,
+    "rival_score": 0.3977,
+    "tau": 0.0374,
+    "selector_feats": {
+     "head_vy_early": 0.0479,
+     "chest_vy_early": 0.0179,
+     "ank_sp_early": 0.0552,
+     "wrist_sp_early": 0.0543,
+     "ankle_phase_early": -0.972,
+     "wrist_zc_early": 3.0,
+     "wrist_h_early": -0.4298,
+     "head_y_early": 0.0246,
+     "knee_rel_early": -0.3048,
+     "rw_vy_early": 0.0396,
+     "rwh_early": -0.4298,
+     "ank_vy_early": 0.0287
+    }
+   }
+  },
+  "bow-return": {
+   "word": "bow-return",
+   "answered": false,
+   "abstain_reasons": [
+    "qualitative gate fail"
+   ],
+   "best_idx": 670,
+   "best_label": "A10_LieToCrouch",
+   "score": 0.4933,
+   "rival_score": 0.3977,
+   "tau": 0.0374,
+   "selector_feats": {
+    "head_vy_early": 0.0479,
+    "chest_vy_early": 0.0179,
+    "ank_sp_early": 0.0552,
+    "wrist_sp_early": 0.0543,
+    "ankle_phase_early": -0.972,
+    "wrist_zc_early": 3.0,
+    "wrist_h_early": -0.4298,
+    "head_y_early": 0.0246,
+    "knee_rel_early": -0.3048,
+    "rw_vy_early": 0.0396,
+    "rwh_early": -0.4298,
+    "ank_vy_early": 0.0287
+   },
+   "expected": "abstain",
+   "semantic": "WRONG",
+   "semantic_pass": true,
+   "endcheck_pass": false,
+   "endcheck_rows": [
+    {
+     "feature": "head_y_disp",
+     "op": ">=",
+     "threshold": 0.1,
+     "value": 0.4709,
+     "passed": true
+    },
+    {
+     "feature": "chest_y_disp",
+     "op": ">=",
+     "threshold": 0.03,
+     "value": 0.1444,
+     "passed": true
+    },
+    {
+     "feature": "head_horiz_disp",
+     "op": "<=",
+     "threshold": -0.02,
+     "value": -0.0863,
+     "passed": true
+    },
+    {
+     "feature": "ankle_exc",
+     "op": "<=",
+     "threshold": 0.45,
+     "value": 0.5417,
+     "passed": false
+    },
+    {
+     "feature": "head_y_end",
+     "op": ">=",
+     "threshold": 0.32,
+     "value": 0.309,
+     "passed": false
+    }
+   ],
+   "prevalence": 0.0074,
+   "shuffled_word": "crouch",
+   "shuffled": {
+    "word": "crouch",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 1171,
+    "best_label": "D6_CartWheel",
+    "score": 0.562,
+    "rival_score": 0.4261,
+    "tau": 0.249,
+    "selector_feats": {
+     "head_vy_early": -0.0228,
+     "chest_vy_early": -0.0142,
+     "ank_sp_early": 0.2619,
+     "wrist_sp_early": 0.1217,
+     "ankle_phase_early": 0.7517,
+     "wrist_zc_early": 2.0,
+     "wrist_h_early": -0.215,
+     "head_y_early": -0.2501,
+     "knee_rel_early": 0.0379,
+     "rw_vy_early": -0.0678,
+     "rwh_early": -0.215,
+     "ank_vy_early": -0.0458
+    }
+   },
+   "wrong_word": "bow-arrive",
+   "wrong": {
+    "word": "bow-arrive",
+    "answered": false,
+    "abstain_reasons": [
+     "qualitative gate fail"
+    ],
+    "best_idx": 1067,
+    "best_label": "D2_Wait",
+    "score": 0.4508,
+    "rival_score": 0.4249,
+    "tau": 0.0869,
+    "selector_feats": {
+     "head_vy_early": -0.0374,
+     "chest_vy_early": -0.0119,
+     "ank_sp_early": 0.0062,
+     "wrist_sp_early": 0.0298,
+     "ankle_phase_early": -0.9914,
+     "wrist_zc_early": 2.0,
+     "wrist_h_early": -0.2809,
+     "head_y_early": -0.0228,
+     "knee_rel_early": -0.2896,
+     "rw_vy_early": -0.0233,
+     "rwh_early": -0.2809,
+     "ank_vy_early": 0.0055
+    }
+   }
+  },
+  "wave-while-walking": {
+   "word": "wave-while-walking",
+   "answered": true,
+   "abstain_reasons": [],
+   "best_idx": 498,
+   "best_label": "Waving_FW",
+   "score": 1.143,
+   "rival_score": 0.8384,
+   "tau": -9.0,
+   "selector_feats": {
+    "head_vy_early": 0.0001,
+    "chest_vy_early": -0.0001,
+    "ank_sp_early": 0.0393,
+    "wrist_sp_early": 0.0297,
+    "ankle_phase_early": 0.6998,
+    "wrist_zc_early": 4.0,
+    "wrist_h_early": -0.1301,
+    "head_y_early": 0.4179,
+    "knee_rel_early": -0.2822,
+    "rw_vy_early": -0.0218,
+    "rwh_early": -0.1301,
+    "ank_vy_early": -0.004
+   },
+   "expected": "answer",
+   "semantic": "EXACT",
+   "semantic_pass": true,
+   "endcheck_pass": true,
+   "endcheck_rows": [
+    {
+     "feature": "wrist_y_rel_max",
+     "op": ">=",
+     "threshold": -0.12,
+     "value": -0.081,
+     "passed": true
+    },
+    {
+     "feature": "osc_max",
+     "op": ">=",
+     "threshold": 2,
+     "value": 2,
+     "passed": true
+    },
+    {
+     "feature": "ankle_exc",
+     "op": ">=",
+     "threshold": 0.35,
+     "value": 0.5642,
+     "passed": true
+    },
+    {
+     "feature": "wrist_exc_max",
+     "op": ">=",
+     "threshold": 0.25,
+     "value": 0.5715,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.35,
+     "value": 0.4171,
+     "passed": true
+    }
+   ],
+   "prevalence": 0.0961,
+   "shuffled_word": "raise-right-arm",
+   "shuffled": {
+    "word": "raise-right-arm",
+    "answered": false,
+    "abstain_reasons": [
+     "qualitative gate fail"
+    ],
+    "best_idx": 1156,
+    "best_label": "D5_RandomStuff2",
+    "score": 1.0006,
+    "rival_score": 0.7094,
+    "tau": -0.149,
+    "selector_feats": {
+     "head_vy_early": 0.0369,
+     "chest_vy_early": 0.0098,
+     "ank_sp_early": 0.0377,
+     "wrist_sp_early": 0.2223,
+     "ankle_phase_early": -0.4706,
+     "wrist_zc_early": 1.0,
+     "wrist_h_early": 0.0294,
+     "head_y_early": 0.3355,
+     "knee_rel_early": -0.2924,
+     "rw_vy_early": 0.0942,
+     "rwh_early": 0.0294,
+     "ank_vy_early": -0.021
+    }
+   },
+   "wrong_word": "crouch",
+   "wrong": {
+    "word": "crouch",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 1171,
+    "best_label": "D6_CartWheel",
+    "score": 0.562,
+    "rival_score": 0.4261,
+    "tau": 0.249,
+    "selector_feats": {
+     "head_vy_early": -0.0228,
+     "chest_vy_early": -0.0142,
+     "ank_sp_early": 0.2619,
+     "wrist_sp_early": 0.1217,
+     "ankle_phase_early": 0.7517,
+     "wrist_zc_early": 2.0,
+     "wrist_h_early": -0.215,
+     "head_y_early": -0.2501,
+     "knee_rel_early": 0.0379,
+     "rw_vy_early": -0.0678,
+     "rwh_early": -0.215,
+     "ank_vy_early": -0.0458
+    }
+   }
+  },
+  "walk-gait": {
+   "word": "walk-gait",
+   "answered": true,
+   "abstain_reasons": [],
+   "best_idx": 986,
+   "best_label": "C14_RunTurnRight90",
+   "score": 0.751,
+   "rival_score": 0.7057,
+   "tau": 0.3605,
+   "selector_feats": {
+    "head_vy_early": -0.0003,
+    "chest_vy_early": 0.0003,
+    "ank_sp_early": 0.0325,
+    "wrist_sp_early": 0.0289,
+    "ankle_phase_early": 0.9508,
+    "wrist_zc_early": 1.0,
+    "wrist_h_early": -0.2715,
+    "head_y_early": 0.4052,
+    "knee_rel_early": -0.2979,
+    "rw_vy_early": 0.0068,
+    "rwh_early": -0.2715,
+    "ank_vy_early": 0.0073
+   },
+   "expected": "answer",
+   "semantic": "WRONG",
+   "semantic_pass": false,
+   "endcheck_pass": false,
+   "endcheck_rows": [
+    {
+     "feature": "ankle_exc_min",
+     "op": ">=",
+     "threshold": 0.4,
+     "value": 0.8069,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.35,
+     "value": 0.4008,
+     "passed": true
+    },
+    {
+     "feature": "total_exc",
+     "op": "<=",
+     "threshold": 0.45,
+     "value": 0.3712,
+     "passed": true
+    },
+    {
+     "feature": "ankle_y_rise",
+     "op": "<=",
+     "threshold": 0.12,
+     "value": 0.1228,
+     "passed": false
+    }
+   ],
+   "prevalence": 0.4648,
+   "shuffled_word": "jump",
+   "shuffled": {
+    "word": "jump",
+    "answered": false,
+    "abstain_reasons": [
+     "qualitative gate fail"
+    ],
+    "best_idx": 1155,
+    "best_label": "D5_RandomStuff2",
+    "score": 0.8831,
+    "rival_score": 0.5267,
+    "tau": 0.0526,
+    "selector_feats": {
+     "head_vy_early": -0.068,
+     "chest_vy_early": -0.0336,
+     "ank_sp_early": 0.242,
+     "wrist_sp_early": 0.1786,
+     "ankle_phase_early": 0.2672,
+     "wrist_zc_early": 1.0,
+     "wrist_h_early": -0.1371,
+     "head_y_early": -0.1809,
+     "knee_rel_early": -0.0484,
+     "rw_vy_early": -0.1276,
+     "rwh_early": -0.1371,
+     "ank_vy_early": 0.1223
+    }
+   },
+   "wrong_word": "crouch",
+   "wrong": {
+    "word": "crouch",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 1171,
+    "best_label": "D6_CartWheel",
+    "score": 0.562,
+    "rival_score": 0.4261,
+    "tau": 0.249,
+    "selector_feats": {
+     "head_vy_early": -0.0228,
+     "chest_vy_early": -0.0142,
+     "ank_sp_early": 0.2619,
+     "wrist_sp_early": 0.1217,
+     "ankle_phase_early": 0.7517,
+     "wrist_zc_early": 2.0,
+     "wrist_h_early": -0.215,
+     "head_y_early": -0.2501,
+     "knee_rel_early": 0.0379,
+     "rw_vy_early": -0.0678,
+     "rwh_early": -0.215,
+     "ank_vy_early": -0.0458
+    }
+   }
+  },
+  "crouch": {
+   "word": "crouch",
+   "answered": true,
+   "abstain_reasons": [],
+   "best_idx": 1171,
+   "best_label": "D6_CartWheel",
+   "score": 0.562,
+   "rival_score": 0.4261,
+   "tau": 0.249,
+   "selector_feats": {
+    "head_vy_early": -0.0228,
+    "chest_vy_early": -0.0142,
+    "ank_sp_early": 0.2619,
+    "wrist_sp_early": 0.1217,
+    "ankle_phase_early": 0.7517,
+    "wrist_zc_early": 2.0,
+    "wrist_h_early": -0.215,
+    "head_y_early": -0.2501,
+    "knee_rel_early": 0.0379,
+    "rw_vy_early": -0.0678,
+    "rwh_early": -0.215,
+    "ank_vy_early": -0.0458
+   },
+   "expected": "answer",
+   "semantic": "WRONG",
+   "semantic_pass": false,
+   "endcheck_pass": false,
+   "endcheck_rows": [
+    {
+     "feature": "head_y_mean",
+     "op": "<=",
+     "threshold": 0.3,
+     "value": -0.1482,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.15,
+     "value": -0.1482,
+     "passed": false
+    },
+    {
+     "feature": "knee_y_mean",
+     "op": ">=",
+     "threshold": -0.26,
+     "value": -0.0449,
+     "passed": true
+    },
+    {
+     "feature": "ankle_exc",
+     "op": "<=",
+     "threshold": 0.8,
+     "value": 3.106,
+     "passed": false
+    }
+   ],
+   "prevalence": 0.0183,
+   "shuffled_word": "bow-arrive",
+   "shuffled": {
+    "word": "bow-arrive",
+    "answered": false,
+    "abstain_reasons": [
+     "qualitative gate fail"
+    ],
+    "best_idx": 1067,
+    "best_label": "D2_Wait",
+    "score": 0.4508,
+    "rival_score": 0.4249,
+    "tau": 0.0869,
+    "selector_feats": {
+     "head_vy_early": -0.0374,
+     "chest_vy_early": -0.0119,
+     "ank_sp_early": 0.0062,
+     "wrist_sp_early": 0.0298,
+     "ankle_phase_early": -0.9914,
+     "wrist_zc_early": 2.0,
+     "wrist_h_early": -0.2809,
+     "head_y_early": -0.0228,
+     "knee_rel_early": -0.2896,
+     "rw_vy_early": -0.0233,
+     "rwh_early": -0.2809,
+     "ank_vy_early": 0.0055
+    }
+   },
+   "wrong_word": "walk-gait",
+   "wrong": {
+    "word": "walk-gait",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 986,
+    "best_label": "C14_RunTurnRight90",
+    "score": 0.751,
+    "rival_score": 0.7057,
+    "tau": 0.3605,
+    "selector_feats": {
+     "head_vy_early": -0.0003,
+     "chest_vy_early": 0.0003,
+     "ank_sp_early": 0.0325,
+     "wrist_sp_early": 0.0289,
+     "ankle_phase_early": 0.9508,
+     "wrist_zc_early": 1.0,
+     "wrist_h_early": -0.2715,
+     "head_y_early": 0.4052,
+     "knee_rel_early": -0.2979,
+     "rw_vy_early": 0.0068,
+     "rwh_early": -0.2715,
+     "ank_vy_early": 0.0073
+    }
+   }
+  },
+  "raise-right-arm": {
+   "word": "raise-right-arm",
+   "answered": false,
+   "abstain_reasons": [
+    "qualitative gate fail"
+   ],
+   "best_idx": 1156,
+   "best_label": "D5_RandomStuff2",
+   "score": 1.0006,
+   "rival_score": 0.7094,
+   "tau": -0.149,
+   "selector_feats": {
+    "head_vy_early": 0.0369,
+    "chest_vy_early": 0.0098,
+    "ank_sp_early": 0.0377,
+    "wrist_sp_early": 0.2223,
+    "ankle_phase_early": -0.4706,
+    "wrist_zc_early": 1.0,
+    "wrist_h_early": 0.0294,
+    "head_y_early": 0.3355,
+    "knee_rel_early": -0.2924,
+    "rw_vy_early": 0.0942,
+    "rwh_early": 0.0294,
+    "ank_vy_early": -0.021
+   },
+   "expected": "abstain",
+   "semantic": "WRONG",
+   "semantic_pass": true,
+   "endcheck_pass": false,
+   "endcheck_rows": [
+    {
+     "feature": "r_wrist_y_rel_mean",
+     "op": ">=",
+     "threshold": -0.1,
+     "value": -0.0823,
+     "passed": true
+    },
+    {
+     "feature": "r_wrist_sh_dist",
+     "op": ">=",
+     "threshold": 0.22,
+     "value": 0.3019,
+     "passed": true
+    },
+    {
+     "feature": "l_wrist_y_rel_max",
+     "op": "<=",
+     "threshold": -0.12,
+     "value": 0.191,
+     "passed": false
+    },
+    {
+     "feature": "osc_r",
+     "op": "<=",
+     "threshold": 2,
+     "value": 1,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.3,
+     "value": 0.3673,
+     "passed": true
+    }
+   ],
+   "prevalence": 0.0,
+   "shuffled_word": "bow-return",
+   "shuffled": {
+    "word": "bow-return",
+    "answered": false,
+    "abstain_reasons": [
+     "qualitative gate fail"
+    ],
+    "best_idx": 670,
+    "best_label": "A10_LieToCrouch",
+    "score": 0.4933,
+    "rival_score": 0.3977,
+    "tau": 0.0374,
+    "selector_feats": {
+     "head_vy_early": 0.0479,
+     "chest_vy_early": 0.0179,
+     "ank_sp_early": 0.0552,
+     "wrist_sp_early": 0.0543,
+     "ankle_phase_early": -0.972,
+     "wrist_zc_early": 3.0,
+     "wrist_h_early": -0.4298,
+     "head_y_early": 0.0246,
+     "knee_rel_early": -0.3048,
+     "rw_vy_early": 0.0396,
+     "rwh_early": -0.4298,
+     "ank_vy_early": 0.0287
+    }
+   },
+   "wrong_word": "crouch",
+   "wrong": {
+    "word": "crouch",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 1171,
+    "best_label": "D6_CartWheel",
+    "score": 0.562,
+    "rival_score": 0.4261,
+    "tau": 0.249,
+    "selector_feats": {
+     "head_vy_early": -0.0228,
+     "chest_vy_early": -0.0142,
+     "ank_sp_early": 0.2619,
+     "wrist_sp_early": 0.1217,
+     "ankle_phase_early": 0.7517,
+     "wrist_zc_early": 2.0,
+     "wrist_h_early": -0.215,
+     "head_y_early": -0.2501,
+     "knee_rel_early": 0.0379,
+     "rw_vy_early": -0.0678,
+     "rwh_early": -0.215,
+     "ank_vy_early": -0.0458
+    }
+   }
+  },
+  "jump": {
+   "word": "jump",
+   "answered": false,
+   "abstain_reasons": [
+    "qualitative gate fail"
+   ],
+   "best_idx": 1155,
+   "best_label": "D5_RandomStuff2",
+   "score": 0.8831,
+   "rival_score": 0.5267,
+   "tau": 0.0526,
+   "selector_feats": {
+    "head_vy_early": -0.068,
+    "chest_vy_early": -0.0336,
+    "ank_sp_early": 0.242,
+    "wrist_sp_early": 0.1786,
+    "ankle_phase_early": 0.2672,
+    "wrist_zc_early": 1.0,
+    "wrist_h_early": -0.1371,
+    "head_y_early": -0.1809,
+    "knee_rel_early": -0.0484,
+    "rw_vy_early": -0.1276,
+    "rwh_early": -0.1371,
+    "ank_vy_early": 0.1223
+   },
+   "expected": "abstain",
+   "semantic": "WRONG",
+   "semantic_pass": true,
+   "endcheck_pass": false,
+   "endcheck_rows": [
+    {
+     "feature": "ankle_y_rise",
+     "op": ">=",
+     "threshold": 0.1,
+     "value": 1.0796,
+     "passed": true
+    },
+    {
+     "feature": "ankle_y_disp",
+     "op": "<=",
+     "threshold": 0.12,
+     "value": 0.0982,
+     "passed": true
+    },
+    {
+     "feature": "ankle_exc",
+     "op": ">=",
+     "threshold": 0.3,
+     "value": 3.3729,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.3,
+     "value": -0.1682,
+     "passed": false
+    }
+   ],
+   "prevalence": 0.0419,
+   "shuffled_word": "wave-while-walking",
+   "shuffled": {
+    "word": "wave-while-walking",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 498,
+    "best_label": "Waving_FW",
+    "score": 1.143,
+    "rival_score": 0.8384,
+    "tau": -9.0,
+    "selector_feats": {
+     "head_vy_early": 0.0001,
+     "chest_vy_early": -0.0001,
+     "ank_sp_early": 0.0393,
+     "wrist_sp_early": 0.0297,
+     "ankle_phase_early": 0.6998,
+     "wrist_zc_early": 4.0,
+     "wrist_h_early": -0.1301,
+     "head_y_early": 0.4179,
+     "knee_rel_early": -0.2822,
+     "rw_vy_early": -0.0218,
+     "rwh_early": -0.1301,
+     "ank_vy_early": -0.004
+    }
+   },
+   "wrong_word": "crouch",
+   "wrong": {
+    "word": "crouch",
+    "answered": true,
+    "abstain_reasons": [],
+    "best_idx": 1171,
+    "best_label": "D6_CartWheel",
+    "score": 0.562,
+    "rival_score": 0.4261,
+    "tau": 0.249,
+    "selector_feats": {
+     "head_vy_early": -0.0228,
+     "chest_vy_early": -0.0142,
+     "ank_sp_early": 0.2619,
+     "wrist_sp_early": 0.1217,
+     "ankle_phase_early": 0.7517,
+     "wrist_zc_early": 2.0,
+     "wrist_h_early": -0.215,
+     "head_y_early": -0.2501,
+     "knee_rel_early": 0.0379,
+     "rw_vy_early": -0.0678,
+     "rwh_early": -0.215,
+     "ank_vy_early": -0.0458
+    }
+   }
+  }
+ },
+ "fresh": {
+  "Male2_D14_ReadyToCrouch.bvh": {
+   "word": "crouch",
+   "frames": 50,
+   "windows": 8,
+   "true_pass_starts": [
+    25,
+    30,
+    35
+   ],
+   "wrong_walk_pass": 0,
+   "wrong_jump_pass": 0
+  },
+  "Male2_D13_CrouchToReady.bvh": {
+   "word": "crouch",
+   "frames": 57,
+   "windows": 9,
+   "true_pass_starts": [
+    0,
+    5,
+    10
+   ],
+   "wrong_walk_pass": 0,
+   "wrong_jump_pass": 0
+  }
+ },
+ "probes": {
+  "hello": "abstain (no packet)",
+  "dance": "abstain (no packet)",
+  "sit": "abstain (no packet)"
+ },
+ "bounds": "owner blind UNJUDGED; fresh bow/jump/wave NOT ESTABLISHED; not acting/likeness; CMU excluded"
+}

@@ -1,0 +1,380 @@
+{
+ "canon_joints": [
+  "hips",
+  "spine",
+  "chest",
+  "neck",
+  "head",
+  "l_shoulder",
+  "l_elbow",
+  "l_wrist",
+  "r_shoulder",
+  "r_elbow",
+  "r_wrist",
+  "l_hip",
+  "l_knee",
+  "l_ankle",
+  "r_hip",
+  "r_knee",
+  "r_ankle"
+ ],
+ "target_fps": 15,
+ "hello": "ABSTAIN - wave_hello is wave motor form, not separate hello class",
+ "duplicate_excluded": "106_16 byte-identical sha256 to 141_16, excluded",
+ "clips": [
+  {
+   "id": "141_16",
+   "label": "wave_hello",
+   "person_cluster": "cmu141",
+   "split": "train",
+   "burned": false,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/141/141_16.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "sha256_raw": "d428d2c4fa8873d077537567ad32c95b9687a479a10522d314b203fddea37daf",
+   "bytes_raw": 233582,
+   "frames_raw": 300,
+   "frames_15fps": 38,
+   "fps_out": 15.000060000240001,
+   "sections_W15": 2
+  },
+  {
+   "id": "111_02",
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/111/111_02.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "sha256_raw": "a6af93afd07ec627725546296fc21767f8760fbc2eccc46f8bed2d88d78cd41e",
+   "bytes_raw": 317625,
+   "frames_raw": 424,
+   "frames_15fps": 53,
+   "fps_out": 15.000060000240001,
+   "sections_W15": 3
+  },
+  {
+   "id": "113_02",
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/113/113_02.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "sha256_raw": "ec649ab14591024b80d3d6514ae25c2898411357e22c1fe2c90ae5855042deee",
+   "bytes_raw": 406654,
+   "frames_raw": 530,
+   "frames_15fps": 67,
+   "fps_out": 15.000060000240001,
+   "sections_W15": 4
+  },
+  {
+   "id": "113_27",
+   "label": "wave",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/113/113_27.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "sha256_raw": "fa589f0dabd1a5a56430f047622279cd91a28ea9466baf6bad2b331f87409833",
+   "bytes_raw": 273941,
+   "frames_raw": 358,
+   "frames_15fps": 45,
+   "fps_out": 15.000060000240001,
+   "sections_W15": 3
+  },
+  {
+   "id": "111_37",
+   "label": "wave",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/111/111_37.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "sha256_raw": "96578c5750c486a25b6cd2b39beae88fd04829e925992f9e6f3e3629b95b046f",
+   "bytes_raw": 245301,
+   "frames_raw": 325,
+   "frames_15fps": 41,
+   "fps_out": 15.000060000240001,
+   "sections_W15": 2
+  },
+  {
+   "id": "Male2_D7_WalkToBow",
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true,
+   "source": "ACCAD Male2_bvh.zip on disk",
+   "licence": "CC BY 3.0",
+   "sha256_raw": "4799a559b2360b0fd010918faa9ad9abc20042d5f4516ea6ef9e038c5bdf36a8",
+   "bytes_raw": 111306,
+   "frames_raw": 183,
+   "frames_15fps": 91,
+   "fps_out": 15.000015000014999,
+   "sections_W15": 6
+  },
+  {
+   "id": "Male2_D8_BowToReady",
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true,
+   "source": "ACCAD Male2_bvh.zip on disk",
+   "licence": "CC BY 3.0",
+   "sha256_raw": "5da9be08c24df8523e026821c1a339de7ddfb8272f112c417d5673c52bbce7da",
+   "bytes_raw": 79371,
+   "frames_raw": 129,
+   "frames_15fps": 64,
+   "fps_out": 15.000015000014999,
+   "sections_W15": 4
+  }
+ ],
+ "sections": [
+  {
+   "clip": "141_16",
+   "start": 0,
+   "T": 15,
+   "label": "wave_hello",
+   "person_cluster": "cmu141",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "141_16",
+   "start": 15,
+   "T": 15,
+   "label": "wave_hello",
+   "person_cluster": "cmu141",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "111_02",
+   "start": 0,
+   "T": 15,
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "111_02",
+   "start": 15,
+   "T": 15,
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "111_02",
+   "start": 30,
+   "T": 15,
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "113_02",
+   "start": 0,
+   "T": 15,
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "113_02",
+   "start": 15,
+   "T": 15,
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "113_02",
+   "start": 30,
+   "T": 15,
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "113_02",
+   "start": 45,
+   "T": 15,
+   "label": "bow",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "113_27",
+   "start": 0,
+   "T": 15,
+   "label": "wave",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "113_27",
+   "start": 15,
+   "T": 15,
+   "label": "wave",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "113_27",
+   "start": 30,
+   "T": 15,
+   "label": "wave",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "111_37",
+   "start": 0,
+   "T": 15,
+   "label": "wave",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "111_37",
+   "start": 15,
+   "T": 15,
+   "label": "wave",
+   "person_cluster": "cmu111_113",
+   "split": "train",
+   "burned": false
+  },
+  {
+   "clip": "Male2_D7_WalkToBow",
+   "start": 0,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D7_WalkToBow",
+   "start": 15,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D7_WalkToBow",
+   "start": 30,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D7_WalkToBow",
+   "start": 45,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D7_WalkToBow",
+   "start": 60,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D7_WalkToBow",
+   "start": 75,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D8_BowToReady",
+   "start": 0,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D8_BowToReady",
+   "start": 15,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D8_BowToReady",
+   "start": 30,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  },
+  {
+   "clip": "Male2_D8_BowToReady",
+   "start": 45,
+   "T": 15,
+   "label": "bow_transition",
+   "person_cluster": "accadMale2",
+   "split": "burned",
+   "burned": true
+  }
+ ],
+ "summary": {
+  "bow": {
+   "clips": 2,
+   "sections": 7,
+   "clusters": [
+    "cmu111_113"
+   ]
+  },
+  "bow_transition": {
+   "clips": 2,
+   "sections": 10,
+   "clusters": [
+    "accadMale2"
+   ]
+  },
+  "wave": {
+   "clips": 2,
+   "sections": 5,
+   "clusters": [
+    "cmu111_113"
+   ]
+  },
+  "wave_hello": {
+   "clips": 1,
+   "sections": 2,
+   "clusters": [
+    "cmu141"
+   ]
+  }
+ },
+ "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. ACCAD Open Motion Project CC BY 3.0."
+}

@@ -1,0 +1,213 @@
+{
+  "entries": [
+    {
+      "label": "anchor_declaration",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "e666d2f38d8b131685921f4c6b36db16ca89b3f6dc85b1055a19a9d1b6ad8e73",
+      "artifact": "~/workspace/uai/examples/executive_ledger/anchor_declaration.md",
+      "timestamp": "2026-12-20T09:33:40Z",
+      "prev_entry_hash": "GENESIS",
+      "note": "declared before sealing; bounds stated in the declaration (not before stage 1)",
+      "external_anchor": null,
+      "entry_hash": "97e4d05a9ed44be317bbc401ed4a1e485e983a097776a31df8f96f34f39b4dc0"
+    },
+    {
+      "label": "protocol",
+      "role": "protocol_author:unknown_session",
+      "sha256": "67a6b1dbb204b735e5fbdada04d4f89da10f5ad79cabbbc793645d9427deb9fc",
+      "artifact": "~/workspace/uai/docs/EXECUTIVE_LEDGER_PROTOCOL.md",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "97e4d05a9ed44be317bbc401ed4a1e485e983a097776a31df8f96f34f39b4dc0",
+      "note": null,
+      "external_anchor": "1f9bb1b233735c4786650fb6af3d1abfe0221c22",
+      "entry_hash": "283515beb689173e68cda44a3455525d793a6b8118cf4233f441a807ca949cd7"
+    },
+    {
+      "label": "grammar",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "01b0a6888e97106dcc1650027749b8fa8c692ac58ad3033509ed308b0c1d258d",
+      "artifact": "~/workspace/uai/examples/executive_ledger/GRAMMAR.md",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "283515beb689173e68cda44a3455525d793a6b8118cf4233f441a807ca949cd7",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "55f6de9e970d8787dd743cb3cad90a5c39c0b3c1b0c42b14e27e0527d8b8b715"
+    },
+    {
+      "label": "dev60",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "4e089f872e9e1f56f870955f371857ebd09757e70017d83d7e6e941a3562fa4e",
+      "artifact": "~/workspace/uai/examples/executive_ledger/dev60.json",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "55f6de9e970d8787dd743cb3cad90a5c39c0b3c1b0c42b14e27e0527d8b8b715",
+      "note": "disclosed dev material L4.7, burned for exam use",
+      "external_anchor": null,
+      "entry_hash": "56b2793607ac70a39907e7ac447d5ac9117401da795eec98a594e7624c4bf5f3"
+    },
+    {
+      "label": "dev60_keys",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "54a7dd43c2cd26e765d3096816826e539e2a9d4bafd2195aa0f400462ad36ab6",
+      "artifact": "~/workspace/uai/examples/executive_ledger/dev60_keys.json",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "56b2793607ac70a39907e7ac447d5ac9117401da795eec98a594e7624c4bf5f3",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "e0a11b260514dd90532706fceaa9fe375a9a99c32e8d379062e54c12391ff1c0"
+    },
+    {
+      "label": "builder_code",
+      "role": "builder:unknown_session",
+      "sha256": "8b7695acf4b9f8d927a70567d4818c1afc5a4d2c913baa9df7c52e8eab41a447",
+      "artifact": "~/workspace/uai/examples/executive_ledger/builder_code_hashes.json",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "e0a11b260514dd90532706fceaa9fe375a9a99c32e8d379062e54c12391ff1c0",
+      "note": "hashes computed from files by scorer; code not read; combined sha256 6a5f48f597d4861016b2a74998d85af4aff947336f8e14e6e6dc943ea26a50e3",
+      "external_anchor": null,
+      "entry_hash": "ada7615de3935013984ec13938ba798f9a7dff26620f8f1ab19bf6a8e6ce2174"
+    },
+    {
+      "label": "builder_capacity",
+      "role": "builder:unknown_session",
+      "sha256": "ed9d0b774514d0463aa5344de3a54dd414503c16d46defb7059b01fa691f65da",
+      "artifact": "~/workspace/uai/docs/EXECUTIVE_LEDGER_BUILDER.md",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "ada7615de3935013984ec13938ba798f9a7dff26620f8f1ab19bf6a8e6ce2174",
+      "note": "hash only; builder doc not read by checker author",
+      "external_anchor": null,
+      "entry_hash": "fdb06a3773b8e764c3b7430f28613573568bc216f5b6b0aa0f6d9a5279d66ba8"
+    },
+    {
+      "label": "verifier_base_router",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "2b8ea80e45330e3f16421cbaee5049ac1a1bb92db0a4ed80431116fd982bd4ef",
+      "artifact": "~/workspace/uai/examples/executive_ledger/base_router.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "fdb06a3773b8e764c3b7430f28613573568bc216f5b6b0aa0f6d9a5279d66ba8",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "539e7e43540746f045324d7a25700e161d4b8d6d316842dcc9331b104182ff14"
+    },
+    {
+      "label": "verifier_generator",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "e9eb30f2473f1366c5dacb758389c13dd0a107fed90bd70c5a23acb767f2a489",
+      "artifact": "~/workspace/uai/examples/executive_ledger/generator.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "539e7e43540746f045324d7a25700e161d4b8d6d316842dcc9331b104182ff14",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "739db5666af562dc56240edd7dc64ab1f7d13b0929339ab0165ff99c875f02bb"
+    },
+    {
+      "label": "verifier_checker",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "f2da6ed458cd5b0746a4985a333266522f8f6cfa8b893da39e9ee8e5f6443a07",
+      "artifact": "~/workspace/uai/examples/executive_ledger/checker.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "739db5666af562dc56240edd7dc64ab1f7d13b0929339ab0165ff99c875f02bb",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "2d83f899635e56f8a4fa1c5c222c34f12557c04f3f08a92565126317833fb113"
+    },
+    {
+      "label": "verifier_rivals",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "fa6a2127fe3ef205ee6d0c9223f5b976e207c66f0899db7f6a2d1eb8615ad20d",
+      "artifact": "~/workspace/uai/examples/executive_ledger/rivals.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "2d83f899635e56f8a4fa1c5c222c34f12557c04f3f08a92565126317833fb113",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "78bffcd361518b47b26793ac71547264af2a60a0ad3453a0a0814cb40d8c395b"
+    },
+    {
+      "label": "verifier_harness",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "98a00217bef73235e013bf2801dfd9c405965c6f15ae3b973b3d6a4639afb5bf",
+      "artifact": "~/workspace/uai/examples/executive_ledger/harness.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "78bffcd361518b47b26793ac71547264af2a60a0ad3453a0a0814cb40d8c395b",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "c18eb0298eaa1432dcef8a6e2cb783c29d9de7a164c45e4d46017a575c83487f"
+    },
+    {
+      "label": "verifier_connection_gate",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "721747c41bd0fa91c05c2a67b056971b649d9311aec73b23b49b11d70c28cc53",
+      "artifact": "~/workspace/uai/examples/executive_ledger/connection_gate.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "c18eb0298eaa1432dcef8a6e2cb783c29d9de7a164c45e4d46017a575c83487f",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "fc99f5df8e6b0ecfdbe06316d02736eeb1041000889ec5d4ece042f8de59ec62"
+    },
+    {
+      "label": "verifier_manifest",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "fca006199aa44082649a96ddb8a0a94e47b0c4074e6294e486d067bc0c7a323d",
+      "artifact": "~/workspace/uai/examples/executive_ledger/manifest.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "fc99f5df8e6b0ecfdbe06316d02736eeb1041000889ec5d4ece042f8de59ec62",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "566b00c67433a0b04872202dc43a5c971ee300d4e39180020e69adb00e39b293"
+    },
+    {
+      "label": "verifier_run",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "1b1a9510653868ca7e779b392c0e364dd706b914140c442bcb808c6c6c376f3e",
+      "artifact": "~/workspace/uai/examples/executive_ledger/run.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "566b00c67433a0b04872202dc43a5c971ee300d4e39180020e69adb00e39b293",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "e4fe3d2656cd25250d0fa16cdb934b8b69a6448087fe6d296a13ce0e828c4c75"
+    },
+    {
+      "label": "verifier_selftest",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "2dc7cd2e62f241db29f8e48f3f65d78088e521ccd3c9a93cac94a573e2e050e3",
+      "artifact": "~/workspace/uai/examples/executive_ledger/selftest.py",
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "e4fe3d2656cd25250d0fa16cdb934b8b69a6448087fe6d296a13ce0e828c4c75",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "4c48c2f77f26d9400fed9c9f020ad1b05bc297fe09a882d62d6d407d946c3d62"
+    },
+    {
+      "label": "seed_commitment",
+      "role": "seed_holder:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "0ffa18ebc1bc3373b01fd5bfb12b0cb54f483e3257499d1c48e0f46d4402af02",
+      "artifact": null,
+      "timestamp": "2026-12-20T09:33:41Z",
+      "prev_entry_hash": "4c48c2f77f26d9400fed9c9f020ad1b05bc297fe09a882d62d6d407d946c3d62",
+      "note": "commitment recorded before generation; seed file mode 0600 outside builder paths; burned commitments refused in code",
+      "external_anchor": "ad0f1f7b7e540a21344fbe2ea7b4410d4749fb84",
+      "entry_hash": "21502033c0c2cc9bcf42a91d46eb570a60aea97ea29913ea6a25668bdf74a963"
+    },
+    {
+      "label": "sealed_set",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "582af5338f6df7df4e254a9290c9d1a486889f459a3d6659a5a6787f49b204c1",
+      "artifact": "~/workspace/uai/examples/executive_ledger/sealed.json",
+      "timestamp": "2026-12-20T09:33:47Z",
+      "prev_entry_hash": "21502033c0c2cc9bcf42a91d46eb570a60aea97ea29913ea6a25668bdf74a963",
+      "note": "240 tasks + keys + 24 connection cases",
+      "external_anchor": "2d909b4bd8355d2ce7e76a460c31cfa5d828ce60",
+      "entry_hash": "ff18ba52275f9f3860dac53f4561aa04a674fae1c2816b57cb80df1115d7465b"
+    },
+    {
+      "label": "scoring_report",
+      "role": "grammar_checker_author:b304f20c-4a77-47d5-b046-fe2078420fe8",
+      "sha256": "0694f2e89e84792dba81d19f435dbbb1da82f4295e9616dc5d731ac411d3f27c",
+      "artifact": "~/workspace/uai/examples/executive_ledger/report.json",
+      "timestamp": "2026-12-20T09:37:47Z",
+      "prev_entry_hash": "ff18ba52275f9f3860dac53f4561aa04a674fae1c2816b57cb80df1115d7465b",
+      "note": null,
+      "external_anchor": "7d3d2028918e6a59b784cfa376881635788f8f22",
+      "entry_hash": "8b76d9fa7e4dc9f4c0037f6e3fa31567c0b16ce700d8a9a4fb6a6f2b2cdaef5d"
+    }
+  ]
+}

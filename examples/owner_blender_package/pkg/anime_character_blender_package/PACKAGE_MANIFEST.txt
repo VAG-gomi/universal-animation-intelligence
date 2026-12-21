@@ -1,0 +1,22 @@
+ANIME CARDIGAN CHARACTER - PACKAGE MANIFEST
+
+Main generator: build_anime_character.py
+Texture generator: make_textures.py
+Primary reference: references/character_sheet_primary.webp
+Secondary reference: references/character_sketch_secondary.webp
+
+Texture assets:
+  textures/plaid_bluegrey_red.png
+  textures/cardigan_knit.png
+  textures/hair_blueblack.png
+  textures/skin_soft.png
+  textures/trainer_canvas.png
+  textures/rib_knit.png
+
+Expected outputs when run in Blender:
+  output/anime_cardigan_character.blend
+  output/anime_cardigan_character.glb
+  output/anime_cardigan_character.fbx
+  output/build_report.txt
+
+IMPORTANT: Blender was not installed in the build environment. These expected output files have not yet been generated or validated.

@@ -1,0 +1,370 @@
+{
+ "file": "Neve-Broadside-1833.vrm",
+ "sha256": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+ "bytes": 4601884,
+ "generator": {
+  "generator": "saturday06_blender_vrm_exporter_experimental_2.20.12",
+  "version": "2.0",
+  "copyright": "CC0 1.0 \u00b7 Broadside"
+ },
+ "vrm_meta": {
+  "title": "Neve #1833 \u00b7 Broadside",
+  "version": "2037.1",
+  "author": "Vector Meldrew \u00b7 Broadside",
+  "contactInformation": "https://broadside2037.com",
+  "reference": "https://broadside2037.com/free-vrchat-avatars/anime-blue-hair-neve-1833",
+  "allowedUserName": "Everyone",
+  "violentUssageName": "Allow",
+  "sexualUssageName": "Allow",
+  "commercialUssageName": "Allow",
+  "otherPermissionUrl": "",
+  "licenseName": "CC0",
+  "otherLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "tris": 9101,
+ "verts_unique": 5915,
+ "prims": 3,
+ "materials": [
+  "Broadside_MToon_1",
+  "Broadside_MToon_2",
+  "Transparency"
+ ],
+ "images": [
+  {
+   "name": "Model_1833_Mat1_Albedo.png",
+   "mime": "image/png",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 714803
+  },
+  {
+   "name": "Model_1833_Mat1_Emissive.png",
+   "mime": "image/png",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 7747
+  },
+  {
+   "name": "Model_1833_Mat2_Albedo.png",
+   "mime": "image/png",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 767671
+  },
+  {
+   "name": "Model_1833_Mat2_Emissive.png",
+   "mime": "image/png",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 3129
+  }
+ ],
+ "bbox_gltf_yup": {
+  "x": [
+   -0.8261,
+   0.8262
+  ],
+  "y": [
+   -0.0015,
+   1.7272
+  ],
+  "z": [
+   -0.2442,
+   0.1417
+  ]
+ },
+ "height_m": 1.7287,
+ "skin_joints": 69,
+ "joint_names": [
+  "Hips",
+  "RightUpLeg",
+  "RightLeg",
+  "RightFoot",
+  "RightToeBase",
+  "RightToe_End",
+  "LeftUpLeg",
+  "LeftLeg",
+  "LeftFoot",
+  "LeftToeBase",
+  "LeftToe_End",
+  "Spine",
+  "Spine1",
+  "Spine2",
+  "RightShoulder",
+  "RightArm",
+  "RightForeArm",
+  "RightHand",
+  "RightHand_Gun",
+  "RightHandThumb1",
+  "RightHandThumb2",
+  "RightHandThumb3",
+  "RightHandThumb4",
+  "RightHandPinky1",
+  "RightHandPinky2",
+  "RightHandPinky3",
+  "RightHandPinky4",
+  "RightHandRing1",
+  "RightHandRing2",
+  "RightHandRing3",
+  "RightHandRing4",
+  "RightHandMiddle1",
+  "RightHandMiddle2",
+  "RightHandMiddle3",
+  "RightHandMiddle4",
+  "RightHandIndex1",
+  "RightHandIndex2",
+  "RightHandIndex3",
+  "RightHandIndex4",
+  "LeftShoulder",
+  "LeftArm",
+  "LeftForeArm",
+  "LeftHand",
+  "LeftHand_Gun",
+  "LeftHandPinky1",
+  "LeftHandPinky2",
+  "LeftHandPinky3",
+  "LeftHandPinky4",
+  "LeftHandRing1",
+  "LeftHandRing2",
+  "LeftHandRing3",
+  "LeftHandRing4",
+  "LeftHandMiddle1",
+  "LeftHandMiddle2",
+  "LeftHandMiddle3",
+  "LeftHandMiddle4",
+  "LeftHandIndex1",
+  "LeftHandIndex2",
+  "LeftHandIndex3",
+  "LeftHandIndex4",
+  "LeftHandThumb1",
+  "LeftHandThumb2",
+  "LeftHandThumb3",
+  "LeftHandThumb4",
+  "Neck",
+  "Head",
+  "HeadTop_End",
+  "LeftEye",
+  "RightEye"
+ ],
+ "humanoid_bones": [
+  "hips",
+  "spine",
+  "chest",
+  "upperChest",
+  "neck",
+  "head",
+  "leftUpperLeg",
+  "leftLowerLeg",
+  "leftFoot",
+  "leftToes",
+  "rightUpperLeg",
+  "rightLowerLeg",
+  "rightFoot",
+  "rightToes",
+  "leftShoulder",
+  "leftUpperArm",
+  "leftLowerArm",
+  "leftHand",
+  "rightShoulder",
+  "rightUpperArm",
+  "rightLowerArm",
+  "rightHand",
+  "leftThumbProximal",
+  "leftThumbIntermediate",
+  "leftThumbDistal",
+  "leftIndexProximal",
+  "leftIndexIntermediate",
+  "leftIndexDistal",
+  "leftMiddleProximal",
+  "leftMiddleIntermediate",
+  "leftMiddleDistal",
+  "leftRingProximal",
+  "leftRingIntermediate",
+  "leftRingDistal",
+  "leftLittleProximal",
+  "leftLittleIntermediate",
+  "leftLittleDistal",
+  "rightThumbProximal",
+  "rightThumbIntermediate",
+  "rightThumbDistal",
+  "rightIndexProximal",
+  "rightIndexIntermediate",
+  "rightIndexDistal",
+  "rightMiddleProximal",
+  "rightMiddleIntermediate",
+  "rightMiddleDistal",
+  "rightRingProximal",
+  "rightRingIntermediate",
+  "rightRingDistal",
+  "rightLittleProximal",
+  "rightLittleIntermediate",
+  "rightLittleDistal",
+  "leftEye",
+  "rightEye"
+ ],
+ "weights": {
+  "rigid_pct": 37.97,
+  "unweighted": 0,
+  "max_sum_dev": 4.470348358154297e-08,
+  "max_influences": 4,
+  "zones": {
+   "shoulder": {
+    "verts": 281,
+    "rigid_pct": 0.0
+   },
+   "elbow": {
+    "verts": 244,
+    "rigid_pct": 0.0
+   },
+   "wrist": {
+    "verts": 226,
+    "rigid_pct": 8.0
+   },
+   "hip": {
+    "verts": 438,
+    "rigid_pct": 27.2
+   },
+   "knee": {
+    "verts": 504,
+    "rigid_pct": 28.6
+   },
+   "ankle": {
+    "verts": 340,
+    "rigid_pct": 0.0
+   },
+   "neck": {
+    "verts": 1745,
+    "rigid_pct": 71.4
+   }
+  }
+ },
+ "topology": {
+  "degenerate": 5,
+  "isolated_verts": 0,
+  "nan": 0,
+  "nonmanifold_edges": 2609,
+  "normal_unit_max_dev": 0.0
+ },
+ "morphs": [
+  {
+   "name": "a",
+   "preset": "a",
+   "moved_verts": 579,
+   "max_disp_m": 0.02622,
+   "max_disp_pct_height": 1.517
+  },
+  {
+   "name": "e",
+   "preset": "e",
+   "moved_verts": 559,
+   "max_disp_m": 0.01547,
+   "max_disp_pct_height": 0.895
+  },
+  {
+   "name": "i",
+   "preset": "i",
+   "moved_verts": 558,
+   "max_disp_m": 0.01547,
+   "max_disp_pct_height": 0.895
+  },
+  {
+   "name": "o",
+   "preset": "o",
+   "moved_verts": 495,
+   "max_disp_m": 0.0231,
+   "max_disp_pct_height": 1.336
+  },
+  {
+   "name": "u",
+   "preset": "u",
+   "moved_verts": 508,
+   "max_disp_m": 0.02066,
+   "max_disp_pct_height": 1.195
+  },
+  {
+   "name": "Blink",
+   "preset": "blink",
+   "moved_verts": 370,
+   "max_disp_m": 0.03556,
+   "max_disp_pct_height": 2.057
+  },
+  {
+   "name": "Blink_L",
+   "preset": "blink_l",
+   "moved_verts": 185,
+   "max_disp_m": 0.03556,
+   "max_disp_pct_height": 2.057
+  },
+  {
+   "name": "Blink_R",
+   "preset": "blink_r",
+   "moved_verts": 185,
+   "max_disp_m": 0.03556,
+   "max_disp_pct_height": 2.057
+  },
+  {
+   "name": "Angry",
+   "preset": "angry",
+   "moved_verts": 608,
+   "max_disp_m": 0.01376,
+   "max_disp_pct_height": 0.796
+  },
+  {
+   "name": "Sorrow",
+   "preset": "sorrow",
+   "moved_verts": 647,
+   "max_disp_m": 0.01937,
+   "max_disp_pct_height": 1.12
+  },
+  {
+   "name": "Joy",
+   "preset": "joy",
+   "moved_verts": 900,
+   "max_disp_m": 0.03556,
+   "max_disp_pct_height": 2.057
+  },
+  {
+   "name": "Happy",
+   "preset": "fun",
+   "moved_verts": 543,
+   "max_disp_m": 0.0279,
+   "max_disp_pct_height": 1.614
+  },
+  {
+   "name": "LookRight",
+   "preset": "lookright",
+   "moved_verts": 288,
+   "max_disp_m": 0.01634,
+   "max_disp_pct_height": 0.945
+  },
+  {
+   "name": "LookLeft",
+   "preset": "lookleft",
+   "moved_verts": 288,
+   "max_disp_m": 0.01719,
+   "max_disp_pct_height": 0.994
+  },
+  {
+   "name": "LookDown",
+   "preset": "lookdown",
+   "moved_verts": 288,
+   "max_disp_m": 0.01093,
+   "max_disp_pct_height": 0.632
+  },
+  {
+   "name": "Look Up",
+   "preset": "lookup",
+   "moved_verts": 288,
+   "max_disp_m": 0.01002,
+   "max_disp_pct_height": 0.58
+  },
+  {
+   "name": "Neutral",
+   "preset": "neutral",
+   "moved_verts": 0,
+   "max_disp_m": 0,
+   "max_disp_pct_height": 0.0
+  }
+ ],
+ "animations": 0
+}

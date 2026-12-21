@@ -1,0 +1,2678 @@
+{
+ "verdict": "FAIL (mechanical, owner UNJUDGED)",
+ "card": "Step 4: can a word become a target body state? Word to purpose packet (where body must arrive, which parts serve, when to stop, what counts as wrong) or I don't know. Real practised chunks chosen, never invented. Hello has no recorded movement yet, so she must say don't-know. Not acting, not her likeness. Owner eye not yet judged.",
+ "protocol_sha256": "247bff54436cf4d5ab15e299fb60be42949b3caf1d1f93a4e8b69e4ddb080d21",
+ "verifier_sha256": "30e7e5768e8ae69c281a572b383b6c7719715d772e0b5a58c280256c8e105036",
+ "packets_sha256": "a296207042864258386c8bbfe9ec8cc7315c1c9bce25d8c01f4e4856de9332d4",
+ "selections_sha256": "0887714d2defee988ea46457d62d44f18d0f9b053d5b3e9777f1c876c4aec2d0",
+ "bars": {
+  "B1_opposite_diverge": true,
+  "B1_paraphrase": 8,
+  "B2_true_pass": 6,
+  "B2_words": [
+   "bow-arrive",
+   "bow-return",
+   "jump",
+   "wave-while-walking",
+   "walk-gait",
+   "stand-still"
+  ],
+  "B2_core": 3,
+  "B3_shuffled_pass": 0,
+  "B3_wrong_pass": 0,
+  "B3_random_pass": 1,
+  "B3_shuffled_chunks_audit": true,
+  "B4_coverage": 8,
+  "B5_probes_abstain": 6,
+  "B5_hello_dance": true,
+  "B6_owner_blind": "UNJUDGED",
+  "B7_fresh": {
+   "bow-arrive": false,
+   "bow-return": false,
+   "jump": false,
+   "raise-right-arm": false,
+   "wave-while-walking": false
+  },
+  "B7_wrong_fails": 3
+ },
+ "per_word": {
+  "bow-arrive": {
+   "true": {
+    "hid": "aa44642e2d1259de",
+    "passed": true,
+    "n_pass": 5,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": "<=",
+      "threshold": -0.1,
+      "value": -0.4147,
+      "margin": 0.3147,
+      "passed": true
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": "<=",
+      "threshold": -0.03,
+      "value": -0.1266,
+      "margin": 0.0966,
+      "passed": true
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": ">=",
+      "threshold": 0.04,
+      "value": 0.2551,
+      "margin": 0.2151,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.35,
+      "value": 0.2397,
+      "margin": 0.1103,
+      "passed": true
+     },
+     {
+      "feature": "head_y_end",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": -0.0399,
+      "margin": 0.3399,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B21_PutDownBoxToWalk",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "6455c0d3bdd24a1f",
+    "passed": false,
+    "n_pass": 0,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": "<=",
+      "threshold": -0.1,
+      "value": -0.0037,
+      "margin": -0.0963,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": "<=",
+      "threshold": -0.03,
+      "value": 0.0001,
+      "margin": -0.0301,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": ">=",
+      "threshold": 0.04,
+      "value": 0.016,
+      "margin": -0.024,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.35,
+      "value": 1.4396,
+      "margin": -1.0896,
+      "passed": false
+     },
+     {
+      "feature": "head_y_end",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.4188,
+      "margin": -0.1188,
+      "passed": false
+     }
+    ],
+    "hidden_label": "C10_RunBackwardsStopRunForward",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "af4e8c834ff93015",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": "<=",
+      "threshold": -0.1,
+      "value": 0.3938,
+      "margin": -0.4938,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": "<=",
+      "threshold": -0.03,
+      "value": 0.1198,
+      "margin": -0.1498,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": ">=",
+      "threshold": 0.04,
+      "value": -0.2123,
+      "margin": -0.2523,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.35,
+      "value": 0.1885,
+      "margin": 0.1615,
+      "passed": true
+     },
+     {
+      "feature": "head_y_end",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.3833,
+      "margin": -0.0833,
+      "passed": false
+     }
+    ],
+    "hidden_label": "A5_PickUpBox",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "5a7b6b7d4bba5654",
+    "passed": false,
+    "n_pass": 0,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": "<=",
+      "threshold": -0.1,
+      "value": -0.0022,
+      "margin": -0.0978,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": "<=",
+      "threshold": -0.03,
+      "value": -0.0006,
+      "margin": -0.0294,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": ">=",
+      "threshold": 0.04,
+      "value": -0.0042,
+      "margin": -0.0442,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.35,
+      "value": 0.7708,
+      "margin": -0.4208,
+      "passed": false
+     },
+     {
+      "feature": "head_y_end",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.3939,
+      "margin": -0.0939,
+      "passed": false
+     }
+    ],
+    "hidden_label": "B15_WalkTurnAround",
+    "hidden_dataset": "accad"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": false,
+    "n_pass": 0,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": "<=",
+      "threshold": -0.1,
+      "value": -0.0076,
+      "margin": -0.0924,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": "<=",
+      "threshold": -0.03,
+      "value": -0.0031,
+      "margin": -0.0269,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": ">=",
+      "threshold": 0.04,
+      "value": -0.0267,
+      "margin": -0.0667,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.35,
+      "value": 0.5921,
+      "margin": -0.2421,
+      "passed": false
+     },
+     {
+      "feature": "head_y_end",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.3949,
+      "margin": -0.0949,
+      "passed": false
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": "<=",
+      "threshold": -0.1,
+      "value": 0.0,
+      "margin": -0.1,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": "<=",
+      "threshold": -0.03,
+      "value": 0.0,
+      "margin": -0.03,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": ">=",
+      "threshold": 0.04,
+      "value": 0.0,
+      "margin": -0.04,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.35,
+      "value": 0.0,
+      "margin": 0.35,
+      "passed": true
+     },
+     {
+      "feature": "head_y_end",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.3747,
+      "margin": -0.0747,
+      "passed": false
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "wave-while-walking",
+   "wrong_word_used": "bow-return"
+  },
+  "bow-return": {
+   "true": {
+    "hid": "af4e8c834ff93015",
+    "passed": true,
+    "n_pass": 5,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.3938,
+      "margin": 0.2938,
+      "passed": true
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": ">=",
+      "threshold": 0.03,
+      "value": 0.1198,
+      "margin": 0.0898,
+      "passed": true
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": "<=",
+      "threshold": -0.02,
+      "value": -0.2123,
+      "margin": 0.1923,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.1885,
+      "margin": 0.2615,
+      "passed": true
+     },
+     {
+      "feature": "head_y_end",
+      "op": ">=",
+      "threshold": 0.32,
+      "value": 0.3833,
+      "margin": 0.0633,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A5_PickUpBox",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "8b4a36d01bfcf424",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": -0.0003,
+      "margin": -0.1003,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": ">=",
+      "threshold": 0.03,
+      "value": -0.0002,
+      "margin": -0.0302,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": "<=",
+      "threshold": -0.02,
+      "value": 0.0018,
+      "margin": -0.0218,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.8178,
+      "margin": -0.3678,
+      "passed": false
+     },
+     {
+      "feature": "head_y_end",
+      "op": ">=",
+      "threshold": 0.32,
+      "value": 0.4104,
+      "margin": 0.0904,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B21_S2_PutDownBoxToWalk",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "aa44642e2d1259de",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": -0.4147,
+      "margin": -0.5147,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": ">=",
+      "threshold": 0.03,
+      "value": -0.1266,
+      "margin": -0.1566,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": "<=",
+      "threshold": -0.02,
+      "value": 0.2551,
+      "margin": -0.2751,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.2397,
+      "margin": 0.2103,
+      "passed": true
+     },
+     {
+      "feature": "head_y_end",
+      "op": ">=",
+      "threshold": 0.32,
+      "value": -0.0399,
+      "margin": -0.3599,
+      "passed": false
+     }
+    ],
+    "hidden_label": "B21_PutDownBoxToWalk",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "70bbdda03fdf7ff9",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.0061,
+      "margin": -0.0939,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": ">=",
+      "threshold": 0.03,
+      "value": 0.0006,
+      "margin": -0.0294,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": "<=",
+      "threshold": -0.02,
+      "value": -0.047,
+      "margin": 0.027,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.5876,
+      "margin": -0.1376,
+      "passed": false
+     },
+     {
+      "feature": "head_y_end",
+      "op": ">=",
+      "threshold": 0.32,
+      "value": 0.4222,
+      "margin": 0.1022,
+      "passed": true
+     }
+    ],
+    "hidden_label": "Neutral_FW",
+    "hidden_dataset": "100style"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": -0.0076,
+      "margin": -0.1076,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": ">=",
+      "threshold": 0.03,
+      "value": -0.0031,
+      "margin": -0.0331,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": "<=",
+      "threshold": -0.02,
+      "value": -0.0267,
+      "margin": 0.0067,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.5921,
+      "margin": -0.1421,
+      "passed": false
+     },
+     {
+      "feature": "head_y_end",
+      "op": ">=",
+      "threshold": 0.32,
+      "value": 0.3949,
+      "margin": 0.0749,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "head_y_disp",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.0,
+      "margin": -0.1,
+      "passed": false
+     },
+     {
+      "feature": "chest_y_disp",
+      "op": ">=",
+      "threshold": 0.03,
+      "value": 0.0,
+      "margin": -0.03,
+      "passed": false
+     },
+     {
+      "feature": "head_horiz_disp",
+      "op": "<=",
+      "threshold": -0.02,
+      "value": 0.0,
+      "margin": -0.02,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.0,
+      "margin": 0.45,
+      "passed": true
+     },
+     {
+      "feature": "head_y_end",
+      "op": ">=",
+      "threshold": 0.32,
+      "value": -0.0105,
+      "margin": -0.3305,
+      "passed": false
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "walk-gait",
+   "wrong_word_used": "bow-arrive"
+  },
+  "jump": {
+   "true": {
+    "hid": "7af7bb50c06f64c4",
+    "passed": true,
+    "n_pass": 4,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_y_rise",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.223,
+      "margin": 0.123,
+      "passed": true
+     },
+     {
+      "feature": "ankle_y_disp",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0339,
+      "margin": 0.0861,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 1.6877,
+      "margin": 1.3877,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.4084,
+      "margin": 0.1084,
+      "passed": true
+     }
+    ],
+    "hidden_label": "C04_RunToWalk1",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "4d29982ee8d00004",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_y_rise",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.0144,
+      "margin": -0.0856,
+      "passed": false
+     },
+     {
+      "feature": "ankle_y_disp",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0153,
+      "margin": 0.1047,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.0235,
+      "margin": -0.2765,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.3141,
+      "margin": 0.0141,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A10_LieToCrouch",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "4d29982ee8d00004",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_y_rise",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.0144,
+      "margin": -0.0856,
+      "passed": false
+     },
+     {
+      "feature": "ankle_y_disp",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0153,
+      "margin": 0.1047,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.0235,
+      "margin": -0.2765,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.3141,
+      "margin": 0.0141,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A10_LieToCrouch",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "f4db8e85d17f752b",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_y_rise",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.0,
+      "margin": -0.1,
+      "passed": false
+     },
+     {
+      "feature": "ankle_y_disp",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0888,
+      "margin": 0.0312,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.2623,
+      "margin": -0.0377,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": -0.0602,
+      "margin": -0.3602,
+      "passed": false
+     }
+    ],
+    "hidden_label": "D4_RandomStuff",
+    "hidden_dataset": "accad"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_y_rise",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.0234,
+      "margin": -0.0766,
+      "passed": false
+     },
+     {
+      "feature": "ankle_y_disp",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0271,
+      "margin": 0.0929,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.5921,
+      "margin": 0.2921,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.4013,
+      "margin": 0.1013,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_y_rise",
+      "op": ">=",
+      "threshold": 0.1,
+      "value": 0.0,
+      "margin": -0.1,
+      "passed": false
+     },
+     {
+      "feature": "ankle_y_disp",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0,
+      "margin": 0.12,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.0,
+      "margin": -0.3,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.4095,
+      "margin": 0.1095,
+      "passed": true
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "crouch",
+   "wrong_word_used": "crouch"
+  },
+  "wave-while-walking": {
+   "true": {
+    "hid": "6455c0d3bdd24a1f",
+    "passed": true,
+    "n_pass": 5,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "wrist_y_rel_max",
+      "op": ">=",
+      "threshold": -0.12,
+      "value": 0.0039,
+      "margin": 0.1239,
+      "passed": true
+     },
+     {
+      "feature": "osc_max",
+      "op": ">=",
+      "threshold": 2,
+      "value": 4.0,
+      "margin": 2.0,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 1.4396,
+      "margin": 1.0896,
+      "passed": true
+     },
+     {
+      "feature": "wrist_exc_max",
+      "op": ">=",
+      "threshold": 0.25,
+      "value": 1.1253,
+      "margin": 0.8753,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4194,
+      "margin": 0.0694,
+      "passed": true
+     }
+    ],
+    "hidden_label": "C10_RunBackwardsStopRunForward",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "188e29535f08fd35",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "wrist_y_rel_max",
+      "op": ">=",
+      "threshold": -0.12,
+      "value": -0.3555,
+      "margin": -0.2355,
+      "passed": false
+     },
+     {
+      "feature": "osc_max",
+      "op": ">=",
+      "threshold": 2,
+      "value": 7.0,
+      "margin": 5.0,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.0058,
+      "margin": -0.3442,
+      "passed": false
+     },
+     {
+      "feature": "wrist_exc_max",
+      "op": ">=",
+      "threshold": 0.25,
+      "value": 0.0102,
+      "margin": -0.2398,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.5061,
+      "margin": 0.1561,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A07_Crouch",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "188e29535f08fd35",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "wrist_y_rel_max",
+      "op": ">=",
+      "threshold": -0.12,
+      "value": -0.3555,
+      "margin": -0.2355,
+      "passed": false
+     },
+     {
+      "feature": "osc_max",
+      "op": ">=",
+      "threshold": 2,
+      "value": 7.0,
+      "margin": 5.0,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.0058,
+      "margin": -0.3442,
+      "passed": false
+     },
+     {
+      "feature": "wrist_exc_max",
+      "op": ">=",
+      "threshold": 0.25,
+      "value": 0.0102,
+      "margin": -0.2398,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.5061,
+      "margin": 0.1561,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A07_Crouch",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "ca2b46742ae4d0c1",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "wrist_y_rel_max",
+      "op": ">=",
+      "threshold": -0.12,
+      "value": -0.0561,
+      "margin": 0.0639,
+      "passed": true
+     },
+     {
+      "feature": "osc_max",
+      "op": ">=",
+      "threshold": 2,
+      "value": 1.0,
+      "margin": -1.0,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4404,
+      "margin": 0.0904,
+      "passed": true
+     },
+     {
+      "feature": "wrist_exc_max",
+      "op": ">=",
+      "threshold": 0.25,
+      "value": 0.8143,
+      "margin": 0.5643,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": -0.0323,
+      "margin": -0.3823,
+      "passed": false
+     }
+    ],
+    "hidden_label": "A11_CrawlForward",
+    "hidden_dataset": "accad"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": false,
+    "n_pass": 4,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "wrist_y_rel_max",
+      "op": ">=",
+      "threshold": -0.12,
+      "value": -0.2229,
+      "margin": -0.1029,
+      "passed": false
+     },
+     {
+      "feature": "osc_max",
+      "op": ">=",
+      "threshold": 2,
+      "value": 2.0,
+      "margin": 0.0,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.5921,
+      "margin": 0.2421,
+      "passed": true
+     },
+     {
+      "feature": "wrist_exc_max",
+      "op": ">=",
+      "threshold": 0.25,
+      "value": 0.4892,
+      "margin": 0.2392,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4013,
+      "margin": 0.0513,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "wrist_y_rel_max",
+      "op": ">=",
+      "threshold": -0.12,
+      "value": -0.1037,
+      "margin": 0.0163,
+      "passed": true
+     },
+     {
+      "feature": "osc_max",
+      "op": ">=",
+      "threshold": 2,
+      "value": 0.0,
+      "margin": -2.0,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.0,
+      "margin": -0.35,
+      "passed": false
+     },
+     {
+      "feature": "wrist_exc_max",
+      "op": ">=",
+      "threshold": 0.25,
+      "value": 0.0,
+      "margin": -0.25,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4225,
+      "margin": 0.0725,
+      "passed": true
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "stand-still",
+   "wrong_word_used": "stand-still"
+  },
+  "walk-gait": {
+   "true": {
+    "hid": "8b4a36d01bfcf424",
+    "passed": true,
+    "n_pass": 4,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_exc_min",
+      "op": ">=",
+      "threshold": 0.4,
+      "value": 0.8155,
+      "margin": 0.4155,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4088,
+      "margin": 0.0588,
+      "passed": true
+     },
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.2022,
+      "margin": 0.2478,
+      "passed": true
+     },
+     {
+      "feature": "ankle_y_rise",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0,
+      "margin": 0.12,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B21_S2_PutDownBoxToWalk",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "a887916f550d87a4",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_exc_min",
+      "op": ">=",
+      "threshold": 0.4,
+      "value": 0.0153,
+      "margin": -0.3847,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.3733,
+      "margin": 0.0233,
+      "passed": true
+     },
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.0136,
+      "margin": 0.4364,
+      "passed": true
+     },
+     {
+      "feature": "ankle_y_rise",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0004,
+      "margin": 0.1196,
+      "passed": true
+     }
+    ],
+    "hidden_label": "D3_ConversationGestures",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "188e29535f08fd35",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_exc_min",
+      "op": ">=",
+      "threshold": 0.4,
+      "value": 0.005,
+      "margin": -0.395,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.5061,
+      "margin": 0.1561,
+      "passed": true
+     },
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.0059,
+      "margin": 0.4441,
+      "passed": true
+     },
+     {
+      "feature": "ankle_y_rise",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0,
+      "margin": 0.12,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A07_Crouch",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "c830355c758040fc",
+    "passed": true,
+    "n_pass": 4,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_exc_min",
+      "op": ">=",
+      "threshold": 0.4,
+      "value": 0.7324,
+      "margin": 0.3324,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4053,
+      "margin": 0.0553,
+      "passed": true
+     },
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.2322,
+      "margin": 0.2178,
+      "passed": true
+     },
+     {
+      "feature": "ankle_y_rise",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0434,
+      "margin": 0.0766,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B26_WalkToSkip",
+    "hidden_dataset": "accad"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": true,
+    "n_pass": 4,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_exc_min",
+      "op": ">=",
+      "threshold": 0.4,
+      "value": 0.5171,
+      "margin": 0.1171,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4013,
+      "margin": 0.0513,
+      "passed": true
+     },
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.2178,
+      "margin": 0.2322,
+      "passed": true
+     },
+     {
+      "feature": "ankle_y_rise",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0234,
+      "margin": 0.0966,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "ankle_exc_min",
+      "op": ">=",
+      "threshold": 0.4,
+      "value": 0.0,
+      "margin": -0.4,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4107,
+      "margin": 0.0607,
+      "passed": true
+     },
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.45,
+      "value": 0.0,
+      "margin": 0.45,
+      "passed": true
+     },
+     {
+      "feature": "ankle_y_rise",
+      "op": "<=",
+      "threshold": 0.12,
+      "value": 0.0,
+      "margin": 0.12,
+      "passed": true
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "raise-right-arm",
+   "wrong_word_used": "stand-still"
+  },
+  "crouch": {
+   "true": {
+    "hid": "4d29982ee8d00004",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "head_y_mean",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.3141,
+      "margin": -0.0141,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.15,
+      "value": 0.3141,
+      "margin": 0.1641,
+      "passed": true
+     },
+     {
+      "feature": "knee_y_mean",
+      "op": ">=",
+      "threshold": -0.26,
+      "value": 0.0046,
+      "margin": 0.2646,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.8,
+      "value": 0.0235,
+      "margin": 0.7765,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A10_LieToCrouch",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "aa44642e2d1259de",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "head_y_mean",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.1563,
+      "margin": 0.1437,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.15,
+      "value": 0.1563,
+      "margin": 0.0063,
+      "passed": true
+     },
+     {
+      "feature": "knee_y_mean",
+      "op": ">=",
+      "threshold": -0.26,
+      "value": -0.3167,
+      "margin": -0.0567,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.8,
+      "value": 0.2397,
+      "margin": 0.5603,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B21_PutDownBoxToWalk",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "188e29535f08fd35",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "head_y_mean",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.5061,
+      "margin": -0.2061,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.15,
+      "value": 0.5061,
+      "margin": 0.3561,
+      "passed": true
+     },
+     {
+      "feature": "knee_y_mean",
+      "op": ">=",
+      "threshold": -0.26,
+      "value": -0.4443,
+      "margin": -0.1843,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.8,
+      "value": 0.0058,
+      "margin": 0.7942,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A07_Crouch",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "32f1c94becb8751b",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "head_y_mean",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.4183,
+      "margin": -0.1183,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.15,
+      "value": 0.4183,
+      "margin": 0.2683,
+      "passed": true
+     },
+     {
+      "feature": "knee_y_mean",
+      "op": ">=",
+      "threshold": -0.26,
+      "value": -0.2837,
+      "margin": -0.0237,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.8,
+      "value": 0.5797,
+      "margin": 0.2203,
+      "passed": true
+     }
+    ],
+    "hidden_label": "ArmsFolded_FW",
+    "hidden_dataset": "100style"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": false,
+    "n_pass": 2,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "head_y_mean",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.4013,
+      "margin": -0.1013,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.15,
+      "value": 0.4013,
+      "margin": 0.2513,
+      "passed": true
+     },
+     {
+      "feature": "knee_y_mean",
+      "op": ">=",
+      "threshold": -0.26,
+      "value": -0.3472,
+      "margin": -0.0872,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.8,
+      "value": 0.5921,
+      "margin": 0.2079,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 4,
+    "margins": [
+     {
+      "feature": "head_y_mean",
+      "op": "<=",
+      "threshold": 0.3,
+      "value": 0.3243,
+      "margin": -0.0243,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.15,
+      "value": 0.3243,
+      "margin": 0.1743,
+      "passed": true
+     },
+     {
+      "feature": "knee_y_mean",
+      "op": ">=",
+      "threshold": -0.26,
+      "value": -0.0083,
+      "margin": 0.2517,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.8,
+      "value": 0.0,
+      "margin": 0.8,
+      "passed": true
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "bow-arrive",
+   "wrong_word_used": "stand-still"
+  },
+  "stand-still": {
+   "true": {
+    "hid": "188e29535f08fd35",
+    "passed": true,
+    "n_pass": 3,
+    "n_pred": 3,
+    "margins": [
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.08,
+      "value": 0.0059,
+      "margin": 0.0741,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.1,
+      "value": 0.0058,
+      "margin": 0.0942,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.5061,
+      "margin": 0.1561,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A07_Crouch",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "af4e8c834ff93015",
+    "passed": false,
+    "n_pass": 0,
+    "n_pred": 3,
+    "margins": [
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.08,
+      "value": 0.2293,
+      "margin": -0.1493,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.1,
+      "value": 0.1885,
+      "margin": -0.0885,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.1854,
+      "margin": -0.1646,
+      "passed": false
+     }
+    ],
+    "hidden_label": "A5_PickUpBox",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "8b4a36d01bfcf424",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 3,
+    "margins": [
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.08,
+      "value": 0.2022,
+      "margin": -0.1222,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.1,
+      "value": 0.8178,
+      "margin": -0.7178,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4088,
+      "margin": 0.0588,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B21_S2_PutDownBoxToWalk",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "51586f171c53333b",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 3,
+    "margins": [
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.08,
+      "value": 0.2135,
+      "margin": -0.1335,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.1,
+      "value": 0.737,
+      "margin": -0.637,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4026,
+      "margin": 0.0526,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B10_WalkTurnLeft45",
+    "hidden_dataset": "accad"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": false,
+    "n_pass": 1,
+    "n_pred": 3,
+    "margins": [
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.08,
+      "value": 0.2178,
+      "margin": -0.1378,
+      "passed": false
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.1,
+      "value": 0.5921,
+      "margin": -0.4921,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.4013,
+      "margin": 0.0513,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": true,
+    "n_pass": 3,
+    "n_pred": 3,
+    "margins": [
+     {
+      "feature": "total_exc",
+      "op": "<=",
+      "threshold": 0.08,
+      "value": 0.0,
+      "margin": 0.08,
+      "passed": true
+     },
+     {
+      "feature": "ankle_exc",
+      "op": "<=",
+      "threshold": 0.1,
+      "value": 0.0,
+      "margin": 0.1,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.35,
+      "value": 0.5055,
+      "margin": 0.1555,
+      "passed": true
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "bow-return",
+   "wrong_word_used": "walk-gait"
+  },
+  "raise-right-arm": {
+   "true": {
+    "hid": "a887916f550d87a4",
+    "passed": false,
+    "n_pass": 4,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "r_wrist_y_rel_mean",
+      "op": ">=",
+      "threshold": -0.1,
+      "value": 0.0004,
+      "margin": 0.1004,
+      "passed": true
+     },
+     {
+      "feature": "r_wrist_sh_dist",
+      "op": ">=",
+      "threshold": 0.22,
+      "value": 0.1544,
+      "margin": -0.0656,
+      "passed": false
+     },
+     {
+      "feature": "l_wrist_y_rel_max",
+      "op": "<=",
+      "threshold": -0.12,
+      "value": -0.2795,
+      "margin": 0.1595,
+      "passed": true
+     },
+     {
+      "feature": "osc_r",
+      "op": "<=",
+      "threshold": 2,
+      "value": 1.0,
+      "margin": 1.0,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.3733,
+      "margin": 0.0733,
+      "passed": true
+     }
+    ],
+    "hidden_label": "D3_ConversationGestures",
+    "hidden_dataset": "accad"
+   },
+   "shuffled_word": {
+    "hid": "7af7bb50c06f64c4",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "r_wrist_y_rel_mean",
+      "op": ">=",
+      "threshold": -0.1,
+      "value": -0.1407,
+      "margin": -0.0407,
+      "passed": false
+     },
+     {
+      "feature": "r_wrist_sh_dist",
+      "op": ">=",
+      "threshold": 0.22,
+      "value": 0.2201,
+      "margin": 0.0001,
+      "passed": true
+     },
+     {
+      "feature": "l_wrist_y_rel_max",
+      "op": "<=",
+      "threshold": -0.12,
+      "value": 0.0506,
+      "margin": -0.1706,
+      "passed": false
+     },
+     {
+      "feature": "osc_r",
+      "op": "<=",
+      "threshold": 2,
+      "value": 2.0,
+      "margin": 0.0,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.4084,
+      "margin": 0.1084,
+      "passed": true
+     }
+    ],
+    "hidden_label": "C04_RunToWalk1",
+    "hidden_dataset": "accad"
+   },
+   "wrong_word": {
+    "hid": "188e29535f08fd35",
+    "passed": false,
+    "n_pass": 3,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "r_wrist_y_rel_mean",
+      "op": ">=",
+      "threshold": -0.1,
+      "value": -0.3561,
+      "margin": -0.2561,
+      "passed": false
+     },
+     {
+      "feature": "r_wrist_sh_dist",
+      "op": ">=",
+      "threshold": 0.22,
+      "value": 0.3621,
+      "margin": 0.1421,
+      "passed": true
+     },
+     {
+      "feature": "l_wrist_y_rel_max",
+      "op": "<=",
+      "threshold": -0.12,
+      "value": -0.3555,
+      "margin": 0.2355,
+      "passed": true
+     },
+     {
+      "feature": "osc_r",
+      "op": "<=",
+      "threshold": 2,
+      "value": 7.0,
+      "margin": -5.0,
+      "passed": false
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.5061,
+      "margin": 0.2061,
+      "passed": true
+     }
+    ],
+    "hidden_label": "A07_Crouch",
+    "hidden_dataset": "accad"
+   },
+   "random": {
+    "hid": "772113ba76f3f617",
+    "passed": false,
+    "n_pass": 4,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "r_wrist_y_rel_mean",
+      "op": ">=",
+      "threshold": -0.1,
+      "value": -0.2846,
+      "margin": -0.1846,
+      "passed": false
+     },
+     {
+      "feature": "r_wrist_sh_dist",
+      "op": ">=",
+      "threshold": 0.22,
+      "value": 0.3007,
+      "margin": 0.0807,
+      "passed": true
+     },
+     {
+      "feature": "l_wrist_y_rel_max",
+      "op": "<=",
+      "threshold": -0.12,
+      "value": -0.1378,
+      "margin": 0.0178,
+      "passed": true
+     },
+     {
+      "feature": "osc_r",
+      "op": "<=",
+      "threshold": 2,
+      "value": 1.0,
+      "margin": 1.0,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.4247,
+      "margin": 0.1247,
+      "passed": true
+     }
+    ],
+    "hidden_label": "March_FW",
+    "hidden_dataset": "100style"
+   },
+   "mean": {
+    "hid": "4ba2fe154e1a6ce8",
+    "passed": false,
+    "n_pass": 4,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "r_wrist_y_rel_mean",
+      "op": ">=",
+      "threshold": -0.1,
+      "value": -0.2846,
+      "margin": -0.1846,
+      "passed": false
+     },
+     {
+      "feature": "r_wrist_sh_dist",
+      "op": ">=",
+      "threshold": 0.22,
+      "value": 0.2931,
+      "margin": 0.0731,
+      "passed": true
+     },
+     {
+      "feature": "l_wrist_y_rel_max",
+      "op": "<=",
+      "threshold": -0.12,
+      "value": -0.2229,
+      "margin": 0.1029,
+      "passed": true
+     },
+     {
+      "feature": "osc_r",
+      "op": "<=",
+      "threshold": 2,
+      "value": 2.0,
+      "margin": 0.0,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.4013,
+      "margin": 0.1013,
+      "passed": true
+     }
+    ],
+    "hidden_label": "B04_StandToWalkBack",
+    "hidden_dataset": "accad"
+   },
+   "freeze": {
+    "hid": "freeze",
+    "passed": false,
+    "n_pass": 4,
+    "n_pred": 5,
+    "margins": [
+     {
+      "feature": "r_wrist_y_rel_mean",
+      "op": ">=",
+      "threshold": -0.1,
+      "value": -0.0015,
+      "margin": 0.0985,
+      "passed": true
+     },
+     {
+      "feature": "r_wrist_sh_dist",
+      "op": ">=",
+      "threshold": 0.22,
+      "value": 0.1542,
+      "margin": -0.0658,
+      "passed": false
+     },
+     {
+      "feature": "l_wrist_y_rel_max",
+      "op": "<=",
+      "threshold": -0.12,
+      "value": -0.2795,
+      "margin": 0.1595,
+      "passed": true
+     },
+     {
+      "feature": "osc_r",
+      "op": "<=",
+      "threshold": 2,
+      "value": 0.0,
+      "margin": 2.0,
+      "passed": true
+     },
+     {
+      "feature": "head_y_mean",
+      "op": ">=",
+      "threshold": 0.3,
+      "value": 0.3705,
+      "margin": 0.0705,
+      "passed": true
+     }
+    ],
+    "hidden_label": null,
+    "hidden_dataset": null
+   },
+   "paraphrase_converges": true,
+   "shuffled_word_used": "jump",
+   "wrong_word_used": "stand-still"
+  }
+ },
+ "probes": {
+  "hello": {
+   "abstained": true
+  },
+  "dance": {
+   "abstained": true
+  },
+  "sit down": {
+   "abstained": true
+  },
+  "fly": {
+   "abstained": true
+  },
+  "wave hello standing still": {
+   "abstained": true
+  },
+  "raise your right arm and keep it down": {
+   "abstained": true
+  }
+ },
+ "exam_p": {
+  "bow-arrive": {
+   "passed": false,
+   "margins": [
+    {
+     "feature": "head_y_disp",
+     "op": "<=",
+     "threshold": -0.1,
+     "value": -0.0022,
+     "margin": -0.0978,
+     "passed": false
+    },
+    {
+     "feature": "chest_y_disp",
+     "op": "<=",
+     "threshold": -0.03,
+     "value": 0.0003,
+     "margin": -0.0303,
+     "passed": false
+    },
+    {
+     "feature": "head_horiz_disp",
+     "op": ">=",
+     "threshold": 0.04,
+     "value": 0.0137,
+     "margin": -0.0263,
+     "passed": false
+    },
+    {
+     "feature": "ankle_exc",
+     "op": "<=",
+     "threshold": 0.35,
+     "value": 0.0175,
+     "margin": 0.3325,
+     "passed": true
+    },
+    {
+     "feature": "head_y_end",
+     "op": "<=",
+     "threshold": 0.3,
+     "value": 0.4223,
+     "margin": -0.1223,
+     "passed": false
+    }
+   ],
+   "features": {
+    "head_y_disp": -0.0022,
+    "chest_y_disp": 0.0003,
+    "head_horiz_disp": 0.0137,
+    "head_y_end": 0.4223,
+    "head_y_mean": 0.4236,
+    "head_exc": 0.0171,
+    "ankle_exc": 0.0175,
+    "ankle_exc_min": 0.0173,
+    "wrist_exc_max": 0.0979,
+    "r_wrist_y_rel_mean": -0.3532,
+    "r_wrist_y_rel_max": -0.3463,
+    "l_wrist_y_rel_max": -0.3309,
+    "wrist_y_rel_max": -0.3309,
+    "r_wrist_sh_dist": 0.3572,
+    "ankle_y_rise": 0.0002,
+    "ankle_y_disp": 0.0004,
+    "total_exc": 0.0235,
+    "osc_r": 2.0,
+    "osc_l": 2.0,
+    "osc_max": 2.0,
+    "knee_y_mean": -0.3177
+   }
+  },
+  "bow-return": {
+   "passed": false,
+   "margins": [
+    {
+     "feature": "head_y_disp",
+     "op": ">=",
+     "threshold": 0.1,
+     "value": -0.1135,
+     "margin": -0.2135,
+     "passed": false
+    },
+    {
+     "feature": "chest_y_disp",
+     "op": ">=",
+     "threshold": 0.03,
+     "value": -0.0198,
+     "margin": -0.0498,
+     "passed": false
+    },
+    {
+     "feature": "head_horiz_disp",
+     "op": "<=",
+     "threshold": -0.02,
+     "value": 0.2168,
+     "margin": -0.2368,
+     "passed": false
+    },
+    {
+     "feature": "ankle_exc",
+     "op": "<=",
+     "threshold": 0.45,
+     "value": 0.0796,
+     "margin": 0.3704,
+     "passed": true
+    },
+    {
+     "feature": "head_y_end",
+     "op": ">=",
+     "threshold": 0.32,
+     "value": 0.3161,
+     "margin": -0.0039,
+     "passed": false
+    }
+   ],
+   "features": {
+    "head_y_disp": -0.1135,
+    "chest_y_disp": -0.0198,
+    "head_horiz_disp": 0.2168,
+    "head_y_end": 0.3161,
+    "head_y_mean": 0.3951,
+    "head_exc": 0.2486,
+    "ankle_exc": 0.0796,
+    "ankle_exc_min": 0.0794,
+    "wrist_exc_max": 0.4176,
+    "r_wrist_y_rel_mean": -0.2001,
+    "r_wrist_y_rel_max": -0.126,
+    "l_wrist_y_rel_max": -0.1237,
+    "wrist_y_rel_max": -0.1237,
+    "r_wrist_sh_dist": 0.2525,
+    "ankle_y_rise": 0.0069,
+    "ankle_y_disp": 0.0072,
+    "total_exc": 0.1448,
+    "osc_r": 1.0,
+    "osc_l": 1.0,
+    "osc_max": 1.0,
+    "knee_y_mean": -0.3199
+   }
+  },
+  "jump": {
+   "passed": false,
+   "margins": [
+    {
+     "feature": "ankle_y_rise",
+     "op": ">=",
+     "threshold": 0.1,
+     "value": 0.0779,
+     "margin": -0.0221,
+     "passed": false
+    },
+    {
+     "feature": "ankle_y_disp",
+     "op": "<=",
+     "threshold": 0.12,
+     "value": 0.0688,
+     "margin": 0.0512,
+     "passed": true
+    },
+    {
+     "feature": "ankle_exc",
+     "op": ">=",
+     "threshold": 0.3,
+     "value": 0.5712,
+     "margin": 0.2712,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.3,
+     "value": 0.3843,
+     "margin": 0.0843,
+     "passed": true
+    }
+   ],
+   "features": {
+    "head_y_disp": -0.06,
+    "chest_y_disp": -0.0148,
+    "head_horiz_disp": 0.0909,
+    "head_y_end": 0.3485,
+    "head_y_mean": 0.3843,
+    "head_exc": 0.3479,
+    "ankle_exc": 0.5712,
+    "ankle_exc_min": 0.5389,
+    "wrist_exc_max": 0.2521,
+    "r_wrist_y_rel_mean": -0.3775,
+    "r_wrist_y_rel_max": -0.3689,
+    "l_wrist_y_rel_max": -0.379,
+    "wrist_y_rel_max": -0.3689,
+    "r_wrist_sh_dist": 0.385,
+    "ankle_y_rise": 0.0779,
+    "ankle_y_disp": 0.0688,
+    "total_exc": 0.2542,
+    "osc_r": 1.0,
+    "osc_l": 3.0,
+    "osc_max": 3.0,
+    "knee_y_mean": -0.2777
+   }
+  },
+  "raise-right-arm": {
+   "passed": false,
+   "margins": [
+    {
+     "feature": "r_wrist_y_rel_mean",
+     "op": ">=",
+     "threshold": -0.1,
+     "value": -0.1192,
+     "margin": -0.0192,
+     "passed": false
+    },
+    {
+     "feature": "r_wrist_sh_dist",
+     "op": ">=",
+     "threshold": 0.22,
+     "value": 0.3784,
+     "margin": 0.1584,
+     "passed": true
+    },
+    {
+     "feature": "l_wrist_y_rel_max",
+     "op": "<=",
+     "threshold": -0.12,
+     "value": -0.3685,
+     "margin": 0.2485,
+     "passed": true
+    },
+    {
+     "feature": "osc_r",
+     "op": "<=",
+     "threshold": 2,
+     "value": 1.0,
+     "margin": 1.0,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.3,
+     "value": 0.4146,
+     "margin": 0.1146,
+     "passed": true
+    }
+   ],
+   "features": {
+    "head_y_disp": 0.0012,
+    "chest_y_disp": 0.0003,
+    "head_horiz_disp": 0.0029,
+    "head_y_end": 0.4157,
+    "head_y_mean": 0.4146,
+    "head_exc": 0.1051,
+    "ankle_exc": 0.6553,
+    "ankle_exc_min": 0.5895,
+    "wrist_exc_max": 0.3846,
+    "r_wrist_y_rel_mean": -0.1192,
+    "r_wrist_y_rel_max": -0.1106,
+    "l_wrist_y_rel_max": -0.3685,
+    "wrist_y_rel_max": -0.1106,
+    "r_wrist_sh_dist": 0.3784,
+    "ankle_y_rise": 0.0,
+    "ankle_y_disp": 0.0423,
+    "total_exc": 0.2109,
+    "osc_r": 1.0,
+    "osc_l": 1.0,
+    "osc_max": 1.0,
+    "knee_y_mean": -0.2806
+   }
+  },
+  "wave-while-walking": {
+   "passed": false,
+   "margins": [
+    {
+     "feature": "wrist_y_rel_max",
+     "op": ">=",
+     "threshold": -0.12,
+     "value": -0.0504,
+     "margin": 0.0696,
+     "passed": true
+    },
+    {
+     "feature": "osc_max",
+     "op": ">=",
+     "threshold": 2,
+     "value": 1.0,
+     "margin": -1.0,
+     "passed": false
+    },
+    {
+     "feature": "ankle_exc",
+     "op": ">=",
+     "threshold": 0.35,
+     "value": 0.8721,
+     "margin": 0.5221,
+     "passed": true
+    },
+    {
+     "feature": "wrist_exc_max",
+     "op": ">=",
+     "threshold": 0.25,
+     "value": 1.0728,
+     "margin": 0.8228,
+     "passed": true
+    },
+    {
+     "feature": "head_y_mean",
+     "op": ">=",
+     "threshold": 0.35,
+     "value": 0.4176,
+     "margin": 0.0676,
+     "passed": true
+    }
+   ],
+   "features": {
+    "head_y_disp": -0.0039,
+    "chest_y_disp": -0.0016,
+    "head_horiz_disp": 0.0225,
+    "head_y_end": 0.4173,
+    "head_y_mean": 0.4176,
+    "head_exc": 0.2489,
+    "ankle_exc": 0.8721,
+    "ankle_exc_min": 0.7527,
+    "wrist_exc_max": 1.0728,
+    "r_wrist_y_rel_mean": -0.1822,
+    "r_wrist_y_rel_max": -0.0504,
+    "l_wrist_y_rel_max": -0.0674,
+    "wrist_y_rel_max": -0.0504,
+    "r_wrist_sh_dist": 0.2721,
+    "ankle_y_rise": 0.0,
+    "ankle_y_disp": 0.0148,
+    "total_exc": 0.4282,
+    "osc_r": 1.0,
+    "osc_l": 1.0,
+    "osc_max": 1.0,
+    "knee_y_mean": -0.272
+   }
+  }
+ },
+ "wrong_p": {
+  "bow-arrive": {
+   "wrong_word": "bow-return",
+   "passed": false
+  },
+  "jump": {
+   "wrong_word": "crouch",
+   "passed": false
+  },
+  "raise-right-arm": {
+   "wrong_word": "stand-still",
+   "passed": false
+  }
+ },
+ "near_duplicate_descriptor_cos": {
+  "bow-arrive": 0.9996,
+  "bow-return": 0.9912,
+  "jump": 0.9975,
+  "raise-right-arm": 0.995,
+  "wave-while-walking": 0.9978
+ },
+ "acquisition": [
+  {
+   "file": "Male2_D7_WalkToBow.bvh",
+   "sha256": "4799a559b2360b0fd010918faa9ad9abc20042d5f4516ea6ef9e038c5bdf36a8",
+   "frames_out": 92,
+   "joints": 17,
+   "window": "last"
+  },
+  {
+   "file": "Male2_D8_BowToReady.bvh",
+   "sha256": "5da9be08c24df8523e026821c1a339de7ddfb8272f112c417d5673c52bbce7da",
+   "frames_out": 65,
+   "joints": 17,
+   "window": "first"
+  },
+  {
+   "file": "TwoFootJump_FW.bvh",
+   "source": "https://drive.google.com/uc?id=1rC6D1kDGGeBcbBRLHSiVPWcttZ866s6J&export=download",
+   "http": "200",
+   "bytes": 5146651,
+   "sha256": "8cef86186f6536efdcbe23b2e5ac411ea9f132e05633fc05bea23a8854f871a8",
+   "frames_out": 900,
+   "joints": 17,
+   "window": "middle"
+  },
+  {
+   "file": "RaisedRightArm_FW.bvh",
+   "source": "https://drive.google.com/uc?id=1dsVd7MYmYUluscJYi4hLTUWC8JslEJFu&export=download",
+   "http": "200",
+   "bytes": 4743067,
+   "sha256": "1a311bdd2c7271eaaad98f4ca0d589c3ef4339ce9006c4f2e31a670f5cc23de8",
+   "frames_out": 900,
+   "joints": 17,
+   "window": "middle"
+  },
+  {
+   "file": "Morris_FW.bvh",
+   "source": "https://drive.google.com/uc?id=1Z_AX4KasGKEnvj4Lz-GW70Xv1160ETRM&export=download",
+   "http": "200",
+   "bytes": 4140597,
+   "sha256": "9178a19e545140af1c7020b7c939f16af3d778fbff44ae3de84c1386798a6094",
+   "frames_out": 900,
+   "joints": 17,
+   "window": "middle"
+  }
+ ],
+ "capacity": {
+  "dictionary_words": 8,
+  "paraphrases": 8,
+  "probes": 6,
+  "predicates": 35,
+  "library_sections": 1666,
+  "library_scalars": 1274490,
+  "selector": "capped normalized predicate-margin sum, features only"
+ },
+ "bounds": [
+  "owner confirmation + blind UNJUDGED: FULL PASS impossible this run",
+  "hand dictionary, not learned language",
+  "hello/dance/sit abstain, no label",
+  "wave=while-walking, walk=gait only root-relative",
+  "effective N: bow 1 subject, jump/raise/wave-style 1 actor, words=8",
+  "likeness/anatomy UNKNOWN, step3 unseen FAIL stands, not acting"
+ ]
+}
