@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: Repository smoke checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify repository structure
+        run: |
+          test -f README.md
+          echo "Tracked files: $(git ls-files | wc -l)"
+          echo "Python files: $(git ls-files '*.py' | wc -l)"
+          echo "JavaScript files: $(git ls-files '*.js' '*.mjs' | wc -l)"
+
+      - name: Python syntax check (non-blocking for research code)
+        run: |
+          python -m compileall -q . || echo "::warning::Some Python files do not compile; see the log above."
