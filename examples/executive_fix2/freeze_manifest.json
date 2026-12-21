@@ -1,0 +1,182 @@
+[
+  {
+    "index": 1,
+    "label": "protocol",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:10:44.303648+00:00",
+    "artifact": "docs/EXECUTIVE_FIX2_PROTOCOL.md",
+    "artifact_sha256": "f0cf88d0cc6b2bfe6d6f5db736e5417abdf5172e2a3cfde8ed4731b4d24761b7",
+    "prev_entry_hash": null,
+    "entry_hash": "e75e9e6f670a6814a515d04120b5e7ee15513b34928da3735e4babc80986fb11"
+  },
+  {
+    "index": 2,
+    "label": "grammar",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:10:44.442977+00:00",
+    "artifact": "examples/executive_fix2/GRAMMAR.md",
+    "artifact_sha256": "eaef32be649d2c1fd5f11e83f92e189ed508c042f31957c86852c0bbcf4c6367",
+    "prev_entry_hash": "e75e9e6f670a6814a515d04120b5e7ee15513b34928da3735e4babc80986fb11",
+    "entry_hash": "70d4462be808a4b71f669841d2fb9c964228b9d630d62fd30e2463d23af67df9"
+  },
+  {
+    "index": 3,
+    "label": "dev60",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:10:44.549153+00:00",
+    "artifact": "examples/executive_fix2/dev60.json",
+    "artifact_sha256": "e2af87901267d760cabe18f7d41a4554268d75859b852a9d5742a0ca2cedbf80",
+    "prev_entry_hash": "70d4462be808a4b71f669841d2fb9c964228b9d630d62fd30e2463d23af67df9",
+    "entry_hash": "77535005530f463d693024fcbfdd9dd4c38896a64ca96b096a2840b83f7d446c"
+  },
+  {
+    "index": 4,
+    "label": "dev60_keys",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:10:44.651523+00:00",
+    "artifact": "examples/executive_fix2/dev60_keys.json",
+    "artifact_sha256": "c06f42287a12271dd71174ac546367240a8b7cd6dcefbf2a6ad228b8c77d6852",
+    "prev_entry_hash": "77535005530f463d693024fcbfdd9dd4c38896a64ca96b096a2840b83f7d446c",
+    "entry_hash": "6e89784c85a196d2a4044386221b16fbb4c98c88fe31dc6e36121c76d23883d0"
+  },
+  {
+    "index": 5,
+    "label": "builder_code",
+    "role": "builder",
+    "timestamp_utc": "2026-12-20T08:18:45.170043+00:00",
+    "artifact": "src/uai/newborn/executive_json.py",
+    "artifact_sha256": "a8fa3ea82f1129e4d7ce68a53e8295b43c43698605bbee07dcec2db746d12bb7",
+    "prev_entry_hash": "6e89784c85a196d2a4044386221b16fbb4c98c88fe31dc6e36121c76d23883d0",
+    "entry_hash": "230a765e4ccf3246b3f55a76b3260a9c17035220a76eeed83558054ff1ecccca"
+  },
+  {
+    "index": 6,
+    "label": "builder_capacity",
+    "role": "builder",
+    "timestamp_utc": "2026-12-20T08:18:47.625383+00:00",
+    "artifact": "docs/EXECUTIVE_FIX2_BUILDER.md",
+    "artifact_sha256": "3b0672c3ce5ce70fdd5f77fce586b97174459d075d3f48a4ddd2bc0bd9fe7c0a",
+    "prev_entry_hash": "230a765e4ccf3246b3f55a76b3260a9c17035220a76eeed83558054ff1ecccca",
+    "entry_hash": "b3ccf0e606036700120c2ad230a6333a7a5cc517606711d08977679d60a1a183"
+  },
+  {
+    "index": 7,
+    "label": "verifier_base_router",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:53.779243+00:00",
+    "artifact": "examples/executive_fix2/base_router.py",
+    "artifact_sha256": "d32eddd716589fea8f6d2ac94fe907241bc2da5aa19aed6d813b6ca3c9c135c6",
+    "prev_entry_hash": "b3ccf0e606036700120c2ad230a6333a7a5cc517606711d08977679d60a1a183",
+    "entry_hash": "baa546bdd7714e812fabc2b3b81751e116db50b932adc4dfc85130e0bcc9cca3"
+  },
+  {
+    "index": 8,
+    "label": "verifier_generator",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:54.940012+00:00",
+    "artifact": "examples/executive_fix2/generator.py",
+    "artifact_sha256": "97ea519ab0f9f99a5e72c7a222bfabc951482a8df82af093b15a2467ed5836cb",
+    "prev_entry_hash": "baa546bdd7714e812fabc2b3b81751e116db50b932adc4dfc85130e0bcc9cca3",
+    "entry_hash": "715f4e226ba97b889f13155ca0b8b1288b1b2064764552dca6f37f58fde4dff1"
+  },
+  {
+    "index": 9,
+    "label": "verifier_checker",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:55.033366+00:00",
+    "artifact": "examples/executive_fix2/checker.py",
+    "artifact_sha256": "8949f9f2aaf0da9e05db9f1a1a2b6f1db8ff874a0c9dc1304e96e21183c8da1f",
+    "prev_entry_hash": "715f4e226ba97b889f13155ca0b8b1288b1b2064764552dca6f37f58fde4dff1",
+    "entry_hash": "4789db98a1ce540a6a230aec240b99efeeb1686dbf840f93bcb50c84ac823153"
+  },
+  {
+    "index": 10,
+    "label": "verifier_rivals",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:55.127868+00:00",
+    "artifact": "examples/executive_fix2/rivals.py",
+    "artifact_sha256": "be92b560ecb782b305e792840ee9485febd0d2036b1713ba5e7d75b2152dc39a",
+    "prev_entry_hash": "4789db98a1ce540a6a230aec240b99efeeb1686dbf840f93bcb50c84ac823153",
+    "entry_hash": "52b64db682247236c4c99f3c039e3dc2f6ed9e25ee0b7eff15b373decc8e8a0a"
+  },
+  {
+    "index": 11,
+    "label": "verifier_harness",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:55.221181+00:00",
+    "artifact": "examples/executive_fix2/harness.py",
+    "artifact_sha256": "4d76382c99685d8146182225a5cf281df72bee62704ba2d457971dd46dd906d4",
+    "prev_entry_hash": "52b64db682247236c4c99f3c039e3dc2f6ed9e25ee0b7eff15b373decc8e8a0a",
+    "entry_hash": "82a644610d48ff190208b97c9aaced6f3dfac06368d34806df599c68c2528d4e"
+  },
+  {
+    "index": 12,
+    "label": "verifier_connection_gate",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:55.318305+00:00",
+    "artifact": "examples/executive_fix2/connection_gate.py",
+    "artifact_sha256": "41babb1c30b1f87e50947628b1b8b3aba4834fb23867cbecc3823bcad404aca7",
+    "prev_entry_hash": "82a644610d48ff190208b97c9aaced6f3dfac06368d34806df599c68c2528d4e",
+    "entry_hash": "39bd11ba390feecfe9292d69b58058dec2242fe27ad39de1176b13e6ab89025c"
+  },
+  {
+    "index": 13,
+    "label": "verifier_manifest",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:55.420919+00:00",
+    "artifact": "examples/executive_fix2/manifest.py",
+    "artifact_sha256": "2eeae6d22e7bc3c21ca39e2fe099c065ab4452a2142fce4bec8b5b4074a8866c",
+    "prev_entry_hash": "39bd11ba390feecfe9292d69b58058dec2242fe27ad39de1176b13e6ab89025c",
+    "entry_hash": "75adab098121bed0d4e5052f5cea6438cb17ca237f09c232efe9fc47b067747e"
+  },
+  {
+    "index": 14,
+    "label": "verifier_run",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:55.512992+00:00",
+    "artifact": "examples/executive_fix2/run.py",
+    "artifact_sha256": "f6c7539036ded0d1541c8b2287136066387f33efd340a53d7cbd73b9cf3d4fbb",
+    "prev_entry_hash": "75adab098121bed0d4e5052f5cea6438cb17ca237f09c232efe9fc47b067747e",
+    "entry_hash": "7766141f339b2550dd2ad0ab232fde8589090e6400ed8b058fef0f3bec38c525"
+  },
+  {
+    "index": 15,
+    "label": "verifier_selftest",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:19:55.603013+00:00",
+    "artifact": "examples/executive_fix2/selftest.py",
+    "artifact_sha256": "a07d623e3ab7989653f4b9f58410d0da89729f11dc070167bc02db2df38323f7",
+    "prev_entry_hash": "7766141f339b2550dd2ad0ab232fde8589090e6400ed8b058fef0f3bec38c525",
+    "entry_hash": "ee4bb78d5b3e2f383014e740821b0e221bd69056ef7402efeae58b5e5e7fba29"
+  },
+  {
+    "index": 16,
+    "label": "seed_commitment",
+    "role": "seed_holder",
+    "timestamp_utc": "2026-12-20T08:19:59.601256+00:00",
+    "artifact": "examples/executive_fix2/commitment.json",
+    "artifact_sha256": "131f1a7d756e5e0f360a8e769177e764fd2e5afa957da93bdd6e9d7233a11fb0",
+    "prev_entry_hash": "ee4bb78d5b3e2f383014e740821b0e221bd69056ef7402efeae58b5e5e7fba29",
+    "entry_hash": "2b56586864f3dab4334b679099062f78f2c83bba4ec7531652d3be65706a7b83"
+  },
+  {
+    "index": 17,
+    "label": "sealed_set",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:20:02.681341+00:00",
+    "artifact": "examples/executive_fix2/sealed.json",
+    "artifact_sha256": "a650f76ca9aa6815a4ed1fd9354feb633a55c52013b9c6c871998fc9d9382650",
+    "prev_entry_hash": "2b56586864f3dab4334b679099062f78f2c83bba4ec7531652d3be65706a7b83",
+    "entry_hash": "f776d8075e287b62c007656af21878fec79e662361be33045bafe6c33913426e"
+  },
+  {
+    "index": 18,
+    "label": "scoring_report",
+    "role": "verifier",
+    "timestamp_utc": "2026-12-20T08:22:32.442114+00:00",
+    "artifact": "examples/executive_fix2/report.json",
+    "artifact_sha256": "8611f0a66d52e1b1375e9deadab422e8e6a007eb38e3f2006d080890a715ea6d",
+    "prev_entry_hash": "f776d8075e287b62c007656af21878fec79e662361be33045bafe6c33913426e",
+    "entry_hash": "10bb411937e5d15916f2f9c0c6bb61dd2f1009bd8008291040ba7bdab1d688ec"
+  }
+]

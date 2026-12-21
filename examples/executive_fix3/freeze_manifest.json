@@ -1,0 +1,180 @@
+{
+  "entries": [
+    {
+      "label": "protocol",
+      "role": "protocol_author:UNKNOWN",
+      "sha256": "6e4f2c4b706bcff9f6f19326f9fa71bd27cbc7f23a7c9b251eae1e6e644dc047",
+      "artifact": "~/workspace/uai/docs/EXECUTIVE_FIX3_PROTOCOL.md",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "GENESIS",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "f02c0d36e50617388e1323be852c4a3efd8d7035e260415f36b61fabce37f527"
+    },
+    {
+      "label": "grammar",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "7b033dc6d0ded1cfa10fbd3dfdb484d00ce17bcf99d3e26b0acfde1f5a324be9",
+      "artifact": "~/workspace/uai/examples/executive_fix3/GRAMMAR.md",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "f02c0d36e50617388e1323be852c4a3efd8d7035e260415f36b61fabce37f527",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "1dcb9ac18b2777d0a4ee46ff2d49db958ba02147da15113650ac4a8554ff58a4"
+    },
+    {
+      "label": "dev60",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "e2af87901267d760cabe18f7d41a4554268d75859b852a9d5742a0ca2cedbf80",
+      "artifact": "~/workspace/uai/examples/executive_fix2/dev60.json",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "1dcb9ac18b2777d0a4ee46ff2d49db958ba02147da15113650ac4a8554ff58a4",
+      "note": "disclosed dev material from fix2; dev instances burned for exam use",
+      "external_anchor": null,
+      "entry_hash": "6a18d9fbdb446f1def46378fca969e81b1b5ea7dcd582f4b9ff53f56371b9cbe"
+    },
+    {
+      "label": "builder_code",
+      "role": "builder:UNKNOWN_IDENTIFIER",
+      "sha256": "ddd3ec1e97c5ad0c4d83cb9c735eb3dfbf26e990a51f5f17924f314b04e53265",
+      "artifact": null,
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "6a18d9fbdb446f1def46378fca969e81b1b5ea7dcd582f4b9ff53f56371b9cbe",
+      "note": "parent-supplied frozen hash; builder code/doc not read by checker author; unverified",
+      "external_anchor": null,
+      "entry_hash": "f933c43a7a11c4c4af4ce11b7deba07d5b361638c191652870d484ffb4412673"
+    },
+    {
+      "label": "verifier_base_router",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "d0f142e19ba86e8e6b21c2fd719a770f9acae516de3dcc1c7395f21cb4362aa1",
+      "artifact": "~/workspace/uai/examples/executive_fix3/base_router.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "f933c43a7a11c4c4af4ce11b7deba07d5b361638c191652870d484ffb4412673",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "72b4ae22a93e6fe4769eb27fe05f65812df9d2e551db2c090556bb4ba39b00de"
+    },
+    {
+      "label": "verifier_generator",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "928c6aa33a34183e86c3880c606b2013209cfbbc62520dffd31514ee77fbe227",
+      "artifact": "~/workspace/uai/examples/executive_fix3/generator.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "72b4ae22a93e6fe4769eb27fe05f65812df9d2e551db2c090556bb4ba39b00de",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "4defb5d98fae11b9d70d0b0514efcd6eb61448c260358b6b7288966341a73735"
+    },
+    {
+      "label": "verifier_checker",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "a519e8fe4895d295af5d0053d7640aafd3462e72b85c368ad98df6a3f782ee79",
+      "artifact": "~/workspace/uai/examples/executive_fix3/checker.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "4defb5d98fae11b9d70d0b0514efcd6eb61448c260358b6b7288966341a73735",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "ea4c84844bdb6d3de38b4a0a37d7b5a238c1eaee8263304e035ca60d1fed170f"
+    },
+    {
+      "label": "verifier_rivals",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "fa6a2127fe3ef205ee6d0c9223f5b976e207c66f0899db7f6a2d1eb8615ad20d",
+      "artifact": "~/workspace/uai/examples/executive_fix3/rivals.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "ea4c84844bdb6d3de38b4a0a37d7b5a238c1eaee8263304e035ca60d1fed170f",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "b7d7e05c9ba8cdca7a1fd38a5f249741a37c0fbce8ab180b55ccd9771fd32769"
+    },
+    {
+      "label": "verifier_harness",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "98a00217bef73235e013bf2801dfd9c405965c6f15ae3b973b3d6a4639afb5bf",
+      "artifact": "~/workspace/uai/examples/executive_fix3/harness.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "b7d7e05c9ba8cdca7a1fd38a5f249741a37c0fbce8ab180b55ccd9771fd32769",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "6e34fcf8c1452b04a4ca201c94295c8e950307a1af2f79d2e5a8a330ad7be9b5"
+    },
+    {
+      "label": "verifier_connection_gate",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "680c72483c119326e0abb44750c09bd07c5cd7da16ae3cad1bbd5de2dfa56642",
+      "artifact": "~/workspace/uai/examples/executive_fix3/connection_gate.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "6e34fcf8c1452b04a4ca201c94295c8e950307a1af2f79d2e5a8a330ad7be9b5",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "b7b0c12be814c7755a964966c675da7f5a610865fd2a39a3e0ec52d69305e3bf"
+    },
+    {
+      "label": "verifier_manifest",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "a80f6daed5a68d3dd2dbf4e7f377f859e86a4d75083231cec70bc58486c121e7",
+      "artifact": "~/workspace/uai/examples/executive_fix3/manifest.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "b7b0c12be814c7755a964966c675da7f5a610865fd2a39a3e0ec52d69305e3bf",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "47aa044955bbad169fd6282912b4d11a4cbca49c25828ad715738fdba939f133"
+    },
+    {
+      "label": "verifier_run",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "e2720be6874b20ab6355f9abbb7a629fc2b7ab153b5a6c5a3b702d1951be99b9",
+      "artifact": "~/workspace/uai/examples/executive_fix3/run.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "47aa044955bbad169fd6282912b4d11a4cbca49c25828ad715738fdba939f133",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "b6399d4298415ade7db820a244bf0d8c03af8f3044e00502150582821a93920d"
+    },
+    {
+      "label": "verifier_selftest",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "19ad7e4056739248f808c2762c6e37a55ffe2d2f109d615cafcef8b0151e744a",
+      "artifact": "~/workspace/uai/examples/executive_fix3/selftest.py",
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "b6399d4298415ade7db820a244bf0d8c03af8f3044e00502150582821a93920d",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "0d88b679a30da7e1c3e1f4deda22d20212193150d200c96f49621583a3039188"
+    },
+    {
+      "label": "seed_commitment",
+      "role": "seed_holder:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "ae391e692e4a83a64447c06e546fa9cf745e2df3655b4aef02884631d7529e99",
+      "artifact": null,
+      "timestamp": "2026-12-20T09:00:48Z",
+      "prev_entry_hash": "0d88b679a30da7e1c3e1f4deda22d20212193150d200c96f49621583a3039188",
+      "note": "commitment recorded before generation; seed file mode 0600 outside builder paths",
+      "external_anchor": null,
+      "entry_hash": "2b0272e7fd34ea79ed6fd9f31d2189df232f6254c625800faa4248b30f875478"
+    },
+    {
+      "label": "sealed_set",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "a96c5b59f929317961da406d6ee3ef2bc1ef3f20e6d73868ae19dd8a6df4cb73",
+      "artifact": "~/workspace/uai/examples/executive_fix3/sealed.json",
+      "timestamp": "2026-12-20T09:00:51Z",
+      "prev_entry_hash": "2b0272e7fd34ea79ed6fd9f31d2189df232f6254c625800faa4248b30f875478",
+      "note": "240 tasks + keys + 24 connection cases",
+      "external_anchor": null,
+      "entry_hash": "29197a6f6e9576a5298e5b00bf518dae73871b393d1ee19947442df1fcb5695d"
+    },
+    {
+      "label": "scoring_report",
+      "role": "grammar_checker_author:8381c2d1-016d-4903-8f8b-431d5b58e852",
+      "sha256": "c294d4b34215d883ef927cde82021994136d754e3a262a7b23d5847b78147445",
+      "artifact": "~/workspace/uai/examples/executive_fix3/report.json",
+      "timestamp": "2026-12-20T09:04:43Z",
+      "prev_entry_hash": "29197a6f6e9576a5298e5b00bf518dae73871b393d1ee19947442df1fcb5695d",
+      "note": null,
+      "external_anchor": null,
+      "entry_hash": "1dcc298b6532d7a51224472447ddc417d60812a1f455fec6a122316dbb31484e"
+    }
+  ]
+}

@@ -1,0 +1,5122 @@
+{
+ "step": "6 construction v0 (practise/burned only)",
+ "protocol": "docs/CONSTRUCTION_STEP6_PROTOCOL.md",
+ "protocol_sha256": "a54237012f66f65680a2e5c8deb92cd68566a1e2ab6919f1d2b5a015731001c7",
+ "claim_ceiling": "plumbing connection on labelled practise/burned sections; NOT acting, NOT likeness (UNKNOWN), NOT fresh proof, NOT Step 7",
+ "material": "0 fresh clusters for every word; bow MATERIAL-INSUFFICIENT for fresh claim",
+ "adapter": {
+  "px_per_height": 48.0,
+  "cap_px": 24.0,
+  "frames": 30,
+  "no_per_chunk_scaling": true,
+  "rig_joint_map": {
+   "0": "r_wrist",
+   "1": "l_hip",
+   "2": "spine",
+   "3": "r_hip",
+   "4": "head",
+   "5": "r_shoulder",
+   "6": "l_wrist",
+   "7": "l_ankle",
+   "8": "chest",
+   "9": "r_ankle",
+   "10": "r_shoulder",
+   "11": "l_ankle"
+  },
+  "rig_part_centroids_px": {
+   "0": [
+    432.0,
+    320.0
+   ],
+   "1": [
+    178.0,
+    282.0
+   ],
+   "2": [
+    261.3,
+    208.0
+   ],
+   "3": [
+    338.9,
+    293.8
+   ],
+   "4": [
+    249.6,
+    51.2
+   ],
+   "5": [
+    358.2,
+    121.8
+   ],
+   "6": [
+    121.1,
+    262.9
+   ],
+   "7": [
+    85.3,
+    421.3
+   ],
+   "8": [
+    260.4,
+    146.9
+   ],
+   "9": [
+    375.4,
+    424.6
+   ],
+   "10": [
+    368.0,
+    144.0
+   ],
+   "11": [
+    224.7,
+    416.7
+   ]
+  },
+  "seed_panel": "idle anchor0 frame2 480x480",
+  "seed_note": "waist-up panel: no legs visible; walk legs cannot be seen, only lower-region sway + travel. Wave seed hand is not raised; recorded raise/side-side displacement is applied to the right-side part region."
+ },
+ "words": {
+  "hello": {
+   "packet": {
+    "word": "hello",
+    "confirmed_by_owner": true,
+    "target": "greeting wave (= wave, owner ruling)",
+    "serving": "raised wrist/elbow/shoulder",
+    "stop": "section ends",
+    "wrongness": "not a greeting wave, freeze, melt",
+    "plane": "lat",
+    "serving_parts": [
+     0
+    ],
+    "px_per_height": 48.0,
+    "cap_px": 24.0,
+    "timing_frames": 30,
+    "packet_hash": "52fc20deb0343d7783ab1c1a5e66858fdf17300239290ed91d3eedefca598182"
+   },
+   "abstain": false,
+   "selection": {
+    "word": "hello",
+    "family": "wave",
+    "candidates": 104,
+    "eligible_within_cap": 102,
+    "material_status": "practise/burned labelled; 0 fresh clusters",
+    "clip": "141_16",
+    "start_frame_15fps": 0,
+    "score": 17.154,
+    "max_disp_px": 20.53,
+    "licence": "CMU conditional free-use no-resale",
+    "chunk_hash": "db846e79ac0c02ebca3606aea3a23cb79d386174e9e62e14e3b1bb1a918adeee",
+    "selector_info": {
+     "serving_wrist": "r_wrist",
+     "wrist_lateral_excursion_px": 6.1,
+     "lateral_direction_changes": 9,
+     "wrist_max_above_shoulder_units": 0.114,
+     "root_travel_px": 0.48
+    }
+   },
+   "plan": {
+    "status": "PLAN",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "servant_purpose_packet",
+      "capability": "purpose_packet",
+      "depends_on": [],
+      "node_hash": "574d798a5c83cba7591c48927bc8163ed1119082ad8c3b52a03245a0c5d8a5e5"
+     },
+     {
+      "gid": "g1",
+      "engine": "servant_select_section",
+      "capability": "select_section",
+      "depends_on": [
+       "g0"
+      ],
+      "node_hash": "90d26ea0742d6360f4982019563dca463e9ce87911e9bc4b2b4a6ac87a9c6a76"
+     },
+     {
+      "gid": "g2",
+      "engine": "servant_adapt_joint_rig",
+      "capability": "adapt_joint_rig",
+      "depends_on": [
+       "g1"
+      ],
+      "node_hash": "82f402e59fa40162014bdb1d0123117baca92ccaf623671db9edd24d14c71a46"
+     },
+     {
+      "gid": "g3",
+      "engine": "servant_warp_own_pixels",
+      "capability": "warp_own_pixels",
+      "depends_on": [
+       "g2"
+      ],
+      "node_hash": "0840ab6dd759498bc501c1ee8f0d9aff4e2dee18d8674c2676922658467a8ba1"
+     },
+     {
+      "gid": "g4",
+      "engine": "servant_measure_screen",
+      "capability": "measure_screen",
+      "depends_on": [
+       "g3"
+      ],
+      "node_hash": "21b194332e877da94cac9a401ba02b6a602bf417d2e0bff5ed877132c45b765d"
+     }
+    ],
+    "plan_hash": "b73cb34fa4bf4d3643f4e94e85f0a044f6d5c2b62b56e88a59da600631252d29",
+    "construction_plan_hash": "52f6e44b323553a1bac4eff90173b96902efedd66e0f76f01e9e7a5e3c2f83cf",
+    "packet_hash": "52fc20deb0343d7783ab1c1a5e66858fdf17300239290ed91d3eedefca598182",
+    "chunk_hash": "db846e79ac0c02ebca3606aea3a23cb79d386174e9e62e14e3b1bb1a918adeee",
+    "ledger": [
+     "escalation signal: multi/conflict/unknown/failure -> tier2",
+     "total declared cost 10.0 budget 100.0"
+    ]
+   },
+   "arms": {
+    "true": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.955,
+      "excursion_ratio": 0.596,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 4.32,
+      "spacing_ratio": 0.58,
+      "spacing_corr": 0.966,
+      "freeze_fraction": 0.0,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.121,
+      "tear_p95_px": 8.86,
+      "max_disp_px": 20.53,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.26,
+        -2.07
+       ],
+       [
+        -2.61,
+        -7.2
+       ],
+       [
+        -1.84,
+        -10.51
+       ],
+       [
+        -1.75,
+        -11.97
+       ],
+       [
+        -1.58,
+        -12.79
+       ],
+       [
+        -1.31,
+        -12.21
+       ],
+       [
+        -1.95,
+        -12.4
+       ],
+       [
+        -1.73,
+        -12.49
+       ],
+       [
+        -1.18,
+        -11.9
+       ],
+       [
+        -1.96,
+        -12.1
+       ],
+       [
+        -1.58,
+        -12.22
+       ],
+       [
+        -1.11,
+        -11.86
+       ],
+       [
+        -2.01,
+        -11.84
+       ],
+       [
+        -1.56,
+        -11.47
+       ],
+       [
+        -1.27,
+        -11.02
+       ],
+       [
+        -2.37,
+        -11.32
+       ],
+       [
+        -1.99,
+        -11.32
+       ],
+       [
+        -0.52,
+        -11.06
+       ],
+       [
+        -1.35,
+        -11.59
+       ],
+       [
+        -1.14,
+        -11.44
+       ],
+       [
+        -0.07,
+        -10.47
+       ],
+       [
+        -1.09,
+        -10.32
+       ],
+       [
+        -3.07,
+        -9.67
+       ],
+       [
+        -4.32,
+        -6.68
+       ],
+       [
+        -4.18,
+        -3.88
+       ],
+       [
+        -3.06,
+        -1.47
+       ],
+       [
+        -1.47,
+        0.01
+       ],
+       [
+        -0.49,
+        0.67
+       ],
+       [
+        -0.09,
+        1.38
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": true,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": true,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 6.910429000854492,
+      "max_disp_px": 20.526799479816663
+     }
+    },
+    "wrong": {
+     "measure_vs_true_intended": {
+      "step_cosine": -0.262,
+      "excursion_ratio": 0.823,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 5.96,
+      "spacing_ratio": 0.179,
+      "spacing_corr": 0.146,
+      "freeze_fraction": 0.103,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.135,
+      "tear_p95_px": 8.3,
+      "max_disp_px": 19.22,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.49,
+        0.06
+       ],
+       [
+        0.48,
+        0.46
+       ],
+       [
+        -0.1,
+        1.06
+       ],
+       [
+        -0.98,
+        1.84
+       ],
+       [
+        -2.01,
+        2.4
+       ],
+       [
+        -2.96,
+        2.62
+       ],
+       [
+        -3.76,
+        2.68
+       ],
+       [
+        -4.32,
+        2.67
+       ],
+       [
+        -4.71,
+        2.63
+       ],
+       [
+        -4.98,
+        2.6
+       ],
+       [
+        -5.17,
+        2.53
+       ],
+       [
+        -5.32,
+        2.61
+       ],
+       [
+        -5.43,
+        2.66
+       ],
+       [
+        -5.47,
+        2.65
+       ],
+       [
+        -5.46,
+        2.66
+       ],
+       [
+        -5.39,
+        2.68
+       ],
+       [
+        -5.23,
+        2.62
+       ],
+       [
+        -5.03,
+        2.71
+       ],
+       [
+        -4.82,
+        2.75
+       ],
+       [
+        -4.51,
+        2.61
+       ],
+       [
+        -4.27,
+        2.72
+       ],
+       [
+        -4.03,
+        2.64
+       ],
+       [
+        -3.75,
+        2.5
+       ],
+       [
+        -3.45,
+        2.58
+       ],
+       [
+        -2.98,
+        2.47
+       ],
+       [
+        -2.36,
+        2.19
+       ],
+       [
+        -1.69,
+        1.87
+       ],
+       [
+        -1.19,
+        1.86
+       ],
+       [
+        -0.75,
+        1.51
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": true,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 9.342100143432617,
+      "max_disp_px": 19.21740589001023
+     }
+    },
+    "shuffled_time": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.169,
+      "excursion_ratio": 0.631,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 4.57,
+      "spacing_ratio": 2.115,
+      "spacing_corr": 0.287,
+      "freeze_fraction": 0.0,
+      "overmove_fraction": 0.345,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.121,
+      "tear_p95_px": 8.86,
+      "max_disp_px": 20.53,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.63,
+        -13.13
+       ],
+       [
+        -4.27,
+        -5.34
+       ],
+       [
+        -2.87,
+        -7.12
+       ],
+       [
+        -1.25,
+        -11.26
+       ],
+       [
+        -0.66,
+        -11.41
+       ],
+       [
+        -3.3,
+        -10.73
+       ],
+       [
+        -1.44,
+        -0.51
+       ],
+       [
+        -1.35,
+        -13.12
+       ],
+       [
+        -4.57,
+        -8.85
+       ],
+       [
+        -1.85,
+        -10.36
+       ],
+       [
+        -2.42,
+        -9.88
+       ],
+       [
+        -2.93,
+        -9.85
+       ],
+       [
+        -2.6,
+        -10.41
+       ],
+       [
+        -0.62,
+        -9.14
+       ],
+       [
+        -2.64,
+        -9.47
+       ],
+       [
+        -2.24,
+        -9.54
+       ],
+       [
+        -2.4,
+        -9.89
+       ],
+       [
+        -2.12,
+        -9.3
+       ],
+       [
+        -2.77,
+        -9.49
+       ],
+       [
+        -1.99,
+        -9.16
+       ],
+       [
+        -2.72,
+        -7.28
+       ],
+       [
+        -2.56,
+        -9.39
+       ],
+       [
+        -3.68,
+        1.75
+       ],
+       [
+        -1.91,
+        -8.0
+       ],
+       [
+        -2.1,
+        2.69
+       ],
+       [
+        -0.68,
+        5.69
+       ],
+       [
+        -2.98,
+        -8.57
+       ],
+       [
+        -1.14,
+        4.07
+       ],
+       [
+        -2.21,
+        -7.77
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": false,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 6.910429000854492,
+      "max_disp_px": 20.526799479816663
+     }
+    },
+    "freeze": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.006,
+      "excursion_ratio": 0.0,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 0.0,
+      "spacing_ratio": 0.0,
+      "spacing_corr": 0.0,
+      "freeze_fraction": 0.931,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.0,
+      "tear_p95_px": 0.0,
+      "max_disp_px": 0.0,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": false,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": true,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 0.0,
+      "max_disp_px": 0.0
+     }
+    }
+   },
+   "semantic_signs_measured": {
+    "measured_lateral_excursion_px": 4.25,
+    "measured_direction_changes": 13
+   },
+   "verdict_word": "FAIL kept (practise trial, bars above)"
+  },
+  "wave": {
+   "packet": {
+    "word": "wave",
+    "confirmed_by_owner": true,
+    "target": "hand up, side-to-side",
+    "serving": "raised wrist/elbow/shoulder",
+    "stop": "section ends",
+    "wrongness": "hand stays down, no side-to-side, freeze, melt",
+    "plane": "lat",
+    "serving_parts": [
+     0
+    ],
+    "px_per_height": 48.0,
+    "cap_px": 24.0,
+    "timing_frames": 30,
+    "packet_hash": "6fbfe3050668a2e118cedbe75dc22ffab609ab2f54647d10b35586c9220ae83f"
+   },
+   "abstain": false,
+   "selection": {
+    "word": "wave",
+    "family": "wave",
+    "candidates": 104,
+    "eligible_within_cap": 102,
+    "material_status": "practise/burned labelled; 0 fresh clusters",
+    "clip": "141_16",
+    "start_frame_15fps": 0,
+    "score": 17.154,
+    "max_disp_px": 20.53,
+    "licence": "CMU conditional free-use no-resale",
+    "chunk_hash": "db846e79ac0c02ebca3606aea3a23cb79d386174e9e62e14e3b1bb1a918adeee",
+    "selector_info": {
+     "serving_wrist": "r_wrist",
+     "wrist_lateral_excursion_px": 6.1,
+     "lateral_direction_changes": 9,
+     "wrist_max_above_shoulder_units": 0.114,
+     "root_travel_px": 0.48
+    }
+   },
+   "plan": {
+    "status": "PLAN",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "servant_purpose_packet",
+      "capability": "purpose_packet",
+      "depends_on": [],
+      "node_hash": "574d798a5c83cba7591c48927bc8163ed1119082ad8c3b52a03245a0c5d8a5e5"
+     },
+     {
+      "gid": "g1",
+      "engine": "servant_select_section",
+      "capability": "select_section",
+      "depends_on": [
+       "g0"
+      ],
+      "node_hash": "90d26ea0742d6360f4982019563dca463e9ce87911e9bc4b2b4a6ac87a9c6a76"
+     },
+     {
+      "gid": "g2",
+      "engine": "servant_adapt_joint_rig",
+      "capability": "adapt_joint_rig",
+      "depends_on": [
+       "g1"
+      ],
+      "node_hash": "82f402e59fa40162014bdb1d0123117baca92ccaf623671db9edd24d14c71a46"
+     },
+     {
+      "gid": "g3",
+      "engine": "servant_warp_own_pixels",
+      "capability": "warp_own_pixels",
+      "depends_on": [
+       "g2"
+      ],
+      "node_hash": "0840ab6dd759498bc501c1ee8f0d9aff4e2dee18d8674c2676922658467a8ba1"
+     },
+     {
+      "gid": "g4",
+      "engine": "servant_measure_screen",
+      "capability": "measure_screen",
+      "depends_on": [
+       "g3"
+      ],
+      "node_hash": "21b194332e877da94cac9a401ba02b6a602bf417d2e0bff5ed877132c45b765d"
+     }
+    ],
+    "plan_hash": "b73cb34fa4bf4d3643f4e94e85f0a044f6d5c2b62b56e88a59da600631252d29",
+    "construction_plan_hash": "4d249f8fe122dd95f4785f10d957745d05c64384b05990073fdacad1614d0d10",
+    "packet_hash": "6fbfe3050668a2e118cedbe75dc22ffab609ab2f54647d10b35586c9220ae83f",
+    "chunk_hash": "db846e79ac0c02ebca3606aea3a23cb79d386174e9e62e14e3b1bb1a918adeee",
+    "ledger": [
+     "escalation signal: multi/conflict/unknown/failure -> tier2",
+     "total declared cost 10.0 budget 100.0"
+    ]
+   },
+   "arms": {
+    "true": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.955,
+      "excursion_ratio": 0.596,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 4.32,
+      "spacing_ratio": 0.58,
+      "spacing_corr": 0.966,
+      "freeze_fraction": 0.0,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.121,
+      "tear_p95_px": 8.86,
+      "max_disp_px": 20.53,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.26,
+        -2.07
+       ],
+       [
+        -2.61,
+        -7.2
+       ],
+       [
+        -1.84,
+        -10.51
+       ],
+       [
+        -1.75,
+        -11.97
+       ],
+       [
+        -1.58,
+        -12.79
+       ],
+       [
+        -1.31,
+        -12.21
+       ],
+       [
+        -1.95,
+        -12.4
+       ],
+       [
+        -1.73,
+        -12.49
+       ],
+       [
+        -1.18,
+        -11.9
+       ],
+       [
+        -1.96,
+        -12.1
+       ],
+       [
+        -1.58,
+        -12.22
+       ],
+       [
+        -1.11,
+        -11.86
+       ],
+       [
+        -2.01,
+        -11.84
+       ],
+       [
+        -1.56,
+        -11.47
+       ],
+       [
+        -1.27,
+        -11.02
+       ],
+       [
+        -2.37,
+        -11.32
+       ],
+       [
+        -1.99,
+        -11.32
+       ],
+       [
+        -0.52,
+        -11.06
+       ],
+       [
+        -1.35,
+        -11.59
+       ],
+       [
+        -1.14,
+        -11.44
+       ],
+       [
+        -0.07,
+        -10.47
+       ],
+       [
+        -1.09,
+        -10.32
+       ],
+       [
+        -3.07,
+        -9.67
+       ],
+       [
+        -4.32,
+        -6.68
+       ],
+       [
+        -4.18,
+        -3.88
+       ],
+       [
+        -3.06,
+        -1.47
+       ],
+       [
+        -1.47,
+        0.01
+       ],
+       [
+        -0.49,
+        0.67
+       ],
+       [
+        -0.09,
+        1.38
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": true,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": true,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 6.910429000854492,
+      "max_disp_px": 20.526799479816663
+     }
+    },
+    "wrong": {
+     "measure_vs_true_intended": {
+      "step_cosine": -0.262,
+      "excursion_ratio": 0.823,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 5.96,
+      "spacing_ratio": 0.179,
+      "spacing_corr": 0.146,
+      "freeze_fraction": 0.103,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.135,
+      "tear_p95_px": 8.3,
+      "max_disp_px": 19.22,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.49,
+        0.06
+       ],
+       [
+        0.48,
+        0.46
+       ],
+       [
+        -0.1,
+        1.06
+       ],
+       [
+        -0.98,
+        1.84
+       ],
+       [
+        -2.01,
+        2.4
+       ],
+       [
+        -2.96,
+        2.62
+       ],
+       [
+        -3.76,
+        2.68
+       ],
+       [
+        -4.32,
+        2.67
+       ],
+       [
+        -4.71,
+        2.63
+       ],
+       [
+        -4.98,
+        2.6
+       ],
+       [
+        -5.17,
+        2.53
+       ],
+       [
+        -5.32,
+        2.61
+       ],
+       [
+        -5.43,
+        2.66
+       ],
+       [
+        -5.47,
+        2.65
+       ],
+       [
+        -5.46,
+        2.66
+       ],
+       [
+        -5.39,
+        2.68
+       ],
+       [
+        -5.23,
+        2.62
+       ],
+       [
+        -5.03,
+        2.71
+       ],
+       [
+        -4.82,
+        2.75
+       ],
+       [
+        -4.51,
+        2.61
+       ],
+       [
+        -4.27,
+        2.72
+       ],
+       [
+        -4.03,
+        2.64
+       ],
+       [
+        -3.75,
+        2.5
+       ],
+       [
+        -3.45,
+        2.58
+       ],
+       [
+        -2.98,
+        2.47
+       ],
+       [
+        -2.36,
+        2.19
+       ],
+       [
+        -1.69,
+        1.87
+       ],
+       [
+        -1.19,
+        1.86
+       ],
+       [
+        -0.75,
+        1.51
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": true,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 9.342100143432617,
+      "max_disp_px": 19.21740589001023
+     }
+    },
+    "shuffled_time": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.126,
+      "excursion_ratio": 0.651,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 4.72,
+      "spacing_ratio": 1.87,
+      "spacing_corr": 0.375,
+      "freeze_fraction": 0.0,
+      "overmove_fraction": 0.379,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.121,
+      "tear_p95_px": 8.86,
+      "max_disp_px": 20.53,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.26,
+        -2.07
+       ],
+       [
+        -1.94,
+        -12.03
+       ],
+       [
+        -0.13,
+        0.28
+       ],
+       [
+        -1.66,
+        -13.68
+       ],
+       [
+        -1.19,
+        -13.0
+       ],
+       [
+        -4.27,
+        -5.44
+       ],
+       [
+        -1.57,
+        -11.77
+       ],
+       [
+        -1.69,
+        -11.76
+       ],
+       [
+        -1.9,
+        -12.04
+       ],
+       [
+        -1.83,
+        -11.47
+       ],
+       [
+        -1.36,
+        -10.57
+       ],
+       [
+        -1.58,
+        -10.63
+       ],
+       [
+        -2.32,
+        -11.57
+       ],
+       [
+        -2.18,
+        -10.81
+       ],
+       [
+        -0.45,
+        -10.18
+       ],
+       [
+        -3.23,
+        -5.44
+       ],
+       [
+        -2.54,
+        -10.83
+       ],
+       [
+        -2.45,
+        -8.65
+       ],
+       [
+        -1.65,
+        -9.85
+       ],
+       [
+        -1.71,
+        2.77
+       ],
+       [
+        -3.37,
+        1.14
+       ],
+       [
+        -4.72,
+        -4.03
+       ],
+       [
+        -2.88,
+        -7.05
+       ],
+       [
+        -1.62,
+        -7.28
+       ],
+       [
+        -2.59,
+        -7.47
+       ],
+       [
+        -0.34,
+        5.25
+       ],
+       [
+        -2.42,
+        -8.81
+       ],
+       [
+        -1.13,
+        -7.74
+       ],
+       [
+        -3.77,
+        -7.07
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": false,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 6.910429954528809,
+      "max_disp_px": 20.526799479816663
+     }
+    },
+    "freeze": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.006,
+      "excursion_ratio": 0.0,
+      "intended_excursion_px": 7.24,
+      "measured_excursion_px": 0.0,
+      "spacing_ratio": 0.0,
+      "spacing_corr": 0.0,
+      "freeze_fraction": 0.931,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.0,
+      "tear_p95_px": 0.0,
+      "max_disp_px": 0.0,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.68,
+        -3.22
+       ],
+       [
+        -3.9,
+        -11.66
+       ],
+       [
+        -2.61,
+        -16.69
+       ],
+       [
+        -2.49,
+        -18.96
+       ],
+       [
+        -2.21,
+        -20.21
+       ],
+       [
+        -1.79,
+        -19.31
+       ],
+       [
+        -2.73,
+        -20.35
+       ],
+       [
+        -2.38,
+        -20.32
+       ],
+       [
+        -1.52,
+        -19.03
+       ],
+       [
+        -2.68,
+        -20.19
+       ],
+       [
+        -2.06,
+        -19.97
+       ],
+       [
+        -1.39,
+        -18.95
+       ],
+       [
+        -2.7,
+        -19.99
+       ],
+       [
+        -1.98,
+        -19.01
+       ],
+       [
+        -1.58,
+        -18.02
+       ],
+       [
+        -3.24,
+        -19.57
+       ],
+       [
+        -2.66,
+        -19.22
+       ],
+       [
+        -0.51,
+        -17.58
+       ],
+       [
+        -1.67,
+        -19.07
+       ],
+       [
+        -1.4,
+        -18.86
+       ],
+       [
+        -0.01,
+        -16.64
+       ],
+       [
+        -1.36,
+        -17.77
+       ],
+       [
+        -4.48,
+        -18.48
+       ],
+       [
+        -6.97,
+        -15.02
+       ],
+       [
+        -6.69,
+        -8.94
+       ],
+       [
+        -4.24,
+        -3.35
+       ],
+       [
+        -1.54,
+        -0.53
+       ],
+       [
+        -0.25,
+        0.37
+       ],
+       [
+        0.27,
+        1.13
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": false,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": true,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 0.0,
+      "max_disp_px": 0.0
+     }
+    }
+   },
+   "semantic_signs_measured": {
+    "measured_lateral_excursion_px": 4.25,
+    "measured_direction_changes": 13
+   },
+   "verdict_word": "FAIL kept (practise trial, bars above)"
+  },
+  "walk": {
+   "packet": {
+    "word": "walk",
+    "confirmed_by_owner": true,
+    "target": "legs alternate, body travels",
+    "serving": "hips/knees/ankles + root travel",
+    "stop": "section ends",
+    "wrongness": "legs move together, no travel, flight, freeze, melt",
+    "plane": "fwd",
+    "serving_parts": [
+     7,
+     9,
+     11
+    ],
+    "px_per_height": 48.0,
+    "cap_px": 24.0,
+    "timing_frames": 30,
+    "packet_hash": "710622be35341ee72e0ccda7a9cf560c30ab8976f7356b4fba6cfd131ea68e39"
+   },
+   "abstain": false,
+   "selection": {
+    "word": "walk",
+    "family": "walk",
+    "candidates": 91,
+    "eligible_within_cap": 3,
+    "material_status": "practise/burned labelled; 0 fresh clusters",
+    "clip": "Neutral_FW",
+    "start_frame_15fps": 15,
+    "score": 28.002,
+    "max_disp_px": 21.91,
+    "licence": "100STYLE CC BY 4.0",
+    "chunk_hash": "1738b6e5d1cf4443b9dddf5f288411b3dee940bf1918e87342087151776e977e",
+    "selector_info": {
+     "ankle_forward_excursion_px": 16.07,
+     "ankle_alternation_corr": -0.893,
+     "root_travel_px": 10.03
+    }
+   },
+   "plan": {
+    "status": "PLAN",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "servant_purpose_packet",
+      "capability": "purpose_packet",
+      "depends_on": [],
+      "node_hash": "574d798a5c83cba7591c48927bc8163ed1119082ad8c3b52a03245a0c5d8a5e5"
+     },
+     {
+      "gid": "g1",
+      "engine": "servant_select_section",
+      "capability": "select_section",
+      "depends_on": [
+       "g0"
+      ],
+      "node_hash": "90d26ea0742d6360f4982019563dca463e9ce87911e9bc4b2b4a6ac87a9c6a76"
+     },
+     {
+      "gid": "g2",
+      "engine": "servant_adapt_joint_rig",
+      "capability": "adapt_joint_rig",
+      "depends_on": [
+       "g1"
+      ],
+      "node_hash": "82f402e59fa40162014bdb1d0123117baca92ccaf623671db9edd24d14c71a46"
+     },
+     {
+      "gid": "g3",
+      "engine": "servant_warp_own_pixels",
+      "capability": "warp_own_pixels",
+      "depends_on": [
+       "g2"
+      ],
+      "node_hash": "0840ab6dd759498bc501c1ee8f0d9aff4e2dee18d8674c2676922658467a8ba1"
+     },
+     {
+      "gid": "g4",
+      "engine": "servant_measure_screen",
+      "capability": "measure_screen",
+      "depends_on": [
+       "g3"
+      ],
+      "node_hash": "21b194332e877da94cac9a401ba02b6a602bf417d2e0bff5ed877132c45b765d"
+     }
+    ],
+    "plan_hash": "b73cb34fa4bf4d3643f4e94e85f0a044f6d5c2b62b56e88a59da600631252d29",
+    "construction_plan_hash": "5e1881b220a2b9ce1fd26ff8fbf8327a956ab1cd8bf41f8d7634a5212479c8f1",
+    "packet_hash": "710622be35341ee72e0ccda7a9cf560c30ab8976f7356b4fba6cfd131ea68e39",
+    "chunk_hash": "1738b6e5d1cf4443b9dddf5f288411b3dee940bf1918e87342087151776e977e",
+    "ledger": [
+     "escalation signal: multi/conflict/unknown/failure -> tier2",
+     "total declared cost 10.0 budget 100.0"
+    ]
+   },
+   "arms": {
+    "true": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.951,
+      "excursion_ratio": 1.274,
+      "intended_excursion_px": 18.31,
+      "measured_excursion_px": 23.33,
+      "spacing_ratio": 1.276,
+      "spacing_corr": 0.991,
+      "freeze_fraction": 0.0,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.167,
+      "tear_p95_px": 7.53,
+      "max_disp_px": 21.91,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -2.5,
+        0.87
+       ],
+       [
+        -5.41,
+        1.81
+       ],
+       [
+        -7.91,
+        2.41
+       ],
+       [
+        -9.46,
+        2.69
+       ],
+       [
+        -9.81,
+        2.86
+       ],
+       [
+        -9.87,
+        3.02
+       ],
+       [
+        -9.91,
+        3.17
+       ],
+       [
+        -9.94,
+        3.32
+       ],
+       [
+        -9.95,
+        3.43
+       ],
+       [
+        -9.95,
+        3.51
+       ],
+       [
+        -9.93,
+        3.55
+       ],
+       [
+        -9.91,
+        3.55
+       ],
+       [
+        -9.9,
+        3.54
+       ],
+       [
+        -9.9,
+        3.51
+       ],
+       [
+        -9.89,
+        3.47
+       ],
+       [
+        -9.87,
+        3.35
+       ],
+       [
+        -9.81,
+        3.06
+       ],
+       [
+        -9.38,
+        2.43
+       ],
+       [
+        -8.2,
+        1.49
+       ],
+       [
+        -6.38,
+        0.67
+       ],
+       [
+        -3.54,
+        0.74
+       ],
+       [
+        0.02,
+        1.47
+       ],
+       [
+        3.99,
+        2.21
+       ],
+       [
+        7.7,
+        2.42
+       ],
+       [
+        10.51,
+        2.12
+       ],
+       [
+        12.05,
+        2.07
+       ],
+       [
+        12.5,
+        2.4
+       ],
+       [
+        13.11,
+        2.71
+       ],
+       [
+        13.38,
+        3.02
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.87,
+        0.67
+       ],
+       [
+        -3.99,
+        1.36
+       ],
+       [
+        -5.82,
+        1.8
+       ],
+       [
+        -6.95,
+        1.98
+       ],
+       [
+        -7.19,
+        2.07
+       ],
+       [
+        -7.23,
+        2.14
+       ],
+       [
+        -7.28,
+        2.21
+       ],
+       [
+        -7.36,
+        2.28
+       ],
+       [
+        -7.43,
+        2.35
+       ],
+       [
+        -7.69,
+        2.42
+       ],
+       [
+        -8.07,
+        2.44
+       ],
+       [
+        -8.29,
+        2.39
+       ],
+       [
+        -8.43,
+        2.31
+       ],
+       [
+        -8.51,
+        2.3
+       ],
+       [
+        -8.51,
+        2.32
+       ],
+       [
+        -8.5,
+        2.31
+       ],
+       [
+        -8.49,
+        2.18
+       ],
+       [
+        -8.18,
+        1.72
+       ],
+       [
+        -7.38,
+        1.05
+       ],
+       [
+        -6.08,
+        0.46
+       ],
+       [
+        -3.87,
+        0.51
+       ],
+       [
+        -1.13,
+        1.03
+       ],
+       [
+        1.82,
+        1.53
+       ],
+       [
+        4.56,
+        1.6
+       ],
+       [
+        6.63,
+        1.32
+       ],
+       [
+        7.82,
+        1.12
+       ],
+       [
+        8.26,
+        1.13
+       ],
+       [
+        9.02,
+        1.05
+       ],
+       [
+        9.8,
+        0.91
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": true,
+      "D_excursion_ratio_0.70_1.30": true,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": true,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": true,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 14.4720458984375,
+      "max_disp_px": 21.905564395996677
+     }
+    },
+    "wrong": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.823,
+      "excursion_ratio": 0.577,
+      "intended_excursion_px": 18.31,
+      "measured_excursion_px": 10.56,
+      "spacing_ratio": 0.765,
+      "spacing_corr": 0.468,
+      "freeze_fraction": 0.069,
+      "overmove_fraction": 0.138,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.121,
+      "tear_p95_px": 8.86,
+      "max_disp_px": 20.53,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -0.06,
+        -0.24
+       ],
+       [
+        -1.17,
+        -0.36
+       ],
+       [
+        -2.51,
+        -0.04
+       ],
+       [
+        -4.15,
+        0.14
+       ],
+       [
+        -5.91,
+        0.03
+       ],
+       [
+        -7.39,
+        -0.3
+       ],
+       [
+        -8.48,
+        -0.52
+       ],
+       [
+        -9.42,
+        -0.78
+       ],
+       [
+        -10.04,
+        -0.98
+       ],
+       [
+        -10.39,
+        -1.05
+       ],
+       [
+        -10.51,
+        -1.04
+       ],
+       [
+        -10.56,
+        -1.11
+       ],
+       [
+        -10.51,
+        -1.0
+       ],
+       [
+        -10.3,
+        -0.96
+       ],
+       [
+        -10.06,
+        -0.85
+       ],
+       [
+        -9.7,
+        -0.66
+       ],
+       [
+        -9.26,
+        -0.55
+       ],
+       [
+        -8.69,
+        -0.46
+       ],
+       [
+        -8.03,
+        -0.24
+       ],
+       [
+        -7.22,
+        -0.08
+       ],
+       [
+        -6.2,
+        0.07
+       ],
+       [
+        -4.93,
+        0.3
+       ],
+       [
+        -3.39,
+        0.47
+       ],
+       [
+        -1.93,
+        0.27
+       ],
+       [
+        -1.04,
+        0.05
+       ],
+       [
+        -0.63,
+        -0.08
+       ],
+       [
+        -0.39,
+        -0.14
+       ],
+       [
+        -0.36,
+        -0.2
+       ],
+       [
+        -0.37,
+        -0.25
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.87,
+        0.67
+       ],
+       [
+        -3.99,
+        1.36
+       ],
+       [
+        -5.82,
+        1.8
+       ],
+       [
+        -6.95,
+        1.98
+       ],
+       [
+        -7.19,
+        2.07
+       ],
+       [
+        -7.23,
+        2.14
+       ],
+       [
+        -7.28,
+        2.21
+       ],
+       [
+        -7.36,
+        2.28
+       ],
+       [
+        -7.43,
+        2.35
+       ],
+       [
+        -7.69,
+        2.42
+       ],
+       [
+        -8.07,
+        2.44
+       ],
+       [
+        -8.29,
+        2.39
+       ],
+       [
+        -8.43,
+        2.31
+       ],
+       [
+        -8.51,
+        2.3
+       ],
+       [
+        -8.51,
+        2.32
+       ],
+       [
+        -8.5,
+        2.31
+       ],
+       [
+        -8.49,
+        2.18
+       ],
+       [
+        -8.18,
+        1.72
+       ],
+       [
+        -7.38,
+        1.05
+       ],
+       [
+        -6.08,
+        0.46
+       ],
+       [
+        -3.87,
+        0.51
+       ],
+       [
+        -1.13,
+        1.03
+       ],
+       [
+        1.82,
+        1.53
+       ],
+       [
+        4.56,
+        1.6
+       ],
+       [
+        6.63,
+        1.32
+       ],
+       [
+        7.82,
+        1.12
+       ],
+       [
+        8.26,
+        1.13
+       ],
+       [
+        9.02,
+        1.05
+       ],
+       [
+        9.8,
+        0.91
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": true,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": false,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 6.910429000854492,
+      "max_disp_px": 20.526799479816663
+     }
+    },
+    "shuffled_time": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.054,
+      "excursion_ratio": 1.343,
+      "intended_excursion_px": 18.31,
+      "measured_excursion_px": 24.59,
+      "spacing_ratio": 9.707,
+      "spacing_corr": -0.087,
+      "freeze_fraction": 0.034,
+      "overmove_fraction": 0.655,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.167,
+      "tear_p95_px": 7.53,
+      "max_disp_px": 21.91,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -9.81,
+        3.0
+       ],
+       [
+        -9.87,
+        3.6
+       ],
+       [
+        7.08,
+        2.39
+       ],
+       [
+        -8.57,
+        1.49
+       ],
+       [
+        3.25,
+        2.16
+       ],
+       [
+        12.41,
+        2.72
+       ],
+       [
+        -9.08,
+        3.25
+       ],
+       [
+        -8.65,
+        2.78
+       ],
+       [
+        -5.48,
+        0.63
+       ],
+       [
+        12.82,
+        2.32
+       ],
+       [
+        -6.42,
+        2.43
+       ],
+       [
+        -1.91,
+        0.58
+       ],
+       [
+        -8.51,
+        3.53
+       ],
+       [
+        12.82,
+        1.95
+       ],
+       [
+        -8.05,
+        3.3
+       ],
+       [
+        -7.96,
+        3.5
+       ],
+       [
+        -7.94,
+        3.35
+       ],
+       [
+        -8.03,
+        3.5
+       ],
+       [
+        -7.99,
+        3.54
+       ],
+       [
+        -7.92,
+        3.03
+       ],
+       [
+        -8.0,
+        3.42
+       ],
+       [
+        -3.39,
+        1.82
+       ],
+       [
+        -7.51,
+        2.4
+       ],
+       [
+        14.72,
+        2.97
+       ],
+       [
+        1.73,
+        1.37
+       ],
+       [
+        -8.5,
+        3.6
+       ],
+       [
+        -1.12,
+        0.98
+       ],
+       [
+        -8.51,
+        3.19
+       ],
+       [
+        10.78,
+        2.14
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.87,
+        0.67
+       ],
+       [
+        -3.99,
+        1.36
+       ],
+       [
+        -5.82,
+        1.8
+       ],
+       [
+        -6.95,
+        1.98
+       ],
+       [
+        -7.19,
+        2.07
+       ],
+       [
+        -7.23,
+        2.14
+       ],
+       [
+        -7.28,
+        2.21
+       ],
+       [
+        -7.36,
+        2.28
+       ],
+       [
+        -7.43,
+        2.35
+       ],
+       [
+        -7.69,
+        2.42
+       ],
+       [
+        -8.07,
+        2.44
+       ],
+       [
+        -8.29,
+        2.39
+       ],
+       [
+        -8.43,
+        2.31
+       ],
+       [
+        -8.51,
+        2.3
+       ],
+       [
+        -8.51,
+        2.32
+       ],
+       [
+        -8.5,
+        2.31
+       ],
+       [
+        -8.49,
+        2.18
+       ],
+       [
+        -8.18,
+        1.72
+       ],
+       [
+        -7.38,
+        1.05
+       ],
+       [
+        -6.08,
+        0.46
+       ],
+       [
+        -3.87,
+        0.51
+       ],
+       [
+        -1.13,
+        1.03
+       ],
+       [
+        1.82,
+        1.53
+       ],
+       [
+        4.56,
+        1.6
+       ],
+       [
+        6.63,
+        1.32
+       ],
+       [
+        7.82,
+        1.12
+       ],
+       [
+        8.26,
+        1.13
+       ],
+       [
+        9.02,
+        1.05
+       ],
+       [
+        9.8,
+        0.91
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": false,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": true,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 14.4720458984375,
+      "max_disp_px": 21.905564395996677
+     }
+    },
+    "freeze": {
+     "measure_vs_true_intended": {
+      "step_cosine": -0.024,
+      "excursion_ratio": 0.0,
+      "intended_excursion_px": 18.31,
+      "measured_excursion_px": 0.0,
+      "spacing_ratio": 0.0,
+      "spacing_corr": 0.0,
+      "freeze_fraction": 0.517,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.0,
+      "tear_p95_px": 0.0,
+      "max_disp_px": 0.0,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ],
+       [
+        0.0,
+        -0.0
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -1.87,
+        0.67
+       ],
+       [
+        -3.99,
+        1.36
+       ],
+       [
+        -5.82,
+        1.8
+       ],
+       [
+        -6.95,
+        1.98
+       ],
+       [
+        -7.19,
+        2.07
+       ],
+       [
+        -7.23,
+        2.14
+       ],
+       [
+        -7.28,
+        2.21
+       ],
+       [
+        -7.36,
+        2.28
+       ],
+       [
+        -7.43,
+        2.35
+       ],
+       [
+        -7.69,
+        2.42
+       ],
+       [
+        -8.07,
+        2.44
+       ],
+       [
+        -8.29,
+        2.39
+       ],
+       [
+        -8.43,
+        2.31
+       ],
+       [
+        -8.51,
+        2.3
+       ],
+       [
+        -8.51,
+        2.32
+       ],
+       [
+        -8.5,
+        2.31
+       ],
+       [
+        -8.49,
+        2.18
+       ],
+       [
+        -8.18,
+        1.72
+       ],
+       [
+        -7.38,
+        1.05
+       ],
+       [
+        -6.08,
+        0.46
+       ],
+       [
+        -3.87,
+        0.51
+       ],
+       [
+        -1.13,
+        1.03
+       ],
+       [
+        1.82,
+        1.53
+       ],
+       [
+        4.56,
+        1.6
+       ],
+       [
+        6.63,
+        1.32
+       ],
+       [
+        7.82,
+        1.12
+       ],
+       [
+        8.26,
+        1.13
+       ],
+       [
+        9.02,
+        1.05
+       ],
+       [
+        9.8,
+        0.91
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": false,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": true,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 0.0,
+      "max_disp_px": 0.0
+     }
+    }
+   },
+   "semantic_signs_measured": {
+    "measured_travel_x_px": 13.38,
+    "measured_x_excursion_px": 23.33
+   },
+   "verdict_word": "FAIL kept (practise trial, bars above)"
+  },
+  "bow": {
+   "packet": {
+    "word": "bow",
+    "confirmed_by_owner": true,
+    "target": "torso bends, head down, then return",
+    "serving": "head/chest/spine",
+    "stop": "return near start",
+    "wrongness": "head rises first, no return, freeze, melt",
+    "plane": "fwd",
+    "serving_parts": [
+     4
+    ],
+    "px_per_height": 48.0,
+    "cap_px": 24.0,
+    "timing_frames": 30,
+    "packet_hash": "d08843879bfe7df8b02549b2e70f9c0bfd31fd52a9faa50f720f0f6f69515677"
+   },
+   "abstain": false,
+   "selection": {
+    "word": "bow",
+    "family": "bow",
+    "candidates": 21,
+    "eligible_within_cap": 12,
+    "material_status": "practise/burned labelled; 0 fresh clusters",
+    "clip": "113_02",
+    "start_frame_15fps": 9,
+    "score": 20.262,
+    "max_disp_px": 19.22,
+    "licence": "CMU conditional free-use no-resale",
+    "chunk_hash": "1ebf1a37e689728ffccfc7ed74c2b11f0ca52d526963169d4ea3ecfc84c1271a",
+    "selector_info": {
+     "head_down_px": 18.35,
+     "head_return_px": 19.44,
+     "head_lowest_frame": 14,
+     "chest_forward_excursion_px": 6.37
+    }
+   },
+   "plan": {
+    "status": "PLAN",
+    "nodes": [
+     {
+      "gid": "g0",
+      "engine": "servant_purpose_packet",
+      "capability": "purpose_packet",
+      "depends_on": [],
+      "node_hash": "574d798a5c83cba7591c48927bc8163ed1119082ad8c3b52a03245a0c5d8a5e5"
+     },
+     {
+      "gid": "g1",
+      "engine": "servant_select_section",
+      "capability": "select_section",
+      "depends_on": [
+       "g0"
+      ],
+      "node_hash": "90d26ea0742d6360f4982019563dca463e9ce87911e9bc4b2b4a6ac87a9c6a76"
+     },
+     {
+      "gid": "g2",
+      "engine": "servant_adapt_joint_rig",
+      "capability": "adapt_joint_rig",
+      "depends_on": [
+       "g1"
+      ],
+      "node_hash": "82f402e59fa40162014bdb1d0123117baca92ccaf623671db9edd24d14c71a46"
+     },
+     {
+      "gid": "g3",
+      "engine": "servant_warp_own_pixels",
+      "capability": "warp_own_pixels",
+      "depends_on": [
+       "g2"
+      ],
+      "node_hash": "0840ab6dd759498bc501c1ee8f0d9aff4e2dee18d8674c2676922658467a8ba1"
+     },
+     {
+      "gid": "g4",
+      "engine": "servant_measure_screen",
+      "capability": "measure_screen",
+      "depends_on": [
+       "g3"
+      ],
+      "node_hash": "21b194332e877da94cac9a401ba02b6a602bf417d2e0bff5ed877132c45b765d"
+     }
+    ],
+    "plan_hash": "b73cb34fa4bf4d3643f4e94e85f0a044f6d5c2b62b56e88a59da600631252d29",
+    "construction_plan_hash": "ac4d1486afb48aaf1af8463573a3abe47441be787b605894593eff7615035e6e",
+    "packet_hash": "d08843879bfe7df8b02549b2e70f9c0bfd31fd52a9faa50f720f0f6f69515677",
+    "chunk_hash": "1ebf1a37e689728ffccfc7ed74c2b11f0ca52d526963169d4ea3ecfc84c1271a",
+    "ledger": [
+     "escalation signal: multi/conflict/unknown/failure -> tier2",
+     "total declared cost 10.0 budget 100.0"
+    ]
+   },
+   "arms": {
+    "true": {
+     "measure_vs_true_intended": {
+      "step_cosine": 1.0,
+      "excursion_ratio": 0.787,
+      "intended_excursion_px": 19.44,
+      "measured_excursion_px": 15.3,
+      "spacing_ratio": 0.792,
+      "spacing_corr": 0.998,
+      "freeze_fraction": 0.0,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.135,
+      "tear_p95_px": 8.3,
+      "max_disp_px": 19.22,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.25,
+        0.97
+       ],
+       [
+        2.4,
+        2.15
+       ],
+       [
+        3.42,
+        3.49
+       ],
+       [
+        4.29,
+        5.02
+       ],
+       [
+        4.95,
+        6.65
+       ],
+       [
+        5.37,
+        8.37
+       ],
+       [
+        5.48,
+        9.92
+       ],
+       [
+        5.39,
+        11.27
+       ],
+       [
+        5.23,
+        12.39
+       ],
+       [
+        5.03,
+        13.26
+       ],
+       [
+        4.84,
+        13.88
+       ],
+       [
+        4.69,
+        14.32
+       ],
+       [
+        4.59,
+        14.57
+       ],
+       [
+        4.57,
+        14.65
+       ],
+       [
+        4.62,
+        14.54
+       ],
+       [
+        4.73,
+        14.27
+       ],
+       [
+        4.88,
+        13.75
+       ],
+       [
+        5.04,
+        13.05
+       ],
+       [
+        5.18,
+        12.1
+       ],
+       [
+        5.29,
+        10.91
+       ],
+       [
+        5.24,
+        9.55
+       ],
+       [
+        5.0,
+        8.04
+       ],
+       [
+        4.52,
+        6.49
+       ],
+       [
+        3.76,
+        4.88
+       ],
+       [
+        2.78,
+        3.35
+       ],
+       [
+        1.63,
+        1.98
+       ],
+       [
+        0.42,
+        0.85
+       ],
+       [
+        -0.81,
+        -0.03
+       ],
+       [
+        -2.05,
+        -0.65
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.63,
+        1.2
+       ],
+       [
+        3.12,
+        2.66
+       ],
+       [
+        4.39,
+        4.32
+       ],
+       [
+        5.43,
+        6.16
+       ],
+       [
+        6.21,
+        8.15
+       ],
+       [
+        6.69,
+        10.23
+       ],
+       [
+        6.83,
+        12.18
+       ],
+       [
+        6.73,
+        13.88
+       ],
+       [
+        6.5,
+        15.3
+       ],
+       [
+        6.27,
+        16.42
+       ],
+       [
+        6.04,
+        17.28
+       ],
+       [
+        5.85,
+        17.88
+       ],
+       [
+        5.73,
+        18.24
+       ],
+       [
+        5.71,
+        18.35
+       ],
+       [
+        5.77,
+        18.21
+       ],
+       [
+        5.91,
+        17.81
+       ],
+       [
+        6.11,
+        17.12
+       ],
+       [
+        6.3,
+        16.18
+       ],
+       [
+        6.48,
+        14.94
+       ],
+       [
+        6.61,
+        13.43
+       ],
+       [
+        6.58,
+        11.71
+       ],
+       [
+        6.32,
+        9.83
+       ],
+       [
+        5.75,
+        7.9
+       ],
+       [
+        4.88,
+        5.92
+       ],
+       [
+        3.71,
+        4.05
+       ],
+       [
+        2.29,
+        2.37
+       ],
+       [
+        0.72,
+        0.93
+       ],
+       [
+        -0.9,
+        -0.23
+       ],
+       [
+        -2.53,
+        -1.09
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": true,
+      "D_excursion_ratio_0.70_1.30": true,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": true,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 9.342100143432617,
+      "max_disp_px": 19.21740589001023
+     }
+    },
+    "wrong": {
+     "measure_vs_true_intended": {
+      "step_cosine": -0.299,
+      "excursion_ratio": 0.019,
+      "intended_excursion_px": 19.44,
+      "measured_excursion_px": 0.37,
+      "spacing_ratio": 0.418,
+      "spacing_corr": 0.57,
+      "freeze_fraction": 0.034,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.167,
+      "tear_p95_px": 7.53,
+      "max_disp_px": 21.91,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -0.52,
+        0.03
+       ],
+       [
+        -1.06,
+        0.07
+       ],
+       [
+        -1.65,
+        0.08
+       ],
+       [
+        -2.23,
+        0.12
+       ],
+       [
+        -2.77,
+        0.14
+       ],
+       [
+        -3.34,
+        0.15
+       ],
+       [
+        -3.88,
+        0.18
+       ],
+       [
+        -4.29,
+        0.2
+       ],
+       [
+        -4.58,
+        0.26
+       ],
+       [
+        -4.65,
+        0.31
+       ],
+       [
+        -4.54,
+        0.35
+       ],
+       [
+        -4.3,
+        0.36
+       ],
+       [
+        -3.98,
+        0.37
+       ],
+       [
+        -3.56,
+        0.35
+       ],
+       [
+        -3.12,
+        0.36
+       ],
+       [
+        -2.68,
+        0.36
+       ],
+       [
+        -2.23,
+        0.35
+       ],
+       [
+        -1.8,
+        0.32
+       ],
+       [
+        -1.34,
+        0.3
+       ],
+       [
+        -0.8,
+        0.3
+       ],
+       [
+        -0.16,
+        0.3
+       ],
+       [
+        0.59,
+        0.31
+       ],
+       [
+        1.43,
+        0.31
+       ],
+       [
+        2.35,
+        0.33
+       ],
+       [
+        3.42,
+        0.34
+       ],
+       [
+        4.68,
+        0.35
+       ],
+       [
+        6.04,
+        0.3
+       ],
+       [
+        7.52,
+        0.26
+       ],
+       [
+        9.06,
+        0.26
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.63,
+        1.2
+       ],
+       [
+        3.12,
+        2.66
+       ],
+       [
+        4.39,
+        4.32
+       ],
+       [
+        5.43,
+        6.16
+       ],
+       [
+        6.21,
+        8.15
+       ],
+       [
+        6.69,
+        10.23
+       ],
+       [
+        6.83,
+        12.18
+       ],
+       [
+        6.73,
+        13.88
+       ],
+       [
+        6.5,
+        15.3
+       ],
+       [
+        6.27,
+        16.42
+       ],
+       [
+        6.04,
+        17.28
+       ],
+       [
+        5.85,
+        17.88
+       ],
+       [
+        5.73,
+        18.24
+       ],
+       [
+        5.71,
+        18.35
+       ],
+       [
+        5.77,
+        18.21
+       ],
+       [
+        5.91,
+        17.81
+       ],
+       [
+        6.11,
+        17.12
+       ],
+       [
+        6.3,
+        16.18
+       ],
+       [
+        6.48,
+        14.94
+       ],
+       [
+        6.61,
+        13.43
+       ],
+       [
+        6.58,
+        11.71
+       ],
+       [
+        6.32,
+        9.83
+       ],
+       [
+        5.75,
+        7.9
+       ],
+       [
+        4.88,
+        5.92
+       ],
+       [
+        3.71,
+        4.05
+       ],
+       [
+        2.29,
+        2.37
+       ],
+       [
+        0.72,
+        0.93
+       ],
+       [
+        -0.9,
+        -0.23
+       ],
+       [
+        -2.53,
+        -1.09
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": true,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 14.4720458984375,
+      "max_disp_px": 21.905564395996677
+     }
+    },
+    "shuffled_time": {
+     "measure_vs_true_intended": {
+      "step_cosine": -0.022,
+      "excursion_ratio": 0.819,
+      "intended_excursion_px": 19.44,
+      "measured_excursion_px": 15.93,
+      "spacing_ratio": 3.749,
+      "spacing_corr": 0.179,
+      "freeze_fraction": 0.0,
+      "overmove_fraction": 0.724,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.135,
+      "tear_p95_px": 8.3,
+      "max_disp_px": 19.22,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        -2.15,
+        -0.91
+       ],
+       [
+        4.23,
+        5.67
+       ],
+       [
+        4.69,
+        12.66
+       ],
+       [
+        3.18,
+        2.9
+       ],
+       [
+        4.69,
+        12.4
+       ],
+       [
+        5.01,
+        7.85
+       ],
+       [
+        4.59,
+        6.16
+       ],
+       [
+        4.78,
+        11.62
+       ],
+       [
+        -0.36,
+        0.08
+       ],
+       [
+        4.68,
+        5.23
+       ],
+       [
+        2.04,
+        1.95
+       ],
+       [
+        3.19,
+        3.3
+       ],
+       [
+        4.85,
+        14.82
+       ],
+       [
+        4.89,
+        14.71
+       ],
+       [
+        5.15,
+        13.93
+       ],
+       [
+        5.47,
+        12.59
+       ],
+       [
+        2.78,
+        2.27
+       ],
+       [
+        0.74,
+        0.77
+       ],
+       [
+        5.34,
+        10.93
+       ],
+       [
+        4.77,
+        14.46
+       ],
+       [
+        5.1,
+        8.52
+       ],
+       [
+        4.7,
+        15.02
+       ],
+       [
+        4.93,
+        14.34
+       ],
+       [
+        5.54,
+        10.61
+       ],
+       [
+        5.45,
+        11.96
+       ],
+       [
+        1.56,
+        1.67
+       ],
+       [
+        3.88,
+        5.12
+       ],
+       [
+        4.81,
+        14.75
+       ],
+       [
+        5.28,
+        10.35
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.63,
+        1.2
+       ],
+       [
+        3.12,
+        2.66
+       ],
+       [
+        4.39,
+        4.32
+       ],
+       [
+        5.43,
+        6.16
+       ],
+       [
+        6.21,
+        8.15
+       ],
+       [
+        6.69,
+        10.23
+       ],
+       [
+        6.83,
+        12.18
+       ],
+       [
+        6.73,
+        13.88
+       ],
+       [
+        6.5,
+        15.3
+       ],
+       [
+        6.27,
+        16.42
+       ],
+       [
+        6.04,
+        17.28
+       ],
+       [
+        5.85,
+        17.88
+       ],
+       [
+        5.73,
+        18.24
+       ],
+       [
+        5.71,
+        18.35
+       ],
+       [
+        5.77,
+        18.21
+       ],
+       [
+        5.91,
+        17.81
+       ],
+       [
+        6.11,
+        17.12
+       ],
+       [
+        6.3,
+        16.18
+       ],
+       [
+        6.48,
+        14.94
+       ],
+       [
+        6.61,
+        13.43
+       ],
+       [
+        6.58,
+        11.71
+       ],
+       [
+        6.32,
+        9.83
+       ],
+       [
+        5.75,
+        7.9
+       ],
+       [
+        4.88,
+        5.92
+       ],
+       [
+        3.71,
+        4.05
+       ],
+       [
+        2.29,
+        2.37
+       ],
+       [
+        0.72,
+        0.93
+       ],
+       [
+        -0.9,
+        -0.23
+       ],
+       [
+        -2.53,
+        -1.09
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": true,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": true,
+      "S_overmove_le_0.10": false,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": false,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 9.342100143432617,
+      "max_disp_px": 19.21740589001023
+     }
+    },
+    "freeze": {
+     "measure_vs_true_intended": {
+      "step_cosine": 0.0,
+      "excursion_ratio": 0.0,
+      "intended_excursion_px": 19.44,
+      "measured_excursion_px": 0.0,
+      "spacing_ratio": 0.0,
+      "spacing_corr": 0.0,
+      "freeze_fraction": 0.862,
+      "overmove_fraction": 0.0,
+      "foldover_fraction": 0.0,
+      "area_distortion_p95_abs_logdet": 0.0,
+      "tear_p95_px": 0.0,
+      "max_disp_px": 0.0,
+      "background_flow_median_px": 0.0,
+      "measured_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "intended_serving_traj_px": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.63,
+        1.2
+       ],
+       [
+        3.12,
+        2.66
+       ],
+       [
+        4.39,
+        4.32
+       ],
+       [
+        5.43,
+        6.16
+       ],
+       [
+        6.21,
+        8.15
+       ],
+       [
+        6.69,
+        10.23
+       ],
+       [
+        6.83,
+        12.18
+       ],
+       [
+        6.73,
+        13.88
+       ],
+       [
+        6.5,
+        15.3
+       ],
+       [
+        6.27,
+        16.42
+       ],
+       [
+        6.04,
+        17.28
+       ],
+       [
+        5.85,
+        17.88
+       ],
+       [
+        5.73,
+        18.24
+       ],
+       [
+        5.71,
+        18.35
+       ],
+       [
+        5.77,
+        18.21
+       ],
+       [
+        5.91,
+        17.81
+       ],
+       [
+        6.11,
+        17.12
+       ],
+       [
+        6.3,
+        16.18
+       ],
+       [
+        6.48,
+        14.94
+       ],
+       [
+        6.61,
+        13.43
+       ],
+       [
+        6.58,
+        11.71
+       ],
+       [
+        6.32,
+        9.83
+       ],
+       [
+        5.75,
+        7.9
+       ],
+       [
+        4.88,
+        5.92
+       ],
+       [
+        3.71,
+        4.05
+       ],
+       [
+        2.29,
+        2.37
+       ],
+       [
+        0.72,
+        0.93
+       ],
+       [
+        -0.9,
+        -0.23
+       ],
+       [
+        -2.53,
+        -1.09
+       ]
+      ]
+     },
+     "bars": {
+      "D_step_cosine_ge_0.70": false,
+      "D_excursion_ratio_0.70_1.30": false,
+      "S_spacing_ratio_0.80_1.25": false,
+      "S_spacing_corr_ge_0.70": false,
+      "S_freeze_le_0.20": false,
+      "S_overmove_le_0.10": true,
+      "M_foldover_zero": true,
+      "M_area_p95_le_0.70": true,
+      "M_max_disp_le_24px": true,
+      "M_tear_p95_le_8px": true,
+      "M_background_le_1px": true
+     },
+     "joint_DSM_pass": false,
+     "warp_report": {
+      "identity_gate_applied": false,
+      "warp_mae_vs_seed": 0.0,
+      "max_disp_px": 0.0
+     }
+    }
+   },
+   "semantic_signs_measured": {
+    "measured_down_px": 14.65,
+    "measured_return_px": 15.3,
+    "lowest_frame": 14
+   },
+   "verdict_word": "FAIL kept (practise trial, bars above)"
+  },
+  "dance": {
+   "packet": null,
+   "abstain": true,
+   "reason": "'dance' has no owner packet: abstain, no movement frames",
+   "plan": {
+    "status": "ABSTAIN",
+    "reason": "'dance' has no owner packet: abstain, no movement frames",
+    "nodes": [],
+    "plan_hash": "0104c8d0c0e8491087b3628a93a153e602d79a3a073f6afebe5a5d276579f7ad",
+    "packet_hash": "",
+    "chunk_hash": "",
+    "ledger": [
+     "blocked g0: 'dance' no packet: abstain"
+    ]
+   },
+   "movement_frames_produced": 0
+  },
+  "sit": {
+   "packet": null,
+   "abstain": true,
+   "reason": "'sit' has no owner packet: abstain, no movement frames",
+   "plan": {
+    "status": "ABSTAIN",
+    "reason": "'sit' has no owner packet: abstain, no movement frames",
+    "nodes": [],
+    "plan_hash": "7c62f6ce15ad31ee2a329e3d2a8870081b10c4bfe51128885b54df1987523505",
+    "packet_hash": "",
+    "chunk_hash": "",
+    "ledger": [
+     "blocked g0: 'sit' no packet: abstain"
+    ]
+   },
+   "movement_frames_produced": 0
+  }
+ },
+ "hello_wave_same_chunk": true,
+ "headline": "FAIL kept (practise joint D+S+M, every answered word) / bow MATERIAL-INSUFFICIENT-fresh; connection built; per-word verdicts in words{}; dance/sit abstain; owner eye UNJUDGED; likeness UNKNOWN",
+ "capacity": {
+  "packets": 4,
+  "abstain_words": 2,
+  "labelled_clips": 7,
+  "trained_weights": 0,
+  "identity_gate_applied": false
+ },
+ "grep_audit_construction_path": {
+  "paint_pixels": false,
+  "generate_pixels": false,
+  "direction_invent": false,
+  "identity_gate": false
+ },
+ "answered_words": [
+  "hello",
+  "wave",
+  "walk",
+  "bow"
+ ],
+ "controls_summary": {
+  "hello": {
+   "true": {
+    "step_cosine": 0.955,
+    "spacing_ratio": 0.58,
+    "joint_DSM_pass": false
+   },
+   "wrong": {
+    "step_cosine": -0.262,
+    "spacing_ratio": 0.179,
+    "joint_DSM_pass": false
+   },
+   "shuffled_time": {
+    "step_cosine": 0.169,
+    "spacing_ratio": 2.115,
+    "joint_DSM_pass": false
+   },
+   "freeze": {
+    "step_cosine": 0.006,
+    "spacing_ratio": 0.0,
+    "joint_DSM_pass": false
+   }
+  },
+  "wave": {
+   "true": {
+    "step_cosine": 0.955,
+    "spacing_ratio": 0.58,
+    "joint_DSM_pass": false
+   },
+   "wrong": {
+    "step_cosine": -0.262,
+    "spacing_ratio": 0.179,
+    "joint_DSM_pass": false
+   },
+   "shuffled_time": {
+    "step_cosine": 0.126,
+    "spacing_ratio": 1.87,
+    "joint_DSM_pass": false
+   },
+   "freeze": {
+    "step_cosine": 0.006,
+    "spacing_ratio": 0.0,
+    "joint_DSM_pass": false
+   }
+  },
+  "walk": {
+   "true": {
+    "step_cosine": 0.951,
+    "spacing_ratio": 1.276,
+    "joint_DSM_pass": false
+   },
+   "wrong": {
+    "step_cosine": 0.823,
+    "spacing_ratio": 0.765,
+    "joint_DSM_pass": false
+   },
+   "shuffled_time": {
+    "step_cosine": 0.054,
+    "spacing_ratio": 9.707,
+    "joint_DSM_pass": false
+   },
+   "freeze": {
+    "step_cosine": -0.024,
+    "spacing_ratio": 0.0,
+    "joint_DSM_pass": false
+   }
+  },
+  "bow": {
+   "true": {
+    "step_cosine": 1.0,
+    "spacing_ratio": 0.792,
+    "joint_DSM_pass": false
+   },
+   "wrong": {
+    "step_cosine": -0.299,
+    "spacing_ratio": 0.418,
+    "joint_DSM_pass": false
+   },
+   "shuffled_time": {
+    "step_cosine": -0.022,
+    "spacing_ratio": 3.749,
+    "joint_DSM_pass": false
+   },
+   "freeze": {
+    "step_cosine": 0.0,
+    "spacing_ratio": 0.0,
+    "joint_DSM_pass": false
+   }
+  }
+ },
+ "video": "construction_step6_grid_blind.mp4",
+ "blind_cut": {
+  "clips": 9,
+  "owner_eye": "UNJUDGED",
+  "key_file": "blind_key.json (do not open before judging)",
+  "key_sha256": "bd8e284490699b59ebdbd5a4089f2f8af07ebc7482e36b433605aae3f1e705c9"
+ },
+ "runtime_s": 102.6
+}

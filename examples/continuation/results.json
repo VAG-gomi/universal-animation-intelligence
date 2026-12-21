@@ -249,7 +249,7 @@
     "prior_full_body": "0/8 stands, not rescued"
   },
   "video": {
-    "video": "avatars/avatar-1797025422350540551-1-attempt-98faed5014ba.mp4",
+    "video": "~/workspace/avatars/avatar-1797025422350540551-1-attempt-98faed5014ba.mp4",
     "fps": 24.0,
     "sampled_frames": 60,
     "detected": 60,
