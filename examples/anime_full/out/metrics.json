@@ -1,0 +1,15 @@
+{
+  "hello": {
+    "changed_start_mid": 0.110760498046875,
+    "changed_mid_end": 0.115155029296875
+  },
+  "walk": {
+    "changed_start_mid": 0.0,
+    "changed_mid_end": 0.0
+  },
+  "bow": {
+    "changed_start_mid": 0.2004638671875,
+    "changed_mid_end": 0.2004638671875
+  },
+  "blend_sha256": "e4b7c34701b9bee518b46cff7c4232694b19930d88e36cbe8b807544911cd481"
+}

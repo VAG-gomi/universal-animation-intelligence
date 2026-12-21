@@ -7,3 +7,14 @@ examples/race11/frames/
 *.pt
 *.uai
 .venv/
+examples/clean_data/practise_material.npz
+examples/clean_practise2/prepared_sections.npz
+examples/clean_practise2/exam_predictions.npz
+examples/hello_bow_wave/sections_material.npz
+examples/bow_wave/*.mp4
+examples/bow_wave/*.npz
+examples/bow_wave2/raw/
+examples/bow_wave2/*.mp4
+examples/bow_wave2/*.npz
+examples/executive_step5/*.mp4
+examples/construction_step6/*.mp4

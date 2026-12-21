@@ -1,0 +1,248 @@
+{
+ "round": "bow_wave2 researcher material search 2026-12-20",
+ "owner_bounds": "search without seeing owner; Q1 clean licensed; Q2 smallest clean subsets; no NC, no Mixamo, no owner capture",
+ "gitignore_warning": "examples/bow_wave2/raw/ is NOT covered by ~/workspace/uai/.gitignore (checked 2026-12-20; only data/external/, examples/bow_wave/*.mp4|*.npz etc). Raw CMU must not be redistributed/committed. Recommended line (not added, write-scope): examples/bow_wave2/raw/",
+ "hello": "hello := greeting wave by owner ruling (dictionary merge); handshake/salute/nod clips here are greeting foils/candidates, NOT hello evidence",
+ "clips": [
+  {
+   "id": "143_25",
+   "label": "wave_standing",
+   "person_cluster": "cmu143",
+   "new_cluster_provisional": true,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/143/143_25.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/143_25.bvh",
+   "sha256_raw": "4e2e283ff5fc9029ed11d8d7e7047688a92337500e2fdb129f850be7f4bcf736",
+   "bytes_raw": 498197,
+   "notes": "CMU subject 143 General Subject Capture trial 25 \"Waving\" (mocap.cs.cmu.edu subject page). Identity vs cmu141/cm106 UNKNOWN (CMU same-person warning); provisional new cluster.",
+   "measured": "120fps 659f 5.5s pitch_max13deg rwrist-sh+0.27 lwrist-sh+0.29 root_travel0.01",
+   "burned": false
+  },
+  {
+   "id": "Waving_ID",
+   "label": "wave_idle",
+   "person_cluster": "100style_actor1",
+   "new_cluster_provisional": false,
+   "source": "https://www.ianxmason.com/100style/ individual file Waving_ID.bvh (Drive uc id=10Mr0zSGqjyHWNMZC3WQ10Yz_FuRV9GU1)",
+   "licence": "CC BY 4.0",
+   "file": "raw/Waving_ID.bvh",
+   "sha256_raw": "7a3386f6269eb5ef78725f92748af23174c493f495655149b4fe44363f1b1101",
+   "bytes_raw": 1154190,
+   "notes": "Same single 100STYLE actor as burned Waving_FW; idle variant, not new person. Frame_Cuts Waving row on disk in data/external/100style.",
+   "measured": "60fps 1646f 27.4s pitch_max35 rwrist-sh+0.01 root_path4.44",
+   "burned": false
+  },
+  {
+   "id": "106_26",
+   "label": "bow_compound_dance",
+   "person_cluster": "cmu106_141_unknown",
+   "new_cluster_provisional": false,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/106/106_26.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/106_26.bvh",
+   "sha256_raw": "27732e0f4c456417fbd54aca03fd25c2ee667fe4b7231e7bd58edf52ff2df483",
+   "bytes_raw": 308107,
+   "notes": "BVH-listing label \"Dance - walk, bow, turn, walk backward\" (CMU official description for 106 is only \"clean\"). Bow phase inside dance/walk compound; NOT still-bow-still, NOT a clean bow cluster. 106_16==141_16 and 106_26==141_26 byte-identical in mirror: 106/141 identity overlap, count as at most the known cmu141 cluster.",
+   "measured": "120fps 399f 3.3s pitch_max37deg root_travel1.47",
+   "burned": false
+  },
+  {
+   "id": "18_01",
+   "label": "greeting_handshake_walk",
+   "person_cluster": "cmu18A",
+   "new_cluster_provisional": true,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/018/18_01.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/18_01.bvh",
+   "sha256_raw": "08a783b18cb63314cefe5ea1d953377d0f02de718de4148067a8febd756bdabf",
+   "bytes_raw": 233521,
+   "notes": "Subject 18 human interaction A trial1 \"walk, shake hands\". Greeting form, not bow/wave/hello.",
+   "measured": "120fps 304f 2.5s root_path0.77",
+   "burned": false
+  },
+  {
+   "id": "18_02",
+   "label": "greeting_handshake_walk",
+   "person_cluster": "cmu18A",
+   "new_cluster_provisional": true,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/018/18_02.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/18_02.bvh",
+   "sha256_raw": "7bb21478d6fa641fbcd9a74b2cb0e4225fe7558dc65572127e0b1fe789f18b59",
+   "bytes_raw": 231506,
+   "notes": "Subject 18 trial2, second rep same cluster.",
+   "measured": "120fps 302f 2.5s root_path0.81",
+   "burned": false
+  },
+  {
+   "id": "19_01",
+   "label": "greeting_handshake_walk",
+   "person_cluster": "cmu19B",
+   "new_cluster_provisional": true,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/019/19_01.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/19_01.bvh",
+   "sha256_raw": "24770906878edfc86d17417360fa9e22edbf2aa1bc926f19dde1848f0c130304",
+   "bytes_raw": 230982,
+   "notes": "Subject 19 human interaction B (partner of 18) trial1 \"walk, shake hands\".",
+   "measured": "120fps 304f 2.5s root_path0.95",
+   "burned": false
+  },
+  {
+   "id": "19_02",
+   "label": "greeting_handshake_walk",
+   "person_cluster": "cmu19B",
+   "new_cluster_provisional": true,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/019/19_02.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/19_02.bvh",
+   "sha256_raw": "ddb2ec506f034062b12240b8826f066c28a5c9879a01e16d54ba246f9f995389",
+   "bytes_raw": 230369,
+   "notes": "Subject 19 trial2, second rep same cluster.",
+   "measured": "120fps 302f 2.5s root_path0.96",
+   "burned": false
+  },
+  {
+   "id": "79_06",
+   "label": "greeting_handshake_standing",
+   "person_cluster": "cmu79",
+   "new_cluster_provisional": true,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/079/79_06.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/79_06.bvh",
+   "sha256_raw": "4f5e953201f49e2b467395d2183b8324fe53d42a89965d5c943190303ce518ce",
+   "bytes_raw": 443561,
+   "notes": "Subject 79 actor everyday activities trial6 \"hand shake\", standing.",
+   "measured": "120fps 591f 4.9s root_travel0.01",
+   "burned": false
+  },
+  {
+   "id": "141_23",
+   "label": "greeting_handshake_walk",
+   "person_cluster": "cmu141",
+   "new_cluster_provisional": false,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/141/141_23.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/141_23.bvh",
+   "sha256_raw": "fdcd3f951f11c789d676256d6d77c3cc5f5ec69d45779a501dbda83e61d1e3fe",
+   "bytes_raw": 199576,
+   "notes": "Known wave-hello cluster, new clip \"Shake Hands\".",
+   "measured": "120fps 257f 2.1s root_travel1.24",
+   "burned": false
+  },
+  {
+   "id": "13_26",
+   "label": "wave_traffic_foil",
+   "person_cluster": "cmu13",
+   "new_cluster_provisional": true,
+   "source": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/013/13_26.bvh",
+   "licence": "CMU free-use no-resale conditional",
+   "file": "raw/13_26.bvh",
+   "sha256_raw": "73ac49cfdb65ac0c85a4a931c2c408720ec7e125f2753a68d64e5f0322c3cab4",
+   "bytes_raw": 2288964,
+   "notes": "Subject 13 trial26 \"direct traffic, wave\". Wave form, NOT greeting; foil/abstain only, never pool as greeting wave.",
+   "measured": "120fps 3029f 25.2s rwrist-sh+0.32",
+   "burned": false
+  },
+  {
+   "id": "mesh2motion_greeting",
+   "label": "greeting_hand_authored",
+   "person_cluster": "none_hand_authored",
+   "new_cluster_provisional": false,
+   "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/main/static/assets/human/animations/greeting.glb",
+   "licence": "CC0 1.0 (Mesh2Motion LICENSE-CC0.MD)",
+   "file": "raw/mesh2motion_greeting.glb",
+   "sha256_raw": "abf286fad0374970d78e72f1d0d8ce190d4b6d976adf58d8bbd6072d873b88bf",
+   "bytes_raw": 74420,
+   "notes": "Hand-keyed GLB, not mocap, not a person. Per-clip origin unknown (some Mesh2Motion human anims from Quaternius). Form reference only.",
+   "measured": "GLB anim \"Greeting\" 4.92s",
+   "burned": false
+  },
+  {
+   "id": "mesh2motion_salute",
+   "label": "salute_hand_authored",
+   "person_cluster": "none_hand_authored",
+   "new_cluster_provisional": false,
+   "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/main/static/assets/human/animations/salute.glb",
+   "licence": "CC0 1.0 (Mesh2Motion LICENSE-CC0.MD)",
+   "file": "raw/mesh2motion_salute.glb",
+   "sha256_raw": "2f78093d832aecd5e92abea1e2088ef1b1e6a6991aa4b2c4c3acff47c2968181",
+   "bytes_raw": 69384,
+   "notes": "Hand-authored bound as greeting; manifest source path says motion-capture/, unverified.",
+   "measured": "GLB anim \"Salute\" 4.37s",
+   "burned": false
+  },
+  {
+   "id": "mesh2motion_head-nod",
+   "label": "head_nod_hand_authored",
+   "person_cluster": "none_hand_authored",
+   "new_cluster_provisional": false,
+   "source": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-app/main/static/assets/human/animations/head-nod.glb",
+   "licence": "CC0 1.0 (Mesh2Motion LICENSE-CC0.MD)",
+   "file": "raw/mesh2motion_head-nod.glb",
+   "sha256_raw": "8a44b309edc5c9371e10afa823caa48bfcb2d2cf4fe1faf98f036b429644a8d3",
+   "bytes_raw": 56680,
+   "notes": "Hand-authored; nod is not bow (no torso packet). Foil/reference only.",
+   "measured": "GLB anim \"Head Nod\" 0.79s",
+   "burned": false
+  }
+ ],
+ "licence_archive": [
+  {
+   "file": "raw/licences/100style_page_terms_2026-12-20.txt",
+   "sha256": "96c43fb6d52232376be485b141751b07c5dbd5ff06b90a8b316d49318a417a75",
+   "bytes": 650
+  },
+  {
+   "file": "raw/licences/cmu_homepage_terms_2026-12-20.txt",
+   "sha256": "3b4a70c29cbec2b1d8061d8296977381213ea3f60ec54c379471b494d270ef91",
+   "bytes": 950
+  },
+  {
+   "file": "raw/licences/mesh2motion_LICENSE-CC0.MD",
+   "sha256": "52fec1c484df708c16b4c27b2bf0d7f0d3994105c57adc4b9e6f95bcfd9de65f",
+   "bytes": 294
+  },
+  {
+   "file": "raw/licences/mesh2motion_readme_terms_2026-12-20.txt",
+   "sha256": "c47a6e41d6bd65ebd5588cd75dd14d1214fb5ca89ee19c2015f2da7f8c921511",
+   "bytes": 761
+  }
+ ],
+ "mesh2motion_manifest": {
+  "file": "raw/mesh2motion_manifest.json",
+  "sha256": "a9fa1b1d2041c42bb3764cd18ff619e19d2d9bafaee0dbe3d49031546bab736e",
+  "bytes": 152004
+ },
+ "duplicates_excluded": [
+  {
+   "id": "141_26",
+   "reason": "byte-identical sha256 27732e0f4c456417fbd54aca03fd25c2ee667fe4b7231e7bd58edf52ff2df483 to 106_26 in mirror; official label Curtsey but file is the dance-bow clip. Downloaded then deleted; do not use as curtsey foil."
+  }
+ ],
+ "cluster_summary": {
+  "bow_clean_new_clusters": 0,
+  "bow_note": "No new clean bow person-cluster found. Only 106_26 bow phase inside dance/walk compound, identity overlapping known cmu141.",
+  "wave_new_clusters_provisional": [
+   "cmu143 (143_25 standing waving)"
+  ],
+  "wave_same_actor_variant": [
+   "100style_actor1 Waving_ID"
+  ],
+  "greeting_handshake_new_clusters": [
+   "cmu18A",
+   "cmu19B",
+   "cmu79"
+  ],
+  "greeting_handshake_known_cluster": [
+   "cmu141"
+  ],
+  "foil_new_cluster": [
+   "cmu13 traffic wave"
+  ],
+  "hand_authored_cc0": [
+   "mesh2motion greeting/salute/head-nod - no person cluster"
+  ]
+ },
+ "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. \"The 100STYLE Dataset - Ian Mason\" CC BY 4.0. Mesh2Motion animations CC0."
+}

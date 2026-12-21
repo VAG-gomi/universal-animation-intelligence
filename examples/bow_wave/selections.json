@@ -1,0 +1,1419 @@
+{
+ "trials": {
+  "bow-down": {
+   "word": "bow-down",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "ecfdb7ef1948d014",
+   "score": 0.7742,
+   "tau": 0.1823,
+   "word_margin": 0.7742,
+   "chunk_gap_to_diff_clip_rival": 0.0067,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": 39.7213,
+    "head_slope": -0.2665,
+    "chest_slope": -0.0863,
+    "wrist_crossings": 2.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0014,
+    "root_speed": 0.0339,
+    "ankle_speed": 0.0643,
+    "wrist_speed": 0.2463
+   }
+  },
+  "bow-return": {
+   "word": "bow-return",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "4d6cc6d21ecb96e6",
+   "score": 0.7842,
+   "tau": 0.2165,
+   "word_margin": 1.7842,
+   "chunk_gap_to_diff_clip_rival": 0.0389,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -32.0428,
+    "head_slope": 0.1365,
+    "chest_slope": 0.0707,
+    "wrist_crossings": 1.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": 0.0069,
+    "root_speed": 0.0324,
+    "ankle_speed": 0.0547,
+    "wrist_speed": 0.1805
+   }
+  },
+  "wave": {
+   "word": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.4771,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "hello": {
+   "word": "hello",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.0,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  }
+ },
+ "probes": {
+  "dance": {
+   "answered": false,
+   "reason": "dictionary absence (trivial)"
+  },
+  "sit": {
+   "answered": false,
+   "reason": "dictionary absence (trivial)"
+  },
+  "teleport": {
+   "answered": false,
+   "reason": "dictionary absence (trivial)"
+  },
+  "archery-bow": {
+   "answered": false,
+   "reason": "dictionary absence (trivial)"
+  }
+ },
+ "paraphrases": {
+  "greetings": {
+   "word": "hello",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.0,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "hi": {
+   "word": "hello",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.0,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  }
+ },
+ "ablations": {
+  "no_bow__bow-down": {
+   "word": "bow-down",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "ecfdb7ef1948d014",
+   "score": 0.7742,
+   "tau": 0.1823,
+   "word_margin": 0.7742,
+   "chunk_gap_to_diff_clip_rival": 0.0067,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": 39.7213,
+    "head_slope": -0.2665,
+    "chest_slope": -0.0863,
+    "wrist_crossings": 2.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0014,
+    "root_speed": 0.0339,
+    "ankle_speed": 0.0643,
+    "wrist_speed": 0.2463
+   }
+  },
+  "no_bow__bow-return": {
+   "word": "bow-return",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "4d6cc6d21ecb96e6",
+   "score": 0.7842,
+   "tau": 0.2165,
+   "word_margin": 1.7842,
+   "chunk_gap_to_diff_clip_rival": 0.0389,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -32.0428,
+    "head_slope": 0.1365,
+    "chest_slope": 0.0707,
+    "wrist_crossings": 1.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": 0.0069,
+    "root_speed": 0.0324,
+    "ankle_speed": 0.0547,
+    "wrist_speed": 0.1805
+   }
+  },
+  "no_wave_wavehello__wave": {
+   "word": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.4771,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "no_wave_wavehello__hello": {
+   "word": "hello",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.0,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "no_wavehello__hello": {
+   "word": "hello",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.0,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "no_wave__wave": {
+   "word": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.4771,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  }
+ },
+ "wrong_word": {
+  "bow-down": {
+   "word": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.4771,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "bow-return": {
+   "word": "hello",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.0,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "wave": {
+   "word": "bow-down",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "ecfdb7ef1948d014",
+   "score": 0.7742,
+   "tau": 0.1823,
+   "word_margin": 0.7742,
+   "chunk_gap_to_diff_clip_rival": 0.0067,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": 39.7213,
+    "head_slope": -0.2665,
+    "chest_slope": -0.0863,
+    "wrist_crossings": 2.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0014,
+    "root_speed": 0.0339,
+    "ankle_speed": 0.0643,
+    "wrist_speed": 0.2463
+   }
+  },
+  "hello": {
+   "word": "bow-return",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "4d6cc6d21ecb96e6",
+   "score": 0.7842,
+   "tau": 0.2165,
+   "word_margin": 1.7842,
+   "chunk_gap_to_diff_clip_rival": 0.0389,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -32.0428,
+    "head_slope": 0.1365,
+    "chest_slope": 0.0707,
+    "wrist_crossings": 1.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": 0.0069,
+    "root_speed": 0.0324,
+    "ankle_speed": 0.0547,
+    "wrist_speed": 0.1805
+   }
+  }
+ },
+ "shuffled": {
+  "bow-down": {
+   "word": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.4771,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "bow-return": {
+   "word": "hello",
+   "answered": false,
+   "abstain_reasons": [
+    "margin"
+   ],
+   "pick_id": "6f1e15987cbf1388",
+   "score": 0.9977,
+   "tau": 0.0,
+   "word_margin": 0.0,
+   "chunk_gap_to_diff_clip_rival": 0.0078,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -0.1659,
+    "head_slope": -0.0041,
+    "chest_slope": 0.0005,
+    "wrist_crossings": 3.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0016,
+    "root_speed": 0.0003,
+    "ankle_speed": 0.0022,
+    "wrist_speed": 0.0081
+   }
+  },
+  "wave": {
+   "word": "bow-return",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "4d6cc6d21ecb96e6",
+   "score": 0.7842,
+   "tau": 0.2165,
+   "word_margin": 1.7842,
+   "chunk_gap_to_diff_clip_rival": 0.0389,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -32.0428,
+    "head_slope": 0.1365,
+    "chest_slope": 0.0707,
+    "wrist_crossings": 1.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": 0.0069,
+    "root_speed": 0.0324,
+    "ankle_speed": 0.0547,
+    "wrist_speed": 0.1805
+   }
+  },
+  "hello": {
+   "word": "bow-down",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "ecfdb7ef1948d014",
+   "score": 0.7742,
+   "tau": 0.1823,
+   "word_margin": 0.7742,
+   "chunk_gap_to_diff_clip_rival": 0.0067,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": 39.7213,
+    "head_slope": -0.2665,
+    "chest_slope": -0.0863,
+    "wrist_crossings": 2.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0014,
+    "root_speed": 0.0339,
+    "ankle_speed": 0.0643,
+    "wrist_speed": 0.2463
+   }
+  }
+ },
+ "opposite_packet": {
+  "bow-down": {
+   "word": "bow-return",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "4d6cc6d21ecb96e6",
+   "score": 0.7842,
+   "tau": 0.2165,
+   "word_margin": 1.7842,
+   "chunk_gap_to_diff_clip_rival": 0.0389,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": -32.0428,
+    "head_slope": 0.1365,
+    "chest_slope": 0.0707,
+    "wrist_crossings": 1.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": 0.0069,
+    "root_speed": 0.0324,
+    "ankle_speed": 0.0547,
+    "wrist_speed": 0.1805
+   }
+  },
+  "bow-return": {
+   "word": "bow-down",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "ecfdb7ef1948d014",
+   "score": 0.7742,
+   "tau": 0.1823,
+   "word_margin": 0.7742,
+   "chunk_gap_to_diff_clip_rival": 0.0067,
+   "serving_wrist_side": "l",
+   "feats": {
+    "pitch_slope": 39.7213,
+    "head_slope": -0.2665,
+    "chest_slope": -0.0863,
+    "wrist_crossings": 2.0,
+    "serving_wrist_side": "l",
+    "wrist_height_slope": -0.0014,
+    "root_speed": 0.0339,
+    "ankle_speed": 0.0643,
+    "wrist_speed": 0.2463
+   }
+  }
+ },
+ "random_pick_ids": {
+  "bow-down": "3ae72c8a2f2b68b5",
+  "bow-return": "157e70c771c8ad7e",
+  "wave": "ad84e4b7bd295834",
+  "hello": "8ec8c4b0d79ea9df"
+ },
+ "folds": {
+  "111_02": {
+   "required": [
+    "bow-down",
+    "bow-return"
+   ],
+   "forbidden": "wave",
+   "label": "bow",
+   "cluster": "cmu111_113",
+   "T": 53,
+   "n_windows": 8,
+   "tau": {
+    "bow-down": 0.1823,
+    "bow-return": 0.2165,
+    "wave": 0.4771,
+    "hello": 0.0
+   },
+   "tau_detail": {
+    "bow-down": {
+     "practise_label": "bow",
+     "n_sections": 4,
+     "best_score": 0.3646,
+     "tau": 0.1823,
+     "best_gate": true
+    },
+    "bow-return": {
+     "practise_label": "bow",
+     "n_sections": 4,
+     "best_score": 0.433,
+     "tau": 0.2165,
+     "best_gate": true
+    },
+    "wave": {
+     "practise_label": "wave",
+     "n_sections": 5,
+     "best_score": 0.9542,
+     "tau": 0.4771,
+     "best_gate": true
+    },
+    "hello": {
+     "practise_label": "wave_hello",
+     "n_sections": 2,
+     "best_score": -0.5948,
+     "tau": 0.0,
+     "best_gate": false
+    }
+   },
+   "windows": [
+    {
+     "start": 0,
+     "id": "74c315774669c309",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.0542,
+      "bow-return": -2.9974,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 5,
+     "id": "7b083fbd48588b98",
+     "answered": {
+      "bow-down": true,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": 0.2382,
+      "bow-return": -7.2422,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 10,
+     "id": "43ad33eb84216c97",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.1323,
+      "bow-return": -12.2032,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 15,
+     "id": "33b1a77765b58c1b",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.0465,
+      "bow-return": -12.0856,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 20,
+     "id": "ef4f994dff2f5da1",
+     "answered": {
+      "bow-down": true,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": 0.3527,
+      "bow-return": -5.689,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 25,
+     "id": "05484cd4de1650af",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -6.6873,
+      "bow-return": 0.1272,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 30,
+     "id": "1474d032892cec59",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -14.1757,
+      "bow-return": -0.1677,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 35,
+     "id": "4d3f590f5144f95d",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -12.1957,
+      "bow-return": -0.074,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    }
+   ]
+  },
+  "113_02": {
+   "required": [
+    "bow-down",
+    "bow-return"
+   ],
+   "forbidden": "wave",
+   "label": "bow",
+   "cluster": "cmu111_113",
+   "T": 67,
+   "n_windows": 11,
+   "tau": {
+    "bow-down": 0.0,
+    "bow-return": 0.0,
+    "wave": 0.4771,
+    "hello": 0.0
+   },
+   "tau_detail": {
+    "bow-down": {
+     "practise_label": "bow",
+     "n_sections": 3,
+     "best_score": -0.0465,
+     "tau": 0.0,
+     "best_gate": false
+    },
+    "bow-return": {
+     "practise_label": "bow",
+     "n_sections": 3,
+     "best_score": -0.1677,
+     "tau": 0.0,
+     "best_gate": false
+    },
+    "wave": {
+     "practise_label": "wave",
+     "n_sections": 5,
+     "best_score": 0.9542,
+     "tau": 0.4771,
+     "best_gate": true
+    },
+    "hello": {
+     "practise_label": "wave_hello",
+     "n_sections": 2,
+     "best_score": -0.5948,
+     "tau": 0.0,
+     "best_gate": false
+    }
+   },
+   "windows": [
+    {
+     "start": 0,
+     "id": "7adb19922c7a7154",
+     "answered": {
+      "bow-down": true,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": 0.1996,
+      "bow-return": -9.7187,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 5,
+     "id": "17826370bce7bdf5",
+     "answered": {
+      "bow-down": true,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": 0.1996,
+      "bow-return": -12.72,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 10,
+     "id": "030b424d6006818c",
+     "answered": {
+      "bow-down": true,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": 0.7312,
+      "bow-return": -10.1991,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 15,
+     "id": "cc3a607a8e61a8e6",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": 0.3646,
+      "bow-return": -2.3646,
+      "wave": 0.8605,
+      "hello": 0.8605
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 20,
+     "id": "daea35843f34f375",
+     "answered": {
+      "bow-down": false,
+      "bow-return": true,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -8.9728,
+      "bow-return": 0.7503,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 25,
+     "id": "aa79428d4af086eb",
+     "answered": {
+      "bow-down": false,
+      "bow-return": true,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -14.1499,
+      "bow-return": 0.433,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 30,
+     "id": "4eb3df35f4e1b6e5",
+     "answered": {
+      "bow-down": false,
+      "bow-return": true,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -11.2051,
+      "bow-return": 0.433,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 35,
+     "id": "f0055265966e8979",
+     "answered": {
+      "bow-down": false,
+      "bow-return": true,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -4.8267,
+      "bow-return": 0.7642,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 40,
+     "id": "ac61efb5c1fabe86",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.9449,
+      "bow-return": -1.0551,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 45,
+     "id": "b5a17a5c9f42782d",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.5153,
+      "bow-return": -1.4847,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 50,
+     "id": "b198660ae7f57c3c",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.6403,
+      "bow-return": -0.3597,
+      "wave": 0.7316,
+      "hello": 0.7316
+     },
+     "serving_wrist_side": "l"
+    }
+   ]
+  },
+  "111_37": {
+   "required": [
+    "wave"
+   ],
+   "forbidden": "bow-down",
+   "label": "wave",
+   "cluster": "cmu111_113",
+   "T": 41,
+   "n_windows": 6,
+   "tau": {
+    "bow-down": 0.1823,
+    "bow-return": 0.2165,
+    "wave": 0.4621,
+    "hello": 0.0
+   },
+   "tau_detail": {
+    "bow-down": {
+     "practise_label": "bow",
+     "n_sections": 7,
+     "best_score": 0.3646,
+     "tau": 0.1823,
+     "best_gate": true
+    },
+    "bow-return": {
+     "practise_label": "bow",
+     "n_sections": 7,
+     "best_score": 0.433,
+     "tau": 0.2165,
+     "best_gate": true
+    },
+    "wave": {
+     "practise_label": "wave",
+     "n_sections": 3,
+     "best_score": 0.9242,
+     "tau": 0.4621,
+     "best_gate": true
+    },
+    "hello": {
+     "practise_label": "wave_hello",
+     "n_sections": 2,
+     "best_score": -0.5948,
+     "tau": 0.0,
+     "best_gate": false
+    }
+   },
+   "windows": [
+    {
+     "start": 0,
+     "id": "d181c58091cbe47e",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.0658,
+      "bow-return": -0.9342,
+      "wave": 0.9542,
+      "hello": 0.9542
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 5,
+     "id": "4b6ddeb2ccbe7087",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.1753,
+      "bow-return": -0.8247,
+      "wave": 0.9521,
+      "hello": 0.9521
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 10,
+     "id": "a61577c4408d4e63",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.1391,
+      "bow-return": -0.8609,
+      "wave": 0.9521,
+      "hello": 0.9521
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 15,
+     "id": "e770e65d78a6db7f",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.0862,
+      "bow-return": -0.9138,
+      "wave": 0.9401,
+      "hello": 0.9401
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 20,
+     "id": "b4489624a5f1f97b",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.9008,
+      "bow-return": -1.0992,
+      "wave": 0.9131,
+      "hello": 0.9131
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 25,
+     "id": "a5c9c80667abdf33",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.7282,
+      "bow-return": -1.2718,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    }
+   ]
+  },
+  "113_27": {
+   "required": [
+    "wave"
+   ],
+   "forbidden": "bow-down",
+   "label": "wave",
+   "cluster": "cmu111_113",
+   "T": 45,
+   "n_windows": 7,
+   "tau": {
+    "bow-down": 0.1823,
+    "bow-return": 0.2165,
+    "wave": 0.4771,
+    "hello": 0.0
+   },
+   "tau_detail": {
+    "bow-down": {
+     "practise_label": "bow",
+     "n_sections": 7,
+     "best_score": 0.3646,
+     "tau": 0.1823,
+     "best_gate": true
+    },
+    "bow-return": {
+     "practise_label": "bow",
+     "n_sections": 7,
+     "best_score": 0.433,
+     "tau": 0.2165,
+     "best_gate": true
+    },
+    "wave": {
+     "practise_label": "wave",
+     "n_sections": 2,
+     "best_score": 0.9542,
+     "tau": 0.4771,
+     "best_gate": true
+    },
+    "hello": {
+     "practise_label": "wave_hello",
+     "n_sections": 2,
+     "best_score": -0.5948,
+     "tau": 0.0,
+     "best_gate": false
+    }
+   },
+   "windows": [
+    {
+     "start": 0,
+     "id": "0c95f79b1d67602a",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.6979,
+      "bow-return": -1.3021,
+      "wave": 0.0,
+      "hello": 0.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 5,
+     "id": "9a4a3cf4ababe4e5",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.8695,
+      "bow-return": -1.1305,
+      "wave": 0.9175,
+      "hello": 0.9175
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 10,
+     "id": "c376a29e8d75ff10",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.0615,
+      "bow-return": -0.9385,
+      "wave": 0.9384,
+      "hello": 0.9384
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 15,
+     "id": "fd299206977f2128",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.9927,
+      "bow-return": -1.0073,
+      "wave": 0.9242,
+      "hello": 0.9242
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 20,
+     "id": "3ab8263de196b67c",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.7012,
+      "bow-return": -1.2988,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    },
+    {
+     "start": 25,
+     "id": "47cdfe1998748c43",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.9548,
+      "bow-return": -1.0452,
+      "wave": 0.8907,
+      "hello": 0.8907
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 30,
+     "id": "1444aa13e6c22543",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.1686,
+      "bow-return": -0.8314,
+      "wave": -1.0,
+      "hello": -1.0
+     },
+     "serving_wrist_side": "l"
+    }
+   ]
+  },
+  "141_16": {
+   "required": [
+    "hello"
+   ],
+   "forbidden": "bow-down",
+   "label": "wave_hello",
+   "cluster": "cmu141",
+   "T": 38,
+   "n_windows": 5,
+   "tau": {
+    "bow-down": 0.1823,
+    "bow-return": 0.2165,
+    "wave": 0.4771,
+    "hello": 0.4771
+   },
+   "tau_detail": {
+    "bow-down": {
+     "practise_label": "bow",
+     "n_sections": 7,
+     "best_score": 0.3646,
+     "tau": 0.1823,
+     "best_gate": true
+    },
+    "bow-return": {
+     "practise_label": "bow",
+     "n_sections": 7,
+     "best_score": 0.433,
+     "tau": 0.2165,
+     "best_gate": true
+    },
+    "wave": {
+     "practise_label": "wave",
+     "n_sections": 5,
+     "best_score": 0.9542,
+     "tau": 0.4771,
+     "best_gate": true
+    },
+    "hello": {
+     "practise_label": "wave",
+     "n_sections": 5,
+     "best_score": 0.9542,
+     "tau": 0.4771,
+     "best_gate": true
+    }
+   },
+   "windows": [
+    {
+     "start": 0,
+     "id": "dc7a59385f54dbda",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.5862,
+      "bow-return": -0.5948,
+      "wave": -0.5948,
+      "hello": -0.5948
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 5,
+     "id": "4dfe0f810a9c0c12",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.4962,
+      "bow-return": -1.5038,
+      "wave": -0.1058,
+      "hello": -0.1058
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 10,
+     "id": "9adaccb749816d87",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.9627,
+      "bow-return": -1.0373,
+      "wave": -0.3477,
+      "hello": -0.3477
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 15,
+     "id": "9ad02d2839d64278",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -1.2767,
+      "bow-return": -0.7233,
+      "wave": -0.6575,
+      "hello": -0.6575
+     },
+     "serving_wrist_side": "r"
+    },
+    {
+     "start": 20,
+     "id": "f1bfa7180141c9c1",
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false,
+      "hello": false
+     },
+     "scores": {
+      "bow-down": -0.7868,
+      "bow-return": -1.2132,
+      "wave": 0.4105,
+      "hello": 0.4105
+     },
+     "serving_wrist_side": "r"
+    }
+   ]
+  }
+ }
+}

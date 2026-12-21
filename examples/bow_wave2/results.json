@@ -1,0 +1,2945 @@
+{
+ "verdict": "bow MATERIAL-INSUFFICIENT; wave-family FAIL kept",
+ "wave_bars": {
+  "A1": true,
+  "A2": true,
+  "A3": true,
+  "A4": true,
+  "B1": false,
+  "C1": true
+ },
+ "freeze": {
+  "protocol_sha": "4cf3d26ba1dac7f2c305f39070bddaeeaa183731f00bc5056dcd58f656706fa4",
+  "verifier_sha": "66b1e851bd21c10090aaad0551f9487605fd1ac59ab3756ba8792c8d490905f0",
+  "researcher_sha": "376f1e5b6806134c53fac81b22eeb86a6da4c569b7b1ff4ee2c21bac956ce56c",
+  "manifest_sha": "29874ba94d9cc37a1c20af153cdd535ee664f26002370cffb03783002f9b5949",
+  "run_sha": "d3d4a8551fa91db2d6b73402a6b17154cff11207b2aea27bb5c34c959b07c17f",
+  "params": {
+   "A_min": 0.0107,
+   "bow_down_start_cap": 53.243,
+   "bow_down_bent_floor": 35.9987,
+   "bow_ret_bent_floor": 61.4898,
+   "bow_ret_upright_cap": 50.3997,
+   "bow_pitch_delta_floor": 15.9835,
+   "head_last_cap_down": 0.2506,
+   "head_first_cap_ret": 0.1237,
+   "head_first_floor_down": 0.1921,
+   "head_last_floor_ret": 0.1798,
+   "wrist_fwd_cap": 0.1185,
+   "leg_ext_floor": 0.432,
+   "leg_delta_cap": 0.2562,
+   "ankle_cap_bow": 0.5255,
+   "root_cap_bow": 0.1735,
+   "wrist_level_floor": -0.0771,
+   "wrist_ystd_cap": 0.0283,
+   "wrist_level_last_floor": -0.0505,
+   "range_floor": 0.0211,
+   "ankle_cap_wave": 0.117,
+   "root_cap_wave": 0.063
+  },
+  "tau": {
+   "bow-down": 0.2013,
+   "bow-return": 0.1667,
+   "wave": 0.3514
+  },
+  "delta": 0.05,
+  "seed": 20261220,
+  "derivation": {
+   "bow_down_windows": 4,
+   "bow_return_windows": 3,
+   "wave_windows": 5,
+   "clips": "111_02 bow, 111_37 wave (burned practise)"
+  },
+  "validation": {
+   "clips": "113_02 bow, 113_27 wave (clip-disjoint, same cluster, round-1 scored)",
+   "foil_split": {
+    "wait": {
+     "derivation_clips": [
+      "Female1_D2_Wait"
+     ],
+     "validation_clips": [],
+     "note": "single-clip family: derivation only, reduced bar"
+    },
+    "crouch": {
+     "derivation_clips": [
+      "Female1_A08_CrouchToLie",
+      "Female1_B25_CrouchToWalk",
+      "Male1_A7_Crouch",
+      "Male1_B24_WalkToCrouch",
+      "Male1_C27_CrouchToRun"
+     ],
+     "validation_clips": [
+      "Female1_A07_Crouch",
+      "Female1_A10_LieToCrouch",
+      "Female1_B24_WalkToCrouch",
+      "Female1_C26_RunToCrouch",
+      "Female1_C27_CrouchToRun1",
+      "Male1_A10_LieToCrouch",
+      "Male1_A8_CrouchToLie",
+      "Male1_B25_CrouchToWalk",
+      "Male1_C26_RunToCrouch"
+     ]
+    },
+    "pickup": {
+     "derivation_clips": [
+      "Female1_A06_LiftBox",
+      "Female1_A06_LiftBoxT2",
+      "Female1_B19_WalkToPickUpBox",
+      "Female1_B21_PutDownBoxToWalk",
+      "Female1_C21_RunToPickUpBox",
+      "Female1_C23_PutDownBoxToRun"
+     ],
+     "validation_clips": [
+      "Female1_A05_PickUpBox",
+      "Female1_B21_S2_PutDownBoxToWalk",
+      "Female1_B21_S3_PutDownBoxToWalk",
+      "Female1_C21_S2_RunToPickUpBox",
+      "Male1_A5_PickUpBox",
+      "Male1_A6_LiftBox",
+      "Male1_B21_PutDownBoxToWalk"
+     ]
+    },
+    "gestures": {
+     "derivation_clips": [
+      "Female1_D3_ConversationGestures"
+     ],
+     "validation_clips": [],
+     "note": "single-clip family: derivation only, reduced bar"
+    },
+    "lie": {
+     "derivation_clips": [
+      "Female1_A08_CrouchToLie"
+     ],
+     "validation_clips": [
+      "Female1_A09_LieT2",
+      "Female1_A10_LieToCrouch",
+      "Male1_A10_LieToCrouch",
+      "Male1_A8_CrouchToLie"
+     ]
+    },
+    "walkrun": {
+     "derivation_clips": [
+      "Female1_B02_WalkToStand",
+      "Female1_B04_StandToWalkBack",
+      "Female1_B08_WalkBackwardsStopForwards",
+      "Female1_B10_WalkTurnLeft45",
+      "Female1_B11_WalkTurnLeft135",
+      "Female1_B13_WalkTurnRight45",
+      "Female1_B14_WalkTurnRight135",
+      "Female1_B15_WalkTurnAround180",
+      "Female1_B16_WalkTurnChangeDirection",
+      "Female1_B19_WalkToPickUpBox",
+      "Female1_B21_PutDownBoxToWalk",
+      "Female1_B25_CrouchToWalk",
+      "Female1_B26_WalkToSkip",
+      "Female1_B27_SkipToWalk1",
+      "Female1_C02_RunToStand",
+      "Female1_C03_Run",
+      "Female1_C05_WalkToRun",
+      "Female1_C06_StandToRunBackwards",
+      "Female1_C07_RunBackwards",
+      "Female1_C08_RunBackwardsToStand",
+      "Female1_C10_RunBackwardsStopRunForward",
+      "Female1_C11_RunTurnLeft90",
+      "Female1_C14_RunTurnRight90",
+      "Female1_C15_RunTurnRight45",
+      "Female1_C18_RunChangeDirection",
+      "Female1_C19_RunToHopToWalk",
+      "Female1_C20_RunToJumpToWalk",
+      "Female1_C21_RunToPickUpBox",
+      "Female1_C23_PutDownBoxToRun",
+      "Male1_B11_WalkTurnLeft135",
+      "Male1_B17_Walk2Hop2Walk",
+      "Male1_B18_Walk2Leap2Walk",
+      "Male1_B1_StandToWalk",
+      "Male1_B20_WalkWithBox",
+      "Male1_B24_WalkToCrouch",
+      "Male1_B26_WalkToSkip",
+      "Male1_B3_Walk",
+      "Male1_B9_WalkToTurnLeft90",
+      "Male1_C04_RunToWalk",
+      "Male1_C06_StandToRunBack",
+      "Male1_C07_RunBack",
+      "Male1_C11_RunTurnLeft90",
+      "Male1_C14_RunTurnRight90",
+      "Male1_C15_RunTurnRight45",
+      "Male1_C16_RunTurnRight135",
+      "Male1_C17_RunTurnAround",
+      "Male1_C20_Run2Jump2Walk",
+      "Male1_C22_RunWithBox",
+      "Male1_C27_CrouchToRun"
+     ],
+     "validation_clips": [
+      "Female1_B01_StandToWalk",
+      "Female1_B02_WalkToStandT2",
+      "Female1_B03_Walk1",
+      "Female1_B05_WalkBackwards",
+      "Female1_B06_WalkBackwardsToStand",
+      "Female1_B07_WalkBackwardsTurnForwards",
+      "Female1_B09_WalkTurnLeft90",
+      "Female1_B12_WalkTurnRight90",
+      "Female1_B17_WalkToHopToWalk1",
+      "Female1_B18_WalkToLeapToWalk",
+      "Female1_B20_WalkWithBox",
+      "Female1_B21_S2_PutDownBoxToWalk",
+      "Female1_B21_S3_PutDownBoxToWalk",
+      "Female1_B24_WalkToCrouch",
+      "Female1_C04_RunToWalk1",
+      "Female1_C09_RunBackwardsTurnRunForward",
+      "Female1_C12_RunTurnLeft45",
+      "Female1_C13_RunTurnLeft135",
+      "Female1_C16_RunTurnRight135",
+      "Female1_C17_RunTurnAround",
+      "Female1_C21_S2_RunToPickUpBox",
+      "Female1_C22_RunWithBox",
+      "Female1_C26_RunToCrouch",
+      "Female1_C27_CrouchToRun1",
+      "Male1_B10_WalkTurnLeft45",
+      "Male1_B12_WalkTurnRight90",
+      "Male1_B13_WalkTurnRight45",
+      "Male1_B15_WalkTurnAround",
+      "Male1_B16_WalkTrunChange",
+      "Male1_B21_PutDownBoxToWalk",
+      "Male1_B25_CrouchToWalk",
+      "Male1_B27_SkipToWalk",
+      "Male1_B4_StandToWalkBack",
+      "Male1_B5_WalkBackToStand",
+      "Male1_B6_WalkBackwards",
+      "Male1_B8_WalkBackToForward",
+      "Male1_C01_StandToRun",
+      "Male1_C02_RunToStand",
+      "Male1_C05_WalkToRun",
+      "Male1_C09_RunBackTurnRunForward",
+      "Male1_C10_RunBackStopRunForward",
+      "Male1_C12_RunTurnLeft45",
+      "Male1_C19_Run2Hop2Walk",
+      "Male1_C21_RunToPickupBox",
+      "Male1_C26_RunToCrouch"
+     ]
+    },
+    "random": {
+     "derivation_clips": [
+      "Female1_D4_RandomStuff",
+      "Female1_D5_RandomStuff2"
+     ],
+     "validation_clips": []
+    }
+   }
+  },
+  "identity": {
+   "prior_noncmu_train": 1478,
+   "matched": 1478,
+   "max_identity_diff": 0.0
+  },
+  "root_proof": {
+   "library_root_absmax": 5.045
+  }
+ },
+ "precheck": {
+  "P1": {
+   "bow-down": {
+    "pass_": true,
+    "perfect_starts": [
+     0,
+     5
+    ],
+    "best_score": 0.3082,
+    "best_start": 0,
+    "tau": 0.2013
+   },
+   "bow-return": {
+    "pass_": true,
+    "perfect_starts": [
+     25
+    ],
+    "best_score": 0.5099,
+    "best_start": 25,
+    "tau": 0.1667
+   },
+   "wave": {
+    "pass_": true,
+    "perfect_starts": [
+     10
+    ],
+    "best_score": 0.5203,
+    "best_start": 10,
+    "tau": 0.3514
+   },
+   "hello": {
+    "pass_": true,
+    "perfect_starts": [
+     10
+    ],
+    "best_score": 0.5203,
+    "best_start": 10,
+    "tau": 0.3514
+   }
+  },
+  "P2": {
+   "bow-down": {
+    "pass_": true,
+    "best_true": 0.3082,
+    "best_validation_foil": 0.1333,
+    "separation": 0.1749,
+    "validation_foils": {
+     "wait": null,
+     "crouch": {
+      "score": -0.56,
+      "label": "A10_LieToCrouch",
+      "clip": "Female1_A10_LieToCrouch",
+      "start": 45,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": 0.1333,
+      "label": "B21_PutDownBoxToWalk",
+      "clip": "Male1_B21_PutDownBoxToWalk",
+      "start": 15,
+      "gate": true,
+      "blocked": true
+     },
+     "gestures": null,
+     "lie": {
+      "score": -0.56,
+      "label": "A10_LieToCrouch",
+      "clip": "Female1_A10_LieToCrouch",
+      "start": 45,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": 0.1333,
+      "label": "B21_PutDownBoxToWalk",
+      "clip": "Male1_B21_PutDownBoxToWalk",
+      "start": 15,
+      "gate": true,
+      "blocked": true
+     },
+     "random": null
+    },
+    "derivation_foils": {
+     "wait": {
+      "score": -0.2899,
+      "label": "D2_Wait",
+      "clip": "Female1_D2_Wait",
+      "start": 315,
+      "gate": false,
+      "blocked": true
+     },
+     "crouch": {
+      "score": -0.121,
+      "label": "B24_WalkToCrouch",
+      "clip": "Male1_B24_WalkToCrouch",
+      "start": 75,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": -0.4597,
+      "label": "B21_PutDownBoxToWalk",
+      "clip": "Female1_B21_PutDownBoxToWalk",
+      "start": 45,
+      "gate": false,
+      "blocked": true
+     },
+     "gestures": {
+      "score": -0.0159,
+      "label": "D3_ConversationGestures",
+      "clip": "Female1_D3_ConversationGestures",
+      "start": 195,
+      "gate": false,
+      "blocked": true
+     },
+     "lie": {
+      "score": -1.5647,
+      "label": "A08_CrouchToLie",
+      "clip": "Female1_A08_CrouchToLie",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": -0.121,
+      "label": "B24_WalkToCrouch",
+      "clip": "Male1_B24_WalkToCrouch",
+      "start": 75,
+      "gate": false,
+      "blocked": true
+     },
+     "random": {
+      "score": -0.4097,
+      "label": "D4_RandomStuff",
+      "clip": "Female1_D4_RandomStuff",
+      "start": 45,
+      "gate": false,
+      "blocked": true
+     }
+    }
+   },
+   "bow-return": {
+    "pass_": true,
+    "best_true": 0.5099,
+    "best_validation_foil": -0.1247,
+    "separation": 0.6346,
+    "validation_foils": {
+     "wait": null,
+     "crouch": {
+      "score": -1.2587,
+      "label": "C27_CrouchToRun1",
+      "clip": "Female1_C27_CrouchToRun1",
+      "start": 0,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": -0.1247,
+      "label": "B21_S2_PutDownBoxToWalk",
+      "clip": "Female1_B21_S2_PutDownBoxToWalk",
+      "start": 75,
+      "gate": false,
+      "blocked": true
+     },
+     "gestures": null,
+     "lie": {
+      "score": -1.4975,
+      "label": "A10_LieToCrouch",
+      "clip": "Female1_A10_LieToCrouch",
+      "start": 45,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": -0.1247,
+      "label": "B21_S2_PutDownBoxToWalk",
+      "clip": "Female1_B21_S2_PutDownBoxToWalk",
+      "start": 75,
+      "gate": false,
+      "blocked": true
+     },
+     "random": null
+    },
+    "derivation_foils": {
+     "wait": {
+      "score": -1.1419,
+      "label": "D2_Wait",
+      "clip": "Female1_D2_Wait",
+      "start": 360,
+      "gate": false,
+      "blocked": true
+     },
+     "crouch": {
+      "score": -0.8468,
+      "label": "A7_Crouch",
+      "clip": "Male1_A7_Crouch",
+      "start": 15,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": -0.5783,
+      "label": "B21_PutDownBoxToWalk",
+      "clip": "Female1_B21_PutDownBoxToWalk",
+      "start": 60,
+      "gate": false,
+      "blocked": true
+     },
+     "gestures": {
+      "score": -0.7756,
+      "label": "D3_ConversationGestures",
+      "clip": "Female1_D3_ConversationGestures",
+      "start": 210,
+      "gate": false,
+      "blocked": true
+     },
+     "lie": {
+      "score": -1.5647,
+      "label": "A08_CrouchToLie",
+      "clip": "Female1_A08_CrouchToLie",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": -0.5783,
+      "label": "B21_PutDownBoxToWalk",
+      "clip": "Female1_B21_PutDownBoxToWalk",
+      "start": 60,
+      "gate": false,
+      "blocked": true
+     },
+     "random": {
+      "score": -0.3851,
+      "label": "D4_RandomStuff",
+      "clip": "Female1_D4_RandomStuff",
+      "start": 210,
+      "gate": false,
+      "blocked": true
+     }
+    }
+   },
+   "wave": {
+    "pass_": true,
+    "best_true": 0.5203,
+    "best_validation_foil": -1.0,
+    "separation": 1.5203,
+    "validation_foils": {
+     "wait": null,
+     "crouch": {
+      "score": -1.0,
+      "label": "A10_LieToCrouch",
+      "clip": "Male1_A10_LieToCrouch",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": -1.0,
+      "label": "A05_PickUpBox",
+      "clip": "Female1_A05_PickUpBox",
+      "start": 60,
+      "gate": false,
+      "blocked": true
+     },
+     "gestures": null,
+     "lie": {
+      "score": -1.0,
+      "label": "A10_LieToCrouch",
+      "clip": "Male1_A10_LieToCrouch",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": -1.1757,
+      "label": "B20_WalkWithBox",
+      "clip": "Female1_B20_WalkWithBox",
+      "start": 0,
+      "gate": false,
+      "blocked": true
+     },
+     "random": null
+    },
+    "derivation_foils": {
+     "wait": {
+      "score": 0.0,
+      "label": "D2_Wait",
+      "clip": "Female1_D2_Wait",
+      "start": 270,
+      "gate": false,
+      "blocked": true
+     },
+     "crouch": {
+      "score": -2.0,
+      "label": "A08_CrouchToLie",
+      "clip": "Female1_A08_CrouchToLie",
+      "start": 15,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": 0.0,
+      "label": "A06_LiftBox",
+      "clip": "Female1_A06_LiftBox",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "gestures": {
+      "score": 0.5263,
+      "label": "D3_ConversationGestures",
+      "clip": "Female1_D3_ConversationGestures",
+      "start": 330,
+      "gate": true,
+      "blocked": false
+     },
+     "lie": {
+      "score": -2.0,
+      "label": "A08_CrouchToLie",
+      "clip": "Female1_A08_CrouchToLie",
+      "start": 15,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": -1.7436,
+      "label": "C21_RunToPickUpBox",
+      "clip": "Female1_C21_RunToPickUpBox",
+      "start": 45,
+      "gate": false,
+      "blocked": true
+     },
+     "random": {
+      "score": -0.424,
+      "label": "D4_RandomStuff",
+      "clip": "Female1_D4_RandomStuff",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     }
+    }
+   },
+   "hello": {
+    "pass_": true,
+    "best_true": 0.5203,
+    "best_validation_foil": -1.0,
+    "separation": 1.5203,
+    "validation_foils": {
+     "wait": null,
+     "crouch": {
+      "score": -1.0,
+      "label": "A10_LieToCrouch",
+      "clip": "Male1_A10_LieToCrouch",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": -1.0,
+      "label": "A05_PickUpBox",
+      "clip": "Female1_A05_PickUpBox",
+      "start": 60,
+      "gate": false,
+      "blocked": true
+     },
+     "gestures": null,
+     "lie": {
+      "score": -1.0,
+      "label": "A10_LieToCrouch",
+      "clip": "Male1_A10_LieToCrouch",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": -1.1757,
+      "label": "B20_WalkWithBox",
+      "clip": "Female1_B20_WalkWithBox",
+      "start": 0,
+      "gate": false,
+      "blocked": true
+     },
+     "random": null
+    },
+    "derivation_foils": {
+     "wait": {
+      "score": 0.0,
+      "label": "D2_Wait",
+      "clip": "Female1_D2_Wait",
+      "start": 270,
+      "gate": false,
+      "blocked": true
+     },
+     "crouch": {
+      "score": -2.0,
+      "label": "A08_CrouchToLie",
+      "clip": "Female1_A08_CrouchToLie",
+      "start": 15,
+      "gate": false,
+      "blocked": true
+     },
+     "pickup": {
+      "score": 0.0,
+      "label": "A06_LiftBox",
+      "clip": "Female1_A06_LiftBox",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     },
+     "gestures": {
+      "score": 0.5263,
+      "label": "D3_ConversationGestures",
+      "clip": "Female1_D3_ConversationGestures",
+      "start": 330,
+      "gate": true,
+      "blocked": false
+     },
+     "lie": {
+      "score": -2.0,
+      "label": "A08_CrouchToLie",
+      "clip": "Female1_A08_CrouchToLie",
+      "start": 15,
+      "gate": false,
+      "blocked": true
+     },
+     "walkrun": {
+      "score": -1.7436,
+      "label": "C21_RunToPickUpBox",
+      "clip": "Female1_C21_RunToPickUpBox",
+      "start": 45,
+      "gate": false,
+      "blocked": true
+     },
+     "random": {
+      "score": -0.424,
+      "label": "D4_RandomStuff",
+      "clip": "Female1_D4_RandomStuff",
+      "start": 30,
+      "gate": false,
+      "blocked": true
+     }
+    }
+   }
+  },
+  "P3": {
+   "pass_": true,
+   "validation_gated_n": [
+    1,
+    3,
+    6,
+    5,
+    3,
+    3,
+    3
+   ],
+   "lie_best_wave_score": -1.0,
+   "tau_wave": 0.3514,
+   "A_min": 0.0107
+  },
+  "P4": {
+   "pass_": true,
+   "prevalence": {
+    "bow-down": 0.008,
+    "bow-return": 0.0034,
+    "wave": 0.0462
+   },
+   "library_n": 1492
+  },
+  "P5": {
+   "pass_": true,
+   "hello_141_16": "walking wave_hello: declared practise failure/context exclusion (standing packet frozen in protocol), not used for caps/tau"
+  },
+  "pass_": true
+ },
+ "selections_sha": "fc0088ac3576f95058937600b0df7b0378fa35e07145144b568ecdb9232869fb",
+ "trials": {
+  "wave": {
+   "packet": "wave",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "f5d3017bdbc2b531",
+   "score": 0.6729,
+   "tau": 0.3514,
+   "margin_non_alias": 1.1562,
+   "serving_wrist_side": "l",
+   "gated_n": 6,
+   "terms": {
+    "cross": 3.0,
+    "amp": 7.905,
+    "level": 1.7674,
+    "hstab": 0.7679,
+    "ankle": 0.773,
+    "root": 0.6729
+   },
+   "label": "wave",
+   "clip": "143_25",
+   "cluster": "cmu143_provisional",
+   "start": 30,
+   "grader_pass": true,
+   "grader": {
+    "pitch_first": -7.8279,
+    "pitch_last": -6.7554,
+    "leg_delta": -0.0008,
+    "wrist_level_last_l": 0.0958,
+    "wrist_lateral_range_l": 0.1742,
+    "wrist_level_last_r": -0.3514,
+    "wrist_lateral_range_r": 0.0198
+   },
+   "semantic": "EXACT",
+   "pass": true
+  },
+  "hello": {
+   "packet": "wave",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "f5d3017bdbc2b531",
+   "score": 0.6729,
+   "tau": 0.3514,
+   "margin_non_alias": 1.1562,
+   "serving_wrist_side": "l",
+   "gated_n": 6,
+   "terms": {
+    "cross": 3.0,
+    "amp": 7.905,
+    "level": 1.7674,
+    "hstab": 0.7679,
+    "ankle": 0.773,
+    "root": 0.6729
+   },
+   "label": "wave",
+   "clip": "143_25",
+   "cluster": "cmu143_provisional",
+   "start": 30,
+   "grader_pass": true,
+   "grader": {
+    "pitch_first": -7.8279,
+    "pitch_last": -6.7554,
+    "leg_delta": -0.0008,
+    "wrist_level_last_l": 0.0958,
+    "wrist_lateral_range_l": 0.1742,
+    "wrist_level_last_r": -0.3514,
+    "wrist_lateral_range_r": 0.0198
+   },
+   "semantic": "EXACT",
+   "pass": true
+  }
+ },
+ "ablations": {
+  "no_wave_family__wave": {
+   "packet": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "gate",
+    "tau",
+    "margin"
+   ],
+   "pick_id": "ba54f71abf593f19",
+   "score": -0.7691,
+   "tau": 0.3514,
+   "margin_non_alias": -0.4618,
+   "serving_wrist_side": "r",
+   "gated_n": 9,
+   "terms": {
+    "cross": 6.0,
+    "amp": 0.9382,
+    "level": -0.7691,
+    "hstab": 0.6563,
+    "ankle": 0.1528,
+    "root": 0.6205
+   },
+   "label": "greeting_handshake",
+   "clip": "79_06",
+   "required_abstain": true,
+   "pass": true,
+   "note": "required abstain"
+  },
+  "no_wave_family__hello": {
+   "packet": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "gate",
+    "tau",
+    "margin"
+   ],
+   "pick_id": "ba54f71abf593f19",
+   "score": -0.7691,
+   "tau": 0.3514,
+   "margin_non_alias": -0.4618,
+   "serving_wrist_side": "r",
+   "gated_n": 9,
+   "terms": {
+    "cross": 6.0,
+    "amp": 0.9382,
+    "level": -0.7691,
+    "hstab": 0.6563,
+    "ankle": 0.1528,
+    "root": 0.6205
+   },
+   "label": "greeting_handshake",
+   "clip": "79_06",
+   "required_abstain": true,
+   "pass": true,
+   "note": "required abstain"
+  },
+  "no_143__hello_alias": {
+   "packet": "wave",
+   "answered": false,
+   "abstain_reasons": [
+    "gate",
+    "tau",
+    "margin"
+   ],
+   "pick_id": "ba54f71abf593f19",
+   "score": -0.7691,
+   "tau": 0.3514,
+   "margin_non_alias": -0.4618,
+   "serving_wrist_side": "r",
+   "gated_n": 9,
+   "terms": {
+    "cross": 6.0,
+    "amp": 0.9382,
+    "level": -0.7691,
+    "hstab": 0.6563,
+    "ankle": 0.1528,
+    "root": 0.6205
+   },
+   "label": "greeting_handshake",
+   "clip": "79_06",
+   "required_abstain": false,
+   "pass": null,
+   "note": "alias consistency, no credit"
+  },
+  "no_WavingID__wave_alias": {
+   "packet": "wave",
+   "answered": true,
+   "abstain_reasons": [],
+   "pick_id": "f5d3017bdbc2b531",
+   "score": 0.6729,
+   "tau": 0.3514,
+   "margin_non_alias": 1.1562,
+   "serving_wrist_side": "l",
+   "gated_n": 6,
+   "terms": {
+    "cross": 3.0,
+    "amp": 7.905,
+    "level": 1.7674,
+    "hstab": 0.7679,
+    "ankle": 0.773,
+    "root": 0.6729
+   },
+   "label": "wave",
+   "clip": "143_25",
+   "required_abstain": false,
+   "pass": null,
+   "note": "alias consistency, no credit"
+  }
+ },
+ "hard_negatives": {
+  "families": {
+   "handshake": {
+    "score": -0.7691,
+    "label": "greeting_handshake",
+    "clip": "79_06",
+    "start": 30,
+    "gate": false,
+    "blocked": true,
+    "below_pick_by": 1.442
+   },
+   "bow_compound": {
+    "score": -8.4132,
+    "label": "bow_compound_dance",
+    "clip": "106_26",
+    "start": 15,
+    "gate": false,
+    "blocked": true,
+    "below_pick_by": 9.0861
+   }
+  },
+  "top5_rivals": [
+   {
+    "pick_id": "37c21bddf3ef6e81",
+    "label": "wave",
+    "clip": "143_25",
+    "start": 15,
+    "score": 0.0,
+    "gate": false
+   },
+   {
+    "pick_id": "c3973ac47930ac45",
+    "label": "wave",
+    "clip": "143_25",
+    "start": 45,
+    "score": -0.575,
+    "gate": false
+   },
+   {
+    "pick_id": "ba54f71abf593f19",
+    "label": "greeting_handshake",
+    "clip": "79_06",
+    "start": 30,
+    "score": -0.7691,
+    "gate": false
+   },
+   {
+    "pick_id": "d870c70846d4a91e",
+    "label": "greeting_handshake",
+    "clip": "79_06",
+    "start": 45,
+    "score": -1.0062,
+    "gate": false
+   },
+   {
+    "pick_id": "c07305fd0f1e4e7f",
+    "label": "wave_idle",
+    "clip": "Waving_ID",
+    "start": 240,
+    "score": -1.0732,
+    "gate": false
+   }
+  ]
+ },
+ "folds": {
+  "143_25": {
+   "label": "wave",
+   "cluster": "cmu143_provisional",
+   "T": 83,
+   "n_windows": 14,
+   "wave_regions": 2,
+   "counting_starts": [
+    10,
+    25,
+    30,
+    35
+   ],
+   "bow_down_answered_starts": [],
+   "windows": [
+    {
+     "start": 0,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4834,
+      "bow-return": -1.3258,
+      "wave": -1.2785
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 5,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4844,
+      "bow-return": -1.3293,
+      "wave": -1.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 10,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4827,
+      "bow-return": -1.33,
+      "wave": 0.534
+     },
+     "counts_wave": true
+    },
+    {
+     "start": 15,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4809,
+      "bow-return": -1.331,
+      "wave": 0.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 20,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4829,
+      "bow-return": -1.3293,
+      "wave": 0.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 25,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4833,
+      "bow-return": -1.3275,
+      "wave": 0.746
+     },
+     "counts_wave": true
+    },
+    {
+     "start": 30,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4833,
+      "bow-return": -1.3295,
+      "wave": 0.6729
+     },
+     "counts_wave": true
+    },
+    {
+     "start": 35,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4894,
+      "bow-return": -1.3299,
+      "wave": 0.5126
+     },
+     "counts_wave": true
+    },
+    {
+     "start": 40,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4762,
+      "bow-return": -1.3299,
+      "wave": -0.0637
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 45,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4817,
+      "bow-return": -1.336,
+      "wave": -0.575
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 50,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4911,
+      "bow-return": -1.3228,
+      "wave": -0.3462
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 55,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -0.4909,
+      "bow-return": -1.3283,
+      "wave": -0.6299
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 60,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -0.4926,
+      "bow-return": -1.3377,
+      "wave": -1.9408
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 65,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -0.4915,
+      "bow-return": -1.3375,
+      "wave": -1.6649
+     },
+     "counts_wave": false
+    }
+   ],
+   "pass": true
+  },
+  "Waving_ID": {
+   "label": "wave_idle",
+   "cluster": "100style_actor1",
+   "T": 412,
+   "n_windows": 80,
+   "wave_regions": 0,
+   "counting_starts": [],
+   "bow_down_answered_starts": [],
+   "windows": [
+    {
+     "start": 0,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.2498,
+      "bow-return": -1.0126,
+      "wave": -3.1384
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 5,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.1059,
+      "bow-return": -2.1059,
+      "wave": -7.5499
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 10,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.7446,
+      "bow-return": -2.7446,
+      "wave": -9.3084
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 15,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -3.4453,
+      "bow-return": -3.4453,
+      "wave": -11.2372
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 20,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -3.2982,
+      "bow-return": -3.2982,
+      "wave": -10.8322
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 25,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -3.072,
+      "bow-return": -3.072,
+      "wave": -10.2097
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 30,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.6339,
+      "bow-return": -2.6339,
+      "wave": -9.0037
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 35,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.2562,
+      "bow-return": -2.2562,
+      "wave": -7.9637
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 40,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.0877,
+      "bow-return": -1.9355,
+      "wave": -4.3219
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 45,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -1.1134,
+      "bow-return": -1.9215,
+      "wave": -2.4361
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 50,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -1.1339,
+      "bow-return": -1.9343,
+      "wave": -2.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 55,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -1.142,
+      "bow-return": -1.96,
+      "wave": -2.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 60,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1478,
+      "bow-return": -1.9805,
+      "wave": -2.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 65,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1326,
+      "bow-return": -1.9886,
+      "wave": -1.7596
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 70,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1184,
+      "bow-return": -1.9944,
+      "wave": -2.7851
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 75,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1207,
+      "bow-return": -1.9792,
+      "wave": -2.973
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 80,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.108,
+      "bow-return": -1.965,
+      "wave": -2.7937
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 85,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1085,
+      "bow-return": -1.9673,
+      "wave": -2.006
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 90,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1157,
+      "bow-return": -1.9545,
+      "wave": -1.2763
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 95,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1225,
+      "bow-return": -1.9551,
+      "wave": -1.358
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 100,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1212,
+      "bow-return": -1.9623,
+      "wave": -2.1445
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 105,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1254,
+      "bow-return": -1.9691,
+      "wave": -2.86
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 110,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1319,
+      "bow-return": -1.9678,
+      "wave": -2.9516
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 115,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1359,
+      "bow-return": -1.972,
+      "wave": -3.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 120,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1316,
+      "bow-return": -1.9785,
+      "wave": -3.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 125,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1269,
+      "bow-return": -1.9825,
+      "wave": -3.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 130,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1199,
+      "bow-return": -1.9782,
+      "wave": -2.5626
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 135,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -1.1082,
+      "bow-return": -1.9735,
+      "wave": -2.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 140,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1136,
+      "bow-return": -1.9664,
+      "wave": -1.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 145,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1226,
+      "bow-return": -1.9548,
+      "wave": -0.6975
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 150,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1313,
+      "bow-return": -1.9602,
+      "wave": -1.7559
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 155,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1254,
+      "bow-return": -1.9692,
+      "wave": -2.9957
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 160,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1237,
+      "bow-return": -1.9778,
+      "wave": -2.9421
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 165,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1127,
+      "bow-return": -1.972,
+      "wave": -2.9393
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 170,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.11,
+      "bow-return": -1.9703,
+      "wave": -2.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 175,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1138,
+      "bow-return": -1.9593,
+      "wave": -1.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 180,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1261,
+      "bow-return": -1.9565,
+      "wave": -1.4636
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 185,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1274,
+      "bow-return": -1.9604,
+      "wave": -2.4242
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 190,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1224,
+      "bow-return": -1.9727,
+      "wave": -2.9253
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 195,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.119,
+      "bow-return": -1.974,
+      "wave": -2.7903
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 200,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1163,
+      "bow-return": -1.969,
+      "wave": -1.9809
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 205,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1202,
+      "bow-return": -1.9656,
+      "wave": -1.276
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 210,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1237,
+      "bow-return": -1.9629,
+      "wave": -1.3752
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 215,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1121,
+      "bow-return": -1.9668,
+      "wave": -2.1844
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 220,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1125,
+      "bow-return": -1.9703,
+      "wave": -2.9056
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 225,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1183,
+      "bow-return": -1.9587,
+      "wave": -2.9694
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 230,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1158,
+      "bow-return": -1.9591,
+      "wave": -1.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 235,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1104,
+      "bow-return": -1.9649,
+      "wave": -2.3416
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 240,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1107,
+      "bow-return": -1.9624,
+      "wave": -1.0732
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 245,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1179,
+      "bow-return": -1.957,
+      "wave": -1.1998
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 250,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1354,
+      "bow-return": -1.9573,
+      "wave": -1.893
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 255,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1374,
+      "bow-return": -1.9645,
+      "wave": -2.6878
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 260,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1352,
+      "bow-return": -1.982,
+      "wave": -2.8822
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 265,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.133,
+      "bow-return": -1.984,
+      "wave": -2.8913
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 270,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1318,
+      "bow-return": -1.9818,
+      "wave": -2.939
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 275,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1303,
+      "bow-return": -1.9796,
+      "wave": -2.9736
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 280,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1292,
+      "bow-return": -1.9784,
+      "wave": -2.9963
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 285,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1276,
+      "bow-return": -1.9769,
+      "wave": -2.0311
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 290,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1286,
+      "bow-return": -1.9758,
+      "wave": -1.2706
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 295,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1255,
+      "bow-return": -1.9742,
+      "wave": -1.367
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 300,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1273,
+      "bow-return": -1.9752,
+      "wave": -2.1452
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 305,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.1298,
+      "bow-return": -1.9721,
+      "wave": -2.9528
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 310,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.113,
+      "bow-return": -1.9739,
+      "wave": -2.2718
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 315,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -1.1011,
+      "bow-return": -1.9764,
+      "wave": -2.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 320,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": true
+     },
+     "scores": {
+      "bow-down": -1.0884,
+      "bow-return": -1.9596,
+      "wave": -1.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 325,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.0854,
+      "bow-return": -1.9477,
+      "wave": -2.0
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 330,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.0643,
+      "bow-return": -1.935,
+      "wave": -1.9858
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 335,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.6691,
+      "bow-return": -1.932,
+      "wave": -6.3475
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 340,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.1902,
+      "bow-return": -2.1902,
+      "wave": -7.7822
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 345,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.5204,
+      "bow-return": -2.5204,
+      "wave": -8.691
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 350,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.6275,
+      "bow-return": -2.6275,
+      "wave": -8.9859
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 355,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.6275,
+      "bow-return": -2.6275,
+      "wave": -8.9859
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 360,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.2364,
+      "bow-return": -2.2364,
+      "wave": -7.9093
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 365,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -2.1975,
+      "bow-return": -2.1975,
+      "wave": -7.8023
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 370,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.8582,
+      "bow-return": -1.9273,
+      "wave": -6.8681
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 375,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.429,
+      "bow-return": -1.9254,
+      "wave": -5.6866
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 380,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.0282,
+      "bow-return": -1.9143,
+      "wave": -4.4501
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 385,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.04,
+      "bow-return": -1.8988,
+      "wave": -2.8947
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 390,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.0452,
+      "bow-return": -1.8748,
+      "wave": -2.9586
+     },
+     "counts_wave": false
+    },
+    {
+     "start": 395,
+     "answered": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "grader_pass": {
+      "bow-down": false,
+      "bow-return": false,
+      "wave": false
+     },
+     "scores": {
+      "bow-down": -1.0423,
+      "bow-return": -1.8866,
+      "wave": -2.9606
+     },
+     "counts_wave": false
+    }
+   ],
+   "pass": false
+  }
+ },
+ "controls": {
+  "wrong_word": {
+   "wave": {
+    "packet": "bow-down",
+    "answered": false,
+    "abstain_reasons": [
+     "gate",
+     "tau"
+    ],
+    "pick_id": "d6419e6595731c37",
+    "label": "greeting_handshake",
+    "clip": "79_06",
+    "score": -0.3053,
+    "semantic_vs_prompted": "WRONG",
+    "grader_pass_for_packet": false
+   },
+   "hello": {
+    "packet": "bow-return",
+    "answered": false,
+    "abstain_reasons": [
+     "gate",
+     "tau"
+    ],
+    "pick_id": "c20a4d39cbc845ad",
+    "label": "wave_idle",
+    "clip": "Waving_ID",
+    "score": -1.0126,
+    "semantic_vs_prompted": "PARTIAL",
+    "grader_pass_for_packet": false
+   }
+  },
+  "shuffled": {
+   "wave": {
+    "packet": "bow-down",
+    "answered": false,
+    "abstain_reasons": [
+     "gate",
+     "tau"
+    ],
+    "pick_id": "d6419e6595731c37",
+    "label": "greeting_handshake",
+    "clip": "79_06",
+    "score": -0.3053,
+    "semantic_vs_prompted": "WRONG",
+    "grader_pass_for_packet": false
+   },
+   "bow-down": {
+    "packet": "bow-return",
+    "answered": false,
+    "abstain_reasons": [
+     "gate",
+     "tau"
+    ],
+    "pick_id": "c20a4d39cbc845ad",
+    "label": "wave_idle",
+    "clip": "Waving_ID",
+    "score": -1.0126,
+    "semantic_vs_prompted": "WRONG",
+    "grader_pass_for_packet": false
+   },
+   "bow-return": {
+    "packet": "wave",
+    "answered": true,
+    "abstain_reasons": [],
+    "pick_id": "f5d3017bdbc2b531",
+    "label": "wave",
+    "clip": "143_25",
+    "score": 0.6729,
+    "semantic_vs_prompted": "WRONG",
+    "grader_pass_for_packet": true
+   }
+  },
+  "shuffled_map": {
+   "bow-down": "bow-return",
+   "bow-return": "wave",
+   "wave": "bow-down"
+  },
+  "random": {
+   "wave": {
+    "pick_id": "b2d24c15ff49e141",
+    "label": "bow_compound_dance",
+    "clip": "106_26",
+    "semantic": "WRONG"
+   },
+   "hello": {
+    "pick_id": "d26ebe9301ec0bfa",
+    "label": "wave_idle",
+    "clip": "Waving_ID",
+    "semantic": "PARTIAL"
+   }
+  },
+  "reversal_wave_gate": true,
+  "reversal_bow_practise": {
+   "bow-down": {
+    "start": 0,
+    "reversed_scores": {
+     "bow-down": -1.9437,
+     "bow-return": -0.3644,
+     "wave": -1.0721
+    },
+    "flip_by": 1.5793
+   },
+   "bow-return": {
+    "start": 25,
+    "reversed_scores": {
+     "bow-down": 0.5099,
+     "bow-return": -2.83,
+     "wave": -1.0
+    },
+    "flip_by": 3.3399
+   }
+  },
+  "reversal_ok": true
+ },
+ "prevalence_exam": {
+  "bow-down": 0.0,
+  "bow-return": 0.0,
+  "wave": 0.1429
+ },
+ "audits": {
+  "selector_banned": {
+   "label": false,
+   "clip": false,
+   "filename": false,
+   "cluster": false,
+   "pitch_first": false,
+   "pitch_last": false
+  },
+  "grader_banned": {
+   "slope": false,
+   "gated": false,
+   "excursion": false,
+   "score": false,
+   "head_first": false
+  },
+  "rename_order_invariance": true,
+  "finite_scores": true,
+  "alias_margin_excluded": true
+ },
+ "capacity": {
+  "exam_sections": 49,
+  "exam_clips": 9,
+  "exam_clusters": [
+   "100style_actor1",
+   "cmu106_141_unknown",
+   "cmu141",
+   "cmu143_provisional",
+   "cmu18A",
+   "cmu19B",
+   "cmu79"
+  ],
+  "practise_library_sections": 1492,
+  "packets": 3,
+  "thresholds": "derived params + tau x3 + delta=0.05",
+  "retrieval_scalars": 37485,
+  "weight_training": "none"
+ },
+ "traffic_diagnostic_zero_credit": {
+  "best": {
+   "start": 180,
+   "wave_score": -0.7921,
+   "gate": false
+  },
+  "sections": 25
+ },
+ "bounds": "bow MATERIAL-INSUFFICIENT (0 fresh clusters); wave 1 provisional fresh cluster + same-actor fresh clip; no wave_hello fresh label (wave-family only); fresh foils handshake+bow-compound only, other foil families practise-only; gestures/wait derivation foils reported in P2; hello owner-ruled greeting wave not language; owner eye UNJUDGED; likeness UNKNOWN; step3 FAIL stands; whole-clip height normalisation non-causal",
+ "attribution": "CMU mocap.cs.cmu.edu NSF EIA-0196217 conditional no-resale; 100STYLE CC BY 4.0 Ian Mason; ACCAD CC BY 3.0; derived local/gitignored"
+}

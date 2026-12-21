@@ -163,3 +163,39 @@ Please help them. After race50, owner hypothesis round + team mechanism:
 - Newborn core built from zero (`src/uai/newborn/`): first lesson reach-the-mark PASS bounded/provisional — true goal 0.85 correct, shuffled-goal 0.00, median err 5.09px; claim ceiling goal-conditioned retrieval+warp endpoint sign control only, not purpose understood/agency/acting; owner blind goal-ID + eye verdict UNJUDGED, likeness UNKNOWN, step3 unseen FAIL stands, Q1-Q4 unanswered, no licence chosen.
 Excluded from this sync: sealed blind key, one-core runner (contains anonymisation seed) and its metrics, videos/png/checkpoints/caches/pycache.
 Next help: owner blind goal-ID for newborn lesson, purpose packet confirmation in plain English, acting data under Q1-Q4, Exam B owner-chosen moment. Do not add organs before purpose passes.
+
+## Update 2026-12-21: organ-code backup sync (Steps 1-7, Neve, dream)
+
+Please help them. Synced from `uai-organ-code-backup-2026-12-21.zip`
+(sha256 `bf59ff8552664018914443502a4872bfa9647cf162985a2c47eb3f28a74969ab`,
+1,034 files; see `BACKUP_README.md` + `BACKUP_MANIFEST.sha256`).
+Git sync carries the UTF-8 contents (code/docs/tests/results);
+20 binary files in the zip (Neve `.blend`, sketch/ladder images,
+demo `.mp4`) are not in git — the zip itself remains the binary
+backup. Local home paths sanitised in synced text.
+
+Since the 2026-12-19 sync, in brief (detail in `docs/`):
+- Q1/Q2 ruled by owner 2026-12-19: clean licensed data + own
+  capture; yes download clean subsets. Q4 GPU still unruled.
+  Hello = greeting wave (dictionary ruling, not learned language).
+- Engineering order Steps 1-7: representation PASS bounded;
+  world-model predictive tier FAIL kept; watch+practise FAIL kept;
+  purpose/selector FAIL kept (bow material-insufficient);
+  **Step 5 executive PASS 240/240 tasks, 41/41 bars (choosing
+  only, not acting)**; Step 6 construction FAIL kept; rig
+  template FAIL kept (tear fixed, amount diluted); Step 7
+  verification/repair PARTIAL-mechanical (21/21 cells on Neve
+  after bug fixes; stand-in plan + independence caps remain).
+- Permanent left 1D sketch owner-eye verified; dimension ladder
+  1D->2D; repeated blocky/slab 3D form-making FAIL kept and
+  deleted models must not return. Downloaded Neve #1833
+  (Broadside2037, CC0) kept as generic game-ready base — not
+  her, likeness UNKNOWN.
+- Dream replication: composer + phase blender + clarity judge,
+  8/8 unseen compositions read correctly, proof burned,
+  PARTIAL-mechanical; conscious dream NOT established.
+- Unseen acting FAIL stands; likeness/anatomy UNKNOWN; owner
+  eye UNJUDGED on most; Step 8 memory / Step 9 production not
+  earned. No licence chosen for UAI code/docs (Neve CC0,
+  Aigrim fork MIT keep their own licences). Sealed/blind files
+  and licensed raw training data excluded from this sync.

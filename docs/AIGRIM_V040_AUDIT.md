@@ -19,7 +19,7 @@ runs are the evidence.
   22.22 -> 2.89, 7.7x, 38s; generation still gibberish).
 - `examples/gpt2-aigrim-retrain.mjs` and
   `examples/weightspace.mjs` FAIL exit 1 from a fresh clone:
-  both read hardcoded `slm/...` weight
+  both read hardcoded `~/workspace/slm/...` weight
   files that are not in the repo. The README's 2414x/4976x
   GPT-2 and WeightSpace PPL claims are therefore NOT
   reproducible from the repository. Reading the example code:
