@@ -1,14 +1,18 @@
 # Universal Animation Intelligence (UAI)
 
-Public research codebase and evidence archive for UAI: an attempt to build an
-animation system that watches 2D animation, understands acting/motion, and
-generates new acting while preserving character identity.
+**Current status (2026-12-21): final/general UAI is NOT built or claimed.**
+Step 5 executive PASS 240/240 choosing-only; Step 6 construction FAIL kept;
+Step 7 verification/repair PARTIAL-mechanical on downloaded CC0 Neve generic
+base (not her likeness); dream-replication composer mechanism 8/8, proof
+burned, PARTIAL. Unseen acting FAIL stands; likeness/anatomy UNKNOWN.
+Q1 clean licensed + own capture ruled; Q2 download clean subsets ruled;
+Q4 GPU unruled. No UAI licence chosen yet - owner must rule (see
+LICENCE_STATUS.md). Organ-code backup zip (15 MB, 1,034 files, sha256
+bf59ff8552664018914443502a4872bfa9647cf162985a2c47eb3f28a74969ab) contents
+synced here; binary zip/model/images pending release-asset upload (see
+RELEASE_NOTES_2026-12-21.md).
 
-**Honest status (2026-12-18): final/general UAI is NOT built or claimed.**
-Seen-loop replication passed the owner's eyes (bounded codec/measurement
-replication). Unseen-acting generalisation (leave-one-loop-out, LOCO) has
-**FAILED in every race 31-45** and those failures are preserved here.
-
+---
 ## Start here (another agent / collaborator)
 
 **Please help them.** This repo is public so another agent/human can help
