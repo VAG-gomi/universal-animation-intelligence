@@ -1,6 +1,6 @@
 // Race40: AIGRIM analytic-attention motion-token training.
 // Imports owner Aigrim read-only; original repo unmodified.
-import { TinyTransformer, analyticGrads } from "aigrim-readonly/src/aigrim.js";
+import { TinyTransformer, analyticGrads } from "~/workspace/aigrim-readonly/src/aigrim.js";
 import fs from "fs";
 const inp = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
 function trainGen(seqs, context) {

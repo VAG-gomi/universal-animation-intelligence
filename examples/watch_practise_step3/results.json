@@ -1,0 +1,473 @@
+{
+ "protocol_sha256": "018fd88dc07aae1605a361d835ca564963126533688f0f8828f3f96399304e33",
+ "summary": {
+  "freeze": {
+   "path_mae": 2.302,
+   "mid_mae": 2.3826,
+   "endpoint_err": 5.6088,
+   "correct_sign": 0.0,
+   "dir_cos": 0.0,
+   "spacing_ratio": 0.0
+  },
+  "mean_label": {
+   "path_mae": 2.9053,
+   "mid_mae": 3.0265,
+   "endpoint_err": 6.6601,
+   "correct_sign": 0.9,
+   "dir_cos": 0.965,
+   "spacing_ratio": 1.0302
+  },
+  "single": {
+   "path_mae": 2.2868,
+   "mid_mae": 2.3672,
+   "endpoint_err": 5.5329,
+   "correct_sign": 0.85,
+   "dir_cos": 0.6376,
+   "spacing_ratio": 0.0762
+  },
+  "repeated10": {
+   "path_mae": 2.353,
+   "mid_mae": 2.4466,
+   "endpoint_err": 5.4429,
+   "correct_sign": 0.95,
+   "dir_cos": 0.7096,
+   "spacing_ratio": 0.3977
+  },
+  "repeated": {
+   "path_mae": 2.591,
+   "mid_mae": 2.704,
+   "endpoint_err": 5.7625,
+   "correct_sign": 1.0,
+   "dir_cos": 0.7523,
+   "spacing_ratio": 0.8107
+  },
+  "curriculum": {
+   "path_mae": 2.5895,
+   "mid_mae": 2.7024,
+   "endpoint_err": 5.761,
+   "correct_sign": 1.0,
+   "dir_cos": 0.7521,
+   "spacing_ratio": 0.8094
+  },
+  "curriculum_matched": {
+   "path_mae": 2.6457,
+   "mid_mae": 2.7623,
+   "endpoint_err": 5.8618,
+   "correct_sign": 1.0,
+   "dir_cos": 0.7481,
+   "spacing_ratio": 0.8898
+  },
+  "full": {
+   "path_mae": 2.6816,
+   "mid_mae": 2.8019,
+   "endpoint_err": 5.9047,
+   "correct_sign": 1.0,
+   "dir_cos": 0.7438,
+   "spacing_ratio": 0.943
+  },
+  "shuffled_label": {
+   "path_mae": 2.8989,
+   "mid_mae": 3.0148,
+   "endpoint_err": 6.6714,
+   "correct_sign": 0.5,
+   "dir_cos": -0.0195,
+   "spacing_ratio": 1.1056
+  }
+ },
+ "per_fold": {
+  "idle": {
+   "freeze": {
+    "path_mae": 1.2444,
+    "mid_mae": 1.2728,
+    "endpoint_err": 3.4098,
+    "correct_sign": 0.0,
+    "dir_cos": 0.0,
+    "spacing_ratio": 0.0
+   },
+   "mean_label": {
+    "path_mae": 1.5714,
+    "mid_mae": 1.6229,
+    "endpoint_err": 3.9209,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9837,
+    "spacing_ratio": 0.9429
+   },
+   "single": {
+    "path_mae": 1.2339,
+    "mid_mae": 1.2606,
+    "endpoint_err": 3.3687,
+    "correct_sign": 1.0,
+    "dir_cos": 0.8163,
+    "spacing_ratio": 0.0716
+   },
+   "repeated10": {
+    "path_mae": 1.227,
+    "mid_mae": 1.2586,
+    "endpoint_err": 3.2217,
+    "correct_sign": 1.0,
+    "dir_cos": 0.8864,
+    "spacing_ratio": 0.3777
+   },
+   "repeated": {
+    "path_mae": 1.512,
+    "mid_mae": 1.5559,
+    "endpoint_err": 3.7333,
+    "correct_sign": 1.0,
+    "dir_cos": 0.8649,
+    "spacing_ratio": 0.8413
+   },
+   "curriculum": {
+    "path_mae": 1.5098,
+    "mid_mae": 1.5533,
+    "endpoint_err": 3.7335,
+    "correct_sign": 1.0,
+    "dir_cos": 0.8662,
+    "spacing_ratio": 0.8395
+   },
+   "curriculum_matched": {
+    "path_mae": 1.5454,
+    "mid_mae": 1.5926,
+    "endpoint_err": 3.7642,
+    "correct_sign": 1.0,
+    "dir_cos": 0.8712,
+    "spacing_ratio": 0.8911
+   },
+   "full": {
+    "path_mae": 1.5514,
+    "mid_mae": 1.5934,
+    "endpoint_err": 3.8716,
+    "correct_sign": 1.0,
+    "dir_cos": 0.8701,
+    "spacing_ratio": 0.9114
+   },
+   "shuffled_label": {
+    "path_mae": 2.1493,
+    "mid_mae": 2.2086,
+    "endpoint_err": 5.649,
+    "correct_sign": 0.5,
+    "dir_cos": -0.0173,
+    "spacing_ratio": 1.3818
+   }
+  },
+  "making_something": {
+   "freeze": {
+    "path_mae": 1.3264,
+    "mid_mae": 1.369,
+    "endpoint_err": 3.3211,
+    "correct_sign": 0.0,
+    "dir_cos": 0.0,
+    "spacing_ratio": 0.0
+   },
+   "mean_label": {
+    "path_mae": 1.8137,
+    "mid_mae": 1.8918,
+    "endpoint_err": 4.1346,
+    "correct_sign": 1.0,
+    "dir_cos": 0.938,
+    "spacing_ratio": 0.8133
+   },
+   "single": {
+    "path_mae": 1.3051,
+    "mid_mae": 1.346,
+    "endpoint_err": 3.2396,
+    "correct_sign": 0.5,
+    "dir_cos": 0.3479,
+    "spacing_ratio": 0.0968
+   },
+   "repeated10": {
+    "path_mae": 1.3923,
+    "mid_mae": 1.4482,
+    "endpoint_err": 3.1884,
+    "correct_sign": 1.0,
+    "dir_cos": 0.5331,
+    "spacing_ratio": 0.4769
+   },
+   "repeated": {
+    "path_mae": 1.7534,
+    "mid_mae": 1.8334,
+    "endpoint_err": 3.968,
+    "correct_sign": 1.0,
+    "dir_cos": 0.7097,
+    "spacing_ratio": 0.8767
+   },
+   "curriculum": {
+    "path_mae": 1.7486,
+    "mid_mae": 1.8282,
+    "endpoint_err": 3.9617,
+    "correct_sign": 1.0,
+    "dir_cos": 0.7126,
+    "spacing_ratio": 0.8743
+   },
+   "curriculum_matched": {
+    "path_mae": 1.8948,
+    "mid_mae": 1.9774,
+    "endpoint_err": 4.3655,
+    "correct_sign": 1.0,
+    "dir_cos": 0.6864,
+    "spacing_ratio": 0.9817
+   },
+   "full": {
+    "path_mae": 1.9513,
+    "mid_mae": 2.04,
+    "endpoint_err": 4.4173,
+    "correct_sign": 1.0,
+    "dir_cos": 0.7044,
+    "spacing_ratio": 1.0319
+   },
+   "shuffled_label": {
+    "path_mae": 1.8004,
+    "mid_mae": 1.874,
+    "endpoint_err": 4.0718,
+    "correct_sign": 0.25,
+    "dir_cos": -0.3818,
+    "spacing_ratio": 1.0488
+   }
+  },
+  "milestone_level_up": {
+   "freeze": {
+    "path_mae": 5.4394,
+    "mid_mae": 5.7002,
+    "endpoint_err": 11.7874,
+    "correct_sign": 0.0,
+    "dir_cos": 0.0,
+    "spacing_ratio": 0.0
+   },
+   "mean_label": {
+    "path_mae": 5.4495,
+    "mid_mae": 5.7199,
+    "endpoint_err": 11.6035,
+    "correct_sign": 0.5,
+    "dir_cos": 0.9521,
+    "spacing_ratio": 0.1069
+   },
+   "single": {
+    "path_mae": 5.434,
+    "mid_mae": 5.6939,
+    "endpoint_err": 11.756,
+    "correct_sign": 1.0,
+    "dir_cos": 0.5713,
+    "spacing_ratio": 0.0229
+   },
+   "repeated10": {
+    "path_mae": 5.3915,
+    "mid_mae": 5.6573,
+    "endpoint_err": 11.5783,
+    "correct_sign": 1.0,
+    "dir_cos": 0.5754,
+    "spacing_ratio": 0.1015
+   },
+   "repeated": {
+    "path_mae": 5.3866,
+    "mid_mae": 5.6559,
+    "endpoint_err": 11.4345,
+    "correct_sign": 1.0,
+    "dir_cos": 0.5724,
+    "spacing_ratio": 0.2317
+   },
+   "curriculum": {
+    "path_mae": 5.3859,
+    "mid_mae": 5.6551,
+    "endpoint_err": 11.4337,
+    "correct_sign": 1.0,
+    "dir_cos": 0.5674,
+    "spacing_ratio": 0.2313
+   },
+   "curriculum_matched": {
+    "path_mae": 5.4025,
+    "mid_mae": 5.6713,
+    "endpoint_err": 11.4529,
+    "correct_sign": 1.0,
+    "dir_cos": 0.5427,
+    "spacing_ratio": 0.2709
+   },
+   "full": {
+    "path_mae": 5.4107,
+    "mid_mae": 5.6797,
+    "endpoint_err": 11.4909,
+    "correct_sign": 1.0,
+    "dir_cos": 0.503,
+    "spacing_ratio": 0.2847
+   },
+   "shuffled_label": {
+    "path_mae": 5.4059,
+    "mid_mae": 5.6538,
+    "endpoint_err": 11.8288,
+    "correct_sign": 0.75,
+    "dir_cos": 0.3774,
+    "spacing_ratio": 0.2841
+   }
+  },
+  "waking": {
+   "freeze": {
+    "path_mae": 2.654,
+    "mid_mae": 2.6933,
+    "endpoint_err": 7.4636,
+    "correct_sign": 0.0,
+    "dir_cos": 0.0,
+    "spacing_ratio": 0.0
+   },
+   "mean_label": {
+    "path_mae": 3.8674,
+    "mid_mae": 3.9805,
+    "endpoint_err": 9.7304,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9765,
+    "spacing_ratio": 0.9718
+   },
+   "single": {
+    "path_mae": 2.6348,
+    "mid_mae": 2.6775,
+    "endpoint_err": 7.3251,
+    "correct_sign": 0.75,
+    "dir_cos": 0.5352,
+    "spacing_ratio": 0.0845
+   },
+   "repeated10": {
+    "path_mae": 2.8978,
+    "mid_mae": 2.9706,
+    "endpoint_err": 7.367,
+    "correct_sign": 0.75,
+    "dir_cos": 0.5704,
+    "spacing_ratio": 0.4517
+   },
+   "repeated": {
+    "path_mae": 3.1383,
+    "mid_mae": 3.2611,
+    "endpoint_err": 7.0696,
+    "correct_sign": 1.0,
+    "dir_cos": 0.676,
+    "spacing_ratio": 0.7436
+   },
+   "curriculum": {
+    "path_mae": 3.1393,
+    "mid_mae": 3.2622,
+    "endpoint_err": 7.0705,
+    "correct_sign": 1.0,
+    "dir_cos": 0.6744,
+    "spacing_ratio": 0.7438
+   },
+   "curriculum_matched": {
+    "path_mae": 3.1688,
+    "mid_mae": 3.2998,
+    "endpoint_err": 7.0386,
+    "correct_sign": 1.0,
+    "dir_cos": 0.7106,
+    "spacing_ratio": 0.7958
+   },
+   "full": {
+    "path_mae": 3.2208,
+    "mid_mae": 3.3648,
+    "endpoint_err": 6.953,
+    "correct_sign": 1.0,
+    "dir_cos": 0.7273,
+    "spacing_ratio": 0.8814
+   },
+   "shuffled_label": {
+    "path_mae": 3.3089,
+    "mid_mae": 3.4226,
+    "endpoint_err": 7.8466,
+    "correct_sign": 0.75,
+    "dir_cos": 0.3129,
+    "spacing_ratio": 1.0569
+   }
+  },
+  "working": {
+   "freeze": {
+    "path_mae": 0.8457,
+    "mid_mae": 0.8776,
+    "endpoint_err": 2.0623,
+    "correct_sign": 0.0,
+    "dir_cos": 0.0,
+    "spacing_ratio": 0.0
+   },
+   "mean_label": {
+    "path_mae": 1.8243,
+    "mid_mae": 1.9176,
+    "endpoint_err": 3.9109,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9746,
+    "spacing_ratio": 2.3159
+   },
+   "single": {
+    "path_mae": 0.8261,
+    "mid_mae": 0.8582,
+    "endpoint_err": 1.9749,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9172,
+    "spacing_ratio": 0.1051
+   },
+   "repeated10": {
+    "path_mae": 0.8563,
+    "mid_mae": 0.8981,
+    "endpoint_err": 1.8593,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9829,
+    "spacing_ratio": 0.5809
+   },
+   "repeated": {
+    "path_mae": 1.1646,
+    "mid_mae": 1.2138,
+    "endpoint_err": 2.6071,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9387,
+    "spacing_ratio": 1.36
+   },
+   "curriculum": {
+    "path_mae": 1.1639,
+    "mid_mae": 1.213,
+    "endpoint_err": 2.6055,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9399,
+    "spacing_ratio": 1.3582
+   },
+   "curriculum_matched": {
+    "path_mae": 1.2172,
+    "mid_mae": 1.2706,
+    "endpoint_err": 2.6876,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9298,
+    "spacing_ratio": 1.5093
+   },
+   "full": {
+    "path_mae": 1.2736,
+    "mid_mae": 1.3317,
+    "endpoint_err": 2.7909,
+    "correct_sign": 1.0,
+    "dir_cos": 0.9142,
+    "spacing_ratio": 1.6057
+   },
+   "shuffled_label": {
+    "path_mae": 1.83,
+    "mid_mae": 1.9148,
+    "endpoint_err": 3.9607,
+    "correct_sign": 0.25,
+    "dir_cos": -0.3887,
+    "spacing_ratio": 1.7565
+   }
+  }
+ },
+ "retention_mae_increase": {
+  "single": 0.2967,
+  "full": 0.0225
+ },
+ "bars": {
+  "B1_full_lt_single_mae": false,
+  "B2_full_lt_shuffled_mae": true,
+  "B3_full_endpoint_lt_freeze": false,
+  "B4_dir_cos_gt_0.20_and_shuffled": true,
+  "B5_spacing_in_band": true,
+  "B6_retention_full_better": true,
+  "B7_curriculum_le_repeated": true,
+  "B8_full_beats_matched_no_dream_review": false,
+  "B9_correct_sign": true,
+  "B10_dose_response": false,
+  "B11_abstain_outside_library": true
+ },
+ "pass_B1_B6": false,
+ "claim_ceiling": "training-mechanism evidence on burned loops, label given; not acting/unseen",
+ "owner_verdict": "UNJUDGED",
+ "likeness": "UNKNOWN",
+ "anatomy": "UNKNOWN",
+ "step3_unseen_pass": false,
+ "runtime_s": 34.2
+}

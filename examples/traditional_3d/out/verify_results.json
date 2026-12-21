@@ -1,0 +1,139 @@
+{
+ "avatar": {
+  "nodes": [
+   "forearm_l",
+   "forearm_r",
+   "hair_back",
+   "hair_top",
+   "hand_l",
+   "hand_r",
+   "head",
+   "leg_l",
+   "leg_r",
+   "neck",
+   "shoe_l",
+   "shoe_r",
+   "skirt",
+   "torso",
+   "upper_arm_l",
+   "upper_arm_r"
+  ],
+  "triangles": 2400,
+  "bbox_min": [
+   -0.345,
+   0.0,
+   -0.1872
+  ],
+  "bbox_max": [
+   0.345,
+   1.6552,
+   0.1872
+  ],
+  "bbox_size": [
+   0.69,
+   1.6552,
+   0.3744
+  ],
+  "parts": [
+   "forearm_l",
+   "forearm_r",
+   "hair_back",
+   "hair_top",
+   "hand_l",
+   "hand_r",
+   "head",
+   "leg_l",
+   "leg_r",
+   "neck",
+   "shoe_l",
+   "shoe_r",
+   "skirt",
+   "torso",
+   "upper_arm_l",
+   "upper_arm_r"
+  ],
+  "yaw": {
+   "width_front": 86,
+   "width_side": 48,
+   "side_front_ratio": 0.5581395348837209,
+   "iou_front_side": 0.5367519624834336,
+   "iou_front_back": 0.9543714103382259
+  },
+  "part_volumes_m3": {
+   "forearm_l": 0.001194,
+   "forearm_r": 0.001194,
+   "hair_back": 0.0234,
+   "hair_top": 0.012093,
+   "hand_l": 0.000366,
+   "hand_r": 0.000366,
+   "head": 0.00606,
+   "leg_l": 0.005742,
+   "leg_r": 0.005742,
+   "neck": 0.000338,
+   "shoe_l": 0.001188,
+   "shoe_r": 0.001188,
+   "skirt": 0.02902,
+   "torso": 0.029656,
+   "upper_arm_l": 0.00186,
+   "upper_arm_r": 0.00186
+  },
+  "total_volume_m3": 0.121265
+ },
+ "hello": {
+  "serving_part": "hand_r",
+  "nodes": 17,
+  "animations": 1,
+  "channels": 32,
+  "centroid_start": [
+   0.4237,
+   0.7929,
+   0.0201
+  ],
+  "centroid_mid": [
+   0.505,
+   1.6795,
+   0.0213
+  ],
+  "max_excursion_m": 0.8983,
+  "path_length_m": 2.1047,
+  "freeze_fraction": 0.0
+ },
+ "walk": {
+  "serving_part": "shoe_l",
+  "nodes": 17,
+  "animations": 1,
+  "channels": 32,
+  "centroid_start": [
+   -0.085,
+   0.1237,
+   0.3358
+  ],
+  "centroid_mid": [
+   -0.085,
+   0.0861,
+   -0.2651
+  ],
+  "max_excursion_m": 0.6021,
+  "path_length_m": 1.2534,
+  "freeze_fraction": 0.0
+ },
+ "bow": {
+  "serving_part": "head",
+  "nodes": 17,
+  "animations": 1,
+  "channels": 32,
+  "centroid_start": [
+   0.0,
+   1.47,
+   0.015
+  ],
+  "centroid_mid": [
+   0.0,
+   1.3159,
+   0.3703
+  ],
+  "max_excursion_m": 0.3873,
+  "path_length_m": 0.7925,
+  "freeze_fraction": 0.0
+ }
+}

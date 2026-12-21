@@ -1,0 +1,511 @@
+{
+ "verdict": "FAIL kept (failing cells: C5_ledger; eye UNJUDGED, likeness UNKNOWN)",
+ "solar_cells": {
+  "C1_detection": true,
+  "C2_repair": true,
+  "C3_abstain": true,
+  "C4_geometry": true,
+  "C5_ledger": false
+ },
+ "protocol_sha256": "84db699fa94b21e64cb4094e07aceeb0486b0476fe732a7fc65d832e1c7c9e2e",
+ "glb_sha256_pre": "be66c5cfcbf54eb3f1956f5c86e778c44bcfc3875054cb6b4093f7aaf75049db",
+ "glb_sha256_post": "be66c5cfcbf54eb3f1956f5c86e778c44bcfc3875054cb6b4093f7aaf75049db",
+ "glb_geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+ "glb_geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+ "blender_geometry_hashes": [
+  "ac2e431ce98298238a22241a992dc2ff8dda45c3a10120f643a344cf3a43306c"
+ ],
+ "manifest_hash_committed_before_construction": "bd0de7245b7b65baf395251878d6feb852c06e84250a98adc2b8d60889ae790f",
+ "clips": {
+  "clean": 9,
+  "fault": 22,
+  "abstain_trials": 12,
+  "total_ledger": 43
+ },
+ "C1": {
+  "per_fault": {
+   "wrong-word": {
+    "detected": 6,
+    "of": 6
+   },
+   "shuffled": {
+    "detected": 6,
+    "of": 6
+   },
+   "freeze": {
+    "detected": 6,
+    "of": 6
+   },
+   "shallow-bow": {
+    "detected": 2,
+    "of": 2
+   },
+   "foot-skate": {
+    "detected": 2,
+    "of": 2
+   }
+  },
+  "clean_false_alarm": 0,
+  "clean_of": 9
+ },
+ "C2": {
+  "repairable": 16,
+  "repaired_pass": 16,
+  "clean_not_degraded_V8": "9/9",
+  "improvements": {
+   "fault_shuffled_hello_0": {
+    "fault": "shuffled",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     25,
+     7
+    ],
+    "jump_mean_m": [
+     0.3712,
+     0.0513
+    ],
+    "max_bone_range_m": [
+     0.6912,
+     0.6912
+    ]
+   },
+   "fault_shuffled_hello_1": {
+    "fault": "shuffled",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     25,
+     9
+    ],
+    "jump_mean_m": [
+     0.364,
+     0.0583
+    ],
+    "max_bone_range_m": [
+     0.6916,
+     0.6916
+    ]
+   },
+   "fault_freeze_hello_0": {
+    "fault": "freeze",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     7
+    ],
+    "jump_mean_m": [
+     0.0,
+     0.0513
+    ],
+    "max_bone_range_m": [
+     0.0,
+     0.6912
+    ]
+   },
+   "fault_freeze_hello_1": {
+    "fault": "freeze",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     9
+    ],
+    "jump_mean_m": [
+     0.0,
+     0.0583
+    ],
+    "max_bone_range_m": [
+     0.0,
+     0.6916
+    ]
+   },
+   "fault_shuffled_bow_0": {
+    "fault": "shuffled",
+    "bow_pitch_deg": [
+     50.0,
+     50.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0994,
+     0.0088
+    ],
+    "max_bone_range_m": [
+     0.2366,
+     0.2366
+    ]
+   },
+   "fault_shuffled_bow_1": {
+    "fault": "shuffled",
+    "bow_pitch_deg": [
+     56.0,
+     56.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.1192,
+     0.0098
+    ],
+    "max_bone_range_m": [
+     0.2611,
+     0.2611
+    ]
+   },
+   "fault_freeze_bow_0": {
+    "fault": "freeze",
+    "bow_pitch_deg": [
+     0.0,
+     50.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0,
+     0.0088
+    ],
+    "max_bone_range_m": [
+     0.0,
+     0.2366
+    ]
+   },
+   "fault_freeze_bow_1": {
+    "fault": "freeze",
+    "bow_pitch_deg": [
+     0.0,
+     56.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0,
+     0.0098
+    ],
+    "max_bone_range_m": [
+     0.0,
+     0.2611
+    ]
+   },
+   "fault_shuffled_walk_0": {
+    "fault": "shuffled",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     0.9303,
+     0.0208
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.2207,
+     0.0371
+    ],
+    "max_bone_range_m": [
+     0.4399,
+     0.4399
+    ]
+   },
+   "fault_shuffled_walk_1": {
+    "fault": "shuffled",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     null,
+     0.0359
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.2156,
+     0.0466
+    ],
+    "max_bone_range_m": [
+     0.48,
+     0.48
+    ]
+   },
+   "fault_freeze_walk_0": {
+    "fault": "freeze",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     null,
+     0.0208
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0,
+     0.0371
+    ],
+    "max_bone_range_m": [
+     0.0,
+     0.4399
+    ]
+   },
+   "fault_freeze_walk_1": {
+    "fault": "freeze",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     null,
+     0.0359
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0,
+     0.0466
+    ],
+    "max_bone_range_m": [
+     0.0,
+     0.48
+    ]
+   },
+   "fault_shallowbow_0": {
+    "fault": "shallow-bow",
+    "bow_pitch_deg": [
+     12.0,
+     50.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0021,
+     0.0088
+    ],
+    "max_bone_range_m": [
+     0.06,
+     0.2366
+    ]
+   },
+   "fault_shallowbow_1": {
+    "fault": "shallow-bow",
+    "bow_pitch_deg": [
+     16.0,
+     50.0
+    ],
+    "skate_error_mps": [
+     null,
+     null
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0028,
+     0.0088
+    ],
+    "max_bone_range_m": [
+     0.0798,
+     0.2366
+    ]
+   },
+   "fault_footskate_0": {
+    "fault": "foot-skate",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     0.3482,
+     0.0
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0222,
+     0.0381
+    ],
+    "max_bone_range_m": [
+     0.24,
+     0.4526
+    ]
+   },
+   "fault_footskate_1": {
+    "fault": "foot-skate",
+    "bow_pitch_deg": [
+     0.0,
+     0.0
+    ],
+    "skate_error_mps": [
+     0.4112,
+     0.0
+    ],
+    "hello_reversals": [
+     0,
+     0
+    ],
+    "jump_mean_m": [
+     0.0274,
+     0.0467
+    ],
+    "max_bone_range_m": [
+     0.2802,
+     0.5038
+    ]
+   }
+  }
+ },
+ "C3": {
+  "abstain": "12/12",
+  "clean_answered": "9/9"
+ },
+ "C4": {
+  "geometry_identical": true
+ },
+ "C5": {
+  "ledger_fields_per_clip": 11,
+  "order_ok": false,
+  "fields_ok": true
+ },
+ "separation_audit": {
+  "verifier.py": {
+   "imports": [
+    "import math",
+    "import statistics as st"
+   ],
+   "opens_manifest_file": false
+  },
+  "repair.py": {
+   "imports": [
+    "import copy"
+   ],
+   "opens_manifest_file": false
+  },
+  "construct_blender.py": {
+   "imports": [
+    "import bpy, math, os, json, sys, hashlib",
+    "from mathutils import Quaternion, Vector, Euler"
+   ],
+   "opens_manifest_file": false
+  }
+ },
+ "bounds": [
+  "likeness UNKNOWN, owner eye UNJUDGED (verdict capped)",
+  "builder/verifier/scorer are code-separated modules in one builder session, not distinct human sessions",
+  "calibration clips (seen material) used to design gait/contact measure before exam freeze; exam variants differ",
+  "no acting/language claim beyond hello=greeting wave dictionary + owner ruling"
+ ],
+ "per_clip_verdict": {
+  "clean_hello_0": "pass",
+  "clean_hello_1": "pass",
+  "clean_hello_2": "pass",
+  "clean_bow_0": "pass",
+  "clean_bow_1": "pass",
+  "clean_bow_2": "pass",
+  "clean_walk_0": "pass",
+  "clean_walk_1": "pass",
+  "clean_walk_2": "pass",
+  "fault_wrongword_hello_under_bow": "fail",
+  "fault_wrongword_hello_under_walk": "fail",
+  "fault_wrongword_bow_under_hello": "fail",
+  "fault_wrongword_bow_under_walk": "fail",
+  "fault_wrongword_walk_under_hello": "fail",
+  "fault_wrongword_walk_under_bow": "fail",
+  "fault_shuffled_hello_0": "repaired-pass",
+  "fault_shuffled_hello_1": "repaired-pass",
+  "fault_freeze_hello_0": "repaired-pass",
+  "fault_freeze_hello_1": "repaired-pass",
+  "fault_shuffled_bow_0": "repaired-pass",
+  "fault_shuffled_bow_1": "repaired-pass",
+  "fault_freeze_bow_0": "repaired-pass",
+  "fault_freeze_bow_1": "repaired-pass",
+  "fault_shuffled_walk_0": "repaired-pass",
+  "fault_shuffled_walk_1": "repaired-pass",
+  "fault_freeze_walk_0": "repaired-pass",
+  "fault_freeze_walk_1": "repaired-pass",
+  "fault_shallowbow_0": "repaired-pass",
+  "fault_shallowbow_1": "repaired-pass",
+  "fault_footskate_0": "repaired-pass",
+  "fault_footskate_1": "repaired-pass",
+  "abstain_dance_0": "abstain",
+  "abstain_dance_1": "abstain",
+  "abstain_dance_2": "abstain",
+  "abstain_sit_0": "abstain",
+  "abstain_sit_1": "abstain",
+  "abstain_sit_2": "abstain",
+  "abstain_jump_0": "abstain",
+  "abstain_jump_1": "abstain",
+  "abstain_jump_2": "abstain",
+  "abstain_spin_0": "abstain",
+  "abstain_spin_1": "abstain",
+  "abstain_spin_2": "abstain"
+ }
+}

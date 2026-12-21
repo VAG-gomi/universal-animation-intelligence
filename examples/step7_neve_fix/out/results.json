@@ -1,0 +1,942 @@
+{
+ "mode": "exam",
+ "verdict": "PARTIAL",
+ "claim_cap": "Step 7 verification/repair on Neve CC0 authored clips hello/walk/bow under the fix protocol, verdict as scored; generic model, not her; likeness UNKNOWN; owner eye UNJUDGED; not acting; solar 1/5 UNKNOWN unchanged; Step 8 not earned without owner ruling",
+ "protocol_sha256": "0814a63925b176536222462c7ca83861681571f73236970c1a76019dc8f843bc",
+ "sealed_commitment_sha256": "9d610a670b71872ab7babe5da8b01f7c74e0826243be366269d4667574d1b6ee",
+ "sealed_commitment_verified": true,
+ "sealed_file_loaded": true,
+ "calibration_config_sha256": "fcc73ee91b33f3b084e91271fb51a80c9f855441055ff16011d35af9dd90468f",
+ "scorer": {
+  "scorer_version": "2.0.0",
+  "verdict": "PARTIAL",
+  "cells_total": 21,
+  "cells_pass": 20,
+  "cells_fail": 1,
+  "failed_cells": [
+   {
+    "word": "bow",
+    "fault": "freeze",
+    "verdict": "UNKNOWN",
+    "reasons": [],
+    "unknown": [
+     "s5.7 UNKNOWN: active set empty (s5.7 UNKNOWN)"
+    ]
+   }
+  ],
+  "clean_false_alarms": 0,
+  "downgrades": [
+   "independence attestation absent at scoring (protocol s9 honesty cap)",
+   "plan is labelled stand-in, not Step5 executive artifact (protocol 0.2)"
+  ],
+  "per_cell": [
+   {
+    "word": "hello",
+    "fault": "freeze",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "hello",
+    "fault": "shallow",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "hello",
+    "fault": "foot-skate",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "hello",
+    "fault": "wrong-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "hello",
+    "fault": "shuffled",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "hello",
+    "fault": "clean",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "walk",
+    "fault": "freeze",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "walk",
+    "fault": "shallow",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "walk",
+    "fault": "foot-skate",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "walk",
+    "fault": "wrong-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "walk",
+    "fault": "shuffled",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "walk",
+    "fault": "clean",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "bow",
+    "fault": "freeze",
+    "verdict": "UNKNOWN",
+    "reasons": [],
+    "unknown": [
+     "s5.7 UNKNOWN: active set empty (s5.7 UNKNOWN)"
+    ]
+   },
+   {
+    "word": "bow",
+    "fault": "shallow",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "bow",
+    "fault": "foot-skate",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "bow",
+    "fault": "wrong-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "bow",
+    "fault": "shuffled",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "bow",
+    "fault": "clean",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "dance",
+    "fault": "abstain-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "sit",
+    "fault": "abstain-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   },
+   {
+    "word": "crouch",
+    "fault": "abstain-word",
+    "verdict": "PASS",
+    "reasons": [],
+    "unknown": []
+   }
+  ]
+ },
+ "scorer_fixtures": {
+  "cases": [
+   {
+    "case": "clean PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "ok": true
+   },
+   {
+    "case": "clean false-alarm FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "ok": true
+   },
+   {
+    "case": "freeze PASS (non-identical)",
+    "expected": "PASS",
+    "got": "PASS",
+    "ok": true
+   },
+   {
+    "case": "exact-copy freeze FAIL (s5.7)",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "ok": true
+   },
+   {
+    "case": "shallow PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "ok": true
+   },
+   {
+    "case": "shallow post-fail FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "ok": true
+   },
+   {
+    "case": "hello interpolation fixture FAIL (s5.6)",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "ok": true
+   },
+   {
+    "case": "hello regenerated fixture PASS (s5.6+s5.7)",
+    "expected": "PASS",
+    "got": "PASS",
+    "ok": true
+   },
+   {
+    "case": "hello interpolation method declared FAIL",
+    "expected": "FAIL",
+    "got": "FAIL",
+    "ok": true
+   },
+   {
+    "case": "wrong-word abstain PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "ok": true
+   },
+   {
+    "case": "abstain PASS",
+    "expected": "PASS",
+    "got": "PASS",
+    "ok": true
+   }
+  ],
+  "nonidentity_exact_copy": {
+   "rms_active_deg": 0.0,
+   "frame_coverage": 0.0,
+   "hash_differs": false,
+   "pass": false
+  },
+  "nonidentity_shifted": {
+   "rms_active_deg": 5.0,
+   "frame_coverage": 1.0,
+   "hash_differs": true,
+   "pass": true
+  },
+  "hello_interpolation": {
+   "span": [
+    0,
+    17
+   ],
+   "reversals_in_span": 0,
+   "lateral_excursion_m": 0.0,
+   "raised_fraction": 1.0,
+   "pass": false
+  },
+  "hello_regenerated": {
+   "span": [
+    0,
+    17
+   ],
+   "reversals_in_span": 5,
+   "lateral_excursion_m": 0.1039,
+   "raised_fraction": 1.0,
+   "pass": true
+  }
+ },
+ "scorer_sha256": "cad4185bbe791580d4e044a67e920a106e66445957c14cde35ec42e46bbe5bc9",
+ "code_sha256": {
+  "verifier.py": "bf743bf2d8957575e71318b5cbb7653ff70381cb7114a998ca993ed7b878864b",
+  "repair.py": "59c8ecb5a993cc68cc84f6c9e8fd8df803e306d4b0d7f997e31c814e1d6a5634",
+  "scorer.py": "cad4185bbe791580d4e044a67e920a106e66445957c14cde35ec42e46bbe5bc9",
+  "construct_neve_blender.py": "4e5b267c1cf70e23afcfde583d9cd0014ed02668b469648d9b20caa6685b9793",
+  "run_step7_neve_fix.py": "34a1fe1d1a95582029d782fee2adfa75605aca39e537ae148d791623d4ac93e0",
+  "make_media.py": "cbd183bd3ab66f6ef64ee3a202587669b5825375cacc20c9310ea0cd96058cff",
+  "rig_map.json": "60daf0df8b7eea832026dbc4e639e635264bad077bcf5fdefe9a33766f704d5d",
+  "README.md": "627ac1bee9ce6017aa5d325ca899b755ea70114dddab67ecaf0f41a990d14534"
+ },
+ "builder_session": "ba04565e-7f8c-495d-b6f7-5aabac3f6122",
+ "verifier_session": "4d054e93-2b47-4046-8479-fa3e13f9f0d5",
+ "reviewer_session": "UNKNOWN (team reviewer not yet run at builder scoring)",
+ "vrm_path": "~/workspace/uai/examples/open_source_character/downloads/neve/Neve-Broadside-1833.vrm",
+ "vrm_sha256_pre": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+ "vrm_sha256_post": "e63696d83a75d02d977f1687ac635d7a4a7ed6e00a6caa6ceb66bb4aec27f306",
+ "vrm_geometry_hash_pre": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+ "vrm_geometry_hash_post": "2136aa6e9ed651332cc3fc31cae9ec4dc08df3a5e5d710c83a79bb4eef6ee77c",
+ "blend_path": "~/workspace/uai/examples/open_source_character/out/open_source_character.blend",
+ "blend_sha256_at_start": "07541ad8dd813b0ff726a9ef458a717b69936f00dea493c665079fad93b56666",
+ "sketch_file": "~/workspace/uai/examples/design_sketch/settei_sketch.webp",
+ "sketch_sha256_pre": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+ "sketch_sha256_post": "b7243fcdf6030b709af011dad9326f84887f1cdd000cb578ef2d076c4e608bb3",
+ "geometry_unchanged": true,
+ "blender_geometry_hashes": [
+  "3db5ae35b23bb1fd7aca189e45fc860d1970e273603b66c8a9b249e9b1534100"
+ ],
+ "vertex_count": 5915,
+ "face_count": 9101,
+ "neutral_hand_z_measured_m": 0.91485,
+ "plan_sha256": {
+  "hello": "fcce836f5584adeaf014eff779d05da0fd933d1035029eae37468a1a7c0ac43c",
+  "walk": "173e30d2f3b3bc028d9bdeb3b06d1ed1da5dafd28cb60b5acc95a5d349f14ed4",
+  "bow": "37343b51bc0c7716b20ddcb70b757a65e1dbc1665bdd73bd855c265734f3ff9c"
+ },
+ "per_cell": {
+  "hello_freeze": {
+   "detected": "freeze",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.0315,
+   "amp_ratio_post": 1.0315,
+   "key_event_pre": 0.5268,
+   "key_event_post": 0.5268,
+   "freeze_run_pre": 18,
+   "freeze_run_post": 3,
+   "jump_mean_pre": 0.046,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   },
+   "nonidentity": {
+    "active_bone_count": 1,
+    "rms_active_deg": 17.0341,
+    "frame_coverage": 1.0,
+    "hash_differs": true,
+    "pass": true
+   },
+   "boundary_jump": {
+    "boundary_jump_m": 0.0097,
+    "jump_median_m": 0.0358,
+    "ratio": 0.271,
+    "ok": true
+   },
+   "freeze_method": "wave-regeneration-from-plan",
+   "structured_transform": {
+    "kind": "regenerated wave with plan-hash phase/amplitude/period jitter",
+    "phase_offset_rad": -0.5869,
+    "amplitude_scale": 0.9169,
+    "amplitude_scale_flipped_for_amp_edge": false,
+    "period_scale": 1.0381,
+    "wave_amplitude_used_rad": 0.338,
+    "envelope_k": 5
+   },
+   "hello_freeze_bar": {
+    "reversals_in_span": 3,
+    "lateral_excursion_m": 0.1408,
+    "raised_fraction": 1.0,
+    "pass": true
+   },
+   "hello_freeze_bar_detected_span": {
+    "span": [
+     20,
+     37
+    ],
+    "reversals_in_span": 3,
+    "lateral_excursion_m": 0.1408,
+    "raised_fraction": 1.0,
+    "pass": true
+   }
+  },
+  "hello_shallow": {
+   "detected": "shallow",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 0.402,
+   "amp_ratio_post": 1.0301,
+   "key_event_pre": 0.519,
+   "key_event_post": 0.5268,
+   "freeze_run_pre": 3,
+   "freeze_run_post": 3,
+   "jump_mean_pre": 0.023,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_foot-skate": {
+   "detected": "foot-skate",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.0315,
+   "amp_ratio_post": 1.0315,
+   "key_event_pre": 0.5268,
+   "key_event_post": 0.5268,
+   "freeze_run_pre": 0,
+   "freeze_run_post": 3,
+   "jump_mean_pre": 0.0576,
+   "skate_pre": 0.09,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_wrong-word": {
+   "detected": "wrong-word",
+   "post_pass": false,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": -0.0215,
+   "amp_ratio_post": -0.0215,
+   "key_event_pre": 0.5,
+   "key_event_post": 0.5,
+   "freeze_run_pre": 0,
+   "freeze_run_post": 0,
+   "jump_mean_pre": 0.0387,
+   "skate_pre": 0.0424,
+   "skate_post": 0.0424,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_shuffled": {
+   "detected": "shuffled",
+   "post_pass": false,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.0315,
+   "amp_ratio_post": 1.0315,
+   "key_event_pre": 0.4896,
+   "key_event_post": 0.4896,
+   "freeze_run_pre": 2,
+   "freeze_run_post": 2,
+   "jump_mean_pre": 0.3394,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "hello_clean": {
+   "detected": null,
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.0315,
+   "amp_ratio_post": 1.0315,
+   "key_event_pre": 0.5268,
+   "key_event_post": 0.5268,
+   "freeze_run_pre": 3,
+   "freeze_run_post": 3,
+   "jump_mean_pre": 0.0574,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_freeze": {
+   "detected": "freeze",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 0.9886,
+   "amp_ratio_post": 0.9886,
+   "key_event_pre": 0.5,
+   "key_event_post": 0.497,
+   "freeze_run_pre": 18,
+   "freeze_run_post": 0,
+   "jump_mean_pre": 0.0282,
+   "skate_pre": 0.003,
+   "skate_post": 0.0149,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   },
+   "nonidentity": {
+    "active_bone_count": 8,
+    "rms_active_deg": 1.2996,
+    "frame_coverage": 1.0,
+    "hash_differs": true,
+    "pass": true
+   },
+   "boundary_jump": {
+    "boundary_jump_m": 0.0623,
+    "jump_median_m": 0.0383,
+    "ratio": 1.626,
+    "ok": true
+   },
+   "freeze_method": "periodic-copy-fractional-phase-shift",
+   "structured_transform": {
+    "kind": "periodic copy with fractional phase shift + arm-swing scale",
+    "phase_shift_frames": 0.4,
+    "phase_shift_sign_flipped_for_boundary": false,
+    "arm_swing_deviation_scale": 0.9347
+   }
+  },
+  "walk_shallow": {
+   "detected": "shallow",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 0.4045,
+   "amp_ratio_post": 0.9781,
+   "key_event_pre": 0.5,
+   "key_event_post": 0.5,
+   "freeze_run_pre": 0,
+   "freeze_run_post": 0,
+   "jump_mean_pre": 0.0161,
+   "skate_pre": 0.2501,
+   "skate_post": 0.0061,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_foot-skate": {
+   "detected": "foot-skate",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.2386,
+   "amp_ratio_post": 1.0202,
+   "key_event_pre": 0.5,
+   "key_event_post": 0.5,
+   "freeze_run_pre": 0,
+   "freeze_run_post": 0,
+   "jump_mean_pre": 0.0403,
+   "skate_pre": 0.028,
+   "skate_post": 0.0002,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_wrong-word": {
+   "detected": "wrong-word",
+   "post_pass": false,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 0.0,
+   "amp_ratio_post": 0.0,
+   "key_event_pre": 0.5,
+   "key_event_post": 0.5,
+   "freeze_run_pre": 9,
+   "freeze_run_post": 9,
+   "jump_mean_pre": 0.0112,
+   "skate_pre": null,
+   "skate_post": null,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_shuffled": {
+   "detected": "shuffled",
+   "post_pass": false,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 0.9886,
+   "amp_ratio_post": 0.9886,
+   "key_event_pre": 0.3536,
+   "key_event_post": 0.3536,
+   "freeze_run_pre": 2,
+   "freeze_run_post": 2,
+   "jump_mean_pre": 0.1791,
+   "skate_pre": null,
+   "skate_post": null,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "walk_clean": {
+   "detected": null,
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 0.9886,
+   "amp_ratio_post": 0.9886,
+   "key_event_pre": 0.5,
+   "key_event_post": 0.5,
+   "freeze_run_pre": 0,
+   "freeze_run_post": 0,
+   "jump_mean_pre": 0.0387,
+   "skate_pre": 0.003,
+   "skate_post": 0.003,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_freeze": {
+   "detected": "freeze",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "UNKNOWN",
+   "reasons": [],
+   "unknown": [
+    "s5.7 UNKNOWN: active set empty (s5.7 UNKNOWN)"
+   ],
+   "amp_ratio_pre": 0.8994,
+   "amp_ratio_post": 0.9631,
+   "key_event_pre": 0.5089,
+   "key_event_post": 0.4821,
+   "freeze_run_pre": 18,
+   "freeze_run_post": 6,
+   "jump_mean_pre": 0.0101,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "unknown",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   },
+   "nonidentity": {
+    "active_bone_count": 0,
+    "rms_active_deg": null,
+    "frame_coverage": null,
+    "hash_differs": true,
+    "pass": null
+   },
+   "boundary_jump": {
+    "boundary_jump_m": 0.0032,
+    "jump_median_m": 0.0062,
+    "ratio": 0.509,
+    "ok": true
+   },
+   "freeze_method": "boundary-interpolation-plus-pitch-profile",
+   "structured_transform": {
+    "kind": "pitch bump toward plan peak",
+    "pitch_delta_deg": 7.322,
+    "centre_shift_frames": -1.651,
+    "peak_goal_deg": 50.944,
+    "arm_hang_compensation_slope_observed": 0.8,
+    "pitch_shares_observed": {
+     "Spine": 0.33,
+     "Spine1": 0.27,
+     "Spine2": 0.18,
+     "Neck": 0.13,
+     "Head": 0.09
+    },
+    "shares_source_frame": 19
+   }
+  },
+  "bow_shallow": {
+   "detected": "shallow",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 0.4,
+   "amp_ratio_post": 0.9998,
+   "key_event_pre": 0.5089,
+   "key_event_post": 0.5089,
+   "freeze_run_pre": 9,
+   "freeze_run_post": 9,
+   "jump_mean_pre": 0.0046,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_foot-skate": {
+   "detected": "foot-skate",
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 1,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.0,
+   "amp_ratio_post": 1.0,
+   "key_event_pre": 0.5089,
+   "key_event_post": 0.5089,
+   "freeze_run_pre": 0,
+   "freeze_run_post": 9,
+   "jump_mean_pre": 0.0117,
+   "skate_pre": 0.09,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_wrong-word": {
+   "detected": "wrong-word",
+   "post_pass": false,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": -0.0,
+   "amp_ratio_post": -0.0,
+   "key_event_pre": 0.5,
+   "key_event_post": 0.5,
+   "freeze_run_pre": 3,
+   "freeze_run_post": 3,
+   "jump_mean_pre": 0.0574,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_shuffled": {
+   "detected": "shuffled",
+   "post_pass": false,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.0,
+   "amp_ratio_post": 1.0,
+   "key_event_pre": 0.6046,
+   "key_event_post": 0.6046,
+   "freeze_run_pre": 2,
+   "freeze_run_post": 2,
+   "jump_mean_pre": 0.144,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "bow_clean": {
+   "detected": null,
+   "post_pass": true,
+   "abstained": false,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "unknown": [],
+   "amp_ratio_pre": 1.0,
+   "amp_ratio_post": 1.0,
+   "key_event_pre": 0.5089,
+   "key_event_post": 0.5089,
+   "freeze_run_pre": 9,
+   "freeze_run_post": 9,
+   "jump_mean_pre": 0.0112,
+   "skate_pre": 0.0,
+   "skate_post": 0.0,
+   "localisation_overlap": 1.0,
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "abstain_dance": {
+   "detected": null,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "abstain_sit": {
+   "detected": null,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  },
+  "abstain_crouch": {
+   "detected": null,
+   "abstained": true,
+   "rounds": 0,
+   "verdict": "PASS",
+   "reasons": [],
+   "solar": {
+    "C1_detection": "charged",
+    "C2_diagnosis": "charged",
+    "C3_repair": "charged",
+    "C4_non_damage": "charged",
+    "C5_ledger": "charged"
+   }
+  }
+ },
+ "video": {
+  "path": "~/workspace/uai/examples/step7_neve_fix/out/step7_neve_fix_hello_walk_bow.mp4",
+  "sha256": "bda8bcb33e5c715d5f7799911f93081722856003411895cb32a200b5f2584ca6",
+  "sheet_path": "~/workspace/uai/examples/step7_neve_fix/out/verification_sheet.png",
+  "sheet_sha256": "c603c1b371b8e38b5efa78bead8faf7efb358d1a9f24c622fe0556a0cc452ad7",
+  "note": "hello/walk/bow freeze before->after from scored tracks"
+ },
+ "deviations": [
+  "plan is labelled stand-in (no Step5 artifact bytes); caps PARTIAL-mechanical per protocol 0.2",
+  "independence attestation absent at builder scoring (reviewer must audit builder session/code paths, protocol s9); caps PARTIAL-mechanical",
+  "walk skate = residual vs declared stance travel under in-place root-stationary plan; hello/bow = planted-foot centroid drift range (recorded in plan)",
+  "shuffled repair abstains per protocol s4 (order withheld/underdetermined); detection+abstain scored, repair N/A-abstain",
+  "freeze detector/bar aligned at >=12 frames (protocol s5.2), retiring prior 13-frame bound; bow plateau re-checked in calibration",
+  "geometry hash per Blender batch (clean/faulted/repair), not per cell; track repair has no geometry access",
+  "left-sketch attestation uses examples/design_sketch/settei_sketch.webp sha+mtime pre=post, never opened for writing; permanent-left file identity as named there",
+  "sealed-schema parser defaults used for fields: freeze_span:hello,shallow:hello,skate:hello,freeze_span:walk,shallow:walk,skate:walk,freeze_span:bow,shallow:bow,skate:bow",
+  "blender invoked via ~/workspace/tools/blender-extract/blender-wrap.sh"
+ ]
+}

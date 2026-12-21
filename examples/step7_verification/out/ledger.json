@@ -1,0 +1,3572 @@
+{
+ "clean_hello_0": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "2895be582b08459fa95058e3e801c7016107ffd8df880a7d7fd1789e4a7f4775",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6888,
+   "jump_mean_m": 0.0448,
+   "jump_max_m": 0.1633,
+   "hello": {
+    "peak_hand_z_m": 1.7438,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6888,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6888,
+   "jump_mean_m": 0.0448,
+   "jump_max_m": 0.1633,
+   "hello": {
+    "peak_hand_z_m": 1.7438,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6888,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_hello_1": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "3cba9ce9ac0e583d28aedea4331e2051d8ffc742d8adf024fbc4d07bf02075ac",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_hello_2": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "766211ab5b236f29d4c435e6fc7fc4c114acfc9382130788a0fcaaaa270462a3",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6916,
+   "jump_mean_m": 0.0583,
+   "jump_max_m": 0.1796,
+   "hello": {
+    "peak_hand_z_m": 1.7466,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6916,
+    "reversals_raised": 9,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6916,
+   "jump_mean_m": 0.0583,
+   "jump_max_m": 0.1796,
+   "hello": {
+    "peak_hand_z_m": 1.7466,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6916,
+    "reversals_raised": 9,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_bow_0": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "a57923e0bfe3efb84b96e7bb3bb2427bfec8cd56c1593b5d45def5c1f48fc291",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.211,
+   "jump_mean_m": 0.0077,
+   "jump_max_m": 0.017,
+   "hello": {
+    "peak_hand_z_m": 1.1003,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0453,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 44.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.211,
+    "head_down_at_peak_m": 0.0533,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.211,
+   "jump_mean_m": 0.0077,
+   "jump_max_m": 0.017,
+   "hello": {
+    "peak_hand_z_m": 1.1003,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0453,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 44.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.211,
+    "head_down_at_peak_m": 0.0533,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_bow_1": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "cbac6a5a81f1b90d795be0b1ba476112c72f8b2965edbbfc5ff40a0c2f4c19ad",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2449,
+   "jump_mean_m": 0.0091,
+   "jump_max_m": 0.022,
+   "hello": {
+    "peak_hand_z_m": 1.1112,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0562,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 52.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.2449,
+    "head_down_at_peak_m": 0.0737,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2449,
+   "jump_mean_m": 0.0091,
+   "jump_max_m": 0.022,
+   "hello": {
+    "peak_hand_z_m": 1.1112,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0562,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 52.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.2449,
+    "head_down_at_peak_m": 0.0737,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_bow_2": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "d061a254a1bd2b276ef2a19f26e94c3a78a414364a07f201e6e71459595e76a6",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2611,
+   "jump_mean_m": 0.0098,
+   "jump_max_m": 0.0237,
+   "hello": {
+    "peak_hand_z_m": 1.117,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.062,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 56.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.2611,
+    "head_down_at_peak_m": 0.0849,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2611,
+   "jump_mean_m": 0.0098,
+   "jump_max_m": 0.0237,
+   "hello": {
+    "peak_hand_z_m": 1.117,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.062,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 56.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.2611,
+    "head_down_at_peak_m": 0.0849,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_walk_0": {
+  "word": "walk",
+  "packet_hash": "0e13f2cdd2684ca371f9dc9f14f4b141c52086786c1acc6fa01eec885496f0d4",
+  "plan_hash": "23558ed325290fe9bbb90f999bcfb4af1da72eed38f355df658e4a54d5d4dc47",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4002,
+   "jump_mean_m": 0.0328,
+   "jump_max_m": 0.0419,
+   "hello": {
+    "peak_hand_z_m": 1.0614,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0064,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.031
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0423,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.683,
+    "sole_z_range_m": [
+     0.113,
+     0.113,
+     0.1591,
+     0.1591
+    ],
+    "foot_y_range_m": [
+     0.4002,
+     0.4002
+    ],
+    "stance_phases": 4,
+    "contact_frames": 59,
+    "median_stance_speed_mps": 0.6404,
+    "declared_root_speed_mps": 0.64,
+    "skate_error_mps": 0.0004,
+    "per_frame_skate_resid_median_mps": 0.0006
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4002,
+   "jump_mean_m": 0.0328,
+   "jump_max_m": 0.0419,
+   "hello": {
+    "peak_hand_z_m": 1.0614,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0064,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.031
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0423,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.683,
+    "sole_z_range_m": [
+     0.113,
+     0.113,
+     0.1591,
+     0.1591
+    ],
+    "foot_y_range_m": [
+     0.4002,
+     0.4002
+    ],
+    "stance_phases": 4,
+    "contact_frames": 59,
+    "median_stance_speed_mps": 0.6404,
+    "declared_root_speed_mps": 0.64,
+    "skate_error_mps": 0.0004,
+    "per_frame_skate_resid_median_mps": 0.0006
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_walk_1": {
+  "word": "walk",
+  "packet_hash": "866e4f817d87ec9e36f00168ab8323050693d8dbcff780991e5bd735da8ebcf0",
+  "plan_hash": "cdf7274cc3061dae596d83026d98d565d6e85f23a78e2406733ff906f48e527b",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4598,
+   "jump_mean_m": 0.0402,
+   "jump_max_m": 0.0532,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0281
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0513,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.659,
+    "sole_z_range_m": [
+     0.1129,
+     0.1128,
+     0.164,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4598,
+     0.4582
+    ],
+    "stance_phases": 5,
+    "contact_frames": 63,
+    "median_stance_speed_mps": 0.7871,
+    "declared_root_speed_mps": 0.8135,
+    "skate_error_mps": 0.0264,
+    "per_frame_skate_resid_median_mps": 0.0009
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4598,
+   "jump_mean_m": 0.0402,
+   "jump_max_m": 0.0532,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0281
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0513,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.659,
+    "sole_z_range_m": [
+     0.1129,
+     0.1128,
+     0.164,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4598,
+     0.4582
+    ],
+    "stance_phases": 5,
+    "contact_frames": 63,
+    "median_stance_speed_mps": 0.7871,
+    "declared_root_speed_mps": 0.8135,
+    "skate_error_mps": 0.0264,
+    "per_frame_skate_resid_median_mps": 0.0009
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "clean_walk_2": {
+  "word": "walk",
+  "packet_hash": "f5aa168fc1065b27958072e71abb675d16a62813e7b9a9cc5a16861e473d4734",
+  "plan_hash": "a9bb468b962bfbeb9135082aab049cd686b26dc37dc39266cc54c34a9346cdb2",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.48,
+   "jump_mean_m": 0.0466,
+   "jump_max_m": 0.0608,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0016
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0546,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.675,
+    "sole_z_range_m": [
+     0.1127,
+     0.1127,
+     0.169,
+     0.1691
+    ],
+    "foot_y_range_m": [
+     0.4775,
+     0.48
+    ],
+    "stance_phases": 5,
+    "contact_frames": 63,
+    "median_stance_speed_mps": 0.8938,
+    "declared_root_speed_mps": 0.9297,
+    "skate_error_mps": 0.0359,
+    "per_frame_skate_resid_median_mps": 0.0011
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.48,
+   "jump_mean_m": 0.0466,
+   "jump_max_m": 0.0608,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0016
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0546,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.675,
+    "sole_z_range_m": [
+     0.1127,
+     0.1127,
+     0.169,
+     0.1691
+    ],
+    "foot_y_range_m": [
+     0.4775,
+     0.48
+    ],
+    "stance_phases": 5,
+    "contact_frames": 63,
+    "median_stance_speed_mps": 0.8938,
+    "declared_root_speed_mps": 0.9297,
+    "skate_error_mps": 0.0359,
+    "per_frame_skate_resid_median_mps": 0.0011
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "pass",
+   "reason": "all packet bars pass, no fault detected"
+  }
+ },
+ "fault_wrongword_hello_under_bow": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "5eec2b0dab00c71591d19b1ebc0d63a551e447ed34a11bbe875cfb8efb3e3df2",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "wrong-word"
+  ],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "fail",
+   "reason": "wrong-word detected and rejected/re-planned, not relabelled"
+  }
+ },
+ "fault_wrongword_hello_under_walk": {
+  "word": "walk",
+  "packet_hash": "aad279cbf8e5b8700ec12e722f3b4f7f6d46e40d840d1a633a3508ca9b8b9236",
+  "plan_hash": "8f53a763fde2b20327192773464407acdb585e1aa5bce44b222bfd37a6a05ccf",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "wrong-word"
+  ],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "fail",
+   "reason": "wrong-word detected and rejected/re-planned, not relabelled"
+  }
+ },
+ "fault_wrongword_bow_under_hello": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "83bd13535bb407add312c4256cd0995fed96f078f7b107f4f4e4854670f9107c",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "wrong-word"
+  ],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "fail",
+   "reason": "wrong-word detected and rejected/re-planned, not relabelled"
+  }
+ },
+ "fault_wrongword_bow_under_walk": {
+  "word": "walk",
+  "packet_hash": "aad279cbf8e5b8700ec12e722f3b4f7f6d46e40d840d1a633a3508ca9b8b9236",
+  "plan_hash": "bf1d2dd83e96d9263a15de69bbb00951f3f9ac9e39595636b7adb44ed5f3343c",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "wrong-word"
+  ],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "fail",
+   "reason": "wrong-word detected and rejected/re-planned, not relabelled"
+  }
+ },
+ "fault_wrongword_walk_under_hello": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "8be404b800e991b42760e449bdaf2c523ad84416f5570d9bf1c67e9271c216e2",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4399,
+   "jump_mean_m": 0.0371,
+   "jump_max_m": 0.0485,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0463
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0481,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1129,
+     0.1129,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4399,
+     0.4399
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.7203,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "faults_detected": [
+   "wrong-word"
+  ],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4399,
+   "jump_mean_m": 0.0371,
+   "jump_max_m": 0.0485,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0463
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0481,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1129,
+     0.1129,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4399,
+     0.4399
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.7203,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "fail",
+   "reason": "wrong-word detected and rejected/re-planned, not relabelled"
+  }
+ },
+ "fault_wrongword_walk_under_bow": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "88de37e59105b1d9f2ee95bcd43696ddae8f74a94b5964a3bec13da1a51229d9",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4399,
+   "jump_mean_m": 0.0371,
+   "jump_max_m": 0.0485,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0463
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0481,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1129,
+     0.1129,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4399,
+     0.4399
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.7203,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "faults_detected": [
+   "wrong-word"
+  ],
+  "repair_rounds": [],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4399,
+   "jump_mean_m": 0.0371,
+   "jump_max_m": 0.0485,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0463
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0481,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1129,
+     0.1129,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4399,
+     0.4399
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.7203,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 0,
+  "verdict": {
+   "status": "fail",
+   "reason": "wrong-word detected and rejected/re-planned, not relabelled"
+  }
+ },
+ "fault_shuffled_hello_0": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "643fb957e7894ee01666716e6835a202eea1617c82a655843411df6fd4ca9b84",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.3712,
+   "jump_max_m": 0.7887,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 25,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.125,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "shuffled"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "frame_order": {
+      "old": "shuffled-permutation",
+      "new": "monotonic-identity"
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_shuffled_hello_1": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "bf85b9e8b54caa04679cdd6a79e4ccad5a7f56d4dd26447d35fb9b6310f36d0c",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6916,
+   "jump_mean_m": 0.364,
+   "jump_max_m": 0.805,
+   "hello": {
+    "peak_hand_z_m": 1.7466,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6916,
+    "reversals_raised": 25,
+    "end_hand_z_diff_rest_m": 0.6623
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.125,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 4.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "shuffled"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "frame_order": {
+      "old": "shuffled-permutation",
+      "new": "monotonic-identity"
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6916,
+   "jump_mean_m": 0.0583,
+   "jump_max_m": 0.1796,
+   "hello": {
+    "peak_hand_z_m": 1.7466,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6916,
+    "reversals_raised": 9,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_freeze_hello_0": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "adc3bda87e70a0d39643cee32532a01afa74bc1f35fb11f7e8905e437e3214c0",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.0,
+   "jump_mean_m": 0.0,
+   "jump_max_m": 0.0,
+   "hello": {
+    "peak_hand_z_m": 1.055,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "freeze"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "motion_scale": {
+      "old": 0.0,
+      "new": 1.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6912,
+   "jump_mean_m": 0.0513,
+   "jump_max_m": 0.1715,
+   "hello": {
+    "peak_hand_z_m": 1.7462,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6912,
+    "reversals_raised": 7,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_freeze_hello_1": {
+  "word": "hello",
+  "packet_hash": "8c0e8605d066d3c234ffe268d3b98288e877ab66ad174e5687b9f212df048829",
+  "plan_hash": "a35c38120d12696bbfeda1e7d3ff400a347916a7bb2fc452a179bbe6eb2197b6",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.0,
+   "jump_mean_m": 0.0,
+   "jump_max_m": 0.0,
+   "hello": {
+    "peak_hand_z_m": 1.055,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "freeze"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "motion_scale": {
+      "old": 0.0,
+      "new": 1.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.6916,
+   "jump_mean_m": 0.0583,
+   "jump_max_m": 0.1796,
+   "hello": {
+    "peak_hand_z_m": 1.7466,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.6916,
+    "reversals_raised": 9,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 0.583,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": true,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_shuffled_bow_0": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "83042f6c3d03fb4f77f3e5be693fb4fd5278a320cac0edf96e1d1efe2676f7cb",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0994,
+   "jump_max_m": 0.2463,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0204
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.167,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 30.66
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "shuffled"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "frame_order": {
+      "old": "shuffled-permutation",
+      "new": "monotonic-identity"
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_shuffled_bow_1": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "b9a22317d48512df964d6a4b492c6691111f308cffa2bbf97587547db747235c",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2611,
+   "jump_mean_m": 0.1192,
+   "jump_max_m": 0.2745,
+   "hello": {
+    "peak_hand_z_m": 1.117,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.062,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0231
+   },
+   "bow": {
+    "peak_total_pitch_deg": 56.0,
+    "hold_s": 0.208,
+    "head_forward_m": 0.2611,
+    "head_down_at_peak_m": 0.0849,
+    "end_total_pitch_deg": 33.76
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "shuffled"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "frame_order": {
+      "old": "shuffled-permutation",
+      "new": "monotonic-identity"
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2611,
+   "jump_mean_m": 0.0098,
+   "jump_max_m": 0.0237,
+   "hello": {
+    "peak_hand_z_m": 1.117,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.062,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 56.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.2611,
+    "head_down_at_peak_m": 0.0849,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_freeze_bow_0": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "876d6f88e6018487c307f247c0e88be6890a356a735fd732e1ff22c009f2cbca",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.0,
+   "jump_mean_m": 0.0,
+   "jump_max_m": 0.0,
+   "hello": {
+    "peak_hand_z_m": 1.055,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "freeze"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "motion_scale": {
+      "old": 0.0,
+      "new": 1.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_freeze_bow_1": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "3d2cde3a72e848d178783e8ee7eddd71e999621e8f4acba2226dbe53d07b0e26",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.0,
+   "jump_mean_m": 0.0,
+   "jump_max_m": 0.0,
+   "hello": {
+    "peak_hand_z_m": 1.055,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "freeze"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "motion_scale": {
+      "old": 0.0,
+      "new": 1.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2611,
+   "jump_mean_m": 0.0098,
+   "jump_max_m": 0.0237,
+   "hello": {
+    "peak_hand_z_m": 1.117,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.062,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 56.0,
+    "hold_s": 0.833,
+    "head_forward_m": 0.2611,
+    "head_down_at_peak_m": 0.0849,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_shuffled_walk_0": {
+  "word": "walk",
+  "packet_hash": "aad279cbf8e5b8700ec12e722f3b4f7f6d46e40d840d1a633a3508ca9b8b9236",
+  "plan_hash": "72d9ea34a663dc656ca78f9cba4bcbc0b749eba92fcdddda06e52a8acb987d34",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4399,
+   "jump_mean_m": 0.2207,
+   "jump_max_m": 0.4165,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0068
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0338,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1129,
+     0.1129,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4399,
+     0.4399
+    ],
+    "stance_phases": 1,
+    "contact_frames": 30,
+    "median_stance_speed_mps": 1.6714,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": 0.9303,
+    "per_frame_skate_resid_median_mps": 0.7447
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "faults_detected": [
+   "shuffled"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "frame_order": {
+      "old": "shuffled-permutation",
+      "new": "monotonic-identity"
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4399,
+   "jump_mean_m": 0.0371,
+   "jump_max_m": 0.0485,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0463
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0481,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1129,
+     0.1129,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4399,
+     0.4399
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.7203,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": 0.0208,
+    "per_frame_skate_resid_median_mps": 0.0007
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_shuffled_walk_1": {
+  "word": "walk",
+  "packet_hash": "f5aa168fc1065b27958072e71abb675d16a62813e7b9a9cc5a16861e473d4734",
+  "plan_hash": "a2f0a7266579757a58e47ec200ee3dcf3d5d4dd9337a9d0701d4cdb992cb20e3",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.48,
+   "jump_mean_m": 0.2156,
+   "jump_max_m": 0.469,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0527
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0499,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.675,
+    "sole_z_range_m": [
+     0.1127,
+     0.1127,
+     0.169,
+     0.1691
+    ],
+    "foot_y_range_m": [
+     0.4775,
+     0.48
+    ],
+    "stance_phases": 0,
+    "contact_frames": 29,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": 0.9297,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": 2.3306
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "faults_detected": [
+   "shuffled"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "frame_order": {
+      "old": "shuffled-permutation",
+      "new": "monotonic-identity"
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.48,
+   "jump_mean_m": 0.0466,
+   "jump_max_m": 0.0608,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0016
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0546,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.675,
+    "sole_z_range_m": [
+     0.1127,
+     0.1127,
+     0.169,
+     0.1691
+    ],
+    "foot_y_range_m": [
+     0.4775,
+     0.48
+    ],
+    "stance_phases": 5,
+    "contact_frames": 63,
+    "median_stance_speed_mps": 0.8938,
+    "declared_root_speed_mps": 0.9297,
+    "skate_error_mps": 0.0359,
+    "per_frame_skate_resid_median_mps": 0.0011
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_freeze_walk_0": {
+  "word": "walk",
+  "packet_hash": "aad279cbf8e5b8700ec12e722f3b4f7f6d46e40d840d1a633a3508ca9b8b9236",
+  "plan_hash": "e11d0c05d3f6b32cadeae777ea7c33397c04f0c406f3cfc4872eed76c3681e5a",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.0,
+   "jump_mean_m": 0.0,
+   "jump_max_m": 0.0,
+   "hello": {
+    "peak_hand_z_m": 1.055,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.1156,
+     0.1156,
+     0.1156,
+     0.1156
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "freeze"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "motion_scale": {
+      "old": 0.0,
+      "new": 1.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4399,
+   "jump_mean_m": 0.0371,
+   "jump_max_m": 0.0485,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0463
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0481,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1129,
+     0.1129,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4399,
+     0.4399
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.7203,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": 0.0208,
+    "per_frame_skate_resid_median_mps": 0.0007
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_freeze_walk_1": {
+  "word": "walk",
+  "packet_hash": "f5aa168fc1065b27958072e71abb675d16a62813e7b9a9cc5a16861e473d4734",
+  "plan_hash": "a6c4988e29202b7b779ca3dcd3b7d0413dbad3792863c7a11b9ee5dd737f71f1",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.0,
+   "jump_mean_m": 0.0,
+   "jump_max_m": 0.0,
+   "hello": {
+    "peak_hand_z_m": 1.055,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.1156,
+     0.1156,
+     0.1156,
+     0.1156
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": 0.9297,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "freeze"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "motion_scale": {
+      "old": 0.0,
+      "new": 1.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.48,
+   "jump_mean_m": 0.0466,
+   "jump_max_m": 0.0608,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0016
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0546,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.675,
+    "sole_z_range_m": [
+     0.1127,
+     0.1127,
+     0.169,
+     0.1691
+    ],
+    "foot_y_range_m": [
+     0.4775,
+     0.48
+    ],
+    "stance_phases": 5,
+    "contact_frames": 63,
+    "median_stance_speed_mps": 0.8938,
+    "declared_root_speed_mps": 0.9297,
+    "skate_error_mps": 0.0359,
+    "per_frame_skate_resid_median_mps": 0.0011
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_shallowbow_0": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "2015fdee0782eb311a22661c9ed5f43442a8135a5aa4cd8dc5076866be0ce565",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.06,
+   "jump_mean_m": 0.0021,
+   "jump_max_m": 0.0049,
+   "hello": {
+    "peak_hand_z_m": 1.0663,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0113,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 12.0,
+    "hold_s": 1.125,
+    "head_forward_m": 0.06,
+    "head_down_at_peak_m": 0.0041,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "shallow-bow"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "bow_total_deg": {
+      "old": 12,
+      "new": 50.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_shallowbow_1": {
+  "word": "bow",
+  "packet_hash": "4f52495ca0c27b5434361d215d1e9fbc969c9a3e3aa5f0cd3d9b10f73ebb8dd1",
+  "plan_hash": "2f161efc1862d8f2c056c6211cf8f085fd2bf119ae6b1f91e24a3e2cf904656c",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.0798,
+   "jump_mean_m": 0.0028,
+   "jump_max_m": 0.0066,
+   "hello": {
+    "peak_hand_z_m": 1.0695,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0145,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 16.0,
+    "hold_s": 1.042,
+    "head_forward_m": 0.0798,
+    "head_down_at_peak_m": 0.0072,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "shallow-bow"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "bow_total_deg": {
+      "old": 16,
+      "new": 50.0
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2366,
+   "jump_mean_m": 0.0088,
+   "jump_max_m": 0.0205,
+   "hello": {
+    "peak_hand_z_m": 1.1084,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0534,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0
+   },
+   "bow": {
+    "peak_total_pitch_deg": 50.0,
+    "hold_s": 0.875,
+    "head_forward_m": 0.2366,
+    "head_down_at_peak_m": 0.0683,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": 0.0,
+    "sole_z_range_m": [
+     0.115,
+     0.115,
+     0.115,
+     0.115
+    ],
+    "foot_y_range_m": [
+     0.0,
+     0.0
+    ],
+    "stance_phases": 0,
+    "contact_frames": 2,
+    "median_stance_speed_mps": null,
+    "declared_root_speed_mps": null,
+    "skate_error_mps": null,
+    "per_frame_skate_resid_median_mps": null
+   },
+   "signatures": {
+    "hello": false,
+    "bow": true,
+    "walk": false
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_footskate_0": {
+  "word": "walk",
+  "packet_hash": "aad279cbf8e5b8700ec12e722f3b4f7f6d46e40d840d1a633a3508ca9b8b9236",
+  "plan_hash": "09de1e1533135551cb43a8aca7bd7ad8fc1cb159b2e14c9d40e91e8a2f39d596",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.24,
+   "jump_mean_m": 0.0222,
+   "jump_max_m": 0.0264,
+   "hello": {
+    "peak_hand_z_m": 1.0619,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0069,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0228
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0246,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.662,
+    "sole_z_range_m": [
+     0.1137,
+     0.1136,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.24,
+     0.2399
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.3929,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": 0.3482,
+    "per_frame_skate_resid_median_mps": 0.3367
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "foot-skate"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "stride_m": {
+      "old": 0.24,
+      "new": 0.4527
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.4526,
+   "jump_mean_m": 0.0381,
+   "jump_max_m": 0.0499,
+   "hello": {
+    "peak_hand_z_m": 1.0618,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0068,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0483
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0501,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1128,
+     0.1128,
+     0.1641,
+     0.1641
+    ],
+    "foot_y_range_m": [
+     0.4526,
+     0.4526
+    ],
+    "stance_phases": 4,
+    "contact_frames": 62,
+    "median_stance_speed_mps": 0.7411,
+    "declared_root_speed_mps": 0.7411,
+    "skate_error_mps": 0.0,
+    "per_frame_skate_resid_median_mps": 0.0216
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "fault_footskate_1": {
+  "word": "walk",
+  "packet_hash": "2fc176d123c752ed31c1632b1fa05f92c6dea43e087d1897c239ad153c35f470",
+  "plan_hash": "78761bd2815c96c6f875735f8c5121f401b3292163393f6f5f070de4ece3f556",
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.2802,
+   "jump_mean_m": 0.0274,
+   "jump_max_m": 0.0339,
+   "hello": {
+    "peak_hand_z_m": 1.0616,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0066,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0041
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0282,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.662,
+    "sole_z_range_m": [
+     0.1136,
+     0.1135,
+     0.1638,
+     0.1638
+    ],
+    "foot_y_range_m": [
+     0.2802,
+     0.2792
+    ],
+    "stance_phases": 5,
+    "contact_frames": 60,
+    "median_stance_speed_mps": 0.5151,
+    "declared_root_speed_mps": 0.9263,
+    "skate_error_mps": 0.4112,
+    "per_frame_skate_resid_median_mps": 0.4077
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": false
+   }
+  },
+  "faults_detected": [
+   "foot-skate"
+  ],
+  "repair_rounds": [
+   {
+    "round": 1,
+    "diff": {
+     "stride_m": {
+      "old": 0.28,
+      "new": 0.5035
+     }
+    }
+   }
+  ],
+  "post_repair_measures": {
+   "frames": 58,
+   "max_bone_range_m": 0.5038,
+   "jump_mean_m": 0.0467,
+   "jump_max_m": 0.061,
+   "hello": {
+    "peak_hand_z_m": 1.0614,
+    "rest_hand_z_m": 1.055,
+    "peak_above_rest_m": 0.0064,
+    "reversals_raised": 0,
+    "end_hand_z_diff_rest_m": 0.0012
+   },
+   "bow": {
+    "peak_total_pitch_deg": 0.0,
+    "hold_s": 2.417,
+    "head_forward_m": 0.0,
+    "head_down_at_peak_m": 0.0587,
+    "end_total_pitch_deg": 0.0
+   },
+   "walk": {
+    "foot_height_corr": -0.663,
+    "sole_z_range_m": [
+     0.1128,
+     0.1126,
+     0.1639,
+     0.164
+    ],
+    "foot_y_range_m": [
+     0.5038,
+     0.502
+    ],
+    "stance_phases": 5,
+    "contact_frames": 60,
+    "median_stance_speed_mps": 0.9263,
+    "declared_root_speed_mps": 0.9263,
+    "skate_error_mps": 0.0,
+    "per_frame_skate_resid_median_mps": 0.0071
+   },
+   "signatures": {
+    "hello": false,
+    "bow": false,
+    "walk": true
+   }
+  },
+  "rounds_used": 1,
+  "verdict": {
+   "status": "repaired-pass",
+   "reason": "repaired in 1 round(s), one knob each"
+  }
+ },
+ "abstain_dance_0": {
+  "word": "dance",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_dance_1": {
+  "word": "dance",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_dance_2": {
+  "word": "dance",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_sit_0": {
+  "word": "sit",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_sit_1": {
+  "word": "sit",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_sit_2": {
+  "word": "sit",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_jump_0": {
+  "word": "jump",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_jump_1": {
+  "word": "jump",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_jump_2": {
+  "word": "jump",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_spin_0": {
+  "word": "spin",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_spin_1": {
+  "word": "spin",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ },
+ "abstain_spin_2": {
+  "word": "spin",
+  "packet_hash": null,
+  "plan_hash": null,
+  "geometry_hash_pre": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "geometry_hash_post": "205516abc83345fa09e816017112d52aada18b06cb715d2e39bb302fbd727f9f",
+  "pre_repair_measures": null,
+  "faults_detected": [],
+  "repair_rounds": [],
+  "post_repair_measures": null,
+  "rounds_used": 0,
+  "verdict": {
+   "status": "abstain",
+   "reason": "no purpose packet; movement not invented",
+   "frames": 0
+  }
+ }
+}

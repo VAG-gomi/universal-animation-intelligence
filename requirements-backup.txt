@@ -1,0 +1,8 @@
+# Packages imported by UAI organ code (versions from ~/workspace/venvs/uai at backup)
+numpy==2.5.5
+pillow==13.0.0
+mediapipe==1.4.0
+opencv-contrib-python==5.1.0.95
+matplotlib==3.11.2
+# NOT installed in current venv, needed only for race43/44/45/46/51 tests:
+# torch
