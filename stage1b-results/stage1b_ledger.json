@@ -1,0 +1,534 @@
+{
+  "adapter_semantics": "UNTESTED (shape/finite/complete only)",
+  "asserted_by_construction": {
+    "gpu_used": false,
+    "money_spent": 0,
+    "sample_files_downloaded": 0
+  },
+  "attribution": "Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement.",
+  "download": {
+    "docs_artefact_bytes": 134102,
+    "docs_network_rx_delta": 464430,
+    "files": {
+      "LICENSE": {
+        "bytes": 34215,
+        "git_blob": "f6083b8e8a68bc9274a066ef2989f28225b6c5fc",
+        "sha256": "94571f8dc8a121eff4e57add70ee015ae2878f7a8bc464f35f7dc8ff6897e1a1"
+      },
+      "docs/onnx_inference.md": {
+        "bytes": 8766,
+        "git_blob": "727c03e2c5d655cf47f49516f6a45350d6448bc6",
+        "sha256": "ffbf6f49d343b694706482341a4e48d5a189867977ec72bd5ca87fc825eef065"
+      },
+      "docs/soma_model.md": {
+        "bytes": 21565,
+        "git_blob": "58ada3d21be6b305a2101fa4b7cd87940c126b3f",
+        "sha256": "7317ec560a715935fbe8dda3655f986968e61892cd6b3f02103b267ff77503ce"
+      },
+      "motionbricks/assets/onnx/LICENSE.md": {
+        "bytes": 547,
+        "git_blob": "6b4344cc391a184564be0e9be387bc40de091c5f",
+        "sha256": "76c05aa5f17327631284b865bf71d4b61d8aadd6737b6cc24c33752641f2ee71"
+      },
+      "motionbricks/assets/onnx/soma/soma_n1.json": {
+        "bytes": 2061,
+        "git_blob": "0c3273df2e750fdc2b48f1a4946888c233c94437",
+        "sha256": "ed41ab5bf481383fa46bdf0322b0c1b96426973e5038b731bc31276121051aaa"
+      }
+    },
+    "licence_pdf": {
+      "bytes": 66814,
+      "release_date_provenance": "URL/filename (2026-04-02), absent in PDF text",
+      "sha256": "679cc672f7c10322db9426b1e0f4b1dc48148438e3c9e9133228ab13c00ec13c",
+      "version": "March 9, 2026"
+    },
+    "model_artefact_bytes": 380327058,
+    "model_downloaded": true,
+    "model_network_rx_delta": 781394040,
+    "model_pointer": {
+      "bytes": 134,
+      "git_blob": "3d087b291e100a1b3990ad0bec86844822181f77"
+    },
+    "model_sha256_got": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef",
+    "notice_status": {
+      "NOTICE": 404,
+      "NOTICE.txt": 404,
+      "motionbricks/assets/onnx/NOTICE": 404,
+      "motionbricks/assets/onnx/NOTICE.txt": 404,
+      "motionbricks/assets/onnx/soma/NOTICE": 404,
+      "motionbricks/assets/onnx/soma/NOTICE.txt": 404
+    },
+    "pip_check_returncode": 0,
+    "pip_download_returncode": 0,
+    "pip_install_returncode": 0,
+    "soma_interface_actual": {
+      "batch_size": 1,
+      "context_frames": 4,
+      "frames_per_token": 4,
+      "max_pred_tokens": 16,
+      "min_pred_tokens": 6,
+      "name": "mmm_v6_soma_fp32",
+      "onnx_filename": "mmm_v6_soma_fp32.onnx",
+      "onnx_opset": 17,
+      "precision_variants": {
+        "fp16": {
+          "name": "mmm_v6_soma_fp16",
+          "onnx_filename": "mmm_v6_soma_fp16.onnx"
+        }
+      },
+      "sample_rate": 30.0,
+      "schema_version": 1,
+      "target_capacity": 4
+    },
+    "soma_joint_names": [
+      "Hips",
+      "Spine1",
+      "Spine2",
+      "Chest",
+      "Neck1",
+      "Neck2",
+      "Head",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftLeg",
+      "LeftShin",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightLeg",
+      "RightShin",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "soma_tensor_specs_actual": [
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "global_root_values",
+        "shape": [
+          1,
+          8,
+          5
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_global_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_root_values",
+        "shape": [
+          1,
+          8,
+          4
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_poses",
+        "shape": [
+          1,
+          8,
+          267
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_poses",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "allowed_pred_num_tokens",
+        "shape": [
+          1,
+          11
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "output",
+        "name": "pred_global_motions",
+        "shape": [
+          1,
+          64,
+          366
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "output",
+        "name": "pred_num_tokens",
+        "shape": [
+          1
+        ]
+      }
+    ],
+    "total_artefact_bytes": 424493672,
+    "total_network_rx_delta": 874412174,
+    "wheel_artefact_bytes": 44032512,
+    "wheel_network_rx_delta": 92546336,
+    "wheels": {
+      "flatbuffers-26.12.11-py3-none-any.whl": 30962,
+      "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": 15720599,
+      "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": 27780211,
+      "packaging-26.4-py3-none-any.whl": 140049,
+      "protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl": 360691
+    },
+    "workdir_disk_bytes": 584262532
+  },
+  "download_instrument": "artefact bytes + frozen hashes barred; streaming caps on docs/model fetches; wheels bounded post-hoc by hash/exact-set/exact-total; pip metadata and total network not byte-capped; whole-interface network rx delta diagnostic only (unattributable runner traffic)",
+  "elapsed_seconds_child": 4.617,
+  "elapsed_seconds_total": 18.733,
+  "eye": "UNJUDGED/unspent",
+  "gate_refusal": "UNTESTED",
+  "identity": {
+    "GITHUB_REF": "refs/heads/main",
+    "GITHUB_REPOSITORY": "VAG-gomi/universal-animation-intelligence",
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "51994372059",
+    "GITHUB_SHA": "13fc1c06e5e84b55a3a48a5df764dec56afd229a",
+    "GITHUB_WORKFLOW": "UAI servant Stage 1b MotionBricks CPU test",
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "MemAvailable": 15409808,
+    "MemTotal": 16371776,
+    "RUNNER_ARCH": "X64",
+    "RUNNER_OS": "Linux",
+    "cpu_count_affinity": 4,
+    "cpu_flags_sha256": "d7608a04f2bcf8f0a9f55a628320c382c31fb4ed51661a200e28be0d82209703",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.16"
+  },
+  "ledger_sha256": "02de0dca38e811f50d57540a9faa4171409f578a928ac9ca77eb855dc470fdb1",
+  "model": {
+    "bytes": 380327058,
+    "path": "motionbricks/assets/onnx/soma/mmm_v6_soma_fp16.onnx",
+    "pointer_blob": "3d087b291e100a1b3990ad0bec86844822181f77",
+    "sha256": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef"
+  },
+  "motionbricks_quality": "NOT_MEASURED",
+  "pinned_commit": "54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+  "probe": {
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "canon_from_soma": {
+      "chest": "Chest",
+      "head": "Head",
+      "hips": "Hips",
+      "l_ankle": "LeftFoot",
+      "l_elbow": "LeftForeArm",
+      "l_hip": "LeftLeg",
+      "l_knee": "LeftShin",
+      "l_shoulder": "LeftArm",
+      "l_wrist": "LeftHand",
+      "neck": "Neck1",
+      "r_ankle": "RightFoot",
+      "r_elbow": "RightForeArm",
+      "r_hip": "RightLeg",
+      "r_knee": "RightShin",
+      "r_shoulder": "RightArm",
+      "r_wrist": "RightHand",
+      "spine": "Spine1"
+    },
+    "cgroup_memory_peak_bytes": null,
+    "determinism": {
+      "A": {
+        "exact_equal": true,
+        "first": "bad98316a7fa3080683487eaae80d4bd80eb63b5747a093a6aac6b726e2890c7:16",
+        "fresh_session": "bad98316a7fa3080683487eaae80d4bd80eb63b5747a093a6aac6b726e2890c7:16"
+      },
+      "B": {
+        "exact_equal": true,
+        "first": "8e0d39526649def8e09dd7c36846021aa738b31965e9edf79476ff1f47c215ab:11",
+        "fresh_session": "8e0d39526649def8e09dd7c36846021aa738b31965e9edf79476ff1f47c215ab:11"
+      }
+    },
+    "dropped_soma_joints": [
+      "Spine2",
+      "Neck2",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftToeBase",
+      "RightToeBase"
+    ],
+    "families": {
+      "A": {
+        "all_finite": true,
+        "canon17_sha256": "ab1e31fb42707d7a70e34e65a3531e0e7f327db8871f45152a6cffec6914d6bb",
+        "canon17_shape": [
+          58,
+          17,
+          3
+        ],
+        "pred_num_tokens": 16,
+        "pred_shape": [
+          1,
+          64,
+          366
+        ],
+        "raw_frames": 64,
+        "root_end_m": [
+          0.01464851200580597,
+          0.939008891582489,
+          0.026721054688096046
+        ],
+        "root_start_m": [
+          -0.0009272638708353043,
+          0.9739449620246887,
+          -0.008451255038380623
+        ],
+        "trimmed_frames": 58
+      },
+      "B": {
+        "all_finite": true,
+        "canon17_sha256": "134e0d616ff361d59fcc5131f401c00e2260ebb380abc08e45d30426f65ff85f",
+        "canon17_shape": [
+          38,
+          17,
+          3
+        ],
+        "pred_num_tokens": 11,
+        "pred_shape": [
+          1,
+          64,
+          366
+        ],
+        "raw_frames": 44,
+        "root_end_m": [
+          0.49470487236976624,
+          0.9268848896026611,
+          0.055275361984968185
+        ],
+        "root_start_m": [
+          0.007038090378046036,
+          0.9670275449752808,
+          -0.004455534275621176
+        ],
+        "trimmed_frames": 38
+      }
+    },
+    "input_hashes": {
+      "A": {
+        "allowed_pred_num_tokens": "0947b8f989d3af5236101b1ab940d345a6d57e55a840f8aa5d6770e69bd85679",
+        "global_root_values": "3800bad2b90b19f14658aaaed4bb2e9767860543d8074de48dbe9c57a3910981",
+        "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+        "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+        "has_local_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+        "local_poses": "4b0c957f85cbc01dbf9de48ae61f9e22234d642c5462b9a1a5c9b1d0f7597694",
+        "local_root_values": "0cd91e11848efb2e5da34a9159f2bb98477f0a6b2a8b8b29b823e6e9d8beeb57"
+      },
+      "B": {
+        "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+        "global_root_values": "de8500366c5e673dcf476a607d826001b2522e62b352e65a8cf93cf22cff12c2",
+        "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+        "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+        "has_local_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+        "local_poses": "4b0c957f85cbc01dbf9de48ae61f9e22234d642c5462b9a1a5c9b1d0f7597694",
+        "local_root_values": "0cd91e11848efb2e5da34a9159f2bb98477f0a6b2a8b8b29b823e6e9d8beeb57"
+      }
+    },
+    "load2_seconds": 0.684992512000008,
+    "load_seconds": 0.7857238640000048,
+    "max_ms_incl_warmup": 181.71636,
+    "median_ms": {
+      "A": 111.656166,
+      "B": 111.68705700000001
+    },
+    "model_inputs": [
+      {
+        "name": "global_root_values",
+        "shape": [
+          "batch_size",
+          "8",
+          "5"
+        ],
+        "type": "tensor(float)"
+      },
+      {
+        "name": "has_global_root_values",
+        "shape": [
+          "batch_size",
+          "8"
+        ],
+        "type": "tensor(int32)"
+      },
+      {
+        "name": "local_root_values",
+        "shape": [
+          "batch_size",
+          "8",
+          "4"
+        ],
+        "type": "tensor(float)"
+      },
+      {
+        "name": "has_local_root_values",
+        "shape": [
+          "batch_size",
+          "8"
+        ],
+        "type": "tensor(int32)"
+      },
+      {
+        "name": "local_poses",
+        "shape": [
+          "batch_size",
+          "8",
+          "267"
+        ],
+        "type": "tensor(float)"
+      },
+      {
+        "name": "has_local_poses",
+        "shape": [
+          "batch_size",
+          "8"
+        ],
+        "type": "tensor(int32)"
+      },
+      {
+        "name": "allowed_pred_num_tokens",
+        "shape": [
+          "batch_size",
+          "11"
+        ],
+        "type": "tensor(int32)"
+      }
+    ],
+    "model_outputs": [
+      {
+        "name": "pred_global_motions",
+        "shape": [
+          "batch_size",
+          "Concatpred_global_motions_dim_1",
+          "Concatpred_global_motions_dim_2"
+        ],
+        "type": "tensor(float)"
+      },
+      {
+        "name": "pred_num_tokens",
+        "shape": [
+          "batch_size"
+        ],
+        "type": "tensor(int32)"
+      }
+    ],
+    "numpy_version": "2.5.5",
+    "onnxruntime_version": "1.32.0",
+    "peak_rss_kib": 2760712,
+    "peak_rss_scope": "child probe process VmHWM only; cgroup peak reported, not barred",
+    "session_providers": [
+      "CPUExecutionProvider"
+    ],
+    "session_run_count": 23,
+    "sham_diagnostics": {
+      "block_shuffle6_mean_step_m": 0.021384261548519135,
+      "block_shuffle_order": [
+        6,
+        0,
+        8,
+        4,
+        1,
+        9,
+        3,
+        7,
+        2,
+        5
+      ],
+      "clean_mean_step_m": 0.00807344913482666,
+      "morph0.5_mean_step_m": 0.004036724101752043,
+      "note": "diagnostic only, no independent information (transforms of clean mean-step); gate refusal UNTESTED; reversal mean-step blindness is expected (property gate FAIL reversal 7/7)",
+      "reversed_mean_step_m": 0.00807344913482666,
+      "seed": 20261225,
+      "warp1.1_mean_step_m": 0.007994325831532478
+    },
+    "timings_ms": {
+      "A": [
+        152.292018,
+        118.160744,
+        108.735455,
+        111.316671,
+        113.120361,
+        111.611615,
+        114.804869,
+        109.393825,
+        111.700717,
+        109.167301
+      ],
+      "B": [
+        113.461764,
+        113.991296,
+        107.87806,
+        109.025551,
+        109.91235,
+        141.21319,
+        116.05633,
+        107.915685,
+        134.227839,
+        108.506327
+      ],
+      "determinism": [
+        181.71636,
+        148.137501
+      ],
+      "warmup": [
+        156.256014
+      ]
+    },
+    "unknown_slots": [
+      "rotations",
+      "contact",
+      "phase",
+      "uncertainty"
+    ],
+    "vm_swap_kib": 0
+  },
+  "reasons": [],
+  "schema": "uai-servant-stage1b-ledger-v2",
+  "verdict": "PASS-load-shape-time-only"
+}
