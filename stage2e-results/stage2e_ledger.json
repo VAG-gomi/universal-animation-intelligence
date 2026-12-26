@@ -1,0 +1,826 @@
+{
+  "adapter_semantics": "canon17 positions only; rotations/contact/phase/identity UNKNOWN",
+  "asserted_by_construction": {
+    "gpu_used": false,
+    "money_spent": 0,
+    "sample_files_downloaded": 0
+  },
+  "attribution": "Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement. The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ changes: FK, SOMA30 mapping, root-normalised, 4 seed frames embedded",
+  "download": {
+    "docs_artefact_bytes": 134102,
+    "docs_network_rx_delta": 473006,
+    "files": {
+      "LICENSE": {
+        "bytes": 34215,
+        "git_blob": "f6083b8e8a68bc9274a066ef2989f28225b6c5fc",
+        "sha256": "94571f8dc8a121eff4e57add70ee015ae2878f7a8bc464f35f7dc8ff6897e1a1"
+      },
+      "docs/onnx_inference.md": {
+        "bytes": 8766,
+        "git_blob": "727c03e2c5d655cf47f49516f6a45350d6448bc6",
+        "sha256": "ffbf6f49d343b694706482341a4e48d5a189867977ec72bd5ca87fc825eef065"
+      },
+      "docs/soma_model.md": {
+        "bytes": 21565,
+        "git_blob": "58ada3d21be6b305a2101fa4b7cd87940c126b3f",
+        "sha256": "7317ec560a715935fbe8dda3655f986968e61892cd6b3f02103b267ff77503ce"
+      },
+      "motionbricks/assets/onnx/LICENSE.md": {
+        "bytes": 547,
+        "git_blob": "6b4344cc391a184564be0e9be387bc40de091c5f",
+        "sha256": "76c05aa5f17327631284b865bf71d4b61d8aadd6737b6cc24c33752641f2ee71"
+      },
+      "motionbricks/assets/onnx/soma/soma_n1.json": {
+        "bytes": 2061,
+        "git_blob": "0c3273df2e750fdc2b48f1a4946888c233c94437",
+        "sha256": "ed41ab5bf481383fa46bdf0322b0c1b96426973e5038b731bc31276121051aaa"
+      }
+    },
+    "licence_pdf": {
+      "bytes": 66814,
+      "release_date_provenance": "URL/filename (2026-04-02), absent in PDF text",
+      "sha256": "679cc672f7c10322db9426b1e0f4b1dc48148438e3c9e9133228ab13c00ec13c",
+      "version": "March 9, 2026"
+    },
+    "model_artefact_bytes": 380327058,
+    "model_downloaded": true,
+    "model_network_rx_delta": 781661600,
+    "model_pointer": {
+      "bytes": 134,
+      "git_blob": "3d087b291e100a1b3990ad0bec86844822181f77"
+    },
+    "model_sha256_got": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef",
+    "notice_status": {
+      "NOTICE": 404,
+      "NOTICE.txt": 404,
+      "motionbricks/assets/onnx/NOTICE": 404,
+      "motionbricks/assets/onnx/NOTICE.txt": 404,
+      "motionbricks/assets/onnx/soma/NOTICE": 404,
+      "motionbricks/assets/onnx/soma/NOTICE.txt": 404
+    },
+    "pip_check_returncode": 0,
+    "pip_download_returncode": 0,
+    "pip_install_returncode": 0,
+    "soma_interface_actual": {
+      "batch_size": 1,
+      "context_frames": 4,
+      "frames_per_token": 4,
+      "max_pred_tokens": 16,
+      "min_pred_tokens": 6,
+      "name": "mmm_v6_soma_fp32",
+      "onnx_filename": "mmm_v6_soma_fp32.onnx",
+      "onnx_opset": 17,
+      "precision_variants": {
+        "fp16": {
+          "name": "mmm_v6_soma_fp16",
+          "onnx_filename": "mmm_v6_soma_fp16.onnx"
+        }
+      },
+      "sample_rate": 30.0,
+      "schema_version": 1,
+      "target_capacity": 4
+    },
+    "soma_joint_names": [
+      "Hips",
+      "Spine1",
+      "Spine2",
+      "Chest",
+      "Neck1",
+      "Neck2",
+      "Head",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftLeg",
+      "LeftShin",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightLeg",
+      "RightShin",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "soma_tensor_specs_actual": [
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "global_root_values",
+        "shape": [
+          1,
+          8,
+          5
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_global_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_root_values",
+        "shape": [
+          1,
+          8,
+          4
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_poses",
+        "shape": [
+          1,
+          8,
+          267
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_poses",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "allowed_pred_num_tokens",
+        "shape": [
+          1,
+          11
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "output",
+        "name": "pred_global_motions",
+        "shape": [
+          1,
+          64,
+          366
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "output",
+        "name": "pred_num_tokens",
+        "shape": [
+          1
+        ]
+      }
+    ],
+    "total_artefact_bytes": 424493672,
+    "total_network_rx_delta": 874694550,
+    "wheel_artefact_bytes": 44032512,
+    "wheel_network_rx_delta": 92552576,
+    "wheels": {
+      "flatbuffers-26.12.11-py3-none-any.whl": 30962,
+      "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": 15720599,
+      "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": 27780211,
+      "packaging-26.4-py3-none-any.whl": 140049,
+      "protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl": 360691
+    },
+    "workdir_disk_bytes": 584262532
+  },
+  "download_instrument": "artefact bytes + frozen hashes barred; streaming caps on docs/model fetches; wheels bounded post-hoc by hash/exact-set/exact-total; pip metadata and total network not byte-capped; whole-interface network rx delta diagnostic only (unattributable runner traffic)",
+  "elapsed_seconds_child": 2.685,
+  "elapsed_seconds_total": 17.256,
+  "eye": "UNJUDGED/unspent",
+  "gate_refusal": "declared gate v0 fitted thresholds, purpose-relative cases in this run only; property gate FAIL bounds travel",
+  "identity": {
+    "GITHUB_REF": "refs/heads/main",
+    "GITHUB_REPOSITORY": "VAG-gomi/universal-animation-intelligence",
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "52008484096",
+    "GITHUB_SHA": "08f00fcceb96adba29172c7464efe766b03105aa",
+    "GITHUB_WORKFLOW": "UAI servant Stage 2e MotionBricks seed-transform test",
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "MemAvailable": 15368552,
+    "MemTotal": 16367496,
+    "RUNNER_ARCH": "X64",
+    "RUNNER_OS": "Linux",
+    "cpu_count_affinity": 4,
+    "cpu_flags_sha256": "d7608a04f2bcf8f0a9f55a628320c382c31fb4ed51661a200e28be0d82209703",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.16"
+  },
+  "ledger_sha256": "98df12114e954c80ce7dd68bb796136111c8720ee35b1982be4cd77e7a1303f6",
+  "model": {
+    "bytes": 380327058,
+    "path": "motionbricks/assets/onnx/soma/mmm_v6_soma_fp16.onnx",
+    "pointer_blob": "3d087b291e100a1b3990ad0bec86844822181f77",
+    "sha256": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef"
+  },
+  "motionbricks_quality": "endpoint purpose metrics only; acting/hello/likeness NOT_MEASURED",
+  "pinned_commit": "54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+  "probe": {
+    "ablation_walk_target_pose_masked": {
+      "finite": true,
+      "metrics": {
+        "along_heading_m": 0.011775247393375547,
+        "canon17_sha256": "f5102b81139bc4deba7e42bf1526bc43dafc17c606aff53034f964994ab48771",
+        "end_root_error_m": 0.02007116462259516,
+        "facing_alignment_start": -0.05154043724997229,
+        "frames": 38,
+        "heading_change_deg": 2.691026314806439,
+        "l_wrist_gain_m": -0.5355187654495239,
+        "lateral_m": 0.5858253319453505,
+        "max_root_excursion_m": 0.5859436392784119,
+        "max_step_m": 0.13984066247940063,
+        "mean_step_m": 0.024046363309025764,
+        "r_wrist_gain_last5_m": -0.19035649299621582,
+        "r_wrist_gain_m": -0.2707592248916626,
+        "root_disp_m": 0.5859436628209705,
+        "root_height_max_m": 0.9923067688941956,
+        "root_height_min_m": 0.9434829950332642,
+        "root_hips_coherence_max_m": 0.0
+      },
+      "ms": 103.979973,
+      "tokens": 11
+    },
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "canon_from_soma": {
+      "chest": "Chest",
+      "head": "Head",
+      "hips": "Hips",
+      "l_ankle": "LeftFoot",
+      "l_elbow": "LeftForeArm",
+      "l_hip": "LeftLeg",
+      "l_knee": "LeftShin",
+      "l_shoulder": "LeftArm",
+      "l_wrist": "LeftHand",
+      "neck": "Neck1",
+      "r_ankle": "RightFoot",
+      "r_elbow": "RightForeArm",
+      "r_hip": "RightLeg",
+      "r_knee": "RightShin",
+      "r_shoulder": "RightArm",
+      "r_wrist": "RightHand",
+      "spine": "Spine1"
+    },
+    "cases": {
+      "stop": {
+        "gate_admitted": false,
+        "gate_reasons": [
+          "pose:bone-length-deviation"
+        ],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "90a72440dbbbcf0496dbf9e922247881f24c069d9ed85c3f25d4000f91936f37",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "137e53db3890ebf58c71b7cef0a389a063832b0adb7b97966d8e14de6753f4b6",
+          "local_root_values": "78362f181b133a19ca8689949986e5427d93cae55e1d6f47cf70874ca99846a3"
+        },
+        "metrics": {
+          "along_heading_m": 0.003031555302511134,
+          "canon17_sha256": "4e2c0ab5cd7b06db4415953b758a10bb12cdd2f16513d162510f8ef768c8cf1c",
+          "end_root_error_m": 0.01315245471124743,
+          "facing_alignment_start": -0.062479605772916884,
+          "frames": 38,
+          "heading_change_deg": 0.9645319122050859,
+          "l_wrist_gain_m": 0.026421546936035156,
+          "lateral_m": -0.013467586080893632,
+          "max_root_excursion_m": 0.013839015737175941,
+          "max_step_m": 0.05024891346693039,
+          "mean_step_m": 0.008687108755111694,
+          "r_wrist_gain_last5_m": 0.15868806838989258,
+          "r_wrist_gain_m": 0.09868156909942627,
+          "root_disp_m": 0.013804571793375676,
+          "root_height_max_m": 0.9907413721084595,
+          "root_height_min_m": 0.9800796508789062,
+          "root_hips_coherence_max_m": 0.0
+        },
+        "ms": 103.696072,
+        "purpose_bar_pass": true,
+        "target_root": [
+          0.0010975045152008533,
+          0.9894610047340393,
+          0.002144686644896865,
+          0.0030237636528909206,
+          0.9999954104423523
+        ],
+        "tokens": 11
+      },
+      "turn": {
+        "gate_admitted": false,
+        "gate_reasons": [
+          "pose:bone-length-deviation"
+        ],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "4b9728add984e1ee4e2f504ef82da81196e674ea5a3af528be2fdef86c3870a7",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "9a6ec373fc98c19ffcf373193e2676c044cde55e919556619c397ca135505deb",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": 0.006474809683326744,
+          "canon17_sha256": "649c9ebaf53d13b2d0ce69b02f7f8ae1ae4dbffcbcd1f19ea1be2a55e5db0812",
+          "end_root_error_m": 0.012475725873569588,
+          "facing_alignment_start": -0.02162375529954427,
+          "frames": 38,
+          "heading_change_deg": 89.58443341964576,
+          "l_wrist_gain_m": -0.008332014083862305,
+          "lateral_m": -0.010893098518346038,
+          "max_root_excursion_m": 0.024151261895895004,
+          "max_step_m": 0.10585559904575348,
+          "mean_step_m": 0.015162588097155094,
+          "r_wrist_gain_last5_m": 0.1441330909729004,
+          "r_wrist_gain_m": 0.12514042854309082,
+          "root_disp_m": 0.012672125147965294,
+          "root_height_max_m": 0.9941683411598206,
+          "root_height_min_m": 0.9874413013458252,
+          "root_hips_coherence_max_m": 0.0
+        },
+        "ms": 108.397248,
+        "purpose_bar_pass": true,
+        "target_root": [
+          0.0,
+          0.9895250201225281,
+          0.0,
+          -1.0,
+          -1.2246468525851679e-16
+        ],
+        "tokens": 11
+      },
+      "walk": {
+        "gate_admitted": false,
+        "gate_reasons": [
+          "pose:bone-length-deviation",
+          "purpose:walk-bar-missed"
+        ],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "5448f5e01f56e9fb17b65b8a56c94aefd1b101653b018045c35730d4804fd251",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": 0.012685331179672948,
+          "canon17_sha256": "4e1916541e8fd860b47b1d88260035e332268c11731ee562a133dd04945235d6",
+          "end_root_error_m": 0.04237938003520947,
+          "facing_alignment_start": -0.06266443275257189,
+          "frames": 38,
+          "heading_change_deg": 1.8368564216543,
+          "l_wrist_gain_m": 0.12345552444458008,
+          "lateral_m": 0.5516806573283323,
+          "max_root_excursion_m": 0.5518264770507812,
+          "max_step_m": 0.0793791338801384,
+          "mean_step_m": 0.020141668617725372,
+          "r_wrist_gain_last5_m": 0.3153226375579834,
+          "r_wrist_gain_m": 0.21671545505523682,
+          "root_disp_m": 0.5518264811490643,
+          "root_height_max_m": 0.9918413758277893,
+          "root_height_min_m": 0.9543561935424805,
+          "root_hips_coherence_max_m": 0.0
+        },
+        "ms": 103.443036,
+        "purpose_bar_pass": false,
+        "target_root": [
+          0.6000000238418579,
+          0.9895250201225281,
+          1.9311462805420166e-17,
+          6.123234262925839e-17,
+          1.0
+        ],
+        "tokens": 11
+      },
+      "wave_raise": {
+        "gate_admitted": false,
+        "gate_reasons": [
+          "pose:bone-length-deviation"
+        ],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "17ad03f29d6ffd514d6b4c415f35f1c3f0bbfbc18b410eb07c36259050d31657",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "223f8af27bdf3d009ab7115dc5436d69dd0aee79e0d5d7a74a60c53b2733eeb4",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": 0.00544483627805811,
+          "canon17_sha256": "c72fd6e260f1496b36aa233802d66035f112bb89a4108c7bd8ff111ec06bf452",
+          "end_root_error_m": 0.010797093492653868,
+          "facing_alignment_start": -0.06360474477225112,
+          "frames": 38,
+          "heading_change_deg": 1.095890196563893,
+          "l_wrist_gain_m": 0.04875969886779785,
+          "lateral_m": -0.01274949259553172,
+          "max_root_excursion_m": 0.014338594861328602,
+          "max_step_m": 0.05720062181353569,
+          "mean_step_m": 0.009396083652973175,
+          "r_wrist_gain_last5_m": 0.6092841625213623,
+          "r_wrist_gain_m": 0.5592089891433716,
+          "root_disp_m": 0.013863470111713584,
+          "root_height_max_m": 0.9905298352241516,
+          "root_height_min_m": 0.9789373278617859,
+          "root_hips_coherence_max_m": 0.0
+        },
+        "ms": 105.317118,
+        "purpose_bar_pass": true,
+        "target_root": [
+          0.0,
+          0.9895250201225281,
+          0.0,
+          6.123234262925839e-17,
+          1.0
+        ],
+        "tokens": 11
+      }
+    },
+    "cgroup_memory_peak_bytes": null,
+    "chain": {
+      "gens": [
+        {
+          "along_heading_m": 0.012685331179672948,
+          "canon17_sha256": "4e1916541e8fd860b47b1d88260035e332268c11731ee562a133dd04945235d6",
+          "end_root_error_m": 0.04237938003520947,
+          "facing_alignment_start": -0.06266443275257189,
+          "frames": 38,
+          "heading_change_deg": 1.8368564216543,
+          "l_wrist_gain_m": 0.12345552444458008,
+          "lateral_m": 0.5516806573283323,
+          "max_root_excursion_m": 0.5518264770507812,
+          "max_step_m": 0.0793791338801384,
+          "mean_step_m": 0.020141668617725372,
+          "r_wrist_gain_last5_m": 0.3153226375579834,
+          "r_wrist_gain_m": 0.21671545505523682,
+          "root_disp_m": 0.5518264811490643,
+          "root_height_max_m": 0.9918413758277893,
+          "root_height_min_m": 0.9543561935424805,
+          "root_hips_coherence_max_m": 0.0
+        },
+        {
+          "along_heading_m": -0.05563201935997425,
+          "canon17_sha256": "502246297a0878d585993952881e0f0bc619319acbf381263f37325f843c8b83",
+          "end_root_error_m": 0.011170364008139774,
+          "facing_alignment_start": 0.09852256272174668,
+          "frames": 38,
+          "gate_admitted": false,
+          "gate_reasons": [
+            "pose:bone-length-deviation",
+            "purpose:walk-bar-missed"
+          ],
+          "heading_change_deg": 3.1066161459023363,
+          "input_hashes": {
+            "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+            "global_root_values": "87ce2077d0e2d50b3cbd56a09c3618e6e24c2881a5a13b2be04b1696c4d884ae",
+            "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+            "local_poses": "90e03ed374647ee1366f8542fe193346e7d42f662832afa806d99a97da700a6a",
+            "local_root_values": "7d488234bd1511fd015531fb13015ae64ae2d67bfb0ba638c5c36884ec8fe4fd"
+          },
+          "l_wrist_gain_m": -0.031760454177856445,
+          "lateral_m": 0.5673918406990608,
+          "max_root_excursion_m": 0.5701126401597643,
+          "max_step_m": 0.033173354375135,
+          "mean_step_m": 0.01616605091175225,
+          "r_wrist_gain_last5_m": 0.04424729347228995,
+          "r_wrist_gain_m": 0.01369321346282959,
+          "root_disp_m": 0.5701126401597644,
+          "root_height_max_m": 1.0205687284469604,
+          "root_height_min_m": 0.9944645166397095,
+          "root_hips_coherence_max_m": 0.0,
+          "seam_heading_jump_deg": -16.684432618332195,
+          "shared_end_root": [
+            1.1102150592045614,
+            0.9986106753349304,
+            0.237629936365097,
+            -0.9721806359940292,
+            0.23423238674070018
+          ],
+          "shared_start_root": [
+            0.5825635378792037,
+            0.9947606325149536,
+            0.02173113017809547,
+            -0.9580579203864771,
+            0.2865746345801365
+          ],
+          "tokens": 11
+        },
+        {
+          "along_heading_m": -0.020101003301339796,
+          "canon17_sha256": "3859a496e4e2c38fc76620d558c32daed9dc7a6e8f65264b1e003894b6421524",
+          "end_root_error_m": 0.016067088593932057,
+          "facing_alignment_start": 0.1845450560498519,
+          "frames": 38,
+          "gate_admitted": false,
+          "gate_reasons": [
+            "pose:bone-length-deviation",
+            "purpose:walk-bar-missed"
+          ],
+          "heading_change_deg": 1.7091865348302009,
+          "input_hashes": {
+            "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+            "global_root_values": "7327ce8c15653d5b8372c956fe012eed68e1117e22663d557897c355c865aee3",
+            "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+            "local_poses": "fa2a8577dfe910964bbe6961befa8b3b9a528b123f09ebbaa0e2ea45f8c5b5cc",
+            "local_root_values": "89253093a90a446a4dbc2ac91140579507bbb499c09e71a1b7db1db43ed49fb5"
+          },
+          "l_wrist_gain_m": -0.018087267875671387,
+          "lateral_m": 0.5705548205827795,
+          "max_root_excursion_m": 0.5709087962397918,
+          "max_step_m": 0.034665541607866196,
+          "mean_step_m": 0.016059605212165002,
+          "r_wrist_gain_last5_m": 0.05199079513549809,
+          "r_wrist_gain_m": 0.014272212982177734,
+          "root_disp_m": 0.5709087962397918,
+          "root_height_max_m": 1.0237841606140137,
+          "root_height_min_m": 0.9932798743247986,
+          "root_hips_coherence_max_m": 0.0,
+          "seam_heading_jump_deg": -4.13203698873754,
+          "shared_end_root": [
+            1.1794572826907088,
+            1.0085954666137695,
+            -0.021698478656444115,
+            -0.9952323464086966,
+            -0.09753243902333257
+          ],
+          "shared_start_root": [
+            0.6088525877240825,
+            1.0096532106399536,
+            -0.003066900462114432,
+            -0.9976986104208645,
+            -0.06780473998383958
+          ],
+          "tokens": 11
+        }
+      ],
+      "heading_drift_deg": 14.163810504682898,
+      "net_displacement_m": 1.6908032077077941,
+      "seams_m": [
+        0.10375612102686425,
+        0.06902315515759816
+      ],
+      "total_along_heading_m": -0.0630476914816411
+    },
+    "determinism": {
+      "walk": {
+        "exact_equal": true,
+        "first": "54eac1a21b30792ba5736be1c466db6bdb1c7320850e4b6b316892b9c7bdd17d",
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "5448f5e01f56e9fb17b65b8a56c94aefd1b101653b018045c35730d4804fd251",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "repeat": "54eac1a21b30792ba5736be1c466db6bdb1c7320850e4b6b316892b9c7bdd17d"
+      },
+      "wave_raise": {
+        "exact_equal": true,
+        "first": "674055917db82714bccc73c222ee0b2f122ce4981593c8bf49b4d2e6added3cc",
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "17ad03f29d6ffd514d6b4c415f35f1c3f0bbfbc18b410eb07c36259050d31657",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "223f8af27bdf3d009ab7115dc5436d69dd0aee79e0d5d7a74a60c53b2733eeb4",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "repeat": "674055917db82714bccc73c222ee0b2f122ce4981593c8bf49b4d2e6added3cc"
+      }
+    },
+    "diagnostic_arms": {
+      "B0_stage2d_near_replicate": {
+        "eligible": false,
+        "finite": false,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "c4893a38f8d5f081d129daf4cd8d2a12e236fb3087ccdff0a126e6255870b169",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "local_poses": "d784f704dc1beb5b6d69a6aa95f75ac096789473879813f4aaa699fcfe95b932",
+          "local_root_values": "acfb65b42b1d476dd01cae94d9d6b4cb0227cd25c24df6681169b06f3e3f7ce4"
+        },
+        "ms": 153.141347,
+        "sane": false,
+        "tokens": 6
+      },
+      "B1_heading_only": {
+        "eligible": false,
+        "finite": false,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "24d5aa3e1ee07cb47fc32e32461e99d04ad71fce00da35eca78ddac34e348914",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "local_poses": "d784f704dc1beb5b6d69a6aa95f75ac096789473879813f4aaa699fcfe95b932",
+          "local_root_values": "acfb65b42b1d476dd01cae94d9d6b4cb0227cd25c24df6681169b06f3e3f7ce4"
+        },
+        "ms": 145.509561,
+        "sane": false,
+        "tokens": 6
+      },
+      "B2_align_oldmask": {
+        "eligible": false,
+        "finite": false,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "b93354526e4c51f2f786b9d0b91cca32902bcfd73e1ce10afb5590801bf826ff",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "local_poses": "e9132133d2ab5e07faf727f80edca5655396b3cd5bd5444c3a8eda9a42c6f0a3",
+          "local_root_values": "3527864bf1fed1adc93e59fd1a8c8d130b9d872e65bd17cef48c53829ba15fac"
+        },
+        "ms": 101.507163,
+        "sane": false,
+        "tokens": 6
+      },
+      "B3_runtime_full": {
+        "eligible": true,
+        "finite": true,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "17ad03f29d6ffd514d6b4c415f35f1c3f0bbfbc18b410eb07c36259050d31657",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "ms": 104.582046,
+        "sane": true,
+        "tokens": 11
+      },
+      "B4_runtime_pose_masked": {
+        "eligible": true,
+        "finite": true,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "17ad03f29d6ffd514d6b4c415f35f1c3f0bbfbc18b410eb07c36259050d31657",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "754c0fb44e1e60d690ea2ad603dbc36d9bd79bc4a3a23a9251370d5f55deab9a",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "ms": 106.373645,
+        "sane": true,
+        "tokens": 11
+      },
+      "B5_degenerate_control": {
+        "eligible": false,
+        "finite": true,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "3800bad2b90b19f14658aaaed4bb2e9767860543d8074de48dbe9c57a3910981",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "local_poses": "4b0c957f85cbc01dbf9de48ae61f9e22234d642c5462b9a1a5c9b1d0f7597694",
+          "local_root_values": "0cd91e11848efb2e5da34a9159f2bb98477f0a6b2a8b8b29b823e6e9d8beeb57"
+        },
+        "ms": 104.999565,
+        "sane": false,
+        "tokens": 11
+      }
+    },
+    "dropped_soma_joints": [
+      "Spine2",
+      "Neck2",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftToeBase",
+      "RightToeBase"
+    ],
+    "gate_adversaries": {},
+    "gate_positive_control_clean_walk_admitted": false,
+    "load_seconds": 0.7117115289999987,
+    "max_ms": 153.141347,
+    "median_ms": 103.979973,
+    "numpy_version": "2.5.5",
+    "onnxruntime_version": "1.32.0",
+    "peak_rss_kib": 1325380,
+    "primary_encoding": "B3_runtime_full",
+    "runtime_alignment": {
+      "alignment_rotation_deg": 76.93234630591625,
+      "current_heading_deg": 13.067653694083747,
+      "desired_heading_deg": 90.0
+    },
+    "seed_input_hashes": {
+      "seed_child_sha256": "1918a92deb20530d107f6b786d947f167f5410bd6cee06ec96c045dfd6bbccfa",
+      "seed_root_xyz_sha256": "75aa88c65fc7145a3a20e20c6c5ed5503568ddeb5112693d28ecf1dd501f53f0",
+      "seed_rot6_col_sha256": "68f76104c1e43253e2c6b38019178ee5baa347cdc83d7968fb97f36bf5141a8b",
+      "seed_rot6_row_sha256": "145a44efc686015d8a601b464b6cf16ebd6f2770d0859fe2c03c033d24f0fea0"
+    },
+    "seed_sanity": {
+      "head_minus_ankle_median_m": 1.4862143993377686,
+      "min_segment_median_m": 0.08959811925888062,
+      "root_height_median_m": 0.9893749952316284,
+      "seed_frames": 4,
+      "sham_scaled01_admitted": false,
+      "sham_shuffled_admitted": false,
+      "sham_zero_admitted": false,
+      "source": "100STYLE Neutral_ID frames 300/302/304/306 CC BY 4.0"
+    },
+    "session_providers": [
+      "CPUExecutionProvider"
+    ],
+    "session_run_count": 15,
+    "timings_ms": [
+      153.141347,
+      145.509561,
+      101.507163,
+      104.582046,
+      106.373645,
+      104.999565,
+      103.696072,
+      103.443036,
+      108.397248,
+      105.317118,
+      102.611291,
+      101.301188,
+      103.806525,
+      103.792705,
+      103.979973
+    ],
+    "unknown_slots": [
+      "rotations-in-canon17",
+      "contact",
+      "phase",
+      "uncertainty",
+      "soma-proportions-vs-bvh",
+      "invented-joints",
+      "endpoint-correction-absent",
+      "identity",
+      "expression"
+    ],
+    "vm_swap_kib": 0
+  },
+  "reasons": [
+    "gate refused clean case stop: ['pose:bone-length-deviation']",
+    "purpose bar missed: walk {'frames': 38, 'root_disp_m': 0.5518264811490643, 'along_heading_m': 0.012685331179672948, 'lateral_m': 0.5516806573283323, 'heading_change_deg': 1.8368564216543, 'end_root_error_m': 0.04237938003520947, 'r_wrist_gain_m': 0.21671545505523682, 'l_wrist_gain_m': 0.12345552444458008, 'mean_step_m': 0.020141668617725372, 'max_step_m': 0.0793791338801384, 'canon17_sha256': '4e1916541e8fd860b47b1d88260035e332268c11731ee562a133dd04945235d6', 'root_hips_coherence_max_m': 0.0, 'root_height_min_m': 0.9543561935424805, 'root_height_max_m': 0.9918413758277893, 'max_root_excursion_m': 0.5518264770507812, 'r_wrist_gain_last5_m': 0.3153226375579834, 'facing_alignment_start': -0.06266443275257189}",
+    "gate refused clean case walk: ['pose:bone-length-deviation', 'purpose:walk-bar-missed']",
+    "gate refused clean case turn: ['pose:bone-length-deviation']",
+    "gate refused clean case wave_raise: ['pose:bone-length-deviation']",
+    "chain gen2 walk purpose bar missed",
+    "chain gen2 gate refused: ['pose:bone-length-deviation', 'purpose:walk-bar-missed']",
+    "chain seam gen2 jump 0.104 m > 0.10",
+    "chain gen3 walk purpose bar missed",
+    "chain gen3 gate refused: ['pose:bone-length-deviation', 'purpose:walk-bar-missed']",
+    "chain total along-heading -0.063 m < 1.0",
+    "gate adversaries VOID: clean walk not admitted (positive control)"
+  ],
+  "schema": "uai-servant-stage2e-ledger-v1",
+  "verdict": "FAIL-kept"
+}
