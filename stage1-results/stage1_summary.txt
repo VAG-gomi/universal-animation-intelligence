@@ -1,0 +1,4 @@
+Stage 1 MotionBricks CPU probe: FAIL
+ledger_sha256: 4ff1f23c0a050c0afacea4a97c30a1dd427532645ec075308022449419943ed8
+reasons: ['soma_n1 opset/sample_rate mismatch', 'wheel network delta unknown or over cap', 'model download skipped: earlier identity/cap failure']
+quality/acting/likeness: NOT_MEASURED; eye UNJUDGED/unspent

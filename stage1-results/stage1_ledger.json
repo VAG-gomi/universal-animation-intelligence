@@ -1,0 +1,144 @@
+{
+  "adapter_semantics": "UNTESTED (shape/finite/complete only)",
+  "asserted_by_construction": {
+    "gpu_used": false,
+    "money_spent": 0,
+    "sample_files_downloaded": 0
+  },
+  "attribution": "Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement.",
+  "download": {
+    "docs_artefact_bytes": 134102,
+    "docs_network_rx_delta": 459820,
+    "files": {
+      "LICENSE": {
+        "bytes": 34215,
+        "git_blob": "f6083b8e8a68bc9274a066ef2989f28225b6c5fc",
+        "sha256": "94571f8dc8a121eff4e57add70ee015ae2878f7a8bc464f35f7dc8ff6897e1a1"
+      },
+      "docs/onnx_inference.md": {
+        "bytes": 8766,
+        "git_blob": "727c03e2c5d655cf47f49516f6a45350d6448bc6",
+        "sha256": "ffbf6f49d343b694706482341a4e48d5a189867977ec72bd5ca87fc825eef065"
+      },
+      "docs/soma_model.md": {
+        "bytes": 21565,
+        "git_blob": "58ada3d21be6b305a2101fa4b7cd87940c126b3f",
+        "sha256": "7317ec560a715935fbe8dda3655f986968e61892cd6b3f02103b267ff77503ce"
+      },
+      "motionbricks/assets/onnx/LICENSE.md": {
+        "bytes": 547,
+        "git_blob": "6b4344cc391a184564be0e9be387bc40de091c5f",
+        "sha256": "76c05aa5f17327631284b865bf71d4b61d8aadd6737b6cc24c33752641f2ee71"
+      },
+      "motionbricks/assets/onnx/soma/soma_n1.json": {
+        "bytes": 2061,
+        "git_blob": "0c3273df2e750fdc2b48f1a4946888c233c94437",
+        "sha256": "ed41ab5bf481383fa46bdf0322b0c1b96426973e5038b731bc31276121051aaa"
+      }
+    },
+    "licence_pdf": {
+      "bytes": 66814,
+      "release_date_provenance": "URL/filename (2026-04-02), absent in PDF text",
+      "sha256": "679cc672f7c10322db9426b1e0f4b1dc48148438e3c9e9133228ab13c00ec13c",
+      "version": "March 9, 2026"
+    },
+    "model_downloaded": false,
+    "model_pointer": {
+      "bytes": 134,
+      "git_blob": "3d087b291e100a1b3990ad0bec86844822181f77"
+    },
+    "notice_status": {
+      "NOTICE": 404,
+      "NOTICE.txt": 404,
+      "motionbricks/assets/onnx/NOTICE": 404,
+      "motionbricks/assets/onnx/NOTICE.txt": 404,
+      "motionbricks/assets/onnx/soma/NOTICE": 404,
+      "motionbricks/assets/onnx/soma/NOTICE.txt": 404
+    },
+    "pip_check_returncode": 0,
+    "pip_download_returncode": 0,
+    "pip_install_returncode": 0,
+    "soma_joint_names": [
+      "Hips",
+      "Spine1",
+      "Spine2",
+      "Chest",
+      "Neck1",
+      "Neck2",
+      "Head",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftLeg",
+      "LeftShin",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightLeg",
+      "RightShin",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "total_artefact_bytes": 44166614,
+    "total_network_rx_delta": 92957530,
+    "wheel_artefact_bytes": 44032512,
+    "wheel_network_rx_delta": 92497592,
+    "wheels": {
+      "flatbuffers-26.12.11-py3-none-any.whl": 30962,
+      "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": 15720599,
+      "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": 27780211,
+      "packaging-26.4-py3-none-any.whl": 140049,
+      "protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl": 360691
+    },
+    "workdir_disk_bytes": 203934248
+  },
+  "elapsed_seconds": 8.12,
+  "eye": "UNJUDGED/unspent",
+  "gate_refusal": "UNTESTED",
+  "identity": {
+    "GITHUB_REF": "refs/heads/main",
+    "GITHUB_REPOSITORY": "VAG-gomi/universal-animation-intelligence",
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "51971512753",
+    "GITHUB_SHA": "b88912be9f37d3ab3952bab55f3c830c3c29bd0e",
+    "GITHUB_WORKFLOW": "UAI servant Stage 1 MotionBricks CPU test",
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "MemAvailable": 15429516,
+    "MemTotal": 16367500,
+    "RUNNER_ARCH": "X64",
+    "RUNNER_OS": "Linux",
+    "cpu_count_affinity": 4,
+    "cpu_flags_sha256": "0148c3ca4974243bcb1d072dddd9ab38d5fb1c93854b2019cde322058cfde00e",
+    "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.16"
+  },
+  "ledger_sha256": "4ff1f23c0a050c0afacea4a97c30a1dd427532645ec075308022449419943ed8",
+  "model": {
+    "bytes": 380327058,
+    "path": "motionbricks/assets/onnx/soma/mmm_v6_soma_fp16.onnx",
+    "pointer_blob": "3d087b291e100a1b3990ad0bec86844822181f77",
+    "sha256": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef"
+  },
+  "motionbricks_quality": "NOT_MEASURED",
+  "pinned_commit": "54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+  "reasons": [
+    "soma_n1 opset/sample_rate mismatch",
+    "wheel network delta unknown or over cap",
+    "model download skipped: earlier identity/cap failure"
+  ],
+  "schema": "uai-servant-stage1-ledger-v1",
+  "verdict": "FAIL"
+}
