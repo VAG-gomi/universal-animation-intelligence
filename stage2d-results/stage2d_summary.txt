@@ -1,0 +1,5 @@
+Stage 2d MotionBricks servant probe: FAIL-kept
+ledger_sha256: 01df3e1b44b26ee4b991c2851c639bc42578b9d3c30dfb9d07ea0537c817cfda
+reasons: ['no primary arm eligible (finite+tokens11+sane) among A6/A7/A1/A2']
+attribution: Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement. Seed: The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022), CC BY 4.0, changes FK/SOMA mapping.
+quality/acting/likeness: NOT_MEASURED; eye UNJUDGED/unspent
