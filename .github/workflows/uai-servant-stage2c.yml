@@ -122,7 +122,7 @@ jobs:
               sys.exit("root Stage 2b script hash mismatch")
           if ledger.get("pinned_commit") != "54fc563aeaaf819a753d72cc9fdc6713989cdd43":
               sys.exit("pinned commit mismatch")
-          if ledger.get("model", {}).get("sha256") != "ef911fe44e1cba984075d413b940f95a388104b6186e82c15dca007f2df654c6":
+          if ledger.get("model", {}).get("sha256") != "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef":
               sys.exit("model sha256 mismatch")
           reasons = ledger.get("reasons", ["missing"])
           verdict = ledger.get("verdict")
