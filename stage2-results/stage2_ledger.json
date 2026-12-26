@@ -1,0 +1,349 @@
+{
+  "adapter_semantics": "canon17 positions only; rotations/contact/phase/identity UNKNOWN",
+  "asserted_by_construction": {
+    "gpu_used": false,
+    "money_spent": 0,
+    "sample_files_downloaded": 0
+  },
+  "attribution": "Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement.",
+  "download": {
+    "docs_artefact_bytes": 134102,
+    "docs_network_rx_delta": 450438,
+    "files": {
+      "LICENSE": {
+        "bytes": 34215,
+        "git_blob": "f6083b8e8a68bc9274a066ef2989f28225b6c5fc",
+        "sha256": "94571f8dc8a121eff4e57add70ee015ae2878f7a8bc464f35f7dc8ff6897e1a1"
+      },
+      "docs/onnx_inference.md": {
+        "bytes": 8766,
+        "git_blob": "727c03e2c5d655cf47f49516f6a45350d6448bc6",
+        "sha256": "ffbf6f49d343b694706482341a4e48d5a189867977ec72bd5ca87fc825eef065"
+      },
+      "docs/soma_model.md": {
+        "bytes": 21565,
+        "git_blob": "58ada3d21be6b305a2101fa4b7cd87940c126b3f",
+        "sha256": "7317ec560a715935fbe8dda3655f986968e61892cd6b3f02103b267ff77503ce"
+      },
+      "motionbricks/assets/onnx/LICENSE.md": {
+        "bytes": 547,
+        "git_blob": "6b4344cc391a184564be0e9be387bc40de091c5f",
+        "sha256": "76c05aa5f17327631284b865bf71d4b61d8aadd6737b6cc24c33752641f2ee71"
+      },
+      "motionbricks/assets/onnx/soma/soma_n1.json": {
+        "bytes": 2061,
+        "git_blob": "0c3273df2e750fdc2b48f1a4946888c233c94437",
+        "sha256": "ed41ab5bf481383fa46bdf0322b0c1b96426973e5038b731bc31276121051aaa"
+      }
+    },
+    "licence_pdf": {
+      "bytes": 66814,
+      "release_date_provenance": "URL/filename (2026-04-02), absent in PDF text",
+      "sha256": "679cc672f7c10322db9426b1e0f4b1dc48148438e3c9e9133228ab13c00ec13c",
+      "version": "March 9, 2026"
+    },
+    "model_artefact_bytes": 380327058,
+    "model_downloaded": true,
+    "model_network_rx_delta": 782752536,
+    "model_pointer": {
+      "bytes": 134,
+      "git_blob": "3d087b291e100a1b3990ad0bec86844822181f77"
+    },
+    "model_sha256_got": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef",
+    "notice_status": {
+      "NOTICE": 404,
+      "NOTICE.txt": 404,
+      "motionbricks/assets/onnx/NOTICE": 404,
+      "motionbricks/assets/onnx/NOTICE.txt": 404,
+      "motionbricks/assets/onnx/soma/NOTICE": 404,
+      "motionbricks/assets/onnx/soma/NOTICE.txt": 404
+    },
+    "pip_check_returncode": 0,
+    "pip_download_returncode": 0,
+    "pip_install_returncode": 0,
+    "soma_interface_actual": {
+      "batch_size": 1,
+      "context_frames": 4,
+      "frames_per_token": 4,
+      "max_pred_tokens": 16,
+      "min_pred_tokens": 6,
+      "name": "mmm_v6_soma_fp32",
+      "onnx_filename": "mmm_v6_soma_fp32.onnx",
+      "onnx_opset": 17,
+      "precision_variants": {
+        "fp16": {
+          "name": "mmm_v6_soma_fp16",
+          "onnx_filename": "mmm_v6_soma_fp16.onnx"
+        }
+      },
+      "sample_rate": 30.0,
+      "schema_version": 1,
+      "target_capacity": 4
+    },
+    "soma_joint_names": [
+      "Hips",
+      "Spine1",
+      "Spine2",
+      "Chest",
+      "Neck1",
+      "Neck2",
+      "Head",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftLeg",
+      "LeftShin",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightLeg",
+      "RightShin",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "soma_tensor_specs_actual": [
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "global_root_values",
+        "shape": [
+          1,
+          8,
+          5
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_global_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_root_values",
+        "shape": [
+          1,
+          8,
+          4
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_poses",
+        "shape": [
+          1,
+          8,
+          267
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_poses",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "allowed_pred_num_tokens",
+        "shape": [
+          1,
+          11
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "output",
+        "name": "pred_global_motions",
+        "shape": [
+          1,
+          64,
+          366
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "output",
+        "name": "pred_num_tokens",
+        "shape": [
+          1
+        ]
+      }
+    ],
+    "total_artefact_bytes": 424493672,
+    "total_network_rx_delta": 875767646,
+    "wheel_artefact_bytes": 44032512,
+    "wheel_network_rx_delta": 92557304,
+    "wheels": {
+      "flatbuffers-26.12.11-py3-none-any.whl": 30962,
+      "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": 15720599,
+      "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": 27780211,
+      "packaging-26.4-py3-none-any.whl": 140049,
+      "protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl": 360691
+    },
+    "workdir_disk_bytes": 584261306
+  },
+  "download_instrument": "artefact bytes + frozen hashes barred; streaming caps on docs/model fetches; wheels bounded post-hoc by hash/exact-set/exact-total; pip metadata and total network not byte-capped; whole-interface network rx delta diagnostic only (unattributable runner traffic)",
+  "elapsed_seconds_child": 1.244,
+  "elapsed_seconds_total": 14.976,
+  "eye": "UNJUDGED/unspent",
+  "gate_refusal": "declared gate v0 fitted thresholds, purpose-relative cases in this run only; property gate FAIL bounds travel",
+  "identity": {
+    "GITHUB_REF": "refs/heads/main",
+    "GITHUB_REPOSITORY": "VAG-gomi/universal-animation-intelligence",
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "51996683642",
+    "GITHUB_SHA": "a3e53684d06f093697128e9c75cb773540d6dec5",
+    "GITHUB_WORKFLOW": "UAI servant Stage 2 MotionBricks seed-transform test",
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "MemAvailable": 15419332,
+    "MemTotal": 16367500,
+    "RUNNER_ARCH": "X64",
+    "RUNNER_OS": "Linux",
+    "cpu_count_affinity": 4,
+    "cpu_flags_sha256": "0148c3ca4974243bcb1d072dddd9ab38d5fb1c93854b2019cde322058cfde00e",
+    "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.16"
+  },
+  "ledger_sha256": "eb57e505735a050c1b7689b6085ded65c2c549a68075c7d3a02f21f710d0487d",
+  "model": {
+    "bytes": 380327058,
+    "path": "motionbricks/assets/onnx/soma/mmm_v6_soma_fp16.onnx",
+    "pointer_blob": "3d087b291e100a1b3990ad0bec86844822181f77",
+    "sha256": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef"
+  },
+  "motionbricks_quality": "endpoint purpose metrics only; acting/hello/likeness NOT_MEASURED",
+  "pinned_commit": "54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+  "probe": {
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "canon_from_soma": {
+      "chest": "Chest",
+      "head": "Head",
+      "hips": "Hips",
+      "l_ankle": "LeftFoot",
+      "l_elbow": "LeftForeArm",
+      "l_hip": "LeftLeg",
+      "l_knee": "LeftShin",
+      "l_shoulder": "LeftArm",
+      "l_wrist": "LeftHand",
+      "neck": "Neck1",
+      "r_ankle": "RightFoot",
+      "r_elbow": "RightForeArm",
+      "r_hip": "RightLeg",
+      "r_knee": "RightShin",
+      "r_shoulder": "RightArm",
+      "r_wrist": "RightHand",
+      "spine": "Spine1"
+    },
+    "cases": {},
+    "cgroup_memory_peak_bytes": null,
+    "chain": {
+      "gens": [],
+      "seams_m": []
+    },
+    "determinism": {},
+    "dropped_soma_joints": [
+      "Spine2",
+      "Neck2",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftToeBase",
+      "RightToeBase"
+    ],
+    "gate_adversaries": {},
+    "gate_positive_control_clean_walk_admitted": false,
+    "load_seconds": 0.5993793310000015,
+    "max_ms": 120.034712,
+    "median_ms": 71.291461,
+    "numpy_version": "2.5.5",
+    "onnxruntime_version": "1.32.0",
+    "peak_rss_kib": 1318656,
+    "seed_input_hashes": {
+      "allowed_pred_num_tokens": "0947b8f989d3af5236101b1ab940d345a6d57e55a840f8aa5d6770e69bd85679",
+      "global_root_values": "3800bad2b90b19f14658aaaed4bb2e9767860543d8074de48dbe9c57a3910981",
+      "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+      "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+      "has_local_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+      "local_poses": "4b0c957f85cbc01dbf9de48ae61f9e22234d642c5462b9a1a5c9b1d0f7597694",
+      "local_root_values": "0cd91e11848efb2e5da34a9159f2bb98477f0a6b2a8b8b29b823e6e9d8beeb57"
+    },
+    "seed_sanity": {
+      "head_minus_ankle_median_m": 0.08535697311162949,
+      "min_segment_median_m": 0.0756283551454544,
+      "root_height_median_m": 0.7671419978141785,
+      "tokens": 16,
+      "trimmed_frames": 58
+    },
+    "session_providers": [
+      "CPUExecutionProvider"
+    ],
+    "session_run_count": 5,
+    "timings_ms": [
+      120.034712,
+      109.291855,
+      70.423804,
+      71.291461,
+      71.072291
+    ],
+    "unknown_slots": [
+      "rotations-in-canon17",
+      "contact",
+      "phase",
+      "uncertainty",
+      "local_root_semantics",
+      "identity",
+      "expression"
+    ],
+    "vm_swap_kib": 0
+  },
+  "reasons": [
+    "seed pose height 0.085 m outside 0.8..2.2 (not a body)",
+    "stop pred not finite in generated frames",
+    "walk pred not finite in generated frames",
+    "turn pred not finite in generated frames",
+    "wave_raise pred not finite in generated frames",
+    "gate adversaries VOID: clean walk not admitted (positive control)"
+  ],
+  "schema": "uai-servant-stage2-ledger-v1",
+  "verdict": "FAIL-kept"
+}

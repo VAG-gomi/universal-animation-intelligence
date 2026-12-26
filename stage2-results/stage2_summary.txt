@@ -1,0 +1,5 @@
+Stage 2 MotionBricks servant probe: FAIL-kept
+ledger_sha256: eb57e505735a050c1b7689b6085ded65c2c549a68075c7d3a02f21f710d0487d
+reasons: ['seed pose height 0.085 m outside 0.8..2.2 (not a body)', 'stop pred not finite in generated frames', 'walk pred not finite in generated frames', 'turn pred not finite in generated frames', 'wave_raise pred not finite in generated frames', 'gate adversaries VOID: clean walk not admitted (positive control)']
+attribution: Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement.
+quality/acting/likeness: NOT_MEASURED; eye UNJUDGED/unspent
