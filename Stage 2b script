@@ -1,0 +1,1142 @@
+#!/usr/bin/env python3
+"""Stage 2b MotionBricks servant probe: seed-transform + chain + gate v0.
+
+Lawful 100STYLE CC BY seed pose (T-pose hold), UAI target transforms
+(stop/walk/turn/wave_raise), 3-generation walk chaining, declared
+fitted gate v0 adversaries. Servant track only; not acting/hello.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import math
+import os
+import platform
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+PINNED_COMMIT = "54fc563aeaaf819a753d72cc9fdc6713989cdd43"
+MODEL_PATH = "motionbricks/assets/onnx/soma/mmm_v6_soma_fp16.onnx"
+MODEL_BYTES = 380_327_058
+MODEL_SHA256 = "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef"
+MODEL_POINTER_BLOB = "3d087b291e100a1b3990ad0bec86844822181f77"
+
+# path -> (git blob sha1, exact bytes or None when only blob identity is frozen)
+SMALL_FILES = {
+    "motionbricks/assets/onnx/soma/soma_n1.json": (
+        "0c3273df2e750fdc2b48f1a4946888c233c94437", 2061),
+    "motionbricks/assets/onnx/LICENSE.md": (
+        "6b4344cc391a184564be0e9be387bc40de091c5f", 547),
+    "LICENSE": ("f6083b8e8a68bc9274a066ef2989f28225b6c5fc", None),
+    "docs/soma_model.md": ("58ada3d21be6b305a2101fa4b7cd87940c126b3f", 21565),
+    "docs/onnx_inference.md": ("727c03e2c5d655cf47f49516f6a45350d6448bc6", 8766),
+}
+NOTICE_PATHS = [
+    "NOTICE", "NOTICE.txt",
+    "motionbricks/assets/onnx/NOTICE",
+    "motionbricks/assets/onnx/NOTICE.txt",
+    "motionbricks/assets/onnx/soma/NOTICE",
+    "motionbricks/assets/onnx/soma/NOTICE.txt",
+]
+LICENCE_PDF_URL = (
+    "https://www.nvidia.com/content/dam/en-zz/Solutions/license-agreements/"
+    "enterprise-services/nvidia-open-model-agreement-2026-04-02.pdf"
+)
+LICENCE_PDF_BYTES = 66_814
+LICENCE_PDF_SHA256 = "679cc672f7c10322db9426b1e0f4b1dc48148438e3c9e9133228ab13c00ec13c"
+ATTRIBUTION_100STYLE = "The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ changes: FK, SOMA30 mapping, root-normalised, 4 seed frames embedded"
+ATTRIBUTION = "Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement."
+
+REQUIREMENTS = """\
+onnxruntime==1.32.0 --hash=sha256:99e1074c4b2197accd5073052a465361be17b89c093b8ffb6e6bd8f986c52df8
+numpy==2.5.5 --hash=sha256:704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507
+flatbuffers==26.12.11 --hash=sha256:d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3
+packaging==26.4 --hash=sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2
+protobuf==7.37.1 --hash=sha256:bd78ca54d30a0569dafd4230d20891906145c06a98343e83bf71b186fca81417
+"""
+WHEEL_FILES = {
+    "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": 27_780_211,
+    "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": 15_720_599,
+    "flatbuffers-26.12.11-py3-none-any.whl": None,   # displayed 31.0 kB; hash frozen
+    "packaging-26.4-py3-none-any.whl": 140_049,
+    "protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl": None,  # displayed 360.7 kB
+}
+
+MIB = 1024 * 1024
+CAP_MODEL = 400 * MIB
+CAP_WHEELS = 60 * MIB
+CAP_DOCS = 10 * MIB
+CAP_TOTAL = 470 * MIB
+BAR_MEDIAN_MS = 500.0
+BAR_MAX_MS = 2000.0
+BAR_LOAD_S = 120.0
+BAR_PEAK_RSS_KIB = 6 * 1024 * 1024
+SEED = 20261225
+
+SOMA_JOINTS = [
+    "Hips", "Spine1", "Spine2", "Chest", "Neck1", "Neck2", "Head", "Jaw",
+    "LeftEye", "RightEye", "LeftShoulder", "LeftArm", "LeftForeArm",
+    "LeftHand", "LeftHandThumbEnd", "LeftHandMiddleEnd", "RightShoulder",
+    "RightArm", "RightForeArm", "RightHand", "RightHandThumbEnd",
+    "RightHandMiddleEnd", "LeftLeg", "LeftShin", "LeftFoot", "LeftToeBase",
+    "RightLeg", "RightShin", "RightFoot", "RightToeBase",
+]
+CANON17 = [
+    "hips", "spine", "chest", "neck", "head", "l_shoulder", "l_elbow",
+    "l_wrist", "r_shoulder", "r_elbow", "r_wrist", "l_hip", "l_knee",
+    "l_ankle", "r_hip", "r_knee", "r_ankle",
+]
+CANON_FROM_SOMA = {
+    "hips": "Hips", "spine": "Spine1", "chest": "Chest", "neck": "Neck1",
+    "head": "Head", "l_shoulder": "LeftArm", "l_elbow": "LeftForeArm",
+    "l_wrist": "LeftHand", "r_shoulder": "RightArm",
+    "r_elbow": "RightForeArm", "r_wrist": "RightHand",
+    "l_hip": "LeftLeg", "l_knee": "LeftShin", "l_ankle": "LeftFoot",
+    "r_hip": "RightLeg", "r_knee": "RightShin", "r_ankle": "RightFoot",
+}
+DROPPED_SOMA = [j for j in SOMA_JOINTS if j not in CANON_FROM_SOMA.values()]
+
+OUTDIR = Path(os.environ.get("STAGE2B_OUTDIR", "stage2b-output"))
+WORKDIR = Path(os.environ.get("STAGE2B_WORKDIR", "stage2b-work"))
+LEDGER: dict = {
+    "schema": "uai-servant-stage2b-ledger-v1",
+    "verdict": "FAIL-kept",
+    "reasons": [],
+    "attribution": ATTRIBUTION + " " + ATTRIBUTION_100STYLE,
+    "pinned_commit": PINNED_COMMIT,
+    "model": {"path": MODEL_PATH, "bytes": MODEL_BYTES, "sha256": MODEL_SHA256,
+              "pointer_blob": MODEL_POINTER_BLOB},
+    "asserted_by_construction": {"sample_files_downloaded": 0, "gpu_used": False, "money_spent": 0},
+    "eye": "UNJUDGED/unspent",
+    "motionbricks_quality": "endpoint purpose metrics only; acting/hello/likeness NOT_MEASURED",
+    "adapter_semantics": "canon17 positions only; rotations/contact/phase/identity UNKNOWN",
+    "gate_refusal": "declared gate v0 fitted thresholds, purpose-relative cases in this run only; property gate FAIL bounds travel",
+    "download_instrument": "artefact bytes + frozen hashes barred; streaming caps on docs/model fetches; wheels bounded post-hoc by hash/exact-set/exact-total; pip metadata and total network not byte-capped; whole-interface network rx delta diagnostic only (unattributable runner traffic)",
+}
+REASONS: list[str] = LEDGER["reasons"]
+
+
+def fail(reason: str) -> None:
+    if reason not in REASONS:
+        REASONS.append(reason)
+
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def git_blob_sha1(data: bytes) -> str:
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def net_rx_bytes() -> int | None:
+    try:
+        total = 0
+        for line in Path("/proc/net/dev").read_text().splitlines()[2:]:
+            name, rest = line.split(":", 1)
+            if name.strip() == "lo":
+                continue
+            total += int(rest.split()[0])
+        return total
+    except Exception:
+        return None
+
+
+def proc_status_kib(key: str) -> int | None:
+    try:
+        for line in Path("/proc/self/status").read_text().splitlines():
+            if line.startswith(key + ":"):
+                return int(line.split()[1])
+    except Exception:
+        pass
+    return None
+
+
+def cgroup_peak() -> int | None:
+    for p in ("/sys/fs/cgroup/memory.peak", "/sys/fs/cgroup/memory/memory.max_usage_in_bytes"):
+        try:
+            return int(Path(p).read_text().strip())
+        except Exception:
+            continue
+    return None
+
+
+DEADLINE = time.monotonic() + 17 * 60  # inside 20-min job timeout
+ALLOWED_HOSTS = {"raw.githubusercontent.com", "media.githubusercontent.com",
+                 "www.nvidia.com", "pypi.org", "files.pythonhosted.org"}
+
+
+def remaining_timeout(cap: float) -> float:
+    left = DEADLINE - time.monotonic()
+    if left <= 5:
+        raise RuntimeError("global 17-minute deadline exceeded")
+    return min(cap, left)
+
+
+class _HostGuard(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        host = urllib.parse.urlparse(newurl).hostname or ""
+        if host not in ALLOWED_HOSTS and not host.endswith(".githubusercontent.com"):
+            raise RuntimeError(f"redirect host not allowlisted: {host}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_OPENER = urllib.request.build_opener(_HostGuard)
+
+
+def fetch(url: str, dest: Path, max_bytes: int) -> bytes:
+    """Stream to disk with incremental hash; returns bytes only for small
+    files (model caller uses size/hash from disk, data discarded)."""
+    host = urllib.parse.urlparse(url).hostname or ""
+    if host not in ALLOWED_HOSTS and not host.endswith(".githubusercontent.com"):
+        raise RuntimeError(f"host not allowlisted: {host}")
+    req = urllib.request.Request(url, headers={"User-Agent": "uai-stage1b-probe"})
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    total = 0
+    with _OPENER.open(req, timeout=remaining_timeout(120)) as resp, open(dest, "wb") as fh:
+        while True:
+            chunk = resp.read(1024 * 1024)
+            if not chunk:
+                break
+            total += len(chunk)
+            if total > max_bytes:
+                raise RuntimeError(f"download exceeds cap: {url}")
+            fh.write(chunk)
+    return dest.read_bytes() if total <= 2 * MIB else b""
+
+
+def head_status(url: str) -> int:
+    req = urllib.request.Request(url, method="HEAD",
+                                 headers={"User-Agent": "uai-stage1b-probe"})
+    try:
+        with _OPENER.open(req, timeout=remaining_timeout(30)) as resp:
+            return int(resp.status)
+    except urllib.error.HTTPError as exc:
+        return int(exc.code)
+
+
+def raw_url(path: str) -> str:
+    return f"https://raw.githubusercontent.com/NVlabs/motionbricks/{PINNED_COMMIT}/{path}"
+
+
+PARTIAL_DOWNLOAD_INFO: dict = {}
+
+
+def download_phase() -> dict:
+    """Exact allowlist only. No clone, no samples, no G1, no FP32."""
+    info: dict = {"files": {}, "notice_status": {}}
+    PARTIAL_DOWNLOAD_INFO.clear(); PARTIAL_DOWNLOAD_INFO.update(info)
+    info = PARTIAL_DOWNLOAD_INFO
+    rx0 = net_rx_bytes()
+    rx_docs0 = rx0
+
+    # Docs/licences/small files first: identity before the big model pull.
+    docs_bytes = 0
+    for path, (blob, size) in SMALL_FILES.items():
+        data = fetch(raw_url(path), WORKDIR / path, CAP_DOCS - docs_bytes)
+        docs_bytes += len(data)
+        got_blob = git_blob_sha1(data)
+        info["files"][path] = {"bytes": len(data), "git_blob": got_blob,
+                               "sha256": sha256_bytes(data)}
+        if got_blob != blob:
+            fail(f"blob mismatch {path}")
+        if size is not None and len(data) != size:
+            fail(f"size mismatch {path}: {len(data)} != {size}")
+    pdf = fetch(LICENCE_PDF_URL, WORKDIR / "nvidia-open-model-agreement.pdf", CAP_DOCS - docs_bytes)
+    docs_bytes += len(pdf)
+    info["licence_pdf"] = {"bytes": len(pdf), "sha256": sha256_bytes(pdf),
+                           "version": "March 9, 2026",
+                           "release_date_provenance": "URL/filename (2026-04-02), absent in PDF text"}
+    if len(pdf) != LICENCE_PDF_BYTES or sha256_bytes(pdf) != LICENCE_PDF_SHA256:
+        fail("licence PDF identity mismatch")
+    for path in NOTICE_PATHS:
+        status = head_status(raw_url(path))
+        info["notice_status"][path] = status
+        if status != 404:
+            fail(f"NOTICE check not 404: {path} -> {status} (re-rule before proceeding)")
+    # Pointer identity: raw model path returns the 134-byte LFS pointer.
+    pointer = fetch(raw_url(MODEL_PATH), WORKDIR / "model_pointer.txt",
+                    CAP_DOCS - docs_bytes)
+    docs_bytes += len(pointer)
+    info["model_pointer"] = {"bytes": len(pointer), "git_blob": git_blob_sha1(pointer)}
+    if git_blob_sha1(pointer) != MODEL_POINTER_BLOB:
+        fail("model LFS pointer blob mismatch")
+    if MODEL_SHA256.encode() not in pointer or str(MODEL_BYTES).encode() not in pointer:
+        fail("model LFS pointer oid/size mismatch")
+    if docs_bytes > CAP_DOCS:
+        fail(f"docs bytes {docs_bytes} > cap {CAP_DOCS}")
+    if docs_bytes != 134_102:
+        fail(f"docs artefact {docs_bytes} != frozen 134102")
+    info["docs_artefact_bytes"] = docs_bytes
+    rx_docs1 = net_rx_bytes()
+    info["docs_network_rx_delta"] = None if None in (rx_docs0, rx_docs1) else rx_docs1 - rx_docs0
+    # Network rx delta is diagnostic only (Stage 1b culprit fix): whole-
+    # interface counters include unrelated runner traffic/retransmission
+    # and cannot attribute bytes to this script. Artefact bytes, frozen
+    # hashes, and per-fetch streaming caps are the barred instrument.
+
+    # Verify soma_n1.json interface identity before model download.
+    soma = json.loads((WORKDIR / "motionbricks/assets/onnx/soma/soma_n1.json").read_text())
+    info["soma_joint_names"] = soma.get("joint_names")
+    # Actual pinned interface (primary source read 2026-12-26, blob
+    # 0c3273df...): key is onnx_opset (not opset); sample_rate is 30.0.
+    # Stage 1 failed on the wrong key name. Record actuals either way.
+    info["soma_interface_actual"] = {
+        k: soma.get(k) for k in (
+            "schema_version", "name", "onnx_filename", "precision_variants",
+            "onnx_opset", "batch_size", "sample_rate", "frames_per_token",
+            "min_pred_tokens", "max_pred_tokens", "context_frames",
+            "target_capacity")}
+    info["soma_tensor_specs_actual"] = soma.get("tensor_specs")
+    # Barred fields are load-bearing only; name/filename/variants are
+    # recorded above but not barred (transcription there must not burn
+    # the attempt). Blob hash already pins the whole file identity.
+    expected_interface = {
+        "schema_version": 1, "onnx_opset": 17, "batch_size": 1,
+        "sample_rate": 30.0, "frames_per_token": 4, "min_pred_tokens": 6,
+        "max_pred_tokens": 16, "context_frames": 4, "target_capacity": 4}
+    barred_actual = {k: soma.get(k) for k in expected_interface}
+    if barred_actual != expected_interface:
+        fail(f"soma_n1 interface mismatch actual={barred_actual}")
+    expected_specs = [
+        ("global_root_values", "input", [1, 8, 5], "float32"),
+        ("has_global_root_values", "input", [1, 8], "int32"),
+        ("local_root_values", "input", [1, 8, 4], "float32"),
+        ("has_local_root_values", "input", [1, 8], "int32"),
+        ("local_poses", "input", [1, 8, 267], "float32"),
+        ("has_local_poses", "input", [1, 8], "int32"),
+        ("allowed_pred_num_tokens", "input", [1, 11], "int32"),
+        ("pred_global_motions", "output", [1, 64, 366], "float32"),
+        ("pred_num_tokens", "output", [1], "int32")]
+    got_specs = [(t.get("name"), t.get("mode"), t.get("shape"), t.get("dtype"))
+                 for t in soma.get("tensor_specs", []) if isinstance(t, dict)]
+    if got_specs != expected_specs:
+        fail(f"soma_n1 tensor_specs mismatch actual={got_specs}")
+    if soma.get("joint_names") != SOMA_JOINTS:
+        fail("soma_n1 joint_names mismatch frozen SOMA30")
+    lic = (WORKDIR / "motionbricks/assets/onnx/LICENSE.md").read_text()
+    if ATTRIBUTION not in lic:
+        fail("ONNX LICENSE.md attribution sentence missing")
+    if REASONS:
+        fail("wheel+model download skipped: earlier identity/NOTICE/cap failure")
+        info["model_downloaded"] = False
+        info["wheel_artefact_bytes"] = 0
+        info["total_artefact_bytes"] = docs_bytes
+        rx1 = net_rx_bytes()
+        info["total_network_rx_delta"] = None if None in (rx0, rx1) else rx1 - rx0
+        info["workdir_disk_bytes"] = sum(
+            q.stat().st_size for q in WORKDIR.rglob("*") if q.is_file())
+        return info
+
+    # Wheels: pip download with frozen hashes, then offline install.
+    req_file = WORKDIR / "requirements.txt"
+    req_file.write_text(REQUIREMENTS)
+    wheelhouse = WORKDIR / "wheelhouse"
+    wheelhouse.mkdir(parents=True, exist_ok=True)
+    rx_w0 = net_rx_bytes()
+    dl = subprocess.run(
+        [sys.executable, "-m", "pip", "download", "--index-url", "https://pypi.org/simple",
+         "--only-binary=:all:", "--require-hashes", "--no-deps", "--no-cache-dir",
+         "-d", str(wheelhouse), "-r", str(req_file)],
+        capture_output=True, text=True, timeout=remaining_timeout(300))
+    info["pip_download_returncode"] = dl.returncode
+    if dl.returncode != 0:
+        fail("pip download failed")
+        info["pip_download_stderr_tail"] = dl.stderr[-2000:]
+    all_files = {p.name: p.stat().st_size for p in sorted(wheelhouse.iterdir()) if p.is_file()}
+    wheels = {n: z for n, z in all_files.items() if n.endswith(".whl")}
+    if set(all_files) != set(wheels):
+        fail(f"non-wheel files in wheelhouse: {sorted(set(all_files) - set(wheels))}")
+    info["wheels"] = wheels
+    if set(wheels) != set(WHEEL_FILES):
+        fail(f"wheel set mismatch: {sorted(wheels)}")
+    for name, size in WHEEL_FILES.items():
+        if size is not None and wheels.get(name) != size:
+            fail(f"wheel size mismatch {name}")
+    wheel_bytes = sum(wheels.values())
+    info["wheel_artefact_bytes"] = wheel_bytes
+    rx_w1 = net_rx_bytes()
+    info["wheel_network_rx_delta"] = None if None in (rx_w0, rx_w1) else rx_w1 - rx_w0
+    if wheel_bytes > CAP_WHEELS:
+        fail("wheel artefact bytes over cap")
+    if wheel_bytes != 44_032_512:
+        fail(f"wheel artefact total {wheel_bytes} != frozen 44032512")
+
+    venv = WORKDIR / "venv"
+    subprocess.run([sys.executable, "-m", "venv", str(venv)], check=True, timeout=remaining_timeout(120))
+    venv_py = venv / "bin" / "python"
+    inst = subprocess.run(
+        [str(venv_py), "-m", "pip", "install", "--no-index",
+         "--find-links", str(wheelhouse), "--require-hashes", "--no-deps",
+         "--no-cache-dir", "-r", str(req_file)],
+        capture_output=True, text=True, timeout=remaining_timeout(300))
+    info["pip_install_returncode"] = inst.returncode
+    if inst.returncode != 0:
+        fail("pip install failed")
+        info["pip_install_stderr_tail"] = inst.stderr[-2000:]
+    check = subprocess.run([str(venv_py), "-m", "pip", "check"],
+                           capture_output=True, text=True, timeout=remaining_timeout(60))
+    info["pip_check_returncode"] = check.returncode
+    if check.returncode != 0:
+        fail("pip check failed")
+
+    # Model last, only if identity phase clean so far.
+    if REASONS:
+        fail("model download skipped: earlier identity/cap failure")
+        info["model_downloaded"] = False
+        rx1 = net_rx_bytes()
+        info["total_network_rx_delta"] = None if None in (rx0, rx1) else rx1 - rx0
+        info["total_artefact_bytes"] = docs_bytes + wheel_bytes
+        info["workdir_disk_bytes"] = sum(
+            p.stat().st_size for p in WORKDIR.rglob("*") if p.is_file())
+        return info
+    rx_m0 = net_rx_bytes()
+    model_dest = WORKDIR / MODEL_PATH
+    fetch(
+        f"https://media.githubusercontent.com/media/NVlabs/motionbricks/{PINNED_COMMIT}/{MODEL_PATH}",
+        model_dest, CAP_MODEL)
+    data_len = model_dest.stat().st_size
+    _h = hashlib.sha256()
+    with open(model_dest, "rb") as _fh:
+        for _chunk in iter(lambda: _fh.read(1024 * 1024), b""):
+            _h.update(_chunk)
+    data_sha = _h.hexdigest()
+    rx_m1 = net_rx_bytes()
+    info["model_downloaded"] = True
+    info["model_artefact_bytes"] = data_len
+    info["model_sha256_got"] = data_sha
+    info["model_network_rx_delta"] = None if None in (rx_m0, rx_m1) else rx_m1 - rx_m0
+    if data_len != MODEL_BYTES or data_sha != MODEL_SHA256:
+        fail("model size/sha256 mismatch (LFS oid)")
+
+    rx1 = net_rx_bytes()
+    info["total_network_rx_delta"] = None if None in (rx0, rx1) else rx1 - rx0
+    info["total_artefact_bytes"] = docs_bytes + wheel_bytes + data_len
+    if info["total_artefact_bytes"] != 424_493_672:
+        fail(f"total artefact {info['total_artefact_bytes']} != frozen 424493672")
+    if info["total_artefact_bytes"] > CAP_TOTAL:
+        fail("total artefact bytes over 470 MiB cap")
+    disk = sum(p.stat().st_size for p in WORKDIR.rglob("*") if p.is_file())
+    info["workdir_disk_bytes"] = disk
+    if disk > 2 * 1024 * MIB:
+        fail("workdir disk over 2 GiB cap")
+    return info
+
+
+SEED_CHILD = [[[-0.000932, 1.118527, -0.002951], [0.000517, 1.220769, 0.007678], [0.005171, 1.403441, 0.040619], [0.009735, 1.532358, 0.072849], [0.013295, 1.571992, 0.093426], [0.016855, 1.611626, 0.114003], [0.016855, 1.531626, 0.194003], [0.056855, 1.651626, 0.204003], [-0.023145, 1.651626, 0.204003], [0.039149, 1.476001, 0.052979], [0.195311, 1.47032, 0.030173], [0.500572, 1.411591, 0.009918], [0.743459, 1.396443, -0.067456], [0.833381, 1.422706, -0.056545], [0.829062, 1.391104, -0.094726], [-0.023692, 1.475374, 0.064383], [-0.176511, 1.479356, 0.103998], [-0.45071, 1.369076, 0.202471], [-0.700812, 1.319283, 0.215885], [-0.792514, 1.306999, 0.219195], [-0.788958, 1.301734, 0.220613], [0.104945, 0.990651, -0.023088], [0.109754, 0.555795, -0.070309], [0.112751, 0.125914, -0.11437], [0.154192, 0.019424, 0.06737], [-0.104902, 0.990199, 0.023308], [-0.112994, 0.552947, 0.013368], [-0.135108, 0.124281, -0.036668], [-0.130812, 0.019498, 0.150652]], [[-0.001028, 1.118788, -0.002848], [0.000456, 1.220982, 0.008239], [0.005279, 1.403411, 0.042448], [0.010023, 1.532025, 0.075841], [0.013692, 1.571506, 0.096692], [0.017361, 1.610987, 0.117543], [0.017361, 1.530987, 0.197543], [0.057361, 1.650987, 0.207543], [-0.022639, 1.650987, 0.207543], [0.039347, 1.475825, 0.055401], [0.195445, 1.470628, 0.032048], [0.501076, 1.414284, 0.010624], [0.744288, 1.402048, -0.066243], [0.83429, 1.429029, -0.055207], [0.830005, 1.397735, -0.093335], [-0.023472, 1.475151, 0.066923], [-0.176367, 1.479624, 0.106191], [-0.451914, 1.371916, 0.203743], [-0.702657, 1.325661, 0.217836], [-0.794517, 1.314249, 0.221313], [-0.791029, 1.309359, 0.222803], [0.104854, 0.990998, -0.02349], [0.108718, 0.55601, -0.069576], [0.110758, 0.125967, -0.112071], [0.152102, 0.019522, 0.069718], [-0.104812, 0.990372, 0.023712], [-0.113953, 0.553111, 0.015196], [-0.137128, 0.124429, -0.034226], [-0.132877, 0.019515, 0.153022]], [[-0.001158, 1.118958, -0.002885], [0.000298, 1.221115, 0.008539], [0.005141, 1.403341, 0.043792], [0.009931, 1.531691, 0.078179], [0.013659, 1.571027, 0.099291], [0.017386, 1.610364, 0.120403], [0.017386, 1.530364, 0.200403], [0.057386, 1.650364, 0.210403], [-0.022614, 1.650364, 0.210403], [0.039226, 1.475652, 0.05726], [0.19529, 1.470901, 0.033582], [0.501265, 1.416673, 0.011618], [0.744956, 1.407109, -0.064102], [0.835076, 1.434749, -0.052782], [0.830842, 1.403738, -0.090788], [-0.023576, 1.474887, 0.068865], [-0.176508, 1.479822, 0.107934], [-0.453135, 1.374564, 0.205105], [-0.70441, 1.331553, 0.219979], [-0.796401, 1.320942, 0.223649], [-0.792969, 1.316395, 0.225221], [0.104767, 0.991259, -0.023869], [0.107647, 0.556147, -0.068832], [0.108806, 0.125981, -0.11011], [0.150111, 0.019565, 0.071704], [-0.104727, 0.990454, 0.02409], [-0.114896, 0.553198, 0.016549], [-0.139059, 0.124493, -0.032188], [-0.134841, 0.019503, 0.155019]], [[-0.001323, 1.119016, -0.003079], [5.9e-05, 1.22115, 0.008557], [0.004808, 1.403215, 0.044623], [0.009552, 1.531341, 0.07984], [0.013299, 1.570549, 0.101185], [0.017047, 1.609758, 0.122529], [0.017047, 1.529758, 0.202529], [0.057047, 1.649758, 0.212529], [-0.022953, 1.649758, 0.212529], [0.038861, 1.475459, 0.058525], [0.194917, 1.471043, 0.03473], [0.501184, 1.418484, 0.012784], [0.745467, 1.411119, -0.061256], [0.835733, 1.439302, -0.049522], [0.831562, 1.408523, -0.087351], [-0.023928, 1.474577, 0.070193], [-0.176851, 1.479893, 0.109246], [-0.454157, 1.376575, 0.206563], [-0.705803, 1.336117, 0.222304], [-0.797886, 1.326136, 0.226187], [-0.794493, 1.321858, 0.227852], [0.104692, 0.991412, -0.024188], [0.106563, 0.556196, -0.068198], [0.106931, 0.125944, -0.108577], [0.148255, 0.019554, 0.073249], [-0.104655, 0.990429, 0.024404], [-0.115808, 0.553189, 0.017362], [-0.140861, 0.124451, -0.030636], [-0.136662, 0.019455, 0.156568]]]
+# Lawful seed: 100STYLE Neutral_ID BVH frames 300/302/304/306 (60fps,
+# every 2nd = 30fps), CC BY 4.0, FK positions cm->m, root-normalised.
+# Source BVH sha256 71aead2e3246bdb47a5b839cb3e60e0574e9a1a046c071cc147e2922a35f259f.
+# Mapping BVH->SOMA30 declared in card; Neck2 interpolated, Jaw/Eyes/
+# hand-end joints invented declared offsets (no BVH source joint).
+# Rotations identity 6D declared inconsistency (convention UNKNOWN);
+# positions carry the body. Heading (0,1): toes face +Z in source.
+
+def build_seed_decoded(np):
+    child = np.array(SEED_CHILD, dtype=np.float32)
+    root = np.zeros((4, 5), dtype=np.float32)
+    root[:, 1] = 0.989; root[:, 4] = 1.0
+    rotations = np.zeros((4, 180), dtype=np.float32)
+    for j in range(30):
+        rotations[:, j * 6 + 0] = 1.0
+        rotations[:, j * 6 + 4] = 1.0
+    soma_pos = {"Hips": np.stack([root[:, 0], root[:, 1], root[:, 2]], axis=1)}
+    for i, name in enumerate(SOMA_JOINTS[1:]):
+        pos = child[:, i, :].copy(); pos[:, 0] += root[:, 0]; pos[:, 2] += root[:, 2]
+        soma_pos[name] = pos
+    canon = np.stack([soma_pos[CANON_FROM_SOMA[c]] for c in CANON17], axis=1)
+    return {"root": root, "child": child, "rotations": rotations,
+            "canon17": canon, "soma_pos": soma_pos}
+
+def seed_sanity_ok(np, canon, root):
+    seg = np.median(segment_lengths(np, canon), axis=0)
+    height = float(np.median(canon[:, IDX["head"], 1] - np.minimum(
+        canon[:, IDX["l_ankle"], 1], canon[:, IDX["r_ankle"], 1])))
+    return (0.8 <= height <= 2.2 and float(seg.min()) >= 0.03
+            and 0.5 <= float(np.median(root[:, 1])) <= 1.5), height, float(seg.min())
+
+def input_hashes(inputs: dict) -> dict:
+    out = {}
+    for name, arr in inputs.items():
+        h = hashlib.sha256()
+        h.update(str(arr.shape).encode())
+        h.update(str(arr.dtype).encode())
+        h.update(arr.tobytes())
+        out[name] = h.hexdigest()
+    return out
+
+
+def decode_full(np, pred):
+    """pred [1,64,366] trimmed frames -> dict of decoded channels.
+
+    Layout: root pos+heading 5, child positions 29*3 (rel. root ground
+    position), rotations 30*6, velocities 30*3, contacts 4.
+    """
+    frames = pred[0]
+    root = frames[:, 0:5].copy()
+    child = frames[:, 5:92].reshape(-1, 29, 3).copy()
+    rotations = frames[:, 92:272].copy()
+    soma_pos = {"Hips": root[:, 0:3].copy()}
+    for i, name in enumerate(SOMA_JOINTS[1:]):
+        pos = child[:, i, :].copy()
+        pos[:, 0] += root[:, 0]
+        pos[:, 2] += root[:, 2]
+        soma_pos[name] = pos
+    canon = np.stack([soma_pos[CANON_FROM_SOMA[c]] for c in CANON17], axis=1)
+    return {"root": root, "child": child, "rotations": rotations,
+            "canon17": canon, "soma_pos": soma_pos}
+
+
+SEGMENTS = [("hips", "spine"), ("spine", "chest"), ("chest", "neck"),
+            ("neck", "head"), ("chest", "l_shoulder"),
+            ("l_shoulder", "l_elbow"), ("l_elbow", "l_wrist"),
+            ("chest", "r_shoulder"), ("r_shoulder", "r_elbow"),
+            ("r_elbow", "r_wrist"), ("hips", "l_hip"), ("l_hip", "l_knee"),
+            ("l_knee", "l_ankle"), ("hips", "r_hip"), ("r_hip", "r_knee"),
+            ("r_knee", "r_ankle")]
+IDX = {name: i for i, name in enumerate(CANON17)}
+
+
+def segment_lengths(np, canon):
+    return np.stack([
+        np.linalg.norm(canon[:, IDX[a]] - canon[:, IDX[b]], axis=1)
+        for a, b in SEGMENTS], axis=1)
+
+
+def encode_frame(np, decoded, frame_index):
+    """One decoded output frame -> (global_root[5], local_pose[267]).
+
+    local_root semantics are UNKNOWN (Stage 1b carried identity
+    [0,0,0,1]); compiler keeps identity and names the bound.
+    """
+    root = decoded["root"][frame_index].astype(np.float32)
+    pose = np.concatenate([
+        decoded["child"][frame_index].reshape(-1),
+        decoded["rotations"][frame_index]], axis=0).astype(np.float32)
+    return root, pose
+
+
+def compile_case(np, context_decoded, context_frames, target_root,
+                 target_pose):
+    """Target-pose compiler v0: 4 context slots + 1 target slot.
+
+    Authorship: context/target poses are servant-seed frames copied
+    verbatim except the declared target transform applied by caller
+    (root displacement / heading rotation / wrist-position lift).
+    Rotations are copied unchanged even where positions move; that
+    inconsistency is declared, not hidden. Tokens fixed at 11.
+    """
+    slots = 8
+    global_root = np.zeros((1, slots, 5), dtype=np.float32)
+    local_root = np.zeros((1, slots, 4), dtype=np.float32)
+    local_root[0, :, 3] = 1.0
+    local_poses = np.zeros((1, slots, 267), dtype=np.float32)
+    for slot, fi in enumerate(context_frames):
+        r, p = encode_frame(np, context_decoded, fi)
+        global_root[0, slot] = r
+        local_poses[0, slot] = p
+    global_root[0, 4] = target_root
+    local_poses[0, 4] = target_pose
+    masks = np.zeros((1, slots), dtype=np.int32)
+    masks[0, :5] = 1
+    allowed = np.zeros((1, 11), dtype=np.int32)
+    allowed[0, 5] = 1  # exactly 11 tokens -> 44 raw / 38 trimmed frames
+    return {
+        "global_root_values": global_root,
+        "has_global_root_values": masks.copy(),
+        "local_root_values": local_root,
+        "has_local_root_values": masks.copy(),
+        "local_poses": local_poses,
+        "has_local_poses": masks.copy(),
+        "allowed_pred_num_tokens": allowed,
+    }
+
+
+def heading_vec(root_row):
+    c, s = float(root_row[3]), float(root_row[4])
+    n = math.hypot(c, s)
+    if n < 1e-6:
+        return (1.0, 0.0)
+    return (c / n, s / n)
+
+
+def _facing_alignment(np, pose, root_row):
+    # Shoulder line -> facing = perpendicular in XZ; sign convention
+    # declared, alignment >0 means facing roughly along heading field.
+    d = pose[IDX["r_shoulder"]] - pose[IDX["l_shoulder"]]
+    fx, fz = float(d[2]), float(-d[0])
+    n = math.hypot(fx, fz)
+    if n < 1e-6:
+        return 0.0
+    hx, hz = heading_vec(root_row)
+    return float((fx * hx + fz * hz) / n)
+
+
+def case_metrics(np, decoded, target_root):
+    canon = decoded["canon17"]
+    root = decoded["root"]
+    start, end = root[0], root[-1]
+    hx, hz = heading_vec(start)
+    dx, dz = float(end[0] - start[0]), float(end[2] - start[2])
+    along = dx * hx + dz * hz
+    lateral = -dx * hz + dz * hx
+    h0 = math.atan2(float(start[4]), float(start[3]))
+    h1 = math.atan2(float(end[4]), float(end[3]))
+    dh = (h1 - h0 + math.pi) % (2 * math.pi) - math.pi
+    steps = np.linalg.norm(np.diff(canon, axis=0), axis=2)
+    return {
+        "frames": int(len(canon)),
+        "root_disp_m": float(math.hypot(dx, dz)),
+        "along_heading_m": float(along),
+        "lateral_m": float(lateral),
+        "heading_change_deg": float(math.degrees(dh)),
+        "end_root_error_m": float(math.hypot(
+            float(end[0] - target_root[0]), float(end[2] - target_root[2]))),
+        "r_wrist_gain_m": float(canon[-1, IDX["r_wrist"], 1]
+                                - canon[0, IDX["r_wrist"], 1]),
+        "l_wrist_gain_m": float(canon[-1, IDX["l_wrist"], 1]
+                                - canon[0, IDX["l_wrist"], 1]),
+        "mean_step_m": float(steps.mean()) if len(steps) else None,
+        "max_step_m": float(steps.max()) if len(steps) else None,
+        "canon17_sha256": sha256_bytes(
+            np.ascontiguousarray(canon, dtype=np.float32).tobytes()),
+        "root_hips_coherence_max_m": float(np.linalg.norm(
+            root[:, [0, 2]] - canon[:, IDX["hips"]][:, [0, 2]], axis=1).max()),
+        "root_height_min_m": float(root[:, 1].min()),
+        "root_height_max_m": float(root[:, 1].max()),
+        "max_root_excursion_m": float(np.linalg.norm(
+            root[:, [0, 2]] - root[0, [0, 2]], axis=1).max()),
+        "r_wrist_gain_last5_m": float(
+            canon[-5:, IDX["r_wrist"], 1].mean() - canon[0, IDX["r_wrist"], 1]),
+        "facing_alignment_start": _facing_alignment(np, canon[0], start),
+    }
+
+
+# Purpose bars, frozen in card before any run. Attainability UNKNOWN.
+def _common(m):
+    return (m["root_hips_coherence_max_m"] <= 0.25
+            and 0.3 <= m["root_height_min_m"]
+            and m["root_height_max_m"] <= 1.6)
+
+
+PURPOSE_BARS = {
+    "stop": lambda m: (_common(m) and m["root_disp_m"] <= 0.15
+                       and m["max_root_excursion_m"] <= 0.25
+                       and m["end_root_error_m"] <= 0.20),
+    "walk": lambda m: (_common(m) and 0.35 <= m["along_heading_m"] <= 0.90
+                       and abs(m["lateral_m"]) <= 0.25
+                       and m["end_root_error_m"] <= 0.30),
+    "turn": lambda m: (_common(m)
+                       and 35.0 <= abs(m["heading_change_deg"]) <= 145.0
+                       and m["root_disp_m"] <= 0.35),
+    "wave_raise": lambda m: (_common(m) and m["r_wrist_gain_m"] >= 0.20
+                             and m["r_wrist_gain_last5_m"] >= 0.12
+                             and m["r_wrist_gain_m"] >= m["l_wrist_gain_m"] + 0.12
+                             and m["root_disp_m"] <= 0.30),
+}
+
+
+def motion_amount(np, canon):
+    rel = canon - canon[:, 0:1, :]
+    return float(rel.std(axis=0).mean())
+
+
+def gate(np, canon, root, purpose, target_root, seed_seg_median,
+         provenance_ok=True, seed_amount=None):
+    """Declared UAI gate v0 (purpose-relative; NOT the property gate).
+
+    Returns (admitted, named_reasons). Property FAIL bounds travel:
+    this gate is unproven beyond the cases in this run.
+    """
+    reasons = []
+    if not provenance_ok:
+        reasons.append("provenance:hash-mismatch")
+    if len(canon) < 18 or not bool(np.isfinite(canon).all()):
+        reasons.append("shape:frames-or-finite")
+        return False, reasons
+    seg = segment_lengths(np, canon)
+    med = np.median(seg, axis=0)
+    dev = np.abs(med - seed_seg_median) / np.maximum(seed_seg_median, 1e-6)
+    if float(dev.max()) > 0.25:
+        reasons.append("pose:bone-length-deviation")
+    steps = np.linalg.norm(np.diff(canon, axis=0), axis=2)
+    if float(steps.mean()) > 0.08 or float(steps.max()) > 0.20:
+        reasons.append("continuity:step-too-large")
+    if purpose in ("walk", "wave_raise") and seed_amount:
+        amount = motion_amount(np, canon)
+        if amount < 0.65 * seed_amount:
+            reasons.append("morph:motion-amount-collapsed")
+    if purpose in ("walk", "turn", "wave_raise"):
+        frame_step = np.linalg.norm(np.diff(canon, axis=0), axis=2).mean(axis=1)
+        if len(frame_step) and float((frame_step < 1e-4).mean()) > 0.20:
+            reasons.append("drift:frozen-tail-fraction")
+    decoded = {"canon17": canon, "root": root}
+    m = case_metrics(np, decoded, target_root)
+    if purpose in PURPOSE_BARS and not PURPOSE_BARS[purpose](m):
+        reasons.append(f"purpose:{purpose}-bar-missed")
+    return (len(reasons) == 0), reasons
+
+
+def run_probe() -> dict:
+    info: dict = {}
+    venv_py = WORKDIR / "venv" / "bin" / "python"
+    if os.environ.get("STAGE2B_IN_VENV") != "1":
+        env = dict(os.environ, STAGE2B_IN_VENV="1")
+        proc = subprocess.run([str(venv_py), __file__, "--in-venv"],
+                              env=env, timeout=remaining_timeout(900))
+        return {"reexec_returncode": proc.returncode, "delegated": True}
+
+    import numpy as np
+    import onnxruntime as ort
+
+    info["numpy_version"] = np.__version__
+    info["onnxruntime_version"] = ort.__version__
+    info["available_providers"] = ort.get_available_providers()
+    if np.__version__ != "2.5.5" or ort.__version__ != "1.32.0":
+        fail("pinned wheel version mismatch at import")
+    model_path = str(WORKDIR / MODEL_PATH)
+
+    def make_session():
+        opts = ort.SessionOptions()
+        opts.intra_op_num_threads = 4
+        opts.inter_op_num_threads = 1
+        opts.graph_optimization_level = ort.GraphOptimizationLevel.ORT_DISABLE_ALL
+        return ort.InferenceSession(model_path, opts,
+                                    providers=["CPUExecutionProvider"])
+
+    t0 = time.perf_counter()
+    session = make_session()
+    info["load_seconds"] = time.perf_counter() - t0
+    info["session_providers"] = session.get_providers()
+    if info["session_providers"] != ["CPUExecutionProvider"]:
+        fail(f"providers not exactly CPU: {info['session_providers']}")
+    if info["load_seconds"] > BAR_LOAD_S:
+        fail("session load over 120 s")
+
+    timings: list[float] = []
+    run_count = 0
+
+    def one_run(inputs, tag):
+        nonlocal run_count
+        start = time.perf_counter_ns()
+        outputs = session.run(None, inputs)
+        ms = (time.perf_counter_ns() - start) / 1e6
+        run_count += 1
+        timings.append(ms)
+        if ms > BAR_MAX_MS:
+            fail(f"{tag} generation {ms:.1f} ms > {BAR_MAX_MS} ms")
+        if len(outputs) != 2:
+            fail(f"{tag} output count {len(outputs)} != 2")
+            return None, None, ms
+        pred, pred_tokens = outputs
+        tokens = int(float(pred_tokens.reshape(-1)[0]))
+        if pred.shape != (1, 64, 366) or not (6 <= tokens <= 16):
+            fail(f"{tag} pred shape/tokens {pred.shape}/{tokens}")
+            return None, None, ms
+        if not bool(np.isfinite(pred[:, :4 * tokens, :]).all()):
+            fail(f"{tag} pred not finite in generated frames")
+            return None, None, ms
+        raw = pred[:, :4 * tokens, :]
+        trimmed = raw[:, 3:-3, :] if 4 * tokens > 6 else raw[:, :0, :]
+        return decode_full(np, trimmed), tokens, ms
+
+    # --- Lawful seed (embedded, no generation spent on seed) ---
+    seed = build_seed_decoded(np)
+    canon = seed["canon17"]
+    seg_median = np.median(segment_lengths(np, canon), axis=0)
+    seed_amount = motion_amount(np, canon)
+    ok, height, min_seg = seed_sanity_ok(np, canon, seed["root"])
+    zero_canon = np.zeros_like(canon)
+    sham_zero_ok, _, _ = seed_sanity_ok(np, zero_canon, seed["root"])
+    rng = np.random.default_rng(SEED)
+    shuffled = canon[:, rng.permutation(17), :]
+    sham_shuf_ok, _, _ = seed_sanity_ok(np, shuffled, seed["root"])
+    scaled_ok, _, _ = seed_sanity_ok(np, canon * 0.1, seed["root"] * 0.1)
+    info["seed_sanity"] = {
+        "source": "100STYLE Neutral_ID frames 300/302/304/306 CC BY 4.0",
+        "seed_frames": int(len(canon)),
+        "head_minus_ankle_median_m": height,
+        "min_segment_median_m": min_seg,
+        "root_height_median_m": float(np.median(seed["root"][:, 1])),
+        "sham_zero_admitted": bool(sham_zero_ok),
+        "sham_shuffled_admitted": bool(sham_shuf_ok),
+        "sham_scaled01_admitted": bool(scaled_ok),
+    }
+    if not ok:
+        fail(f"seed pose height {height:.3f} m / min segment {min_seg:.3f} (not a body)")
+    if sham_zero_ok or sham_shuf_ok or scaled_ok:
+        fail("seed sham admitted by sanity check")
+    info["seed_input_hashes"] = {"seed_child_sha256": sha256_bytes(
+        np.array(SEED_CHILD, dtype=np.float32).tobytes())}
+    context_frames = [0, 1, 2, 3]
+    seed_root, seed_pose = encode_frame(np, seed, 3)
+    hx, hz = heading_vec(seed_root)
+
+    def target(case):
+        root = seed_root.copy()
+        pose = seed_pose.copy()
+        if case == "walk":
+            root[0] += 0.6 * hx
+            root[2] += 0.6 * hz
+        elif case == "turn":
+            c, s = float(root[3]), float(root[4])
+            root[3], root[4] = -s, c  # +90 degrees heading
+            child = pose[:87].reshape(29, 3).copy()
+            x, z = child[:, 0].copy(), child[:, 2].copy()
+            child[:, 0], child[:, 2] = -z, x
+            pose[:87] = child.reshape(-1)
+        elif case == "wave_raise":
+            # Child positions: SOMA_JOINTS[1:] order, 3 values each.
+            for joint, lift in (("RightForeArm", 0.20), ("RightHand", 0.45), ("RightHandThumbEnd", 0.45), ("RightHandMiddleEnd", 0.45)):
+                i = SOMA_JOINTS.index(joint) - 1
+                pose[i * 3 + 1] += lift
+        return root, pose
+
+    cases: dict = {}
+    decoded_by_case: dict = {}
+    for case in ("stop", "walk", "turn", "wave_raise"):
+        troot, tpose = target(case)
+        inputs = compile_case(np, seed, context_frames, troot, tpose)
+        decoded, tokens, ms = one_run(inputs, case)
+        if decoded is None:
+            continue
+        if tokens != 11:
+            fail(f"{case} tokens {tokens} != allowed 11")
+        m = case_metrics(np, decoded, troot)
+        admitted, greasons = gate(np, decoded["canon17"], decoded["root"],
+                                  case, troot, seg_median, seed_amount=seed_amount)
+        purpose_ok = bool(PURPOSE_BARS[case](m))
+        cases[case] = {"metrics": m, "tokens": tokens, "ms": ms,
+                       "input_hashes": input_hashes(inputs),
+                       "purpose_bar_pass": purpose_ok,
+                       "gate_admitted": admitted, "gate_reasons": greasons,
+                       "target_root": [float(x) for x in troot]}
+        decoded_by_case[case] = decoded
+        if not purpose_ok:
+            fail(f"purpose bar missed: {case} {m}")
+        if not admitted:
+            fail(f"gate refused clean case {case}: {greasons}")
+    info["cases"] = cases
+
+    # --- Chaining: walk x3, each gen context = previous output tail ---
+    chain = {"seams_m": [], "gens": []}
+    prev = decoded_by_case.get("walk")
+    chain_ok = prev is not None
+    if chain_ok:
+        chain["gens"].append(cases["walk"]["metrics"])
+        for gen in (2, 3):
+            n = len(prev["canon17"])
+            ctx = [n - 4, n - 3, n - 2, n - 1]
+            end_root, end_pose = encode_frame(np, prev, n - 1)
+            troot = end_root.copy()
+            hx2, hz2 = heading_vec(end_root)
+            troot[0] += 0.6 * hx2
+            troot[2] += 0.6 * hz2
+            inputs = compile_case(np, prev, ctx, troot, end_pose)
+            decoded, tokens, ms = one_run(inputs, f"chain{gen}")
+            if decoded is None:
+                chain_ok = False
+                break
+            seam = float(np.linalg.norm(
+                decoded["canon17"][0] - prev["canon17"][-1], axis=1).max())
+            chain["seams_m"].append(seam)
+            gm = case_metrics(np, decoded, troot)
+            gm["input_hashes"] = input_hashes(inputs)
+            admitted_g, greasons_g = gate(
+                np, decoded["canon17"], decoded["root"], "walk", troot,
+                seg_median, seed_amount=seed_amount)
+            gm["gate_admitted"] = admitted_g
+            gm["gate_reasons"] = greasons_g
+            if not PURPOSE_BARS["walk"](gm):
+                fail(f"chain gen{gen} walk purpose bar missed")
+            if not admitted_g:
+                fail(f"chain gen{gen} gate refused: {greasons_g}")
+            chain["gens"].append(gm)
+            if seam > 0.10:
+                fail(f"chain seam gen{gen} jump {seam:.3f} m > 0.10")
+            prev = decoded
+        if chain_ok and len(chain["gens"]) == 3:
+            total_along = sum(g["along_heading_m"] for g in chain["gens"])
+            chain["total_along_heading_m"] = float(total_along)
+            if total_along < 1.0:
+                fail(f"chain total along-heading {total_along:.3f} m < 1.0")
+            net = float(np.linalg.norm(
+                prev["root"][-1, [0, 2]]
+                - decoded_by_case["walk"]["root"][0, [0, 2]]))
+            chain["net_displacement_m"] = net
+            if net < 0.8:
+                fail(f"chain net displacement {net:.3f} m < 0.8")
+            drift = abs(sum(g["heading_change_deg"] for g in chain["gens"]))
+            chain["heading_drift_deg"] = float(drift)
+            if drift > 60.0:
+                fail(f"chain heading drift {drift:.1f} deg > 60")
+    info["chain"] = chain
+
+    # --- Determinism: repeat walk + wave_raise, exact hash equality ---
+    det = {}
+    for case in ("walk", "wave_raise"):
+        if case not in decoded_by_case:
+            continue
+        troot, tpose = target(case)
+        inputs = compile_case(np, seed, context_frames, troot, tpose)
+        decoded, tokens, ms = one_run(inputs, f"det-{case}")
+        if decoded is None:
+            continue
+        h = sha256_bytes(np.ascontiguousarray(
+            decoded["canon17"], dtype=np.float32).tobytes()
+            + np.ascontiguousarray(decoded["root"], dtype=np.float32).tobytes()
+            + np.ascontiguousarray(decoded["rotations"], dtype=np.float32).tobytes())
+        first_full = sha256_bytes(np.ascontiguousarray(
+            decoded_by_case[case]["canon17"], dtype=np.float32).tobytes()
+            + np.ascontiguousarray(decoded_by_case[case]["root"], dtype=np.float32).tobytes()
+            + np.ascontiguousarray(decoded_by_case[case]["rotations"], dtype=np.float32).tobytes())
+        det[case] = {"first": first_full,
+                     "repeat": h,
+                     "exact_equal": h == first_full,
+                     "input_hashes": input_hashes(inputs)}
+        if not det[case]["exact_equal"]:
+            fail(f"determinism: {case} repeat differs")
+    info["determinism"] = det
+
+    # --- Gate adversaries on clean walk (positive control first) ---
+    adv: dict = {}
+    walk = decoded_by_case.get("walk")
+    clean_admitted = bool(cases.get("walk", {}).get("gate_admitted"))
+    if walk is not None and clean_admitted:
+        rng = np.random.default_rng(SEED)
+        canon_w, root_w = walk["canon17"], walk["root"]
+        troot_w = np.array(cases["walk"]["target_root"], dtype=np.float32)
+        blocks = [canon_w[i:i + 6] for i in range(0, len(canon_w), 6)]
+        order = rng.permutation(len(blocks))
+        shuffled = np.concatenate([blocks[i] for i in order], axis=0)
+        idx = np.clip((np.arange(len(canon_w)) * 1.35).astype(int),
+                      0, len(canon_w) - 1)
+        elbow = canon_w.copy()
+        elbow[:, IDX["r_elbow"]] += np.array([0.0, 0.25, 0.0], dtype=np.float32)
+        tests = {
+            "reversal": (canon_w[::-1].copy(), root_w[::-1].copy(), "walk", True),
+            "block_shuffle6": (shuffled, root_w, "walk", True),
+            "morph0.5_mean": (0.5 * canon_w + 0.5 * canon_w.mean(axis=0, keepdims=True),
+                              root_w, "walk", True),
+            "drift_warp1.35": (canon_w[idx], root_w[idx], "walk", True),
+            "pose_elbow_displace": (elbow, root_w, "walk", True),
+            "provenance_tamper": (canon_w, root_w, "walk", None),
+            "wrong_purpose_stop_as_walk": (
+                decoded_by_case["stop"]["canon17"],
+                decoded_by_case["stop"]["root"], "walk", True)
+            if "stop" in decoded_by_case else None,
+            "near_miss_half_displacement": (
+                canon_w, root_w * np.array([0.5, 1, 0.5, 1, 1], dtype=np.float32)
+                + root_w[0] * np.array([0.5, 0, 0.5, 0, 0], dtype=np.float32),
+                "walk", True),
+        }
+        for name, spec in tests.items():
+            if spec is None:
+                adv[name] = {"refused": False, "reasons": ["case-missing"]}
+                fail(f"adversary {name} could not be built")
+                continue
+            c, r, purpose, prov = spec
+            if prov is None:  # actual hash comparison, tampered copy
+                tampered = c.copy(); tampered[0, 0, 0] += 0.01
+                prov = sha256_bytes(np.ascontiguousarray(
+                    tampered, dtype=np.float32).tobytes()) == \
+                    cases["walk"]["metrics"]["canon17_sha256"]
+            admitted, greasons = gate(np, c, r, purpose, troot_w,
+                                      seg_median, provenance_ok=prov, seed_amount=seed_amount)
+            adv[name] = {"refused": not admitted, "reasons": greasons}
+            if admitted:
+                fail(f"gate admitted adversary {name}")
+        # False-reject controls: small noise + mild warp must admit.
+        noisy = canon_w + rng.normal(0, 0.001, canon_w.shape).astype(np.float32)
+        admitted, greasons = gate(np, noisy, root_w, "walk", troot_w, seg_median, seed_amount=seed_amount)
+        adv["control_noise_sigma0.001_admitted"] = admitted
+        if not admitted:
+            fail(f"gate false-rejected noise control: {greasons}")
+        idx11 = np.clip((np.arange(len(canon_w)) * 1.1).astype(int),
+                        0, len(canon_w) - 1)
+        controls = {
+            "control_warp1.1_admitted": (canon_w[idx11], root_w[idx11]),
+            "control_morph0.8_admitted": (
+                0.8 * canon_w + 0.2 * canon_w.mean(axis=0, keepdims=True), root_w),
+            "control_jitter_sigma0.005_admitted": (
+                canon_w + rng.normal(0, 0.005, canon_w.shape).astype(np.float32),
+                root_w),
+        }
+        for cname, (c, r) in controls.items():
+            admitted_c, greasons_c = gate(
+                np, c, r, "walk", troot_w, seg_median, seed_amount=seed_amount)
+            adv[cname] = admitted_c
+            if not admitted_c:
+                fail(f"gate false-rejected {cname}: {greasons_c}")
+    else:
+        fail("gate adversaries VOID: clean walk not admitted (positive control)")
+    info["gate_adversaries"] = adv
+    info["gate_positive_control_clean_walk_admitted"] = clean_admitted
+
+    info["session_run_count"] = run_count
+    info["timings_ms"] = timings
+    info["median_ms"] = float(np.median(timings)) if timings else None
+    info["max_ms"] = float(max(timings)) if timings else None
+    if info["median_ms"] is not None and info["median_ms"] > BAR_MEDIAN_MS:
+        fail(f"median generation {info['median_ms']:.1f} ms > {BAR_MEDIAN_MS}")
+    info["peak_rss_kib"] = proc_status_kib("VmHWM")
+    info["vm_swap_kib"] = proc_status_kib("VmSwap")
+    info["cgroup_memory_peak_bytes"] = cgroup_peak()
+    if info["peak_rss_kib"] is None or info["peak_rss_kib"] > BAR_PEAK_RSS_KIB:
+        fail(f"peak RSS {info['peak_rss_kib']} KiB unknown or over cap")
+    if info["vm_swap_kib"] is None or info["vm_swap_kib"] > 256 * 1024:
+        fail(f"VmSwap {info['vm_swap_kib']} KiB unknown or over 256 MiB")
+    info["canon_from_soma"] = CANON_FROM_SOMA
+    info["dropped_soma_joints"] = DROPPED_SOMA
+    info["unknown_slots"] = ["rotations-in-canon17", "contact", "phase",
+                             "uncertainty", "local_root_semantics",
+                             "identity", "expression"]
+    return info
+
+
+def identity() -> dict:
+    keys = ["GITHUB_REPOSITORY", "GITHUB_REF", "GITHUB_SHA", "GITHUB_RUN_ID",
+            "GITHUB_RUN_ATTEMPT", "GITHUB_WORKFLOW", "RUNNER_OS", "RUNNER_ARCH",
+            "ImageOS", "ImageVersion"]
+    out = {k: os.environ.get(k) for k in keys}
+    out["python"] = platform.python_version()
+    out["platform"] = platform.platform()
+    try:
+        cpuinfo = Path("/proc/cpuinfo").read_text()
+        for line in cpuinfo.splitlines():
+            if line.startswith("model name"):
+                out["cpu_model"] = line.split(":", 1)[1].strip(); break
+        for line in cpuinfo.splitlines():
+            if line.startswith("flags"):
+                out["cpu_flags_sha256"] = sha256_bytes(line.encode()); break
+    except Exception:
+        pass
+    out["cpu_count_affinity"] = len(os.sched_getaffinity(0)) \
+        if hasattr(os, "sched_getaffinity") else os.cpu_count()
+    try:
+        for line in Path("/proc/meminfo").read_text().splitlines():
+            if line.startswith(("MemTotal:", "MemAvailable:")):
+                out[line.split(":")[0]] = int(line.split()[1])
+    except Exception:
+        pass
+    return out
+
+
+def _sanitize(obj):
+    if isinstance(obj, float) and not math.isfinite(obj):
+        return None
+    if isinstance(obj, dict):
+        return {k: _sanitize(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_sanitize(v) for v in obj]
+    return obj
+
+
+def write_outputs() -> None:
+    OUTDIR.mkdir(parents=True, exist_ok=True)
+    for key in list(LEDGER):
+        LEDGER[key] = _sanitize(LEDGER[key])
+    payload = {k: v for k, v in LEDGER.items() if k != "ledger_sha256"}
+    canonical = json.dumps(payload, sort_keys=True, separators=(",", ":"),
+                           ensure_ascii=False, allow_nan=False)
+    LEDGER["ledger_sha256"] = sha256_bytes(canonical.encode())
+    text = json.dumps(LEDGER, indent=2, sort_keys=True, ensure_ascii=False, allow_nan=False) + "\n"
+    lines = [
+        f"Stage 2b MotionBricks servant probe: {LEDGER['verdict']}",
+        f"ledger_sha256: {LEDGER['ledger_sha256']}",
+        f"reasons: {REASONS if REASONS else '[]'}",
+        f"attribution: {ATTRIBUTION} {ATTRIBUTION_100STYLE}",
+        "quality/acting/likeness: NOT_MEASURED; eye UNJUDGED/unspent",
+    ]
+    probe = LEDGER.get("probe", {})
+    if isinstance(probe, dict) and probe.get("median_ms") is not None:
+        lines.append(f"median_ms: {probe['median_ms']}")
+        lines.append(f"max_ms: {probe.get('max_ms')}")
+        lines.append(f"peak_rss_kib: {probe.get('peak_rss_kib')}")
+    summary = "\n".join(lines) + "\n"
+    (OUTDIR / ".stage2b_ledger.json.tmp").write_text(text)
+    (OUTDIR / ".stage2b_summary.txt.tmp").write_text(summary)
+    os.replace(OUTDIR / ".stage2b_ledger.json.tmp", OUTDIR / "stage2b_ledger.json")
+    os.replace(OUTDIR / ".stage2b_summary.txt.tmp", OUTDIR / "stage2b_summary.txt")
+    print(summary)
+    print("LEDGER_JSON_BEGIN")
+    print(text)
+    print("LEDGER_JSON_END")
+    step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if step_summary:
+        with open(step_summary, "a", encoding="utf-8") as fh:
+            fh.write("## Stage 2b MotionBricks servant probe\n\n```\n")
+            fh.write(summary)
+            fh.write("```\n")
+
+
+def main() -> int:
+    started = time.time()
+    LEDGER["identity"] = identity()
+    if "--in-venv" not in sys.argv:
+        attempt = LEDGER["identity"].get("GITHUB_RUN_ATTEMPT")
+        ref = LEDGER["identity"].get("GITHUB_REF")
+        if os.environ.get("GITHUB_ACTIONS") == "true" and (attempt != "1" or ref != "refs/heads/main"):
+            fail(f"guard: attempt={attempt} ref={ref}; attempt 1 on main only")
+            LEDGER["verdict"] = "FAIL-kept"; write_outputs(); return 2
+        if Path("stage2b-results").exists():
+            fail("guard: stage2b-results already exists; duplicate/second dispatch refused before download")
+            LEDGER["verdict"] = "FAIL-kept"; write_outputs(); return 2
+        mem_total = LEDGER["identity"].get("MemTotal")
+        if mem_total is not None and mem_total < 8 * 1024 * 1024:
+            fail(f"MemTotal {mem_total} KiB below 8 GiB floor")
+            LEDGER["verdict"] = "FAIL-kept"; write_outputs(); return 2
+    if "--in-venv" in sys.argv:
+        # Second phase: downloads already done by parent invocation.
+        try:
+            state = json.loads((WORKDIR / "download_state.json").read_text())
+        except Exception as exc:
+            fail(f"download state load exception: {exc}")
+            LEDGER["verdict"] = "FAIL-kept"; write_outputs(); return 2
+        LEDGER["download"] = state["download"]
+        LEDGER["identity"] = state["identity"]
+        REASONS[:] = state["reasons"]
+        try:
+            LEDGER["probe"] = run_probe()
+        except Exception as exc:  # fail closed, still write ledger
+            fail(f"probe exception: {type(exc).__name__}: {exc}")
+        LEDGER["elapsed_seconds_child"] = round(time.time() - started, 3)
+        LEDGER["elapsed_seconds_total"] = round(
+            time.time() - state.get("parent_started", started), 3)
+        LEDGER["verdict"] = "PASS-servant-seed-transform-chain-gatev0-bounded" if not REASONS else "FAIL-kept"
+        write_outputs()
+        return 0 if not REASONS else 2
+
+    WORKDIR.mkdir(parents=True, exist_ok=True)
+    try:
+        LEDGER["download"] = download_phase()
+    except Exception as exc:
+        fail(f"download exception: {type(exc).__name__}: {exc}")
+        LEDGER["download"] = dict(PARTIAL_DOWNLOAD_INFO)
+        LEDGER["download"]["model_downloaded"] = False
+    if REASONS or not LEDGER["download"].get("model_downloaded"):
+        if not REASONS:
+            fail("model not downloaded")
+        LEDGER["elapsed_seconds"] = round(time.time() - started, 3)
+        LEDGER["verdict"] = "FAIL-kept"
+        write_outputs()
+        return 2
+    (WORKDIR / "download_state.json").write_text(json.dumps(
+        {"download": LEDGER["download"], "identity": LEDGER["identity"],
+         "reasons": REASONS, "parent_started": started}))
+    try:
+        result = run_probe()  # re-execs into venv, which writes final ledger
+    except Exception as exc:
+        fail(f"reexec exception: {type(exc).__name__}: {exc}")
+        LEDGER["verdict"] = "FAIL-kept"; write_outputs(); return 2
+    return int(result.get("reexec_returncode", 2))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
