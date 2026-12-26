@@ -1,0 +1,51 @@
+name: UAI servant Stage 0 environment
+
+# Manual environment preflight for this repository's planned servant
+# adapter. One capped run under the Stage 0 card; no model download.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uai-servant-stage0
+  cancel-in-progress: false
+
+jobs:
+  stage0:
+    name: Stage 0 environment preflight
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Verify frozen preflight script
+        run: |
+          echo "d03706ba155eb8a643a86fd9bac6683e5d37d47abd27f071fb037312ab03c8a7  tests/stage0_servant_env_preflight.py" | sha256sum --check -
+
+      - name: Run Stage 0 environment preflight
+        env:
+          STAGE0_OUTDIR: stage0-output
+        run: python tests/stage0_servant_env_preflight.py
+
+      - name: Upload Stage 0 ledger
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uai-servant-stage0-ledger
+          path: |
+            stage0-output/stage0_ledger.json
+            stage0-output/stage0_summary.txt
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 9
