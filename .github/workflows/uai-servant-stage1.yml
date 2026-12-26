@@ -1,0 +1,162 @@
+name: UAI servant Stage 1 MotionBricks CPU test
+
+# Manual test of this repository's planned servant adapter (Stage 1 card).
+# One capped dispatch, attempt 1 only. Probe job is read-only; a separate
+# publish job commits only the public-safe ledger so the owner never has
+# to download an artifact zip.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uai-servant-stage1
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    name: Stage 1 MotionBricks CPU falsifier
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12.16"
+
+      - name: Verify frozen Stage 1 script
+        run: |
+          echo "4570aea6ed9dc5041da6de41697423e2156cb9781957beaa6e63bb931fe009c9  stage1_motionbricks_cpu_probe.py" | sha256sum --check -
+
+      - name: Run Stage 1 CPU falsifier
+        env:
+          STAGE1_OUTDIR: stage1-output
+          STAGE1_WORKDIR: stage1-work
+        run: python stage1_motionbricks_cpu_probe.py
+
+      - name: Upload Stage 1 ledger backup
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uai-servant-stage1-ledger
+          path: |
+            stage1-output/stage1_ledger.json
+            stage1-output/stage1_summary.txt
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 9
+
+  publish-ledger:
+    name: Publish public-safe Stage 1 ledger
+    needs: probe
+    if: always() && needs.probe.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          ref: main
+
+      - name: Download Stage 1 ledger artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: uai-servant-stage1-ledger
+          path: stage1-artifact
+
+      - name: Verify and commit ledger only
+        env:
+          EXPECTED_RUN_ID: ${{ github.run_id }}
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, shutil, subprocess, sys
+          src = pathlib.Path("stage1-artifact")
+          entries = list(src.iterdir())
+          if any(e.is_symlink() or not e.is_file() for e in entries):
+              sys.exit("artifact contains symlink or subdirectory")
+          files = sorted(e.name for e in entries)
+          if files != ["stage1_ledger.json", "stage1_summary.txt"]:
+              sys.exit(f"artifact file set mismatch: {files}")
+          for name in files:
+              if (src / name).stat().st_size > 1024 * 1024:
+                  sys.exit(f"artifact file over 1 MiB: {name}")
+          ledger = json.loads((src / "stage1_ledger.json").read_text())
+          payload = {k: v for k, v in ledger.items() if k != "ledger_sha256"}
+          canonical = json.dumps(payload, sort_keys=True, separators=(",", ":"),
+                                 ensure_ascii=False, allow_nan=False)
+          digest = hashlib.sha256(canonical.encode()).hexdigest()
+          if digest != ledger.get("ledger_sha256"):
+              sys.exit("ledger_sha256 mismatch")
+          identity = ledger.get("identity", {})
+          if str(identity.get("GITHUB_RUN_ID")) != os.environ["EXPECTED_RUN_ID"]:
+              sys.exit("run id mismatch")
+          if identity.get("GITHUB_SHA") != os.environ["EXPECTED_SHA"]:
+              sys.exit("head sha mismatch")
+          if str(identity.get("GITHUB_RUN_ATTEMPT")) != "1":
+              sys.exit("attempt is not 1")
+          if identity.get("GITHUB_REF") != "refs/heads/main":
+              sys.exit("ref is not main")
+          head = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True,
+                                text=True, check=True).stdout.strip()
+          if head != os.environ["EXPECTED_SHA"]:
+              sys.exit(f"main moved since dispatch: HEAD {head}")
+          script = pathlib.Path("stage1_motionbricks_cpu_probe.py")
+          if not script.is_file() or script.is_symlink():
+              sys.exit("root Stage 1 script missing or symlink")
+          script_digest = hashlib.sha256(script.read_bytes()).hexdigest()
+          if script_digest != "4570aea6ed9dc5041da6de41697423e2156cb9781957beaa6e63bb931fe009c9":
+              sys.exit("root Stage 1 script hash mismatch")
+          if ledger.get("pinned_commit") != "54fc563aeaaf819a753d72cc9fdc6713989cdd43":
+              sys.exit("pinned commit mismatch")
+          if ledger.get("model", {}).get("sha256") != "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef":
+              sys.exit("model sha256 mismatch")
+          reasons = ledger.get("reasons", ["missing"])
+          verdict = ledger.get("verdict")
+          if (verdict == "PASS-load-shape-time-only") != (reasons == []):
+              sys.exit("verdict/reasons inconsistent")
+          if verdict == "PASS-load-shape-time-only":
+              probe = ledger.get("probe", {})
+              for fam in ("A", "B"):
+                  vals = sorted(probe["timings_ms"][fam])
+                  if len(vals) != 10 or (vals[4] + vals[5]) / 2 > 500:
+                      sys.exit(f"median bar recomputation failed {fam}")
+              all_ms = sum((probe["timings_ms"][k] for k in
+                            ("warmup", "A", "B", "determinism")), [])
+              if max(all_ms) > 2000 or probe.get("peak_rss_kib", 10**18) > 6 * 1024 * 1024:
+                  sys.exit("max/RSS bar recomputation failed")
+              dl = ledger.get("download", {})
+              if dl.get("total_network_rx_delta", 10**18) > 470 * 1024 * 1024:
+                  sys.exit("download cap recomputation failed")
+              if dl.get("model_sha256_got") != ledger["model"]["sha256"]:
+                  sys.exit("downloaded model hash mismatch")
+          dest = pathlib.Path("stage1-results")
+          if (dest / "stage1_ledger.json").exists() or (dest / "stage1_summary.txt").exists():
+              sys.exit("stage1-results already exists; second dispatch refused")
+          dest.mkdir(exist_ok=True)
+          shutil.copyfile(src / "stage1_ledger.json", dest / "stage1_ledger.json")
+          # Summary regenerated from ledger; artifact summary never trusted.
+          (dest / "stage1_summary.txt").write_text(
+              f"Stage 1 MotionBricks CPU probe: {verdict}\n"
+              f"ledger_sha256: {digest}\nreasons: {reasons}\n"
+              "quality/acting/likeness: NOT_MEASURED; eye UNJUDGED/unspent\n")
+          print("ledger verified:", digest, verdict)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stage1-results/stage1_ledger.json stage1-results/stage1_summary.txt
+          git diff --cached --stat
+          git commit -m "Stage 1 MotionBricks CPU ledger (run ${{ github.run_id }})"
+          git push origin HEAD:main
