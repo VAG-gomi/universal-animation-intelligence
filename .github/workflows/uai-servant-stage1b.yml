@@ -1,0 +1,201 @@
+name: UAI servant Stage 1b MotionBricks CPU test
+
+# Manual test of this repository's planned servant adapter (Stage 1b card,
+# culprit-fix successor to FAIL-kept Stage 1 run 51971512753).
+# One capped dispatch, attempt 1 only. Probe job is read-only; a separate
+# publish job commits only the public-safe ledger so the owner never has
+# to download an artifact zip.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uai-servant-stage1b
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    name: Stage 1b MotionBricks CPU falsifier
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12.16"
+
+      - name: Verify frozen Stage 1b script
+        run: |
+          printf '%s  %s\n' '5126feec696bae5900423d426d85ebdec824d95a7faafe053272a7328bda8fbd' 'Stage 1b script' | sha256sum --check -
+
+      - name: Run Stage 1b CPU falsifier
+        env:
+          STAGE1B_OUTDIR: stage1b-output
+          STAGE1B_WORKDIR: stage1b-work
+        run: python "Stage 1b script"
+
+      - name: Upload Stage 1b ledger backup
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: uai-servant-stage1b-ledger
+          path: |
+            stage1b-output/stage1b_ledger.json
+            stage1b-output/stage1b_summary.txt
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 9
+
+  publish-ledger:
+    name: Publish public-safe Stage 1b ledger
+    needs: probe
+    if: always() && needs.probe.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          ref: main
+
+      - name: Download Stage 1b ledger artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: uai-servant-stage1b-ledger
+          path: stage1b-artifact
+
+      - name: Verify and commit ledger only
+        env:
+          EXPECTED_RUN_ID: ${{ github.run_id }}
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, shutil, subprocess, sys
+          src = pathlib.Path("stage1b-artifact")
+          entries = list(src.iterdir())
+          if any(e.is_symlink() or not e.is_file() for e in entries):
+              sys.exit("artifact contains symlink or subdirectory")
+          files = sorted(e.name for e in entries)
+          if files != ["stage1b_ledger.json", "stage1b_summary.txt"]:
+              sys.exit(f"artifact file set mismatch: {files}")
+          for name in files:
+              if (src / name).stat().st_size > 1024 * 1024:
+                  sys.exit(f"artifact file over 1 MiB: {name}")
+          ledger = json.loads((src / "stage1b_ledger.json").read_text())
+          payload = {k: v for k, v in ledger.items() if k != "ledger_sha256"}
+          canonical = json.dumps(payload, sort_keys=True, separators=(",", ":"),
+                                 ensure_ascii=False, allow_nan=False)
+          digest = hashlib.sha256(canonical.encode()).hexdigest()
+          if digest != ledger.get("ledger_sha256"):
+              sys.exit("ledger_sha256 mismatch")
+          identity = ledger.get("identity", {})
+          if str(identity.get("GITHUB_RUN_ID")) != os.environ["EXPECTED_RUN_ID"]:
+              sys.exit("run id mismatch")
+          if identity.get("GITHUB_SHA") != os.environ["EXPECTED_SHA"]:
+              sys.exit("head sha mismatch")
+          if str(identity.get("GITHUB_RUN_ATTEMPT")) != "1":
+              sys.exit("attempt is not 1")
+          if identity.get("GITHUB_REF") != "refs/heads/main":
+              sys.exit("ref is not main")
+          head = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True,
+                                text=True, check=True).stdout.strip()
+          if head != os.environ["EXPECTED_SHA"]:
+              sys.exit(f"main moved since dispatch: HEAD {head}")
+          script = pathlib.Path("Stage 1b script")
+          if not script.is_file() or script.is_symlink():
+              sys.exit("root Stage 1b script missing or symlink")
+          script_digest = hashlib.sha256(script.read_bytes()).hexdigest()
+          if script_digest != "5126feec696bae5900423d426d85ebdec824d95a7faafe053272a7328bda8fbd":
+              sys.exit("root Stage 1b script hash mismatch")
+          if ledger.get("pinned_commit") != "54fc563aeaaf819a753d72cc9fdc6713989cdd43":
+              sys.exit("pinned commit mismatch")
+          if ledger.get("model", {}).get("sha256") != "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef":
+              sys.exit("model sha256 mismatch")
+          reasons = ledger.get("reasons", ["missing"])
+          verdict = ledger.get("verdict")
+          if verdict not in ("PASS-load-shape-time-only", "FAIL"):
+              sys.exit(f"verdict not in closed set: {verdict!r}")
+          if not isinstance(reasons, list) or not all(isinstance(r, str) for r in reasons):
+              sys.exit("reasons is not a list of strings")
+          if (verdict == "PASS-load-shape-time-only") != (reasons == []):
+              sys.exit("verdict/reasons inconsistent")
+          if ledger.get("schema") != "uai-servant-stage1b-ledger-v2":
+              sys.exit("ledger schema mismatch")
+          if identity.get("GITHUB_REPOSITORY") != "VAG-gomi/universal-animation-intelligence":
+              sys.exit("repository mismatch")
+          if identity.get("GITHUB_WORKFLOW") != "UAI servant Stage 1b MotionBricks CPU test":
+              sys.exit("workflow name mismatch")
+          if verdict == "PASS-load-shape-time-only":
+              probe = ledger.get("probe", {})
+              for fam in ("A", "B"):
+                  vals = sorted(probe["timings_ms"][fam])
+                  if len(vals) != 10 or (vals[4] + vals[5]) / 2 > 500:
+                      sys.exit(f"median bar recomputation failed {fam}")
+              all_ms = sum((probe["timings_ms"][k] for k in
+                            ("warmup", "A", "B", "determinism")), [])
+              if max(all_ms) > 2000 or probe.get("peak_rss_kib", 10**18) > 6 * 1024 * 1024:
+                  sys.exit("max/RSS bar recomputation failed")
+              if probe.get("load_seconds", 10**9) > 120 or probe.get("load2_seconds", 10**9) > 120:
+                  sys.exit("load bar recomputation failed")
+              if probe.get("vm_swap_kib", 10**18) > 256 * 1024:
+                  sys.exit("swap bar recomputation failed")
+              if probe.get("session_providers") != ["CPUExecutionProvider"]:
+                  sys.exit("provider recomputation failed")
+              if probe.get("session_run_count") != 23:
+                  sys.exit("run count recomputation failed")
+              for fam in ("A", "B"):
+                  entry = probe.get("families", {}).get(fam, {})
+                  if entry.get("trimmed_frames", 0) < 18 or entry.get("all_finite") is not True:
+                      sys.exit(f"trimmed/finite recomputation failed {fam}")
+                  tok = entry.get("pred_num_tokens", 0)
+                  if not (6 <= tok <= 16) or (fam == "B" and tok != 11):
+                      sys.exit(f"token recomputation failed {fam}")
+                  if probe.get("determinism", {}).get(fam, {}).get("exact_equal") is not True:
+                      sys.exit(f"determinism recomputation failed {fam}")
+              dl = ledger.get("download", {})
+              # Artefact instrument barred; network rx delta diagnostic only.
+              if dl.get("docs_artefact_bytes") != 134102:
+                  sys.exit("docs artefact recomputation failed")
+              if dl.get("wheel_artefact_bytes") != 44032512:
+                  sys.exit("wheel artefact recomputation failed")
+              if dl.get("model_artefact_bytes") != 380327058:
+                  sys.exit("model artefact recomputation failed")
+              if dl.get("total_artefact_bytes") != 424493672:
+                  sys.exit("total artefact recomputation failed")
+              soma_actual = dl.get("soma_interface_actual", {})
+              if soma_actual.get("onnx_opset") != 17 or soma_actual.get("sample_rate") != 30.0:
+                  sys.exit("soma interface recomputation failed")
+              if dl.get("model_sha256_got") != ledger["model"]["sha256"]:
+                  sys.exit("downloaded model hash mismatch")
+          dest = pathlib.Path("stage1b-results")
+          if dest.exists():
+              sys.exit("stage1b-results already exists; second dispatch refused")
+          dest.mkdir()
+          shutil.copyfile(src / "stage1b_ledger.json", dest / "stage1b_ledger.json")
+          # Summary regenerated from ledger; artifact summary never trusted.
+          (dest / "stage1b_summary.txt").write_text(
+              f"Stage 1b MotionBricks CPU probe: {verdict}\n"
+              f"ledger_sha256: {digest}\nreasons: {reasons}\n"
+              "attribution: Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement.\n"
+              "quality/acting/likeness: NOT_MEASURED; eye UNJUDGED/unspent\n")
+          print("ledger verified:", digest, verdict)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stage1b-results/stage1b_ledger.json stage1b-results/stage1b_summary.txt
+          git diff --cached --stat
+          git commit -m "Stage 1b MotionBricks CPU ledger (run ${{ github.run_id }})"
+          git push origin HEAD:main
