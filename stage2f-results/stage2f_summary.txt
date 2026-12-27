@@ -1,0 +1,5 @@
+Stage 2f MotionBricks servant probe: FAIL-kept
+ledger_sha256: bd16dcb153dae69f46f96dc14ffc7c8fd19ab5c119b4422412113c8862811516
+reasons: ['gate reference segment outside 0.5-1.5x seed sanity range', "gate refused clean case walk: ['pose:bone-length-deviation']", 'chain seam gen2 jump 0.104 m > 0.10', 'gate adversaries VOID: clean walk not admitted (positive control)']
+attribution: Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement. Seed: The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022), CC BY 4.0, changes FK/SOMA mapping.
+quality/acting/likeness: NOT_MEASURED; eye UNJUDGED/unspent

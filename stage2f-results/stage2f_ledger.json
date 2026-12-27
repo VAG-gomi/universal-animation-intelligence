@@ -1,0 +1,2957 @@
+{
+  "adapter_semantics": "canon17 positions only; rotations/contact/phase/identity UNKNOWN",
+  "asserted_by_construction": {
+    "gpu_used": false,
+    "money_spent": 0,
+    "sample_files_downloaded": 0
+  },
+  "attribution": "Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement. The 100STYLE Dataset - Ian Mason (Mason, Starke, Komura 2022), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ changes: FK, SOMA30 mapping, root-normalised, 4 seed frames embedded",
+  "download": {
+    "docs_artefact_bytes": 134102,
+    "docs_network_rx_delta": 225427,
+    "files": {
+      "LICENSE": {
+        "bytes": 34215,
+        "git_blob": "f6083b8e8a68bc9274a066ef2989f28225b6c5fc",
+        "sha256": "94571f8dc8a121eff4e57add70ee015ae2878f7a8bc464f35f7dc8ff6897e1a1"
+      },
+      "docs/onnx_inference.md": {
+        "bytes": 8766,
+        "git_blob": "727c03e2c5d655cf47f49516f6a45350d6448bc6",
+        "sha256": "ffbf6f49d343b694706482341a4e48d5a189867977ec72bd5ca87fc825eef065"
+      },
+      "docs/soma_model.md": {
+        "bytes": 21565,
+        "git_blob": "58ada3d21be6b305a2101fa4b7cd87940c126b3f",
+        "sha256": "7317ec560a715935fbe8dda3655f986968e61892cd6b3f02103b267ff77503ce"
+      },
+      "motionbricks/assets/onnx/LICENSE.md": {
+        "bytes": 547,
+        "git_blob": "6b4344cc391a184564be0e9be387bc40de091c5f",
+        "sha256": "76c05aa5f17327631284b865bf71d4b61d8aadd6737b6cc24c33752641f2ee71"
+      },
+      "motionbricks/assets/onnx/soma/soma_n1.json": {
+        "bytes": 2061,
+        "git_blob": "0c3273df2e750fdc2b48f1a4946888c233c94437",
+        "sha256": "ed41ab5bf481383fa46bdf0322b0c1b96426973e5038b731bc31276121051aaa"
+      }
+    },
+    "licence_pdf": {
+      "bytes": 66814,
+      "release_date_provenance": "URL/filename (2026-04-02), absent in PDF text",
+      "sha256": "679cc672f7c10322db9426b1e0f4b1dc48148438e3c9e9133228ab13c00ec13c",
+      "version": "March 9, 2026"
+    },
+    "model_artefact_bytes": 380327058,
+    "model_downloaded": true,
+    "model_network_rx_delta": 395011112,
+    "model_pointer": {
+      "bytes": 134,
+      "git_blob": "3d087b291e100a1b3990ad0bec86844822181f77"
+    },
+    "model_sha256_got": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef",
+    "notice_status": {
+      "NOTICE": 404,
+      "NOTICE.txt": 404,
+      "motionbricks/assets/onnx/NOTICE": 404,
+      "motionbricks/assets/onnx/NOTICE.txt": 404,
+      "motionbricks/assets/onnx/soma/NOTICE": 404,
+      "motionbricks/assets/onnx/soma/NOTICE.txt": 404
+    },
+    "pip_check_returncode": 0,
+    "pip_download_returncode": 0,
+    "pip_install_returncode": 0,
+    "soma_interface_actual": {
+      "batch_size": 1,
+      "context_frames": 4,
+      "frames_per_token": 4,
+      "max_pred_tokens": 16,
+      "min_pred_tokens": 6,
+      "name": "mmm_v6_soma_fp32",
+      "onnx_filename": "mmm_v6_soma_fp32.onnx",
+      "onnx_opset": 17,
+      "precision_variants": {
+        "fp16": {
+          "name": "mmm_v6_soma_fp16",
+          "onnx_filename": "mmm_v6_soma_fp16.onnx"
+        }
+      },
+      "sample_rate": 30.0,
+      "schema_version": 1,
+      "target_capacity": 4
+    },
+    "soma_joint_names": [
+      "Hips",
+      "Spine1",
+      "Spine2",
+      "Chest",
+      "Neck1",
+      "Neck2",
+      "Head",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftLeg",
+      "LeftShin",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightLeg",
+      "RightShin",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "soma_tensor_specs_actual": [
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "global_root_values",
+        "shape": [
+          1,
+          8,
+          5
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_global_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_root_values",
+        "shape": [
+          1,
+          8,
+          4
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_root_values",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "input",
+        "name": "local_poses",
+        "shape": [
+          1,
+          8,
+          267
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "has_local_poses",
+        "shape": [
+          1,
+          8
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "input",
+        "name": "allowed_pred_num_tokens",
+        "shape": [
+          1,
+          11
+        ]
+      },
+      {
+        "dtype": "float32",
+        "mode": "output",
+        "name": "pred_global_motions",
+        "shape": [
+          1,
+          64,
+          366
+        ]
+      },
+      {
+        "dtype": "int32",
+        "mode": "output",
+        "name": "pred_num_tokens",
+        "shape": [
+          1
+        ]
+      }
+    ],
+    "total_artefact_bytes": 424493672,
+    "total_network_rx_delta": 442142134,
+    "wheel_artefact_bytes": 44032512,
+    "wheel_network_rx_delta": 46905391,
+    "wheels": {
+      "flatbuffers-26.12.11-py3-none-any.whl": 30962,
+      "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": 15720599,
+      "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl": 27780211,
+      "packaging-26.4-py3-none-any.whl": 140049,
+      "protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl": 360691
+    },
+    "workdir_disk_bytes": 584262532
+  },
+  "download_instrument": "artefact bytes + frozen hashes barred; streaming caps on docs/model fetches; wheels bounded post-hoc by hash/exact-set/exact-total; pip metadata and total network not byte-capped; whole-interface network rx delta diagnostic only (unattributable runner traffic)",
+  "elapsed_seconds_child": 2.582,
+  "elapsed_seconds_total": 18.839,
+  "eye": "UNJUDGED/unspent",
+  "gate_refusal": "declared gate v1: B3-stop SOMA-output segment reference, 25% threshold unchanged, per-segment recorded; seed-proportion deviation diagnostic only; property gate FAIL bounds travel",
+  "identity": {
+    "GITHUB_REF": "refs/heads/main",
+    "GITHUB_REPOSITORY": "VAG-gomi/universal-animation-intelligence",
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "52068526364",
+    "GITHUB_SHA": "cdabeabb633e25d6ec5beecab2d8c8040dcbc96c",
+    "GITHUB_WORKFLOW": "UAI servant Stage 2f MotionBricks seed-transform test",
+    "ImageOS": "ubuntu24",
+    "ImageVersion": "20261129.29.1",
+    "MemAvailable": 15179440,
+    "MemTotal": 16078396,
+    "RUNNER_ARCH": "X64",
+    "RUNNER_OS": "Linux",
+    "cpu_count_affinity": 4,
+    "cpu_flags_sha256": "e6057ae62d2f47ce10281f4da5419200687babff02390d1aaa145ca06b6eee3b",
+    "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "python": "3.12.16"
+  },
+  "ledger_sha256": "bd16dcb153dae69f46f96dc14ffc7c8fd19ab5c119b4422412113c8862811516",
+  "model": {
+    "bytes": 380327058,
+    "path": "motionbricks/assets/onnx/soma/mmm_v6_soma_fp16.onnx",
+    "pointer_blob": "3d087b291e100a1b3990ad0bec86844822181f77",
+    "sha256": "6c9f78e23decbda8e1cfd1b0cc96980ea4b24b3ca2c808d03b058f48f82fc9ef"
+  },
+  "motionbricks_quality": "endpoint purpose metrics only; acting/hello/likeness NOT_MEASURED",
+  "pinned_commit": "54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+  "probe": {
+    "ablation_walk_target_pose_masked": {
+      "finite": true,
+      "metrics": {
+        "along_heading_m": 0.5858868360519409,
+        "along_output_heading_m": 0.011775247393375547,
+        "canon17_sha256": "f5102b81139bc4deba7e42bf1526bc43dafc17c606aff53034f964994ab48771",
+        "context_forward_xz": [
+          1.0,
+          0.0
+        ],
+        "disp_x_m": 0.5858868360519409,
+        "disp_z_m": 0.008160351775586605,
+        "end_root": [
+          0.5952749252319336,
+          0.9895990490913391,
+          0.01950705237686634,
+          -0.9999162554740906,
+          -0.012942040339112282
+        ],
+        "end_root_error_m": 0.02007116462259516,
+        "facing_alignment_end": -0.019973096604295103,
+        "facing_alignment_start": -0.05154043724997229,
+        "facing_vs_context_end": 0.9999752754264721,
+        "facing_vs_context_start": 0.9963395694886795,
+        "frames": 38,
+        "heading_change_deg": 2.691026314806439,
+        "heading_end_deg": -179.25845501360598,
+        "heading_start_deg": 178.0505186715876,
+        "l_wrist_gain_m": -0.5355187654495239,
+        "lateral_m": 0.008160351775586605,
+        "lateral_output_heading_m": 0.5858253319453505,
+        "max_root_excursion_m": 0.5859436392784119,
+        "max_step_m": 0.13984066247940063,
+        "mean_step_m": 0.024046363309025764,
+        "r_wrist_gain_last5_m": -0.19035649299621582,
+        "r_wrist_gain_m": -0.2707592248916626,
+        "root_disp_m": 0.5859436628209705,
+        "root_height_max_m": 0.9923067688941956,
+        "root_height_min_m": 0.9434829950332642,
+        "root_hips_coherence_max_m": 0.0,
+        "start_root": [
+          0.009388094767928123,
+          0.9895990490913391,
+          0.011346700601279736,
+          -0.999421238899231,
+          0.03401830419898033
+        ],
+        "target_root_recorded": [
+          0.6000000238418579,
+          0.9895250201225281,
+          1.9311462805420166e-17,
+          6.123234262925839e-17,
+          1.0
+        ]
+      },
+      "ms": 111.409824,
+      "tokens": 11
+    },
+    "available_providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "b3_metrics": {
+      "along_heading_m": -0.013982705771923065,
+      "along_output_heading_m": 0.004091112049078394,
+      "canon17_sha256": "65398e201790c85b0130cc45fd6d9b7bf2aec00717588f7d1192fc430fe66e0f",
+      "context_forward_xz": [
+        1.0,
+        0.0
+      ],
+      "disp_x_m": -0.013982705771923065,
+      "disp_z_m": -0.004506608471274376,
+      "end_root": [
+        -0.011753799393773079,
+        0.9850720167160034,
+        0.005815548822283745,
+        -0.9999488592147827,
+        0.01011584047228098
+      ],
+      "end_root_error_m": 0.01311382508246264,
+      "facing_alignment_end": -0.18882964007290226,
+      "facing_alignment_start": -0.06194016483460537,
+      "facing_vs_context_end": 0.9800494445676635,
+      "facing_vs_context_start": 0.9958114752828816,
+      "frames": 38,
+      "heading_change_deg": 1.1151103367517194,
+      "heading_end_deg": 179.4203951641009,
+      "heading_start_deg": 178.3052848273492,
+      "l_wrist_gain_m": 0.04219222068786621,
+      "lateral_m": -0.004506608471274376,
+      "lateral_output_heading_m": -0.014109868277890413,
+      "max_root_excursion_m": 0.014902953989803791,
+      "max_step_m": 0.04909084364771843,
+      "mean_step_m": 0.008631871081888676,
+      "r_wrist_gain_last5_m": 0.15952014923095703,
+      "r_wrist_gain_m": 0.10407376289367676,
+      "root_disp_m": 0.014691003390426829,
+      "root_height_max_m": 0.99078369140625,
+      "root_height_min_m": 0.9801642894744873,
+      "root_hips_coherence_max_m": 0.0,
+      "start_root": [
+        0.002228905912488699,
+        0.9901067018508911,
+        0.01032215729355812,
+        -0.9995626211166382,
+        0.029574047774076462
+      ],
+      "target_root_recorded": [
+        0.0,
+        0.9895250201225281,
+        0.0,
+        6.123234262925839e-17,
+        1.0
+      ]
+    },
+    "canon_from_soma": {
+      "chest": "Chest",
+      "head": "Head",
+      "hips": "Hips",
+      "l_ankle": "LeftFoot",
+      "l_elbow": "LeftForeArm",
+      "l_hip": "LeftLeg",
+      "l_knee": "LeftShin",
+      "l_shoulder": "LeftArm",
+      "l_wrist": "LeftHand",
+      "neck": "Neck1",
+      "r_ankle": "RightFoot",
+      "r_elbow": "RightForeArm",
+      "r_hip": "RightLeg",
+      "r_knee": "RightShin",
+      "r_shoulder": "RightArm",
+      "r_wrist": "RightHand",
+      "spine": "Spine1"
+    },
+    "cases": {
+      "stop": {
+        "gate_admitted": true,
+        "gate_reasons": [],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "90a72440dbbbcf0496dbf9e922247881f24c069d9ed85c3f25d4000f91936f37",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "137e53db3890ebf58c71b7cef0a389a063832b0adb7b97966d8e14de6753f4b6",
+          "local_root_values": "78362f181b133a19ca8689949986e5427d93cae55e1d6f47cf70874ca99846a3"
+        },
+        "metrics": {
+          "along_heading_m": -0.013371889479458332,
+          "along_output_heading_m": 0.003031555302511134,
+          "canon17_sha256": "4e2c0ab5cd7b06db4415953b758a10bb12cdd2f16513d162510f8ef768c8cf1c",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": -0.013371889479458332,
+          "disp_z_m": -0.003429106902331114,
+          "end_root": [
+            -0.011148486286401749,
+            0.9850720167160034,
+            0.006942892912775278,
+            -0.9999182224273682,
+            0.012787621468305588
+          ],
+          "end_root_error_m": 0.01315245471124743,
+          "facing_alignment_end": -0.18066739213148994,
+          "facing_alignment_start": -0.062479605772916884,
+          "facing_vs_context_end": 0.9811535251468617,
+          "facing_vs_context_start": 0.9957578774062221,
+          "frames": 38,
+          "heading_change_deg": 0.9645319122050859,
+          "heading_end_deg": 179.26730328087322,
+          "heading_start_deg": 178.30277136866815,
+          "l_wrist_gain_m": 0.026421546936035156,
+          "lateral_m": -0.003429106902331114,
+          "lateral_output_heading_m": -0.013467586080893632,
+          "max_root_excursion_m": 0.013839015737175941,
+          "max_step_m": 0.05024891346693039,
+          "mean_step_m": 0.008687108755111694,
+          "r_wrist_gain_last5_m": 0.15868806838989258,
+          "r_wrist_gain_m": 0.09868156909942627,
+          "root_disp_m": 0.013804571793375676,
+          "root_height_max_m": 0.9907413721084595,
+          "root_height_min_m": 0.9800796508789062,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            0.0022234031930565834,
+            0.9901067018508911,
+            0.010371999815106392,
+            -0.9995613098144531,
+            0.029617896303534508
+          ],
+          "target_root_recorded": [
+            0.0010975045152008533,
+            0.9894610047340393,
+            0.002144686644896865,
+            0.0030237636528909206,
+            0.9999954104423523
+          ]
+        },
+        "ms": 110.623059,
+        "purpose_bar_pass": true,
+        "segment_vs_reference": {
+          "max_deviation_frac": 0.012216893956065178,
+          "segments": [
+            {
+              "deviation_frac": 0.003908208105713129,
+              "median_m": 0.23950982093811035,
+              "reference_m": 0.24044954776763916,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.18787148594856262
+            },
+            {
+              "deviation_frac": 0.0009353252244181931,
+              "median_m": 0.13911665976047516,
+              "reference_m": 0.13898666203022003,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.1966189593076706
+            },
+            {
+              "deviation_frac": 0.0004872032150160521,
+              "median_m": 0.2525710165500641,
+              "reference_m": 0.25269412994384766,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.24831929802894592
+            },
+            {
+              "deviation_frac": 0.003641740186139941,
+              "median_m": 0.1284702718257904,
+              "reference_m": 0.12893983721733093,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.4425731301307678
+            },
+            {
+              "deviation_frac": 0.0019633430056273937,
+              "median_m": 0.30974817276000977,
+              "reference_m": 0.3103575110435486,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.36867445707321167
+            },
+            {
+              "deviation_frac": 0.00898992270231247,
+              "median_m": 0.3344080448150635,
+              "reference_m": 0.33142852783203125,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.1314176768064499
+            },
+            {
+              "deviation_frac": 0.003790602320805192,
+              "median_m": 0.25464561581611633,
+              "reference_m": 0.2556145489215851,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.3028007745742798
+            },
+            {
+              "deviation_frac": 0.0027781894896179438,
+              "median_m": 0.2749931812286377,
+              "reference_m": 0.27423131465911865,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.12799818813800812
+            },
+            {
+              "deviation_frac": 0.012216893956065178,
+              "median_m": 0.28484031558036804,
+              "reference_m": 0.2883632183074951,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.23331789672374725
+            },
+            {
+              "deviation_frac": 0.0005704626673832536,
+              "median_m": 0.2255021631717682,
+              "reference_m": 0.22537359595298767,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.1381479650735855
+            },
+            {
+              "deviation_frac": 0.0020431363955140114,
+              "median_m": 0.13650594651699066,
+              "reference_m": 0.13678541779518127,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.4369412064552307
+            },
+            {
+              "deviation_frac": 0.0027649621479213238,
+              "median_m": 0.43371814489364624,
+              "reference_m": 0.4325222373008728,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.07786271721124649
+            },
+            {
+              "deviation_frac": 0.0011112861102446914,
+              "median_m": 0.42462271451950073,
+              "reference_m": 0.42415136098861694,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.132473424077034
+            },
+            {
+              "deviation_frac": 0.00805276446044445,
+              "median_m": 0.1725645661354065,
+              "reference_m": 0.1739654690027237,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.22061476111412048
+            },
+            {
+              "deviation_frac": 0.0021893715020269156,
+              "median_m": 0.42478692531585693,
+              "reference_m": 0.4238589406013489,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.031434349715709686
+            },
+            {
+              "deviation_frac": 0.0008429320878349245,
+              "median_m": 0.4326212406158447,
+              "reference_m": 0.43225687742233276,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.0638880580663681
+            }
+          ],
+          "temporal_max_deviation_frac": 0.4425731301307678,
+          "worst_segment": "r_shoulder-r_elbow"
+        },
+        "segment_vs_seed": {
+          "max_deviation_frac": 0.8995603322982788,
+          "segments": [
+            {
+              "deviation_frac": 0.8490056395530701,
+              "median_m": 0.23950982093811035,
+              "reference_m": 0.12953439354896545,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.18787148594856262
+            },
+            {
+              "deviation_frac": 0.5174008011817932,
+              "median_m": 0.13911665976047516,
+              "reference_m": 0.2882654070854187,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.1966189593076706
+            },
+            {
+              "deviation_frac": 0.8995603322982788,
+              "median_m": 0.2525710165500641,
+              "reference_m": 0.1329628825187683,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.24831929802894592
+            },
+            {
+              "deviation_frac": 0.43385010957717896,
+              "median_m": 0.1284702718257904,
+              "reference_m": 0.08959811925888062,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.4425731301307678
+            },
+            {
+              "deviation_frac": 0.5333446264266968,
+              "median_m": 0.30974817276000977,
+              "reference_m": 0.2020081877708435,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.36867445707321167
+            },
+            {
+              "deviation_frac": 0.07347766309976578,
+              "median_m": 0.3344080448150635,
+              "reference_m": 0.3115184009075165,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.1314176768064499
+            },
+            {
+              "deviation_frac": 0.002809805329889059,
+              "median_m": 0.25464561581611633,
+              "reference_m": 0.2553631365299225,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.3028007745742798
+            },
+            {
+              "deviation_frac": 0.3274727761745453,
+              "median_m": 0.2749931812286377,
+              "reference_m": 0.20715542137622833,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.12799818813800812
+            },
+            {
+              "deviation_frac": 0.08563913404941559,
+              "median_m": 0.28484031558036804,
+              "reference_m": 0.31151849031448364,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.23331789672374725
+            },
+            {
+              "deviation_frac": 0.1169351264834404,
+              "median_m": 0.2255021631717682,
+              "reference_m": 0.2553630769252777,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.1381479650735855
+            },
+            {
+              "deviation_frac": 0.2702171504497528,
+              "median_m": 0.13650594651699066,
+              "reference_m": 0.10746662318706512,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.4369412064552307
+            },
+            {
+              "deviation_frac": 0.008506391197443008,
+              "median_m": 0.43371814489364624,
+              "reference_m": 0.4374391734600067,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.07786271721124649
+            },
+            {
+              "deviation_frac": 0.017402585595846176,
+              "median_m": 0.42462271451950073,
+              "reference_m": 0.43214312195777893,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.132473424077034
+            },
+            {
+              "deviation_frac": 0.6057521104812622,
+              "median_m": 0.1725645661354065,
+              "reference_m": 0.10746650397777557,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.22061476111412048
+            },
+            {
+              "deviation_frac": 0.028923776000738144,
+              "median_m": 0.42478692531585693,
+              "reference_m": 0.43743932247161865,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.031434349715709686
+            },
+            {
+              "deviation_frac": 0.0011070109903812408,
+              "median_m": 0.4326212406158447,
+              "reference_m": 0.43214285373687744,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.0638880580663681
+            }
+          ],
+          "temporal_max_deviation_frac": 0.4425731301307678,
+          "worst_segment": "chest-neck"
+        },
+        "target_root": [
+          0.0010975045152008533,
+          0.9894610047340393,
+          0.002144686644896865,
+          0.0030237636528909206,
+          0.9999954104423523
+        ],
+        "tokens": 11
+      },
+      "turn": {
+        "gate_admitted": true,
+        "gate_reasons": [],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "4b9728add984e1ee4e2f504ef82da81196e674ea5a3af528be2fdef86c3870a7",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "9a6ec373fc98c19ffcf373193e2676c044cde55e919556619c397ca135505deb",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": -0.0106589924544096,
+          "along_output_heading_m": 0.006474809683326744,
+          "canon17_sha256": "649c9ebaf53d13b2d0ce69b02f7f8ae1ae4dbffcbcd1f19ea1be2a55e5db0812",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": -0.0106589924544096,
+          "disp_z_m": -0.006853366736322641,
+          "end_root": [
+            -0.012326093390583992,
+            0.988033652305603,
+            0.0019264365546405315,
+            -0.042366206645965576,
+            -0.9991021752357483
+          ],
+          "end_root_error_m": 0.012475725873569588,
+          "facing_alignment_end": -0.46357899047635176,
+          "facing_alignment_start": -0.02162375529954427,
+          "facing_vs_context_end": 0.5007015792428505,
+          "facing_vs_context_start": 0.99839007569774,
+          "frames": 38,
+          "heading_change_deg": 89.58443341964576,
+          "heading_end_deg": -92.4281315150595,
+          "heading_start_deg": 177.98743506529473,
+          "l_wrist_gain_m": -0.008332014083862305,
+          "lateral_m": -0.006853366736322641,
+          "lateral_output_heading_m": -0.010893098518346038,
+          "max_root_excursion_m": 0.024151261895895004,
+          "max_step_m": 0.10585559904575348,
+          "mean_step_m": 0.015162588097155094,
+          "r_wrist_gain_last5_m": 0.1441330909729004,
+          "r_wrist_gain_m": 0.12514042854309082,
+          "root_disp_m": 0.012672125147965294,
+          "root_height_max_m": 0.9941683411598206,
+          "root_height_min_m": 0.9874413013458252,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            -0.0016671009361743927,
+            0.9901913404464722,
+            0.008779803290963173,
+            -0.9993831515312195,
+            0.03511866182088852
+          ],
+          "target_root_recorded": [
+            0.0,
+            0.9895250201225281,
+            0.0,
+            -1.0,
+            -1.2246468525851679e-16
+          ]
+        },
+        "ms": 109.893074,
+        "purpose_bar_pass": true,
+        "segment_vs_reference": {
+          "max_deviation_frac": 0.1939370185136795,
+          "segments": [
+            {
+              "deviation_frac": 0.0511438325047493,
+              "median_m": 0.22815203666687012,
+              "reference_m": 0.24044954776763916,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.24070382118225098
+            },
+            {
+              "deviation_frac": 0.04291034862399101,
+              "median_m": 0.13302269577980042,
+              "reference_m": 0.13898666203022003,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.20449620485305786
+            },
+            {
+              "deviation_frac": 0.07031194120645523,
+              "median_m": 0.2349267154932022,
+              "reference_m": 0.25269412994384766,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.258042573928833
+            },
+            {
+              "deviation_frac": 0.054206132888793945,
+              "median_m": 0.12195050716400146,
+              "reference_m": 0.12893983721733093,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.4748334586620331
+            },
+            {
+              "deviation_frac": 0.16964049637317657,
+              "median_m": 0.2577083110809326,
+              "reference_m": 0.3103575110435486,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.30695077776908875
+            },
+            {
+              "deviation_frac": 0.005235909018665552,
+              "median_m": 0.3296931982040405,
+              "reference_m": 0.33142852783203125,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.16191817820072174
+            },
+            {
+              "deviation_frac": 0.1939370185136795,
+              "median_m": 0.3051876723766327,
+              "reference_m": 0.2556145489215851,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.11925414204597473
+            },
+            {
+              "deviation_frac": 0.10948412865400314,
+              "median_m": 0.24420733749866486,
+              "reference_m": 0.27423131465911865,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.12674899399280548
+            },
+            {
+              "deviation_frac": 0.17058910429477692,
+              "median_m": 0.2391715943813324,
+              "reference_m": 0.2883632183074951,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.46111786365509033
+            },
+            {
+              "deviation_frac": 0.034053537994623184,
+              "median_m": 0.2176988273859024,
+              "reference_m": 0.22537359595298767,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.3737071752548218
+            },
+            {
+              "deviation_frac": 0.10419908910989761,
+              "median_m": 0.12253250181674957,
+              "reference_m": 0.13678541779518127,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.7042260766029358
+            },
+            {
+              "deviation_frac": 0.01937127113342285,
+              "median_m": 0.4241437315940857,
+              "reference_m": 0.4325222373008728,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.1377508044242859
+            },
+            {
+              "deviation_frac": 0.021358462050557137,
+              "median_m": 0.4150921404361725,
+              "reference_m": 0.42415136098861694,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.15911179780960083
+            },
+            {
+              "deviation_frac": 0.01926323026418686,
+              "median_m": 0.1773166060447693,
+              "reference_m": 0.1739654690027237,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.29567471146583557
+            },
+            {
+              "deviation_frac": 0.08941710740327835,
+              "median_m": 0.3859587013721466,
+              "reference_m": 0.4238589406013489,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.14361537992954254
+            },
+            {
+              "deviation_frac": 0.12032797187566757,
+              "median_m": 0.38024428486824036,
+              "reference_m": 0.43225687742233276,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.19457560777664185
+            }
+          ],
+          "temporal_max_deviation_frac": 0.7042260766029358,
+          "worst_segment": "l_elbow-l_wrist"
+        },
+        "segment_vs_seed": {
+          "max_deviation_frac": 0.7668593525886536,
+          "segments": [
+            {
+              "deviation_frac": 0.7613239884376526,
+              "median_m": 0.22815203666687012,
+              "reference_m": 0.12953439354896545,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.24070382118225098
+            },
+            {
+              "deviation_frac": 0.5385408997535706,
+              "median_m": 0.13302269577980042,
+              "reference_m": 0.2882654070854187,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.20449620485305786
+            },
+            {
+              "deviation_frac": 0.7668593525886536,
+              "median_m": 0.2349267154932022,
+              "reference_m": 0.1329628825187683,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.258042573928833
+            },
+            {
+              "deviation_frac": 0.36108332872390747,
+              "median_m": 0.12195050716400146,
+              "reference_m": 0.08959811925888062,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.4748334586620331
+            },
+            {
+              "deviation_frac": 0.27573201060295105,
+              "median_m": 0.2577083110809326,
+              "reference_m": 0.2020081877708435,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.30695077776908875
+            },
+            {
+              "deviation_frac": 0.05834261327981949,
+              "median_m": 0.3296931982040405,
+              "reference_m": 0.3115184009075165,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.16191817820072174
+            },
+            {
+              "deviation_frac": 0.19511248171329498,
+              "median_m": 0.3051876723766327,
+              "reference_m": 0.2553631365299225,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.11925414204597473
+            },
+            {
+              "deviation_frac": 0.17886047065258026,
+              "median_m": 0.24420733749866486,
+              "reference_m": 0.20715542137622833,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.12674899399280548
+            },
+            {
+              "deviation_frac": 0.2322394847869873,
+              "median_m": 0.2391715943813324,
+              "reference_m": 0.31151849031448364,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.46111786365509033
+            },
+            {
+              "deviation_frac": 0.1474929302930832,
+              "median_m": 0.2176988273859024,
+              "reference_m": 0.2553630769252777,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.3737071752548218
+            },
+            {
+              "deviation_frac": 0.1401912420988083,
+              "median_m": 0.12253250181674957,
+              "reference_m": 0.10746662318706512,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.7042260766029358
+            },
+            {
+              "deviation_frac": 0.030393807217478752,
+              "median_m": 0.4241437315940857,
+              "reference_m": 0.4374391734600067,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.1377508044242859
+            },
+            {
+              "deviation_frac": 0.039456792175769806,
+              "median_m": 0.4150921404361725,
+              "reference_m": 0.43214312195777893,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.15911179780960083
+            },
+            {
+              "deviation_frac": 0.6499708890914917,
+              "median_m": 0.1773166060447693,
+              "reference_m": 0.10746650397777557,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.29567471146583557
+            },
+            {
+              "deviation_frac": 0.11768631637096405,
+              "median_m": 0.3859587013721466,
+              "reference_m": 0.43743932247161865,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.14361537992954254
+            },
+            {
+              "deviation_frac": 0.1200958639383316,
+              "median_m": 0.38024428486824036,
+              "reference_m": 0.43214285373687744,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.19457560777664185
+            }
+          ],
+          "temporal_max_deviation_frac": 0.7042260766029358,
+          "worst_segment": "chest-neck"
+        },
+        "target_root": [
+          0.0,
+          0.9895250201225281,
+          0.0,
+          -1.0,
+          -1.2246468525851679e-16
+        ],
+        "tokens": 11
+      },
+      "walk": {
+        "gate_admitted": false,
+        "gate_reasons": [
+          "pose:bone-length-deviation"
+        ],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "5448f5e01f56e9fb17b65b8a56c94aefd1b101653b018045c35730d4804fd251",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": 0.5518064498901367,
+          "along_output_heading_m": 0.012685331179672948,
+          "canon17_sha256": "4e1916541e8fd860b47b1d88260035e332268c11731ee562a133dd04945235d6",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": 0.5518064498901367,
+          "disp_z_m": 0.004701824858784676,
+          "end_root": [
+            0.5628742575645447,
+            0.9873989820480347,
+            0.02043744921684265,
+            -0.9999998211860657,
+            -0.0005486885784193873
+          ],
+          "end_root_error_m": 0.04237938003520947,
+          "facing_alignment_end": -0.2465589585149396,
+          "facing_alignment_start": -0.06266443275257189,
+          "facing_vs_context_end": 0.9692629316242594,
+          "facing_vs_context_start": 0.9955649528195151,
+          "frames": 38,
+          "heading_change_deg": 1.8368564216543,
+          "heading_end_deg": -179.96856245772292,
+          "heading_start_deg": 178.1945811206228,
+          "l_wrist_gain_m": 0.12345552444458008,
+          "lateral_m": 0.004701824858784676,
+          "lateral_output_heading_m": 0.5516806573283323,
+          "max_root_excursion_m": 0.5518264770507812,
+          "max_step_m": 0.0793791338801384,
+          "mean_step_m": 0.020141668617725372,
+          "r_wrist_gain_last5_m": 0.3153226375579834,
+          "r_wrist_gain_m": 0.21671545505523682,
+          "root_disp_m": 0.5518264811490643,
+          "root_height_max_m": 0.9918413758277893,
+          "root_height_min_m": 0.9543561935424805,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            0.011067835614085197,
+            0.9897259473800659,
+            0.015735624358057976,
+            -0.9995036125183105,
+            0.031505290418863297
+          ],
+          "target_root_recorded": [
+            0.6000000238418579,
+            0.9895250201225281,
+            1.9311462805420166e-17,
+            6.123234262925839e-17,
+            1.0
+          ]
+        },
+        "ms": 111.585652,
+        "purpose_bar_pass": true,
+        "segment_vs_reference": {
+          "max_deviation_frac": 0.2788443863391876,
+          "segments": [
+            {
+              "deviation_frac": 0.15055648982524872,
+              "median_m": 0.2766507863998413,
+              "reference_m": 0.24044954776763916,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.2158644050359726
+            },
+            {
+              "deviation_frac": 0.006062996108084917,
+              "median_m": 0.1398293375968933,
+              "reference_m": 0.13898666203022003,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.21219821274280548
+            },
+            {
+              "deviation_frac": 0.022491782903671265,
+              "median_m": 0.25837767124176025,
+              "reference_m": 0.25269412994384766,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.27541017532348633
+            },
+            {
+              "deviation_frac": 0.016064243391156197,
+              "median_m": 0.12686851620674133,
+              "reference_m": 0.12893983721733093,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.45521119236946106
+            },
+            {
+              "deviation_frac": 0.025025950744748116,
+              "median_m": 0.3181245028972626,
+              "reference_m": 0.3103575110435486,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.4230119585990906
+            },
+            {
+              "deviation_frac": 0.11143778264522552,
+              "median_m": 0.2944948673248291,
+              "reference_m": 0.33142852783203125,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.25736650824546814
+            },
+            {
+              "deviation_frac": 0.00717325322329998,
+              "median_m": 0.25378096103668213,
+              "reference_m": 0.2556145489215851,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.24865339696407318
+            },
+            {
+              "deviation_frac": 0.06747140735387802,
+              "median_m": 0.2927340865135193,
+              "reference_m": 0.27423131465911865,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.21156539022922516
+            },
+            {
+              "deviation_frac": 0.01567012444138527,
+              "median_m": 0.29288190603256226,
+              "reference_m": 0.2883632183074951,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.18538148701190948
+            },
+            {
+              "deviation_frac": 0.04787773638963699,
+              "median_m": 0.23616397380828857,
+              "reference_m": 0.22537359595298767,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.14537246525287628
+            },
+            {
+              "deviation_frac": 0.2788443863391876,
+              "median_m": 0.1749272644519806,
+              "reference_m": 0.13678541779518127,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.32593727111816406
+            },
+            {
+              "deviation_frac": 0.01118483953177929,
+              "median_m": 0.4276845455169678,
+              "reference_m": 0.4325222373008728,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.08284229785203934
+            },
+            {
+              "deviation_frac": 0.0029902702663093805,
+              "median_m": 0.4228830337524414,
+              "reference_m": 0.42415136098861694,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.12728744745254517
+            },
+            {
+              "deviation_frac": 0.17098167538642883,
+              "median_m": 0.2037103772163391,
+              "reference_m": 0.1739654690027237,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.1771632879972458
+            },
+            {
+              "deviation_frac": 0.016362981870770454,
+              "median_m": 0.4169233441352844,
+              "reference_m": 0.4238589406013489,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.07507205754518509
+            },
+            {
+              "deviation_frac": 0.03254934027791023,
+              "median_m": 0.4181872010231018,
+              "reference_m": 0.43225687742233276,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.09920977801084518
+            }
+          ],
+          "temporal_max_deviation_frac": 0.45521119236946106,
+          "worst_segment": "hips-l_hip"
+        },
+        "segment_vs_seed": {
+          "max_deviation_frac": 1.1357322931289673,
+          "segments": [
+            {
+              "deviation_frac": 1.1357322931289673,
+              "median_m": 0.2766507863998413,
+              "reference_m": 0.12953439354896545,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.2158644050359726
+            },
+            {
+              "deviation_frac": 0.5149284601211548,
+              "median_m": 0.1398293375968933,
+              "reference_m": 0.2882654070854187,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.21219821274280548
+            },
+            {
+              "deviation_frac": 0.9432315826416016,
+              "median_m": 0.25837767124176025,
+              "reference_m": 0.1329628825187683,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.27541017532348633
+            },
+            {
+              "deviation_frac": 0.4159729778766632,
+              "median_m": 0.12686851620674133,
+              "reference_m": 0.08959811925888062,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.45521119236946106
+            },
+            {
+              "deviation_frac": 0.5748099684715271,
+              "median_m": 0.3181245028972626,
+              "reference_m": 0.2020081877708435,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.4230119585990906
+            },
+            {
+              "deviation_frac": 0.05464696139097214,
+              "median_m": 0.2944948673248291,
+              "reference_m": 0.3115184009075165,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.25736650824546814
+            },
+            {
+              "deviation_frac": 0.0061957864090800285,
+              "median_m": 0.25378096103668213,
+              "reference_m": 0.2553631365299225,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.24865339696407318
+            },
+            {
+              "deviation_frac": 0.4131133258342743,
+              "median_m": 0.2927340865135193,
+              "reference_m": 0.20715542137622833,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.21156539022922516
+            },
+            {
+              "deviation_frac": 0.05982496961951256,
+              "median_m": 0.29288190603256226,
+              "reference_m": 0.31151849031448364,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.18538148701190948
+            },
+            {
+              "deviation_frac": 0.07518355548381805,
+              "median_m": 0.23616397380828857,
+              "reference_m": 0.2553630769252777,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.14537246525287628
+            },
+            {
+              "deviation_frac": 0.6277357339859009,
+              "median_m": 0.1749272644519806,
+              "reference_m": 0.10746662318706512,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.32593727111816406
+            },
+            {
+              "deviation_frac": 0.02229939214885235,
+              "median_m": 0.4276845455169678,
+              "reference_m": 0.4374391734600067,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.08284229785203934
+            },
+            {
+              "deviation_frac": 0.021428290754556656,
+              "median_m": 0.4228830337524414,
+              "reference_m": 0.43214312195777893,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.12728744745254517
+            },
+            {
+              "deviation_frac": 0.8955708742141724,
+              "median_m": 0.2037103772163391,
+              "reference_m": 0.10746650397777557,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.1771632879972458
+            },
+            {
+              "deviation_frac": 0.04690016806125641,
+              "median_m": 0.4169233441352844,
+              "reference_m": 0.43743932247161865,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.07507205754518509
+            },
+            {
+              "deviation_frac": 0.03229407221078873,
+              "median_m": 0.4181872010231018,
+              "reference_m": 0.43214285373687744,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.09920977801084518
+            }
+          ],
+          "temporal_max_deviation_frac": 0.45521119236946106,
+          "worst_segment": "hips-spine"
+        },
+        "target_root": [
+          0.6000000238418579,
+          0.9895250201225281,
+          1.9311462805420166e-17,
+          6.123234262925839e-17,
+          1.0
+        ],
+        "tokens": 11
+      },
+      "wave_raise": {
+        "gate_admitted": true,
+        "gate_reasons": [],
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "17ad03f29d6ffd514d6b4c415f35f1c3f0bbfbc18b410eb07c36259050d31657",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "223f8af27bdf3d009ab7115dc5436d69dd0aee79e0d5d7a74a60c53b2733eeb4",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": -0.012584984302520752,
+          "along_output_heading_m": 0.00544483627805811,
+          "canon17_sha256": "c72fd6e260f1496b36aa233802d66035f112bb89a4108c7bd8ff111ec06bf452",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": -0.012584984302520752,
+          "disp_z_m": -0.005814978387206793,
+          "end_root": [
+            -0.009827805683016777,
+            0.9838027954101562,
+            0.00447118142619729,
+            -0.9999490976333618,
+            0.010091284289956093
+          ],
+          "end_root_error_m": 0.010797093492653868,
+          "facing_alignment_end": -0.15906987958318927,
+          "facing_alignment_start": -0.06360474477225112,
+          "facing_vs_context_end": 0.9856118368846942,
+          "facing_vs_context_start": 0.9956910458233588,
+          "frames": 38,
+          "heading_change_deg": 1.095890196563893,
+          "heading_end_deg": 179.42180219588363,
+          "heading_start_deg": 178.32591199931974,
+          "l_wrist_gain_m": 0.04875969886779785,
+          "lateral_m": -0.005814978387206793,
+          "lateral_output_heading_m": -0.01274949259553172,
+          "max_root_excursion_m": 0.014338594861328602,
+          "max_step_m": 0.05720062181353569,
+          "mean_step_m": 0.009396083652973175,
+          "r_wrist_gain_last5_m": 0.6092841625213623,
+          "r_wrist_gain_m": 0.5592089891433716,
+          "root_disp_m": 0.013863470111713584,
+          "root_height_max_m": 0.9905298352241516,
+          "root_height_min_m": 0.9789373278617859,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            0.0027571781538426876,
+            0.9901067018508911,
+            0.010286159813404083,
+            -0.9995731711387634,
+            0.02921419031918049
+          ],
+          "target_root_recorded": [
+            0.0,
+            0.9895250201225281,
+            0.0,
+            6.123234262925839e-17,
+            1.0
+          ]
+        },
+        "ms": 110.815623,
+        "purpose_bar_pass": true,
+        "segment_vs_reference": {
+          "max_deviation_frac": 0.1414574831724167,
+          "segments": [
+            {
+              "deviation_frac": 0.12175892293453217,
+              "median_m": 0.2111726701259613,
+              "reference_m": 0.24044954776763916,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.28095725178718567
+            },
+            {
+              "deviation_frac": 0.013115244917571545,
+              "median_m": 0.14080950617790222,
+              "reference_m": 0.13898666203022003,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.208873450756073
+            },
+            {
+              "deviation_frac": 0.004331638570874929,
+              "median_m": 0.25378870964050293,
+              "reference_m": 0.25269412994384766,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.25185662508010864
+            },
+            {
+              "deviation_frac": 0.0015848827315494418,
+              "median_m": 0.12914419174194336,
+              "reference_m": 0.12893983721733093,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.439400315284729
+            },
+            {
+              "deviation_frac": 0.004483827855437994,
+              "median_m": 0.31174910068511963,
+              "reference_m": 0.3103575110435486,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.37559738755226135
+            },
+            {
+              "deviation_frac": 0.04004569351673126,
+              "median_m": 0.31815624237060547,
+              "reference_m": 0.33142852783203125,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.171270951628685
+            },
+            {
+              "deviation_frac": 0.0032520690001547337,
+              "median_m": 0.2547832727432251,
+              "reference_m": 0.2556145489215851,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.28289759159088135
+            },
+            {
+              "deviation_frac": 0.04272167384624481,
+              "median_m": 0.28594693541526794,
+              "reference_m": 0.27423131465911865,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.13768461346626282
+            },
+            {
+              "deviation_frac": 0.02695356123149395,
+              "median_m": 0.29613563418388367,
+              "reference_m": 0.2883632183074951,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.17459210753440857
+            },
+            {
+              "deviation_frac": 0.05426258221268654,
+              "median_m": 0.23760294914245605,
+              "reference_m": 0.22537359595298767,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.14498022198677063
+            },
+            {
+              "deviation_frac": 0.13322938978672028,
+              "median_m": 0.11856158077716827,
+              "reference_m": 0.13678541779518127,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.6498114466667175
+            },
+            {
+              "deviation_frac": 0.005363866686820984,
+              "median_m": 0.43484222888946533,
+              "reference_m": 0.4325222373008728,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.07506721466779709
+            },
+            {
+              "deviation_frac": 0.012186486274003983,
+              "median_m": 0.4293202757835388,
+              "reference_m": 0.42415136098861694,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.12212259322404861
+            },
+            {
+              "deviation_frac": 0.1414574831724167,
+              "median_m": 0.14935675263404846,
+              "reference_m": 0.1739654690027237,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.31428176164627075
+            },
+            {
+              "deviation_frac": 0.001304004224948585,
+              "median_m": 0.4244116544723511,
+              "reference_m": 0.4238589406013489,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.03208998590707779
+            },
+            {
+              "deviation_frac": 0.014628381468355656,
+              "median_m": 0.4259336590766907,
+              "reference_m": 0.43225687742233276,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.07893849909305573
+            }
+          ],
+          "temporal_max_deviation_frac": 0.6498114466667175,
+          "worst_segment": "hips-r_hip"
+        },
+        "segment_vs_seed": {
+          "max_deviation_frac": 0.908718466758728,
+          "segments": [
+            {
+              "deviation_frac": 0.6302440166473389,
+              "median_m": 0.2111726701259613,
+              "reference_m": 0.12953439354896545,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.28095725178718567
+            },
+            {
+              "deviation_frac": 0.5115282535552979,
+              "median_m": 0.14080950617790222,
+              "reference_m": 0.2882654070854187,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.208873450756073
+            },
+            {
+              "deviation_frac": 0.908718466758728,
+              "median_m": 0.25378870964050293,
+              "reference_m": 0.1329628825187683,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.25185662508010864
+            },
+            {
+              "deviation_frac": 0.4413716793060303,
+              "median_m": 0.12914419174194336,
+              "reference_m": 0.08959811925888062,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.439400315284729
+            },
+            {
+              "deviation_frac": 0.5432498455047607,
+              "median_m": 0.31174910068511963,
+              "reference_m": 0.2020081877708435,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.37559738755226135
+            },
+            {
+              "deviation_frac": 0.02130802348256111,
+              "median_m": 0.31815624237060547,
+              "reference_m": 0.3115184009075165,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.171270951628685
+            },
+            {
+              "deviation_frac": 0.002270741853863001,
+              "median_m": 0.2547832727432251,
+              "reference_m": 0.2553631365299225,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.28289759159088135
+            },
+            {
+              "deviation_frac": 0.3803497552871704,
+              "median_m": 0.28594693541526794,
+              "reference_m": 0.20715542137622833,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.13768461346626282
+            },
+            {
+              "deviation_frac": 0.049380235373973846,
+              "median_m": 0.29613563418388367,
+              "reference_m": 0.31151849031448364,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.17459210753440857
+            },
+            {
+              "deviation_frac": 0.06954853236675262,
+              "median_m": 0.23760294914245605,
+              "reference_m": 0.2553630769252777,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.14498022198677063
+            },
+            {
+              "deviation_frac": 0.1032409593462944,
+              "median_m": 0.11856158077716827,
+              "reference_m": 0.10746662318706512,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.6498114466667175
+            },
+            {
+              "deviation_frac": 0.005936698522418737,
+              "median_m": 0.43484222888946533,
+              "reference_m": 0.4374391734600067,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.07506721466779709
+            },
+            {
+              "deviation_frac": 0.006532202009111643,
+              "median_m": 0.4293202757835388,
+              "reference_m": 0.43214312195777893,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.12212259322404861
+            },
+            {
+              "deviation_frac": 0.38979819416999817,
+              "median_m": 0.14935675263404846,
+              "reference_m": 0.10746650397777557,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.31428176164627075
+            },
+            {
+              "deviation_frac": 0.029781658202409744,
+              "median_m": 0.4244116544723511,
+              "reference_m": 0.43743932247161865,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.03208998590707779
+            },
+            {
+              "deviation_frac": 0.014368384145200253,
+              "median_m": 0.4259336590766907,
+              "reference_m": 0.43214285373687744,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.07893849909305573
+            }
+          ],
+          "temporal_max_deviation_frac": 0.6498114466667175,
+          "worst_segment": "chest-neck"
+        },
+        "target_root": [
+          0.0,
+          0.9895250201225281,
+          0.0,
+          6.123234262925839e-17,
+          1.0
+        ],
+        "tokens": 11
+      }
+    },
+    "cgroup_memory_peak_bytes": null,
+    "chain": {
+      "gens": [
+        {
+          "along_heading_m": 0.5518064498901367,
+          "along_output_heading_m": 0.012685331179672948,
+          "canon17_sha256": "4e1916541e8fd860b47b1d88260035e332268c11731ee562a133dd04945235d6",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": 0.5518064498901367,
+          "disp_z_m": 0.004701824858784676,
+          "end_root": [
+            0.5628742575645447,
+            0.9873989820480347,
+            0.02043744921684265,
+            -0.9999998211860657,
+            -0.0005486885784193873
+          ],
+          "end_root_error_m": 0.04237938003520947,
+          "facing_alignment_end": -0.2465589585149396,
+          "facing_alignment_start": -0.06266443275257189,
+          "facing_vs_context_end": 0.9692629316242594,
+          "facing_vs_context_start": 0.9955649528195151,
+          "frames": 38,
+          "heading_change_deg": 1.8368564216543,
+          "heading_end_deg": -179.96856245772292,
+          "heading_start_deg": 178.1945811206228,
+          "l_wrist_gain_m": 0.12345552444458008,
+          "lateral_m": 0.004701824858784676,
+          "lateral_output_heading_m": 0.5516806573283323,
+          "max_root_excursion_m": 0.5518264770507812,
+          "max_step_m": 0.0793791338801384,
+          "mean_step_m": 0.020141668617725372,
+          "r_wrist_gain_last5_m": 0.3153226375579834,
+          "r_wrist_gain_m": 0.21671545505523682,
+          "root_disp_m": 0.5518264811490643,
+          "root_height_max_m": 0.9918413758277893,
+          "root_height_min_m": 0.9543561935424805,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            0.011067835614085197,
+            0.9897259473800659,
+            0.015735624358057976,
+            -0.9995036125183105,
+            0.031505290418863297
+          ],
+          "target_root_recorded": [
+            0.6000000238418579,
+            0.9895250201225281,
+            1.9311462805420166e-17,
+            6.123234262925839e-17,
+            1.0
+          ]
+        },
+        {
+          "along_heading_m": 0.5700717121362686,
+          "along_output_heading_m": -0.05563201935997425,
+          "canon17_sha256": "502246297a0878d585993952881e0f0bc619319acbf381263f37325f843c8b83",
+          "context_forward_xz": [
+            0.9299926909103811,
+            0.36757801192844575
+          ],
+          "disp_x_m": 0.5276515213253578,
+          "disp_z_m": 0.21589880618700152,
+          "end_root": [
+            1.1102150592045614,
+            0.9986106753349304,
+            0.237629936365097,
+            -0.9721806359940292,
+            0.23423238674070018
+          ],
+          "end_root_error_m": 0.011170364008139774,
+          "facing_alignment_end": 0.07877172785289521,
+          "facing_alignment_start": 0.09852256272174668,
+          "facing_vs_context_end": 0.9761525718774049,
+          "facing_vs_context_start": 0.9830397623873945,
+          "frames": 38,
+          "gate_admitted": true,
+          "gate_reasons": [],
+          "heading_change_deg": 3.1066161459023363,
+          "heading_end_deg": 166.4536210698472,
+          "heading_start_deg": 163.34700492394487,
+          "input_hashes": {
+            "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+            "global_root_values": "87ce2077d0e2d50b3cbd56a09c3618e6e24c2881a5a13b2be04b1696c4d884ae",
+            "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+            "local_poses": "90e03ed374647ee1366f8542fe193346e7d42f662832afa806d99a97da700a6a",
+            "local_root_values": "7d488234bd1511fd015531fb13015ae64ae2d67bfb0ba638c5c36884ec8fe4fd"
+          },
+          "l_wrist_gain_m": -0.031760454177856445,
+          "lateral_m": 0.006831214530393481,
+          "lateral_output_heading_m": 0.5673918406990608,
+          "max_root_excursion_m": 0.5701126401597643,
+          "max_step_m": 0.033173354375135,
+          "mean_step_m": 0.01616605091175225,
+          "r_wrist_gain_last5_m": 0.04424729347228995,
+          "r_wrist_gain_m": 0.01369321346282959,
+          "root_disp_m": 0.5701126401597644,
+          "root_height_max_m": 1.0205687284469604,
+          "root_height_min_m": 0.9944645166397095,
+          "root_hips_coherence_max_m": 0.0,
+          "seam_heading_jump_deg": -16.684432618332195,
+          "segment_vs_reference": {
+            "max_deviation_frac": 0.1877542537923565,
+            "segments": [
+              {
+                "deviation_frac": 0.00117299671460897,
+                "median_m": 0.2407315942971998,
+                "reference_m": 0.24044954776763916,
+                "segment": "hips-spine",
+                "temporal_max_deviation_frac": 0.11856497571822938
+              },
+              {
+                "deviation_frac": 0.040591865056112154,
+                "median_m": 0.1446283898599502,
+                "reference_m": 0.13898666203022003,
+                "segment": "spine-chest",
+                "temporal_max_deviation_frac": 0.04024150161528502
+              },
+              {
+                "deviation_frac": 0.026087785683668,
+                "median_m": 0.2592863602493437,
+                "reference_m": 0.25269412994384766,
+                "segment": "chest-neck",
+                "temporal_max_deviation_frac": 0.049154362300969964
+              },
+              {
+                "deviation_frac": 0.07783024358762711,
+                "median_m": 0.1389752561561048,
+                "reference_m": 0.12893983721733093,
+                "segment": "neck-head",
+                "temporal_max_deviation_frac": 0.13859445000301643
+              },
+              {
+                "deviation_frac": 0.03334589070256705,
+                "median_m": 0.3207066586855275,
+                "reference_m": 0.3103575110435486,
+                "segment": "chest-l_shoulder",
+                "temporal_max_deviation_frac": 0.06967086012387924
+              },
+              {
+                "deviation_frac": 0.04833925647360174,
+                "median_m": 0.31540751922249044,
+                "reference_m": 0.33142852783203125,
+                "segment": "l_shoulder-l_elbow",
+                "temporal_max_deviation_frac": 0.06335118472780704
+              },
+              {
+                "deviation_frac": 0.1877542537923565,
+                "median_m": 0.3036072678128271,
+                "reference_m": 0.2556145489215851,
+                "segment": "l_elbow-l_wrist",
+                "temporal_max_deviation_frac": 0.05262196730013489
+              },
+              {
+                "deviation_frac": 0.03481616064062214,
+                "median_m": 0.2837789961629795,
+                "reference_m": 0.27423131465911865,
+                "segment": "chest-r_shoulder",
+                "temporal_max_deviation_frac": 0.07865197118088252
+              },
+              {
+                "deviation_frac": 0.0709588236811661,
+                "median_m": 0.26790130354347996,
+                "reference_m": 0.2883632183074951,
+                "segment": "r_shoulder-r_elbow",
+                "temporal_max_deviation_frac": 0.2112315924659073
+              },
+              {
+                "deviation_frac": 0.10414165401084739,
+                "median_m": 0.24884437500590423,
+                "reference_m": 0.22537359595298767,
+                "segment": "r_elbow-r_wrist",
+                "temporal_max_deviation_frac": 0.08909646939740551
+              },
+              {
+                "deviation_frac": 0.05033663433582079,
+                "median_m": 0.1436707353532098,
+                "reference_m": 0.13678541779518127,
+                "segment": "hips-l_hip",
+                "temporal_max_deviation_frac": 0.13209046007606504
+              },
+              {
+                "deviation_frac": 0.006024588123164562,
+                "median_m": 0.4299164689670254,
+                "reference_m": 0.4325222373008728,
+                "segment": "l_hip-l_knee",
+                "temporal_max_deviation_frac": 0.0282316133522871
+              },
+              {
+                "deviation_frac": 0.0007544182362205544,
+                "median_m": 0.42383137346696936,
+                "reference_m": 0.42415136098861694,
+                "segment": "l_knee-l_ankle",
+                "temporal_max_deviation_frac": 0.08190584319533906
+              },
+              {
+                "deviation_frac": 0.07771403657568476,
+                "median_m": 0.16044591018173987,
+                "reference_m": 0.1739654690027237,
+                "segment": "hips-r_hip",
+                "temporal_max_deviation_frac": 0.10828714306226514
+              },
+              {
+                "deviation_frac": 0.0022868867867991754,
+                "median_m": 0.42288962319062096,
+                "reference_m": 0.4238589406013489,
+                "segment": "r_hip-r_knee",
+                "temporal_max_deviation_frac": 0.01955874212984293
+              },
+              {
+                "deviation_frac": 0.05616187696536678,
+                "median_m": 0.4079805198551061,
+                "reference_m": 0.43225687742233276,
+                "segment": "r_knee-r_ankle",
+                "temporal_max_deviation_frac": 0.02230233852175049
+              }
+            ],
+            "temporal_max_deviation_frac": 0.2112315924659073,
+            "worst_segment": "l_elbow-l_wrist"
+          },
+          "shared_end_root": [
+            1.1102150592045614,
+            0.9986106753349304,
+            0.237629936365097,
+            -0.9721806359940292,
+            0.23423238674070018
+          ],
+          "shared_start_root": [
+            0.5825635378792037,
+            0.9947606325149536,
+            0.02173113017809547,
+            -0.9580579203864771,
+            0.2865746345801365
+          ],
+          "start_root": [
+            0.5825635378792037,
+            0.9947606325149536,
+            0.02173113017809547,
+            -0.9580579203864771,
+            0.2865746345801365
+          ],
+          "target_root_recorded": [
+            1.1208698942835267,
+            0.9873989820480347,
+            0.24098426513765284,
+            0.36757801192844597,
+            0.9299926909103808
+          ],
+          "tokens": 11
+        },
+        {
+          "along_heading_m": 0.5706880036741495,
+          "along_output_heading_m": -0.020101003301339796,
+          "canon17_sha256": "3859a496e4e2c38fc76620d558c32daed9dc7a6e8f65264b1e003894b6421524",
+          "context_forward_xz": [
+            0.9981732675939147,
+            -0.060416288042937985
+          ],
+          "disp_x_m": 0.5706046949666264,
+          "disp_z_m": -0.018631578194329684,
+          "end_root": [
+            1.1794572826907088,
+            1.0085954666137695,
+            -0.021698478656444115,
+            -0.9952323464086966,
+            -0.09753243902333257
+          ],
+          "end_root_error_m": 0.016067088593932057,
+          "facing_alignment_end": 0.13831771875722004,
+          "facing_alignment_start": 0.1845450560498519,
+          "facing_vs_context_end": 0.9845524223182067,
+          "facing_vs_context_start": 0.9814308143514808,
+          "frames": 38,
+          "gate_admitted": true,
+          "gate_reasons": [],
+          "heading_change_deg": 1.7091865348302009,
+          "heading_end_deg": -174.40290504462405,
+          "heading_start_deg": -176.11209157945424,
+          "input_hashes": {
+            "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+            "global_root_values": "7327ce8c15653d5b8372c956fe012eed68e1117e22663d557897c355c865aee3",
+            "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+            "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+            "local_poses": "fa2a8577dfe910964bbe6961befa8b3b9a528b123f09ebbaa0e2ea45f8c5b5cc",
+            "local_root_values": "89253093a90a446a4dbc2ac91140579507bbb499c09e71a1b7db1db43ed49fb5"
+          },
+          "l_wrist_gain_m": -0.018087267875671387,
+          "lateral_m": 0.015876274323090876,
+          "lateral_output_heading_m": 0.5705548205827795,
+          "max_root_excursion_m": 0.5709087962397918,
+          "max_step_m": 0.034665541607866196,
+          "mean_step_m": 0.016059605212165002,
+          "r_wrist_gain_last5_m": 0.05199079513549809,
+          "r_wrist_gain_m": 0.014272212982177734,
+          "root_disp_m": 0.5709087962397918,
+          "root_height_max_m": 1.0237841606140137,
+          "root_height_min_m": 0.9932798743247986,
+          "root_hips_coherence_max_m": 0.0,
+          "seam_heading_jump_deg": -4.13203698873754,
+          "segment_vs_reference": {
+            "max_deviation_frac": 0.2082596623733598,
+            "segments": [
+              {
+                "deviation_frac": 0.045960785114639746,
+                "median_m": 0.2293982977717784,
+                "reference_m": 0.24044954776763916,
+                "segment": "hips-spine",
+                "temporal_max_deviation_frac": 0.09216861631378431
+              },
+              {
+                "deviation_frac": 0.0391988584334899,
+                "median_m": 0.14443478051928593,
+                "reference_m": 0.13898666203022003,
+                "segment": "spine-chest",
+                "temporal_max_deviation_frac": 0.024219648936587044
+              },
+              {
+                "deviation_frac": 0.03560974263241627,
+                "median_m": 0.2616925028758704,
+                "reference_m": 0.25269412994384766,
+                "segment": "chest-neck",
+                "temporal_max_deviation_frac": 0.023681612936904243
+              },
+              {
+                "deviation_frac": 0.1249264292671646,
+                "median_m": 0.14504783067118154,
+                "reference_m": 0.12893983721733093,
+                "segment": "neck-head",
+                "temporal_max_deviation_frac": 0.07224342385413106
+              },
+              {
+                "deviation_frac": 0.03952301401340654,
+                "median_m": 0.32262377530168873,
+                "reference_m": 0.3103575110435486,
+                "segment": "chest-l_shoulder",
+                "temporal_max_deviation_frac": 0.06909096584796673
+              },
+              {
+                "deviation_frac": 0.07505778633599447,
+                "median_m": 0.30655223620436145,
+                "reference_m": 0.33142852783203125,
+                "segment": "l_shoulder-l_elbow",
+                "temporal_max_deviation_frac": 0.05118888157126439
+              },
+              {
+                "deviation_frac": 0.2082596623733598,
+                "median_m": 0.30884874857771305,
+                "reference_m": 0.2556145489215851,
+                "segment": "l_elbow-l_wrist",
+                "temporal_max_deviation_frac": 0.03825935480014192
+              },
+              {
+                "deviation_frac": 0.045925603516830345,
+                "median_m": 0.2868255532880525,
+                "reference_m": 0.27423131465911865,
+                "segment": "chest-r_shoulder",
+                "temporal_max_deviation_frac": 0.06239081162400657
+              },
+              {
+                "deviation_frac": 0.044922024096476866,
+                "median_m": 0.2754093588661482,
+                "reference_m": 0.2883632183074951,
+                "segment": "r_shoulder-r_elbow",
+                "temporal_max_deviation_frac": 0.1492932360903283
+              },
+              {
+                "deviation_frac": 0.12491809902551489,
+                "median_m": 0.25352683712997937,
+                "reference_m": 0.22537359595298767,
+                "segment": "r_elbow-r_wrist",
+                "temporal_max_deviation_frac": 0.036147354246253226
+              },
+              {
+                "deviation_frac": 0.004051201729948116,
+                "median_m": 0.1373395631163848,
+                "reference_m": 0.13678541779518127,
+                "segment": "hips-l_hip",
+                "temporal_max_deviation_frac": 0.09591541169195629
+              },
+              {
+                "deviation_frac": 0.01603619780425551,
+                "median_m": 0.42558622514877686,
+                "reference_m": 0.4325222373008728,
+                "segment": "l_hip-l_knee",
+                "temporal_max_deviation_frac": 0.033791458401895964
+              },
+              {
+                "deviation_frac": 0.027071613288513693,
+                "median_m": 0.41266889936813633,
+                "reference_m": 0.42415136098861694,
+                "segment": "l_knee-l_ankle",
+                "temporal_max_deviation_frac": 0.06356256475236709
+              },
+              {
+                "deviation_frac": 0.1218024586069971,
+                "median_m": 0.1527760471654726,
+                "reference_m": 0.1739654690027237,
+                "segment": "hips-r_hip",
+                "temporal_max_deviation_frac": 0.06957118930851212
+              },
+              {
+                "deviation_frac": 0.006797271923429021,
+                "median_m": 0.42097785612490496,
+                "reference_m": 0.4238589406013489,
+                "segment": "r_hip-r_knee",
+                "temporal_max_deviation_frac": 0.016717758554298152
+              },
+              {
+                "deviation_frac": 0.05288204507889806,
+                "median_m": 0.40939824974482125,
+                "reference_m": 0.43225687742233276,
+                "segment": "r_knee-r_ankle",
+                "temporal_max_deviation_frac": 0.03076124709365504
+              }
+            ],
+            "temporal_max_deviation_frac": 0.1492932360903283,
+            "worst_segment": "l_elbow-l_wrist"
+          },
+          "shared_end_root": [
+            1.1794572826907088,
+            1.0085954666137695,
+            -0.021698478656444115,
+            -0.9952323464086966,
+            -0.09753243902333257
+          ],
+          "shared_start_root": [
+            0.6088525877240825,
+            1.0096532106399536,
+            -0.003066900462114432,
+            -0.9976986104208645,
+            -0.06780473998383958
+          ],
+          "start_root": [
+            0.6088525877240825,
+            1.0096532106399536,
+            -0.003066900462114432,
+            -0.9976986104208645,
+            -0.06780473998383958
+          ],
+          "target_root_recorded": [
+            1.1877621119486481,
+            0.9986106753349304,
+            -0.03545279241183508,
+            -0.06041628804293776,
+            0.9981732675939147
+          ],
+          "tokens": 11
+        }
+      ],
+      "heading_drift_deg": 14.163810504682898,
+      "net_displacement_m": 1.6927880835333333,
+      "seams_m": [
+        0.10375612102686425,
+        0.06902315515759816
+      ],
+      "total_along_heading_m": 1.6925661657005548
+    },
+    "determinism": {
+      "walk": {
+        "exact_equal": true,
+        "first": "54eac1a21b30792ba5736be1c466db6bdb1c7320850e4b6b316892b9c7bdd17d",
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "5448f5e01f56e9fb17b65b8a56c94aefd1b101653b018045c35730d4804fd251",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "repeat": "54eac1a21b30792ba5736be1c466db6bdb1c7320850e4b6b316892b9c7bdd17d"
+      },
+      "wave_raise": {
+        "exact_equal": true,
+        "first": "674055917db82714bccc73c222ee0b2f122ce4981593c8bf49b4d2e6added3cc",
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "17ad03f29d6ffd514d6b4c415f35f1c3f0bbfbc18b410eb07c36259050d31657",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "223f8af27bdf3d009ab7115dc5436d69dd0aee79e0d5d7a74a60c53b2733eeb4",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "repeat": "674055917db82714bccc73c222ee0b2f122ce4981593c8bf49b4d2e6added3cc"
+      }
+    },
+    "diagnostic_arms": {
+      "B3_runtime_full": {
+        "eligible": true,
+        "finite": true,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "17ad03f29d6ffd514d6b4c415f35f1c3f0bbfbc18b410eb07c36259050d31657",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "ms": 154.12811,
+        "sane": true,
+        "tokens": 11
+      }
+    },
+    "direction_diagnostics": {
+      "walk_back": {
+        "finite": true,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "d4a77ebb654934d4c67a9e841971d15fa7d75dbb185b6d89ae102454a0fbcd1b",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": -0.6430503726005554,
+          "along_output_heading_m": -0.025736327418980395,
+          "canon17_sha256": "136f94850386365926a6ebaed6c590ec260a0f27f682e7806a36094440be85a0",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": -0.6430503726005554,
+          "disp_z_m": 0.011142605915665627,
+          "end_root": [
+            -0.6535605192184448,
+            0.9889644384384155,
+            0.026097360998392105,
+            -0.9996540546417236,
+            0.02630160003900528
+          ],
+          "end_root_error_m": 0.05958018895627795,
+          "facing_alignment_end": -0.22419605285457195,
+          "facing_alignment_start": -0.09006711695079136,
+          "facing_vs_context_end": 0.9683102071459412,
+          "facing_vs_context_start": 0.9936346575486319,
+          "frames": 38,
+          "heading_change_deg": -0.20647657530572458,
+          "heading_end_deg": 178.4928555243406,
+          "heading_start_deg": 178.69933209964634,
+          "l_wrist_gain_m": 0.09357166290283203,
+          "lateral_m": 0.011142605915665627,
+          "lateral_output_heading_m": -0.6426317614460774,
+          "max_root_excursion_m": 0.6431468725204468,
+          "max_step_m": 0.08921634405851364,
+          "mean_step_m": 0.023478997871279716,
+          "r_wrist_gain_last5_m": 0.19759225845336914,
+          "r_wrist_gain_m": 0.12992405891418457,
+          "root_disp_m": 0.6431469034118916,
+          "root_height_max_m": 0.9948452711105347,
+          "root_height_min_m": 0.9500725269317627,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            -0.0105101577937603,
+            0.9908682703971863,
+            0.014954755082726479,
+            -0.999742329120636,
+            0.022698987275362015
+          ],
+          "target_root_recorded": [
+            -0.6000000238418579,
+            0.9895250201225281,
+            -1.9311462805420166e-17,
+            6.123234262925839e-17,
+            1.0
+          ]
+        },
+        "ms": 109.266468,
+        "segment_vs_reference": {
+          "max_deviation_frac": 0.18527626991271973,
+          "segments": [
+            {
+              "deviation_frac": 0.0886017456650734,
+              "median_m": 0.26175379753112793,
+              "reference_m": 0.24044954776763916,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.3158684968948364
+            },
+            {
+              "deviation_frac": 0.018767401576042175,
+              "median_m": 0.14159508049488068,
+              "reference_m": 0.13898666203022003,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.2194211184978485
+            },
+            {
+              "deviation_frac": 0.002636629156768322,
+              "median_m": 0.253360390663147,
+              "reference_m": 0.25269412994384766,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.2541528046131134
+            },
+            {
+              "deviation_frac": 0.005696979817003012,
+              "median_m": 0.12820526957511902,
+              "reference_m": 0.12893983721733093,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.42463502287864685
+            },
+            {
+              "deviation_frac": 0.03563545644283295,
+              "median_m": 0.2992977797985077,
+              "reference_m": 0.3103575110435486,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.3597874939441681
+            },
+            {
+              "deviation_frac": 0.06163891777396202,
+              "median_m": 0.31099963188171387,
+              "reference_m": 0.33142852783203125,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.17008273303508759
+            },
+            {
+              "deviation_frac": 0.11039651185274124,
+              "median_m": 0.28383350372314453,
+              "reference_m": 0.2556145489215851,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.1960267871618271
+            },
+            {
+              "deviation_frac": 0.028601093217730522,
+              "median_m": 0.28207463026046753,
+              "reference_m": 0.27423131465911865,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.16408002376556396
+            },
+            {
+              "deviation_frac": 0.023921791464090347,
+              "median_m": 0.2814650535583496,
+              "reference_m": 0.2883632183074951,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.2400790899991989
+            },
+            {
+              "deviation_frac": 0.148928701877594,
+              "median_m": 0.258938193321228,
+              "reference_m": 0.22537359595298767,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.08814529329538345
+            },
+            {
+              "deviation_frac": 0.13028989732265472,
+              "median_m": 0.15460717678070068,
+              "reference_m": 0.13678541779518127,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.44727787375450134
+            },
+            {
+              "deviation_frac": 0.0076660034246742725,
+              "median_m": 0.429206520318985,
+              "reference_m": 0.4325222373008728,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.09520246088504791
+            },
+            {
+              "deviation_frac": 0.0021275761537253857,
+              "median_m": 0.42505377531051636,
+              "reference_m": 0.42415136098861694,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.14632126688957214
+            },
+            {
+              "deviation_frac": 0.18527626991271973,
+              "median_m": 0.20619714260101318,
+              "reference_m": 0.1739654690027237,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.23748978972434998
+            },
+            {
+              "deviation_frac": 0.015361741185188293,
+              "median_m": 0.4173477292060852,
+              "reference_m": 0.4238589406013489,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.07646695524454117
+            },
+            {
+              "deviation_frac": 0.017835604026913643,
+              "median_m": 0.42454731464385986,
+              "reference_m": 0.43225687742233276,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.0833003893494606
+            }
+          ],
+          "temporal_max_deviation_frac": 0.44727787375450134,
+          "worst_segment": "hips-r_hip"
+        },
+        "tokens": 11
+      },
+      "walk_left": {
+        "finite": true,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "a6fa9095edfefc98f20fb21829e728ae75a0e8ec5120a5b800e124c559b24037",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": -0.016084788367152214,
+          "along_output_heading_m": 0.6168734000670976,
+          "canon17_sha256": "01924650876aee337eb163219d2cab4f367c2f4bb4bc0dad6eb1b7a157e6e1df",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": -0.016084788367152214,
+          "disp_z_m": -0.6178608536720276,
+          "end_root": [
+            -0.017322668805718422,
+            0.9879913330078125,
+            -0.6055089831352234,
+            -0.9999162554740906,
+            0.012942580506205559
+          ],
+          "end_root_error_m": 0.018177554484819128,
+          "facing_alignment_end": -0.1904139814623986,
+          "facing_alignment_start": -0.009792951217579945,
+          "facing_vs_context_end": 0.9791572094084339,
+          "facing_vs_context_start": 0.9989418803952408,
+          "frames": 38,
+          "heading_change_deg": 1.3333076201136786,
+          "heading_end_deg": 179.2584240669038,
+          "heading_start_deg": 177.92511644679013,
+          "l_wrist_gain_m": 0.020349979400634766,
+          "lateral_m": -0.6178608536720276,
+          "lateral_output_heading_m": -0.038444287050242734,
+          "max_root_excursion_m": 0.6180701851844788,
+          "max_step_m": 0.05778418481349945,
+          "mean_step_m": 0.02189745008945465,
+          "r_wrist_gain_last5_m": 0.1288367509841919,
+          "r_wrist_gain_m": 0.08169674873352051,
+          "root_disp_m": 0.6180701860769072,
+          "root_height_max_m": 0.9967491626739502,
+          "root_height_min_m": 0.9203720688819885,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            -0.0012378804385662079,
+            0.9903605580329895,
+            0.012351861223578453,
+            -0.9993443489074707,
+            0.036205634474754333
+          ],
+          "target_root_recorded": [
+            -4.6369850896119985e-18,
+            0.9895250201225281,
+            -0.6000000238418579,
+            6.123234262925839e-17,
+            1.0
+          ]
+        },
+        "ms": 186.492832,
+        "segment_vs_reference": {
+          "max_deviation_frac": 0.6980201601982117,
+          "segments": [
+            {
+              "deviation_frac": 0.5009884834289551,
+              "median_m": 0.3609119951725006,
+              "reference_m": 0.24044954776763916,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.17011159658432007
+            },
+            {
+              "deviation_frac": 0.03226260840892792,
+              "median_m": 0.14347073435783386,
+              "reference_m": 0.13898666203022003,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.21353019773960114
+            },
+            {
+              "deviation_frac": 0.00032503801048733294,
+              "median_m": 0.25277626514434814,
+              "reference_m": 0.25269412994384766,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.2405267357826233
+            },
+            {
+              "deviation_frac": 0.007758921943604946,
+              "median_m": 0.12994027137756348,
+              "reference_m": 0.12893983721733093,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.4360499680042267
+            },
+            {
+              "deviation_frac": 0.06106586754322052,
+              "median_m": 0.29140526056289673,
+              "reference_m": 0.3103575110435486,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.34237250685691833
+            },
+            {
+              "deviation_frac": 0.07030440866947174,
+              "median_m": 0.30812764167785645,
+              "reference_m": 0.33142852783203125,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.21692171692848206
+            },
+            {
+              "deviation_frac": 0.18386252224445343,
+              "median_m": 0.20861661434173584,
+              "reference_m": 0.2556145489215851,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.45449721813201904
+            },
+            {
+              "deviation_frac": 0.02048463746905327,
+              "median_m": 0.2686137855052948,
+              "reference_m": 0.27423131465911865,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.14495018124580383
+            },
+            {
+              "deviation_frac": 0.09715493768453598,
+              "median_m": 0.3163791298866272,
+              "reference_m": 0.2883632183074951,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.14423589408397675
+            },
+            {
+              "deviation_frac": 0.01919572427868843,
+              "median_m": 0.22104738652706146,
+              "reference_m": 0.22537359595298767,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.14436891674995422
+            },
+            {
+              "deviation_frac": 0.6980201601982117,
+              "median_m": 0.23226439952850342,
+              "reference_m": 0.13678541779518127,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.19960813224315643
+            },
+            {
+              "deviation_frac": 0.016725512221455574,
+              "median_m": 0.4397563934326172,
+              "reference_m": 0.4325222373008728,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.07709415256977081
+            },
+            {
+              "deviation_frac": 0.04136020690202713,
+              "median_m": 0.44169434905052185,
+              "reference_m": 0.42415136098861694,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.1248268410563469
+            },
+            {
+              "deviation_frac": 0.5834167003631592,
+              "median_m": 0.27545982599258423,
+              "reference_m": 0.1739654690027237,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.1907149702310562
+            },
+            {
+              "deviation_frac": 0.002534462371841073,
+              "median_m": 0.422784686088562,
+              "reference_m": 0.4238589406013489,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.049870580434799194
+            },
+            {
+              "deviation_frac": 0.019987817853689194,
+              "median_m": 0.42361700534820557,
+              "reference_m": 0.43225687742233276,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.09541728347539902
+            }
+          ],
+          "temporal_max_deviation_frac": 0.45449721813201904,
+          "worst_segment": "hips-l_hip"
+        },
+        "tokens": 11
+      },
+      "walk_right": {
+        "finite": true,
+        "input_hashes": {
+          "allowed_pred_num_tokens": "8747742ba28ab7573bbd9ba8fb68510d6f0378bf129e7b58221a77b46fe119b1",
+          "global_root_values": "cb3f797c44bdd5520d4643a2fe52c804aa2f66e1d971b4fa0dbd4055d04d9944",
+          "has_global_root_values": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_poses": "3d1d8da706a1b950e9ad8ed418348514285095e670e23a626e7974f6a3e04584",
+          "has_local_root_values": "812ea54c80d1d2205c1590569709545c14abd75f9665fba49843393d998b901a",
+          "local_poses": "724e690a80c7c8d4981bb3411e78f217fded0ec66513e03ec24d779fe67ceb1e",
+          "local_root_values": "4235a58a29cf3019bff08db1f15420b43af2a93bc3104a97f80e17669e1f96fa"
+        },
+        "metrics": {
+          "along_heading_m": -0.024289514869451523,
+          "along_output_heading_m": -0.5834274014736374,
+          "canon17_sha256": "fefc7cd6af1d9b41265e40f914128bed980b9b47db9aca4d566e010c7ab6f913",
+          "context_forward_xz": [
+            1.0,
+            0.0
+          ],
+          "disp_x_m": -0.024289514869451523,
+          "disp_z_m": 0.5829985737800598,
+          "end_root": [
+            -0.022561367601156235,
+            0.9900644421577454,
+            0.5992215275764465,
+            -0.9998796582221985,
+            0.015515094622969627
+          ],
+          "end_root_error_m": 0.022574794893193643,
+          "facing_alignment_end": -0.1857824814394607,
+          "facing_alignment_start": -0.04455784922862497,
+          "facing_vs_context_end": 0.9795901927930964,
+          "facing_vs_context_start": 0.9975529606977858,
+          "frames": 38,
+          "heading_change_deg": 0.5662909594127696,
+          "heading_end_deg": 179.11101491293564,
+          "heading_start_deg": 178.54472395352286,
+          "l_wrist_gain_m": 0.05125999450683594,
+          "lateral_m": 0.5829985737800598,
+          "lateral_output_heading_m": -0.009475482673526768,
+          "max_root_excursion_m": 0.583504319190979,
+          "max_step_m": 0.059542443603277206,
+          "mean_step_m": 0.020240208134055138,
+          "r_wrist_gain_last5_m": 0.1851334571838379,
+          "r_wrist_gain_m": 0.11774468421936035,
+          "root_disp_m": 0.5835043423678843,
+          "root_height_max_m": 0.9919682741165161,
+          "root_height_min_m": 0.9311670064926147,
+          "root_hips_coherence_max_m": 0.0,
+          "start_root": [
+            0.0017281481996178627,
+            0.9901490211486816,
+            0.01622297428548336,
+            -0.9996774792671204,
+            0.02539662830531597
+          ],
+          "target_root_recorded": [
+            4.6369850896119985e-18,
+            0.9895250201225281,
+            0.6000000238418579,
+            6.123234262925839e-17,
+            1.0
+          ]
+        },
+        "ms": 108.8248,
+        "segment_vs_reference": {
+          "max_deviation_frac": 0.6322683095932007,
+          "segments": [
+            {
+              "deviation_frac": 0.4350833594799042,
+              "median_m": 0.3450651466846466,
+              "reference_m": 0.24044954776763916,
+              "segment": "hips-spine",
+              "temporal_max_deviation_frac": 0.140095517039299
+            },
+            {
+              "deviation_frac": 0.02024361491203308,
+              "median_m": 0.14180025458335876,
+              "reference_m": 0.13898666203022003,
+              "segment": "spine-chest",
+              "temporal_max_deviation_frac": 0.21287153661251068
+            },
+            {
+              "deviation_frac": 0.00016417015285696834,
+              "median_m": 0.25273561477661133,
+              "reference_m": 0.25269412994384766,
+              "segment": "chest-neck",
+              "temporal_max_deviation_frac": 0.24589411914348602
+            },
+            {
+              "deviation_frac": 0.007356402929872274,
+              "median_m": 0.1298883706331253,
+              "reference_m": 0.12893983721733093,
+              "segment": "neck-head",
+              "temporal_max_deviation_frac": 0.4315599799156189
+            },
+            {
+              "deviation_frac": 0.028234075754880905,
+              "median_m": 0.3015948534011841,
+              "reference_m": 0.3103575110435486,
+              "segment": "chest-l_shoulder",
+              "temporal_max_deviation_frac": 0.3631899952888489
+            },
+            {
+              "deviation_frac": 0.005686772055923939,
+              "median_m": 0.3295437693595886,
+              "reference_m": 0.33142852783203125,
+              "segment": "l_shoulder-l_elbow",
+              "temporal_max_deviation_frac": 0.13432198762893677
+            },
+            {
+              "deviation_frac": 0.05862480401992798,
+              "median_m": 0.2406291961669922,
+              "reference_m": 0.2556145489215851,
+              "segment": "l_elbow-l_wrist",
+              "temporal_max_deviation_frac": 0.31683048605918884
+            },
+            {
+              "deviation_frac": 0.013635776937007904,
+              "median_m": 0.27797067165374756,
+              "reference_m": 0.27423131465911865,
+              "segment": "chest-r_shoulder",
+              "temporal_max_deviation_frac": 0.17133961617946625
+            },
+            {
+              "deviation_frac": 0.016298286616802216,
+              "median_m": 0.29306304454803467,
+              "reference_m": 0.2883632183074951,
+              "segment": "r_shoulder-r_elbow",
+              "temporal_max_deviation_frac": 0.19687359035015106
+            },
+            {
+              "deviation_frac": 0.003251266898587346,
+              "median_m": 0.2246408462524414,
+              "reference_m": 0.22537359595298767,
+              "segment": "r_elbow-r_wrist",
+              "temporal_max_deviation_frac": 0.20947103202342987
+            },
+            {
+              "deviation_frac": 0.6322683095932007,
+              "median_m": 0.2232705056667328,
+              "reference_m": 0.13678541779518127,
+              "segment": "hips-l_hip",
+              "temporal_max_deviation_frac": 0.17303554713726044
+            },
+            {
+              "deviation_frac": 0.0010572562459856272,
+              "median_m": 0.432064950466156,
+              "reference_m": 0.4325222373008728,
+              "segment": "l_hip-l_knee",
+              "temporal_max_deviation_frac": 0.0785587728023529
+            },
+            {
+              "deviation_frac": 0.0053572338074445724,
+              "median_m": 0.4264236390590668,
+              "reference_m": 0.42415136098861694,
+              "segment": "l_knee-l_ankle",
+              "temporal_max_deviation_frac": 0.14672636985778809
+            },
+            {
+              "deviation_frac": 0.4468992352485657,
+              "median_m": 0.2517105042934418,
+              "reference_m": 0.1739654690027237,
+              "segment": "hips-r_hip",
+              "temporal_max_deviation_frac": 0.12354447692632675
+            },
+            {
+              "deviation_frac": 0.0003902309690602124,
+              "median_m": 0.4240243434906006,
+              "reference_m": 0.4238589406013489,
+              "segment": "r_hip-r_knee",
+              "temporal_max_deviation_frac": 0.026288848370313644
+            },
+            {
+              "deviation_frac": 0.003518996760249138,
+              "median_m": 0.43377798795700073,
+              "reference_m": 0.43225687742233276,
+              "segment": "r_knee-r_ankle",
+              "temporal_max_deviation_frac": 0.07328198105096817
+            }
+          ],
+          "temporal_max_deviation_frac": 0.4315599799156189,
+          "worst_segment": "hips-l_hip"
+        },
+        "tokens": 11
+      }
+    },
+    "dropped_soma_joints": [
+      "Spine2",
+      "Neck2",
+      "Jaw",
+      "LeftEye",
+      "RightEye",
+      "LeftShoulder",
+      "LeftHandThumbEnd",
+      "LeftHandMiddleEnd",
+      "RightShoulder",
+      "RightHandThumbEnd",
+      "RightHandMiddleEnd",
+      "LeftToeBase",
+      "RightToeBase"
+    ],
+    "gate_adversaries": {},
+    "gate_positive_control_clean_walk_admitted": false,
+    "gate_reference": {
+      "b3_vs_seed": {
+        "max_deviation_frac": 0.9004862308502197,
+        "segments": [
+          {
+            "deviation_frac": 0.8562602400779724,
+            "median_m": 0.24044954776763916,
+            "reference_m": 0.12953439354896545,
+            "segment": "hips-spine",
+            "temporal_max_deviation_frac": 0.18598060309886932
+          },
+          {
+            "deviation_frac": 0.5178517699241638,
+            "median_m": 0.13898666203022003,
+            "reference_m": 0.2882654070854187,
+            "segment": "spine-chest",
+            "temporal_max_deviation_frac": 0.19633156061172485
+          },
+          {
+            "deviation_frac": 0.9004862308502197,
+            "median_m": 0.25269412994384766,
+            "reference_m": 0.1329628825187683,
+            "segment": "chest-neck",
+            "temporal_max_deviation_frac": 0.24841225147247314
+          },
+          {
+            "deviation_frac": 0.43909087777137756,
+            "median_m": 0.12893983721733093,
+            "reference_m": 0.08959811925888062,
+            "segment": "neck-head",
+            "temporal_max_deviation_frac": 0.4376709759235382
+          },
+          {
+            "deviation_frac": 0.536361038684845,
+            "median_m": 0.3103575110435486,
+            "reference_m": 0.2020081877708435,
+            "segment": "chest-l_shoulder",
+            "temporal_max_deviation_frac": 0.37004730105400085
+          },
+          {
+            "deviation_frac": 0.06391316652297974,
+            "median_m": 0.33142852783203125,
+            "reference_m": 0.3115184009075165,
+            "segment": "l_shoulder-l_elbow",
+            "temporal_max_deviation_frac": 0.14147134125232697
+          },
+          {
+            "deviation_frac": 0.000984528916887939,
+            "median_m": 0.2556145489215851,
+            "reference_m": 0.2553631365299225,
+            "segment": "l_elbow-l_wrist",
+            "temporal_max_deviation_frac": 0.29375094175338745
+          },
+          {
+            "deviation_frac": 0.32379502058029175,
+            "median_m": 0.27423131465911865,
+            "reference_m": 0.20715542137622833,
+            "segment": "chest-r_shoulder",
+            "temporal_max_deviation_frac": 0.12485937029123306
+          },
+          {
+            "deviation_frac": 0.07433032989501953,
+            "median_m": 0.2883632183074951,
+            "reference_m": 0.31151849031448364,
+            "segment": "r_shoulder-r_elbow",
+            "temporal_max_deviation_frac": 0.21706175804138184
+          },
+          {
+            "deviation_frac": 0.11743859201669693,
+            "median_m": 0.22537359595298767,
+            "reference_m": 0.2553630769252777,
+            "segment": "r_elbow-r_wrist",
+            "temporal_max_deviation_frac": 0.13793109357357025
+          },
+          {
+            "deviation_frac": 0.2728176712989807,
+            "median_m": 0.13678541779518127,
+            "reference_m": 0.10746662318706512,
+            "segment": "hips-l_hip",
+            "temporal_max_deviation_frac": 0.43219760060310364
+          },
+          {
+            "deviation_frac": 0.011240273714065552,
+            "median_m": 0.4325222373008728,
+            "reference_m": 0.4374391734600067,
+            "segment": "l_hip-l_knee",
+            "temporal_max_deviation_frac": 0.08084744215011597
+          },
+          {
+            "deviation_frac": 0.018493318930268288,
+            "median_m": 0.42415136098861694,
+            "reference_m": 0.43214312195777893,
+            "segment": "l_knee-l_ankle",
+            "temporal_max_deviation_frac": 0.13314522802829742
+          },
+          {
+            "deviation_frac": 0.6187878251075745,
+            "median_m": 0.1739654690027237,
+            "reference_m": 0.10746650397777557,
+            "segment": "hips-r_hip",
+            "temporal_max_deviation_frac": 0.2154482901096344
+          },
+          {
+            "deviation_frac": 0.031045177951455116,
+            "median_m": 0.4238589406013489,
+            "reference_m": 0.43743932247161865,
+            "segment": "r_hip-r_knee",
+            "temporal_max_deviation_frac": 0.032279133796691895
+          },
+          {
+            "deviation_frac": 0.00026385646197013557,
+            "median_m": 0.43225687742233276,
+            "reference_m": 0.43214285373687744,
+            "segment": "r_knee-r_ankle",
+            "temporal_max_deviation_frac": 0.06448009610176086
+          }
+        ],
+        "temporal_max_deviation_frac": 0.4376709759235382,
+        "worst_segment": "chest-neck"
+      },
+      "reference_segment_median_m": [
+        0.24044954776763916,
+        0.13898666203022003,
+        0.25269412994384766,
+        0.12893983721733093,
+        0.3103575110435486,
+        0.33142852783203125,
+        0.2556145489215851,
+        0.27423131465911865,
+        0.2883632183074951,
+        0.22537359595298767,
+        0.13678541779518127,
+        0.4325222373008728,
+        0.42415136098861694,
+        0.1739654690027237,
+        0.4238589406013489,
+        0.43225687742233276
+      ],
+      "seed_segment_median_m": [
+        0.12953439354896545,
+        0.2882654070854187,
+        0.1329628825187683,
+        0.08959811925888062,
+        0.2020081877708435,
+        0.3115184009075165,
+        0.2553631365299225,
+        0.20715542137622833,
+        0.31151849031448364,
+        0.2553630769252777,
+        0.10746662318706512,
+        0.4374391734600067,
+        0.43214312195777893,
+        0.10746650397777557,
+        0.43743932247161865,
+        0.43214285373687744
+      ],
+      "source": "B3_runtime_full stop generation segment medians",
+      "threshold_frac": 0.25
+    },
+    "load_seconds": 0.7233465239996804,
+    "max_ms": 186.492832,
+    "median_ms": 111.409824,
+    "numpy_version": "2.5.5",
+    "onnxruntime_version": "1.32.0",
+    "peak_rss_kib": 1326072,
+    "primary_encoding": "B3_runtime_full",
+    "runtime_alignment": {
+      "alignment_rotation_deg": 76.93234630591625,
+      "current_heading_deg": 13.067653694083747,
+      "desired_heading_deg": 90.0
+    },
+    "seed_input_hashes": {
+      "seed_child_sha256": "1918a92deb20530d107f6b786d947f167f5410bd6cee06ec96c045dfd6bbccfa",
+      "seed_root_xyz_sha256": "75aa88c65fc7145a3a20e20c6c5ed5503568ddeb5112693d28ecf1dd501f53f0",
+      "seed_rot6_col_sha256": "68f76104c1e43253e2c6b38019178ee5baa347cdc83d7968fb97f36bf5141a8b",
+      "seed_rot6_row_sha256": "145a44efc686015d8a601b464b6cf16ebd6f2770d0859fe2c03c033d24f0fea0"
+    },
+    "seed_sanity": {
+      "head_minus_ankle_median_m": 1.4862143993377686,
+      "min_segment_median_m": 0.08959811925888062,
+      "root_height_median_m": 0.9893749952316284,
+      "seed_frames": 4,
+      "sham_scaled01_admitted": false,
+      "sham_shuffled_admitted": false,
+      "sham_zero_admitted": false,
+      "source": "100STYLE Neutral_ID frames 300/302/304/306 CC BY 4.0"
+    },
+    "session_providers": [
+      "CPUExecutionProvider"
+    ],
+    "session_run_count": 13,
+    "timings_ms": [
+      154.12811,
+      186.492832,
+      108.8248,
+      109.266468,
+      110.623059,
+      111.585652,
+      109.893074,
+      110.815623,
+      110.461704,
+      111.474502,
+      116.656478,
+      113.315795,
+      111.409824
+    ],
+    "unknown_slots": [
+      "rotations-in-canon17",
+      "contact",
+      "phase",
+      "uncertainty",
+      "soma-proportions-vs-bvh",
+      "invented-joints",
+      "endpoint-correction-absent",
+      "identity",
+      "expression"
+    ],
+    "vm_swap_kib": 0
+  },
+  "reasons": [
+    "gate reference segment outside 0.5-1.5x seed sanity range",
+    "gate refused clean case walk: ['pose:bone-length-deviation']",
+    "chain seam gen2 jump 0.104 m > 0.10",
+    "gate adversaries VOID: clean walk not admitted (positive control)"
+  ],
+  "schema": "uai-servant-stage2f-ledger-v1",
+  "verdict": "FAIL-kept"
+}
